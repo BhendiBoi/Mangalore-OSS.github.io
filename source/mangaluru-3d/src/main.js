@@ -18,7 +18,7 @@ import { eastCol, eastTile, nearEast, eastSoon } from './places/balmatta.open.js
 let storeys = null, improved = null, campus = null, places = null, openPlaces = null, bakeLight = null, bakeStreet = null; const even = without((e, n) => groundHeight(e, n) + (improved ? improved.lift(e, n) : 0) + (campus ? campus.lift(e, n) : 0)), coarse = easy(even), height = (e, n) => even(e, n) + rise(e, n), soft = Object.assign((e, n) => coarse(e, n) + rise(e, n), { forget: () => coarse.forget() }); /* humps come last, on whatever ground lies here: a campus with its own ground has them too, and the half metre steps of `easy` do not blur them */
 import { PLACES, LAMPS_ALL, BUILDINGS } from './places/index.js';
 import { TILES, TILE, groundTile, tileSteps } from './route/ground.js';
-import { squares, buildRoute, addModels, hang, CELL } from './route/build.js';
+import { squares, buildRoute, addModels, hang, CELL, SHUT } from './route/build.js';
 import { first as firstPicture, Shapes } from './skeleton.js';
 import { groundSteps } from './ground.js';
 import { wallSteps } from './walls.js';
@@ -288,7 +288,7 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   }; if (!params.has('race') || race.course.free) openPlaces?.();
   ui.loading(false); sketch?.step(1); screen1.done(); if (!LEAN.on && params.get('tram') === 'long' && !race?.on) { ui.setImprove({ tram: 'long' }); const say = setInterval(() => { if (!improved || improved.busy) return; clearInterval(say); ui.hint('Imagined: a tram from State Bank to KSRTC. It is not there today.', 15000); }, 500); } // ?tram=long opens with the imagined line laid, and says so
   if (!LEAN.on && ['up', 'down'].includes(params.get('metro')) && !race?.on) { const w = params.get('metro'); ui.setImprove({ metro: w }); const say = setInterval(() => { if (!improved?.metro?.lines[w]?.ready || improved.busy) return; clearInterval(say); if (['see', 'stop', 'ride'].includes(params.get('eye'))) ui.setEye(params.get('eye')); ui.hint(w === 'up' ? 'Imagined: a metro on pillars. It is our own idea; nobody plans it.' : 'Imagined: a metro under the street. It is our own idea; nobody plans it.', 15000); }, 500); } // ?metro=up or down, and &eye=see, stop or ride
-  if (part && !params.has('hold')) shapes = new Shapes(scene, BUILDINGS, CELL, { stands: (q) => !!light.get(nameOf(q))?.visible || squaresDone.some((d) => d.square && nameOf(d.square) === nameOf(q) && d.root.visible), far: LEAN.on ? 230 : undefined, tiles: TILES, tile: TILE, bare: (t) => bare.has(t), height: groundHeight });
+  if (part && !params.has('hold')) shapes = new Shapes(scene, BUILDINGS.filter((b) => !SHUT.has(b.place)), CELL, { stands: (q) => !!light.get(nameOf(q))?.visible || squaresDone.some((d) => d.square && nameOf(d.square) === nameOf(q) && d.root.visible), far: LEAN.on ? 230 : undefined, tiles: TILES, tile: TILE, bare: (t) => bare.has(t), height: groundHeight });
   /** Watches everybody on foot within 160 m and every vehicle within 100 m of a place for so many seconds, in the real scene with its walls: await __drive.jumps(60, -80, -20). Nothing is drawn meanwhile. */
   const jumps = async (sec = 30, e = camera.position.x, n = -camera.position.z) => {
     const W = new Watch(), dt = 1 / 30, C = fleet.T; held = true; draw = false; camera.position.set(e, height(e, n) + 14, -n); camera.updateMatrixWorld(); fleet.update(dt, camera); people.update(dt, camera);
