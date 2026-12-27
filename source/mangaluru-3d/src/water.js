@@ -59,7 +59,7 @@ const DRY = `
   ${LEAN.on ? 'vec3 nx=mix(texture2D(cN,w/4.).rgb,texture2D(sN,w/3.).rgb,wt.z+wt.w)*2.-1.;' : 'vec3 nx=(texture2D(cN,w/4.).rgb*wt.x+texture2D(aN,w/3.).rgb*wt.y+texture2D(sN,w/3.).rgb*(wt.z+wt.w))*2.-1.; nx=mix(nx,texture2D(kN,w/2.).rgb*2.-1.,cob);'} gN=vec3(nx.x,0.,-nx.y);`;
 
 const WET = `
-  if(uWet>.01){
+  if(uWet>.01${LEAN.on ? '' : '&&vEdg.y>-.5'}){ // -1: dry ground under a bridge (src/route/ground.js)
     vec2 T=normalize(vTan.xy+1e-5), R=vec2(T.y,-T.x), P=vRun; float sl=length(vFlo.xy), far_=length(vViewPosition), t=uTime, hard=clamp(wt.x+wt.y,0.,1.), flat_=1.-smoothstep(.028,.07,sl), kerb=smoothstep(2.6,.15,vEdg.x)*step(-.6,vEdg.x), near_=smoothstep(20.,5.,far_);
     vec2 dir=vFlo.xy/max(sl,1e-4);
     // soaked first where it is low and worn, dry again in patches

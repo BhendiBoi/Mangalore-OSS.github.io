@@ -590,7 +590,7 @@
             },
             "line_heights_m": {
               "type": "array",
-              "description": "Height of the road at every point of the line. 0 is the junction of Court Road and KRR Road. One number for each point.",
+              "description": "Height of the road at every point of the line. 0 is the junction of Court Road and KRR Road. One number for each point. On a ramp or a bridge: the surface one drives on, never the ground below it.",
               "items": {
                 "type": "number",
                 "minimum": -60,
@@ -621,6 +621,37 @@
                 "estimated"
               ],
               "description": "How the height is known. measured: with a tape or a laser on the street, or read from two or more places. mapped: from a map. estimated: by eye."
+            },
+            "level": {
+              "type": "integer",
+              "description": "0 on the ground, and that is what counts when nothing is written. 1 for the first road above it, 2 for one above that. A ramp has the level of the bridge it leads to. Rules: docs/FLYOVERS.md.",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "structure": {
+              "enum": [
+                "ramp",
+                "bridge"
+              ],
+              "description": "Only for a road with a level. ramp: between two walls or on a bank of earth. bridge: on piers or over water. A new piece begins where the one turns into the other."
+            },
+            "clearance_m": {
+              "type": "number",
+              "description": "Only for a bridge: free height between the ground and the lowest edge of the bridge, at its lowest place. In metres.",
+              "minimum": 0.3,
+              "maximum": 60
+            },
+            "basis_clearance": {
+              "enum": [
+                "measured",
+                "mapped",
+                "estimated"
+              ],
+              "description": "How the clearance is known. measured: with a tape or a laser on the street, or read from two or more places. mapped: from a map. estimated: by eye."
+            },
+            "oneway": {
+              "const": "yes",
+              "description": "yes: driven only in the direction of the line, from its first point to its last. Leave it out for both ways."
             },
             "draw": {
               "type": "object",
@@ -1002,9 +1033,14 @@
             "kind": {
               "const": "street-light"
             },
+            "on": {
+              "type": "string",
+              "description": "code_id of the road it stands on, for one that stands on a flyover or a bridge. Without it: on the ground.",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
             "height_m": {
               "type": "number",
-              "description": "Of the lamp above the ground. In metres.",
+              "description": "Of the lamp above the ground, or above the road it stands `on`. In metres.",
               "minimum": 1,
               "maximum": 40
             },

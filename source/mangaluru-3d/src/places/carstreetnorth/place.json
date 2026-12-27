@@ -1,0 +1,244 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "carstreetnorth",
+  "place": {
+    "id": "carstreetnorth",
+    "name": "Car Street Cross Road, to Temple Square",
+    "about": "Car Street Cross Road in the old town, the last 135 m up to Temple Square, both sides: the round corner and the north side of a long shop block, a ruined front, an old yellow wall, a block with brown cladding, a long yellow block, old houses with balconies, a small gabled house and the corner block at the square, with black cast lamp posts.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-27"
+    },
+    "views": [
+      {
+        "id": "carstreetnorth",
+        "name": "Car Street Cross Road, the two bends",
+        "lon": 74.8385068,
+        "lat": 12.8687847,
+        "heading_deg": 330
+      },
+      {
+        "id": "carstreetnorth-ruin",
+        "name": "Car Street Cross Road, north to Temple Square",
+        "lon": 74.8381876,
+        "lat": 12.8690717,
+        "heading_deg": 5
+      },
+      {
+        "id": "carstreetnorth-end",
+        "name": "Car Street Cross Road, from Temple Square",
+        "lon": 74.8381757,
+        "lat": 12.8694689,
+        "heading_deg": 180
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-carnorth-021",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 21 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OuK1Ckl8HwG_mWcx0jLYZA&viewpoint=12.8687847,74.8385068&heading=60&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          60,
+          105,
+          180,
+          270,
+          330
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-042",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 42 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ceFKDKllILN9xJ79L2Xibw&viewpoint=12.8689185,74.838381&heading=30&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          30,
+          215,
+          300
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-069",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 69 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yabIX-acysjpGEzQiYHyVw&viewpoint=12.8690717,74.8381876&heading=5&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          85,
+          200,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-102",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 102 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5JluOdxzcAUllM9W7QGKIA&viewpoint=12.8693724,74.8381778&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          95,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-113",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 113 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eMc3oCgHA7Sac_BKIzzCfA&viewpoint=12.8694689,74.8381757&heading=90&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          90,
+          180,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-123",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 123 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zYUDTnPbkC636XQR2pFipg&viewpoint=12.8695578,74.8381586&heading=85&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          85,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carnorth-143",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 143 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oM1WGxQ-SuzE28tezKsbEg&viewpoint=12.8697498,74.8382645&heading=185&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          185,
+          330
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-carnorth",
+        "type": "map",
+        "title": "OpenStreetMap way 27189535",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/27189535",
+        "date_looked": "2026-12-27",
+        "licence": "ODbL 1.0. Used for the course of the road."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture shows this road at night or in the rain. Backs and depths of the buildings, tree species, where the lanes and side roads go on and what lies in the plot behind the ruined front are open. Temple Square itself is not built. Names on shops are not copied."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385366,12.8685991],[74.8385342,12.8686714],[74.8385336,12.8686895],[74.8385333,12.8686985]]},"properties":{"layer":"roads","code_id":"carstreetnorth-1","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":6.1,"width_right_m":6.1,"line_heights_m":[-1.4,-1.44,-1.45,-1.45],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-carnorth-021","osm-carnorth"],"draw":{"slab":true,"verge":0.3},"note":"Before the shop block and the old corner house. Heights: Street View gives 38 m up to the second bend and 37 m after it, whole metres only; fitted to the end of carstreetcross at -1.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385333,12.8686985],[74.8385329,12.8687075],[74.8385323,12.8687256],[74.8385309,12.8687436],[74.8385269,12.8687612],[74.8385204,12.8687781],[74.8385115,12.868794],[74.8385004,12.8688084],[74.8384873,12.8688211],[74.8384726,12.868832],[74.8383827,12.8688951],[74.8383528,12.8689162],[74.8383378,12.8689267],[74.8383228,12.8689372]]},"properties":{"layer":"roads","code_id":"carstreetnorth-2","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":7,"width_right_m":6.5,"line_heights_m":[-1.45,-1.46,-1.47,-1.48,-1.49,-1.5,-1.51,-1.52,-1.53,-1.54,-1.6,-1.62,-1.63,-1.64],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042","sv-carnorth-069","osm-carnorth"],"draw":{"slab":true,"verge":0.3},"note":"Two streets run together here, so the road is wide; it bends to the north-west. Heights: Street View gives 38 m up to the second bend and 37 m after it, whole metres only; fitted to the end of carstreetcross at -1.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8383228,12.8689372],[74.8383078,12.8689477],[74.8382928,12.8689582],[74.8382778,12.8689688],[74.8382628,12.8689793],[74.8382478,12.8689898],[74.838233,12.8690006],[74.83822,12.8690133],[74.8382092,12.8690279],[74.8382011,12.8690441],[74.8381958,12.8690614],[74.8381935,12.8690794],[74.8381883,12.8691696],[74.838178,12.8693501],[74.8381697,12.8694945]]},"properties":{"layer":"roads","code_id":"carstreetnorth-3","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":5.2,"width_right_m":5.4,"line_heights_m":[-1.64,-1.65,-1.66,-1.67,-1.68,-1.69,-1.7,-1.72,-1.74,-1.76,-1.77,-1.79,-1.89,-2.07,-2.22],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102","sv-carnorth-113","osm-carnorth"],"draw":{"slab":true,"verge":0.3},"note":"Bends north again; cars stand on the west side, scooters and fruit carts on the east side. Heights: Street View gives 38 m up to the second bend and 37 m after it, whole metres only; fitted to the end of carstreetcross at -1.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381697,12.8694945],[74.8381676,12.8695306],[74.8381597,12.8696676]]},"properties":{"layer":"roads","code_id":"carstreetnorth-4","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":5.2,"width_right_m":5.8,"line_heights_m":[-2.22,-2.26,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123","sv-carnorth-143","osm-carnorth"],"draw":{"slab":true,"verge":0.3},"note":"Runs out into Temple Square. Heights: Street View gives 38 m up to the second bend and 37 m after it, whole metres only; fitted to the end of carstreetcross at -1.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384698,12.8685988],[74.8384673,12.868671],[74.8384665,12.8686945]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetnorth-1","side":"left","width_m":2.2,"material":"concrete","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"Strip between the parked cars and the shops, as before."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381394,12.8690498],[74.8381329,12.8691303],[74.8381288,12.8692025],[74.8381246,12.8692747],[74.8381215,12.8693289]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetnorth-3","side":"left","width_m":2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102"],"note":"Before the ruined front; hand carts and sheets stand on it. Black lamp posts at the kerb."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381214,12.8693307],[74.8381172,12.8694029],[74.8381131,12.8694751],[74.8381123,12.8694896]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetnorth-3","side":"left","width_m":2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"note":"Before the yellow wall, with broken stones at the gate."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8382278,12.8696155],[74.8382248,12.8696676]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetnorth-4","side":"right","width_m":2.4,"material":"paver","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carnorth-143"],"note":"Red paving round the corner of the square, black bollards at its edge."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8381404,12.8690746]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-042"],"note":"Black cast post with a thick fluted foot and a swan neck."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8381312,12.8692202]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":87,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-113"],"note":"Same black cast post."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8381247,12.8693729]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":87,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"note":"Same black cast post, beside the gate in the yellow wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8381164,12.8695248]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":87,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123"],"note":"Same black cast post, before the clad block."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8382353,12.8696514]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":330,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-143"],"note":"Same post at the corner of the square."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.838356,12.8696622]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":350,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-143"],"note":"Same post on the south side of the square."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8382638,12.8688793]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-042","sv-carnorth-069"],"note":"At the edge of the forecourt before the shop block."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.838555,12.868873]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"Between the white block and the yellow block, a round red sign on it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386407,12.8687058]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"At the old corner house, thick with cables."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380796,12.8690023]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":7.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069"],"note":"Behind the gable of the ruin."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8379552,12.8691162]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.35,"height_m":13.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-042"],"note":"Large tree behind the ruined front."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8379782,12.8690439]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.95,"height_m":9.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069"],"note":"Behind the ruined gable."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380197,12.8692156]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102"],"note":"Young tree in the overgrown plot."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380381,12.8694145]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.45,"height_m":4.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102"],"note":"Papaya behind the yellow wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8387061,12.8686235]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.5,"height_m":15,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"Very large dark tree over the old corner house."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8378815,12.8688992]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-042"],"note":"Large tree where the lane goes on to the west."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8378354,12.8690348]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-042"],"note":"Beside the lane to the west."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381035,12.8692898],[74.8380998,12.8693521]]},"properties":{"layer":"walls","kind":"wall","height_m":2.6,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102"],"draw":{"color":"#c9b78c","cap":"#8f8468"},"note":"Stained yellow wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.838098,12.8693838],[74.8380943,12.8694425]]},"properties":{"layer":"walls","kind":"wall","height_m":2.7,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"draw":{"color":"#c9b78c","cap":"#8f8468"},"note":"Stained yellow wall with a painted board and a small opening."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8382648,12.8693485],[74.8382629,12.8693711]]},"properties":{"layer":"walls","kind":"wall","height_m":1.9,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"draw":{"color":"#5a3a36","cap":"#4a302c"},"note":"Dark brown wall before the yellow house, a steel gate beside it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.838262,12.869391],[74.8382611,12.8694028]]},"properties":{"layer":"walls","kind":"wall","height_m":1.9,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"draw":{"color":"#5a3a36","cap":"#4a302c"},"note":"Dark brown wall, the other side of the gate."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384587,12.8685984],[74.8384578,12.8686255],[74.8384569,12.8686526],[74.838456,12.8686797],[74.8384555,12.8686951],[74.8384334,12.8687221],[74.8384398,12.8686009],[74.8384587,12.8685984]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"Step before the shops, scooters in a row."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384683,12.8686982],[74.8384674,12.8687253],[74.8384656,12.8687396],[74.838461,12.8687522],[74.8384538,12.8687637],[74.8384443,12.8687733],[74.8384259,12.8687865],[74.8384034,12.8688023],[74.8383809,12.868818],[74.8383584,12.8688338],[74.8383359,12.8688496],[74.8383135,12.8688654],[74.838291,12.8688812],[74.8382865,12.8688843],[74.8382707,12.8688626],[74.8380786,12.8688992],[74.838403,12.8687654],[74.8384315,12.8687239],[74.8384475,12.8686975],[74.8384683,12.8686982]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042","sv-carnorth-069"],"note":"Wide strip before the shop block where autorickshaws, cars and scooters stand."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382929,12.8688993],[74.8382644,12.8689193],[74.8382344,12.8689403],[74.8382017,12.8689638],[74.8381673,12.8690033],[74.8381284,12.869014],[74.8378538,12.8690168],[74.8378538,12.8689354],[74.8380759,12.8689047],[74.8382687,12.8688662],[74.8382929,12.8688993]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-042","sv-carnorth-069"],"note":"Mouth of the lane that goes on to the west; only its first metres are drawn."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385605,12.8688812],[74.8385486,12.8688848],[74.8384859,12.868948],[74.8384186,12.8690122],[74.8383938,12.8690294],[74.8383385,12.8690583],[74.8383164,12.8690764],[74.8382924,12.8691162],[74.8383594,12.8689843],[74.8383639,12.8689812],[74.8383864,12.8689654],[74.8384089,12.8689496],[74.8384313,12.8689338],[74.8384538,12.868918],[74.8384763,12.8689023],[74.8384988,12.8688865],[74.8385246,12.8688677],[74.8385527,12.8688392],[74.838574,12.8688054],[74.8385875,12.8687679],[74.8385926,12.8687293],[74.8385935,12.8687022],[74.8385605,12.8688812]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042","sv-carnorth-069"],"note":"Forecourt of the shops, steel frames against parking on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838602,12.8686027],[74.8386057,12.8686533],[74.8386757,12.868704],[74.8388766,12.8687329],[74.8388766,12.8688287],[74.8385909,12.8688586],[74.8385941,12.8686995],[74.8385899,12.8686994],[74.8385904,12.8686841],[74.8385913,12.868657],[74.8385922,12.8686298],[74.8385932,12.8686027],[74.838602,12.8686027]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-021"],"note":"Mouth of the road that goes on to the east, and the trodden corner before the old house; only the first metres are drawn."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382943,12.8691451],[74.8382832,12.8692437],[74.8382777,12.8693458],[74.8382583,12.8694037],[74.8382537,12.8694489],[74.8382509,12.869514],[74.8382199,12.8694955],[74.8382218,12.869463],[74.8382238,12.8694269],[74.8382259,12.8693908],[74.838228,12.8693547],[74.8382301,12.8693186],[74.8382321,12.8692825],[74.8382342,12.8692464],[74.8382363,12.8692103],[74.8382384,12.8691742],[74.8382404,12.8691381],[74.8382425,12.869102],[74.8382447,12.8690726],[74.8382517,12.8690541],[74.8382645,12.869039],[74.8382906,12.8690204],[74.8383205,12.8689994],[74.8383505,12.8689783],[74.8382943,12.8691451]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102","sv-carnorth-113"],"note":"Strip before the shops where scooters and fruit carts stand."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381229,12.8690168],[74.8381238,12.8692852],[74.8381044,12.869287],[74.8380934,12.8694434],[74.8378354,12.8694434],[74.8378354,12.8690186],[74.8381229,12.8690168]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102"],"note":"Overgrown plot behind the ruined front and the yellow wall: rubble and weeds."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381213,12.8694937],[74.8381197,12.8695207],[74.8381182,12.8695478],[74.8381166,12.8695749],[74.838115,12.869602],[74.8381135,12.8696291],[74.8381119,12.8696561],[74.8381114,12.869665],[74.8380418,12.8696712],[74.8380436,12.8696134],[74.8380565,12.8695555],[74.8380621,12.8694462],[74.8381047,12.8694366],[74.8381016,12.8694908],[74.8381213,12.8694937]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123"],"note":"Forecourt of the clad block and the shops, scooters and a fruit cart on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382131,12.869671],[74.838237,12.8696724],[74.8382445,12.8696658],[74.8384251,12.8696749],[74.8384251,12.8698213],[74.8380381,12.8698213],[74.8380381,12.8696731],[74.8381119,12.8696655],[74.8382131,12.869671]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-123","sv-carnorth-143"],"note":"South edge of Temple Square, a wide junction of concrete. The square itself, with its great tree, is not built."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384251,12.8696351],[74.8384251,12.869674],[74.8382436,12.8696649],[74.8382316,12.8696233],[74.8384251,12.8696351]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-143"],"note":"Red paving blocks along the square, black bollards at its edge."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.83825,12.8695158],[74.8382473,12.8695953],[74.8382357,12.8696141],[74.8382168,12.869613],[74.8382172,12.8696076],[74.8382187,12.8695805],[74.8382203,12.8695535],[74.8382218,12.8695264],[74.8382234,12.8694993],[74.83825,12.8695158]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123","sv-carnorth-143"],"note":"Strip before the raised shops, scooters in a row."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383965,12.8690294],[74.8384168,12.8690149],[74.8384841,12.8691207],[74.8384619,12.8691343],[74.8383965,12.8690294]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carnorth-042"],"note":"Narrow lane between two houses; where it ends could not be seen."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384389,12.8686172],[74.8384325,12.8687193],[74.8383957,12.8687171],[74.8384021,12.868615],[74.8384389,12.8686172]]]},"properties":{"layer":"buildings","code_id":"cnshops","name":"Long shop block, its last part before the corner","kind":"building","storeys":4,"ground_floor_height_m":2.6,"floor_height_m":3,"height_m":12.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"draw":{"model":true},"note":"Goes on from cwshops in carstreetcross."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384315,12.8687257],[74.8384039,12.8687654],[74.8384009,12.8687634],[74.8384285,12.8687236],[74.8384315,12.8687257]]]},"properties":{"layer":"buildings","code_id":"cncorner","name":"Round corner of the shop block with curved steps","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":3.2,"height_m":12.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384021,12.8687673],[74.8380768,12.868901],[74.8380269,12.8687843],[74.8383522,12.8686505],[74.8384021,12.8687673]]]},"properties":{"layer":"buildings","code_id":"cnlong","name":"Long shop block, side to the north: half-sunk shops, two galleries, blue glass","kind":"building","storeys":4,"ground_floor_height_m":2.6,"floor_height_m":3,"height_m":12.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-042","sv-carnorth-069"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381238,12.8690186],[74.8381247,12.8692843],[74.8381201,12.8692844],[74.8381192,12.8690186],[74.8381238,12.8690186]]]},"properties":{"layer":"buildings","code_id":"cnruin","name":"Ruined front of an old house: posts, lintels and a broken gable, no roof","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":5.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-102"],"draw":{"model":true},"note":"Behind it only rubble and weeds."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380621,12.8694452],[74.8380565,12.8695537],[74.8378265,12.8695424],[74.837832,12.869434],[74.8380621,12.8694452]]]},"properties":{"layer":"buildings","code_id":"cnclad","name":"Block with brown cladding, bands of dark glass and a white ground floor","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.8,"height_m":12.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123","sv-carnorth-102"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380455,12.8695573],[74.8380427,12.8696107],[74.8379323,12.8696052],[74.837935,12.8695518],[74.8380455,12.8695573]]]},"properties":{"layer":"buildings","code_id":"cnnarrow","name":"Narrow white shop house with a yellow board","kind":"building","storeys":2,"ground_floor_height_m":3.8,"floor_height_m":3.2,"height_m":8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-123","sv-carnorth-143"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380418,12.8696152],[74.838039,12.8696857],[74.8379469,12.8696822],[74.8379497,12.8696117],[74.8380418,12.8696152]]]},"properties":{"layer":"buildings","code_id":"cntiled","name":"Low tiled house with an outside steel stair","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":5.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-123"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8386683,12.8686967],[74.8386075,12.8686552],[74.8386297,12.868624],[74.8386905,12.8686656],[74.8386683,12.8686967]]]},"properties":{"layer":"buildings","code_id":"cnolder","name":"Old grey house at the corner under a large tree","kind":"building","storeys":1,"ground_floor_height_m":3.6,"floor_height_m":3,"height_m":5,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8388674,12.8687293],[74.838696,12.8687058],[74.8387049,12.8686431],[74.8388763,12.8686666],[74.8388674,12.8687293]]]},"properties":{"layer":"buildings","code_id":"cneast","name":"Low tiled shops on the road to the east","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":5,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8390148,12.8686552],[74.8388489,12.8686317],[74.8388608,12.8685511],[74.8390266,12.8685746],[74.8390148,12.8686552]]]},"properties":{"layer":"buildings","code_id":"cnframe","name":"Concrete frame of an unfinished building","kind":"building","storeys":4,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":14.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-069"],"draw":{"model":true},"note":"Seen over the low shops; its distance is a guess."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385615,12.868883],[74.8388674,12.8688323],[74.8388858,12.8689393],[74.8385798,12.8689899],[74.8385615,12.868883]]]},"properties":{"layer":"buildings","code_id":"cnyellow","name":"Long yellow block that follows the curve of the road","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.4,"height_m":11.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384887,12.8689471],[74.8385486,12.8688875],[74.8385698,12.8689625],[74.8385476,12.8690041],[74.8384887,12.8689471]]]},"properties":{"layer":"buildings","code_id":"cnwhite","name":"White block with orange pillars","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.4,"height_m":11.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384186,12.869014],[74.8384868,12.868949],[74.8385639,12.8690267],[74.8384957,12.8690918],[74.8384186,12.869014]]]},"properties":{"layer":"buildings","code_id":"cnochre","name":"Tall old block with barred balconies and an arch on its parapet","kind":"building","storeys":4,"ground_floor_height_m":3.4,"floor_height_m":3,"height_m":12.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-021","sv-carnorth-042"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383394,12.8690583],[74.8383938,12.8690303],[74.8384196,12.8690782],[74.8383569,12.8690782],[74.8383394,12.8690583]]]},"properties":{"layer":"buildings","code_id":"cnawning","name":"Old tiled house with a striped awning","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.8,"height_m":7.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-042","sv-carnorth-021"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838297,12.8691352],[74.8383154,12.8690782],[74.8383681,12.8690946],[74.8383497,12.8691516],[74.838297,12.8691352]]]},"properties":{"layer":"buildings","code_id":"cncream","name":"Cream house with a round corner","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":7.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-042"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382832,12.8692355],[74.8382943,12.869146],[74.8383949,12.869158],[74.8383838,12.8692475],[74.8382832,12.8692355]]]},"properties":{"layer":"buildings","code_id":"cnpink","name":"Pink-red house with brown shutters","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":11.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-069","sv-carnorth-113"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382767,12.8693404],[74.8382823,12.8692437],[74.8383927,12.8692497],[74.8383871,12.8693465],[74.8382767,12.8693404]]]},"properties":{"layer":"buildings","code_id":"cnstained","name":"Old stained block with balconies","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.4,"height_m":11.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383071,12.8694019],[74.838309,12.8693467],[74.8383919,12.8693494],[74.83839,12.8694045],[74.8383071,12.8694019]]]},"properties":{"layer":"buildings","code_id":"cnhouse","name":"Yellow house behind a dark wall, plants on its balcony","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.2,"height_m":7.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-102","sv-carnorth-113"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382574,12.8694471],[74.8382592,12.8694055],[74.8383697,12.8694102],[74.8383679,12.8694518],[74.8382574,12.8694471]]]},"properties":{"layer":"buildings","code_id":"cngable","name":"Narrow white house with a gable and red-brown corner stones","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.2,"height_m":8.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-102"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.83825,12.869617],[74.8382537,12.8694642],[74.8384011,12.8694677],[74.8383974,12.8696204],[74.83825,12.869617]]]},"properties":{"layer":"buildings","code_id":"cnmarket","name":"Long block at the corner of the square: raised shops, galleries with brown rails","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":3.4,"height_m":12.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carnorth-113","sv-carnorth-123","sv-carnorth-143"],"draw":{"model":true}}}
+  ]
+}

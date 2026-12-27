@@ -4,7 +4,11 @@ import { PLACES, ROADS } from '../places/index.js';
 import { curve } from './curve.js';
 import { Road } from './road.js';
 export { curve, Road };
-export const roads = ROADS.map((r) => new Road(r)), road = (id) => roads.find((r) => r.id === id);
+/** The roads on the ground. Whoever goes through them, or asks `around` below, means the ground: the land, drains, holes, humps, trees, wires and the traffic. */
+export const roads = ROADS.filter((r) => !r.level).map((r) => new Road(r));
+/** Roads above it, `level` 1 and more: flyovers, bridges and their ramps. They shape and colour nothing below them. What it means to stand on one: decks.js. */
+export const RAISED = ROADS.filter((r) => r.level).map((r) => Object.assign(new Road(r), { base: 950000 }));
+export const road = (id) => roads.find((r) => r.id === id) || RAISED.find((r) => r.id === id);
 /** Side streets that are only placeholders (`side` of a place, src/places/statebank.side.data.js): they shape and colour the ground, nothing else knows them; no list, count, fence or traffic. */
 export const SIDE = PLACES.flatMap((p) => p.side || []).map((r) => Object.assign(new Road(r), { base: 900000 }));
 
@@ -14,7 +18,7 @@ export const SIDE = PLACES.flatMap((p) => p.side || []).map((r) => Object.assign
 // ---- which roads are close to a point: segments kept in 40 m cells
 const CELL = 40, REACH = 64, cells = new Map(), beside = new Map(), key = (i, j) => i * 4096 + j;
 const sort = (L, cells) => L.forEach((R) => { for (let i = 0; i < R.line.length - 1; i++) { const [a, b] = [R.line[i], R.line[i + 1]], q = [Math.min(a[0], b[0]) - REACH, Math.max(a[0], b[0]) + REACH, Math.min(a[1], b[1]) - REACH, Math.max(a[1], b[1]) + REACH].map((v) => Math.floor(v / CELL)); for (let x = q[0]; x <= q[1]; x++) for (let y = q[2]; y <= q[3]; y++) { const k = key(x, y); let m = cells.get(k); if (!m) cells.set(k, (m = new Map())); const w = m.get(R); if (w) { w[0] = Math.min(w[0], i); w[1] = Math.max(w[1], i + 1); } else m.set(R, [i, i + 1]); } } }); sort(roads, cells); sort(SIDE, beside);
-/** Every road within reach of a point, as [{R, s, r, d, h, over}], nearest edge first. */
+/** Every road on the ground within reach of a point, as [{R, s, r, d, h, over}], nearest edge first. */
 const find = (cells, e, n) => { const m = cells.get(key(Math.floor(e / CELL), Math.floor(n / CELL))); if (!m) return []; const out = []; for (const [R, [a, b]] of m) { const q = R.near(e, n, a, b); q.R = R; q.gap = q.d - (q.r > 0 ? R.right : R.left); out.push(q); } return out.sort((a, b) => a.gap - b.gap); };
 export const around = (e, n) => find(cells, e, n);
 /** The same with the placeholders among them. */

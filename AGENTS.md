@@ -300,6 +300,8 @@ Every value says how it is known:
 | `mapped` | taken from a map |
 | `estimated` | by eye, or from one picture |
 
+**A flyover or a bridge is a road like any other,** with `level: 1` and `structure: ramp` or `bridge`. Its heights are those of the surface one drives on, and it carries its name, such as `NH 66, Surathkal flyover`. The street below is written down on its own. How to measure and build one: [FLYOVERS.md](source/mangaluru-3d/docs/FLYOVERS.md).
+
 **Never fill a gap with a guess that looks like a fact.** An honest `estimated` or `no` is worth more than a wrong `yes`.
 
 ## Checks for a place

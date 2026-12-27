@@ -10,6 +10,7 @@ import { raise } from './raise.js';
 import { AREA } from '../ground.js';
 import { roads, SIDE, around, alongside } from './roads.js';
 import { PLACES, BUILDINGS } from '../places/index.js';
+import { DECKS } from './decks.js';
 
 const terrainHeight = without(withHumps);
 export const TILE = 80, REACH = 24; const key = (i, j) => i + ',' + j, tiles = new Map();
@@ -92,7 +93,7 @@ export function* tileSteps(scene, S, T, sharp = 1, heights = null) {
   const at = (i, j) => ((j + m) * B + i + m) * 3 + 1, side = (free, ix) => { if (!free) return; for (let a = 0; a < TILE; a += 10) { const p = pos[ix(a)], q = pos[ix(a + 10)]; for (let u = 1; u < 10; u++) pos[ix(a + u)] = p + (q - p) * u / 10; } };
   const out = (di, dj) => !tiles.has(key(T.i + di, T.j + dj)); side(out(-1, 0), (a) => at(0, a)); side(out(1, 0), (a) => at(TILE, a)); side(out(0, 1), (a) => at(a, 0)); side(out(0, -1), (a) => at(a, TILE));
   const big = new THREE.BufferGeometry(); big.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  yield* waterFieldSteps(big, B, B, 1, (e, n) => { const Q = alongside(e, n), q = Q.find((c) => c.gap < 0 && c.over <= 0.5) || Q[0]; if (!q) return { s: e, r: n, heading: 0, edge: -20, tone: 1, joint: 0, line: 0 }; const R = q.R, h = R.at(q.s, 0)[3]; return { s: R.base + q.s, r: q.r, heading: h, edge: q.over > 0.5 ? -q.over : -q.gap, tone: R.grey && q.gap < 16 ? 0.5 - 0.5 * greyAt(R, q.s) : 0.86, joint: q.over > 0.5 ? 0 : R.slab ? 1.5 + 0.5 * Math.min(1, R.joints ?? 1) : R.surface === 'concrete' ? R.joints ?? 1 : 0, line: R.edge ? 1 : 0 }; });
+  yield* waterFieldSteps(big, B, B, 1, (e, n) => { const Q = alongside(e, n), q = Q.find((c) => c.gap < 0 && c.over <= 0.5) || Q[0]; if (!q) return { s: e, r: n, heading: 0, edge: -20, tone: 1, joint: 0, line: 0 }; const R = q.R, h = R.at(q.s, 0)[3]; return { s: R.base + q.s, r: q.r, heading: h, edge: q.over > 0.5 ? -q.over : -q.gap, tone: R.grey && q.gap < 16 ? 0.5 - 0.5 * greyAt(R, q.s) : 0.86, joint: q.over > 0.5 ? 0 : R.slab ? 1.5 + 0.5 * Math.min(1, R.joints ?? 1) : R.surface === 'concrete' ? R.joints ?? 1 : 0, line: DECKS?.dry(e, n) ? -1 /* dry, under a bridge: src/water.js */ : R.edge ? 1 : 0 }; });
   yield null; const g = new THREE.BufferGeometry(), N = W * W, nor = new Float32Array(N * 3), H = (i, j) => pos[at(i, j)];
   for (const name of ['position', 'run', 'flo', 'way', 'edg']) { const a = big.attributes[name], z = a.itemSize, o = new Float32Array(N * z); for (let j = 0; j < W; j++) for (let i = 0; i < W; i++) for (let q = 0; q < z; q++) o[(j * W + i) * z + q] = a.array[((j + m) * B + i + m) * z + q]; g.setAttribute(name, new THREE.BufferAttribute(o, z)); }
   for (let j = 0; j < W; j++) for (let i = 0; i < W; i++) { const x = (H(i - 1, j) - H(i + 1, j)) / 2, z = (H(i, j - 1) - H(i, j + 1)) / 2, l = Math.hypot(x, 1, z); nor.set([x / l, 1 / l, z / l], (j * W + i) * 3); } g.setAttribute('normal', new THREE.BufferAttribute(nor, 3));

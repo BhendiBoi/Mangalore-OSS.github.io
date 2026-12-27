@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { BUILDINGS } from './places/index.js';
 import { floorOf } from './terrain.js';
+import { DECKS } from './route/decks.js';
 
 const size=224, step=.25, span=size*step, clear=-1000;
 export const shelterShader=`
@@ -71,6 +72,7 @@ export function cover() {
         paint(fixed,b.p,top+.2);
         b.p.forEach((p,i)=>eaves.push([p,b.p[(i+1)%b.p.length],top]));
       }
+      for(const q of DECKS?.roofs || []) if(q.p.some(p=>p[0]>x && p[0]<x+span && p[1]>n && p[1]<n+span)) paint(fixed,q.p,q.top); // under a flyover it stays dry
       for(const g of halls) box(fixed,g,g.userData.L,g.userData.W,g.userData.H,true);
     }
     live.set(fixed);

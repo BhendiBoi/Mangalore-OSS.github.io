@@ -104,14 +104,29 @@
   "Lane east beside the house with orange windows",
   "Lane west between the gym and the low shops",
   "Service road behind the crash barrier",
-  "Lane west beside the bank"
+  "Lane west beside the bank",
+  "Service road beside the northern ramp of the flyover",
+  "Old road beside the northbound carriageway",
+  "Market road",
+  "Way under the flyover to the market road",
+  "Southern arm of the junction, along the unfinished building",
+  "Lane west beside the building with glass balconies",
+  "Lane west beside the food stall",
+  "Passage through the hotel",
+  "Lane west behind the rain tree",
+  "Lane west to a school",
+  "Drive of a hospital",
+  "Old way through two ochre pillars",
+  "Drive behind the wooden gate",
+  "NH 66, Surathkal flyover",
+  "Car Street Cross Road"
  ],
  "streets_of_the_city_km": 1255.9,
  "share_percent": 0.27,
  "wards": 66,
  "area_km2": 125.7,
- "area_built_km2": 1.009,
- "area_share_percent": 0.8,
+ "area_built_km2": 1.066,
+ "area_share_percent": 0.85,
  "area_how": "Land within 30 m of the middle of a finished street or 8 m of a building of the dataset. Streets only begun are not counted. With 15 or 50 m instead, the share moves by a few hundredths of a percent.",
  "length_by_kind_km": {
   "unclassified": 202.2,
@@ -128,7 +143,7 @@
  "how": "All public streets of OpenStreetMap from trunk road down to residential, inside the 60 wards. Service lanes, private drives, tracks and footpaths are left out. The two sides of a divided road count once. Lanes missing from the map are missing here too, so the real share is a little lower.",
  "source": "OpenStreetMap contributors, ODbL",
  "map_date": "2026-12-22",
- "streets_begun_km": 18.28,
- "streets_in_3d_km": 19.4,
- "in_3d_percent": 1.5
+ "streets_begun_km": 21.28,
+ "streets_in_3d_km": 21.6,
+ "in_3d_percent": 1.7
 }
