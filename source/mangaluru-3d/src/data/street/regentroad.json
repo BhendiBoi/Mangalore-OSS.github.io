@@ -1,0 +1,142 @@
+[
+  {
+    "id": "regentroad-s1",
+    "kind": "parking-place",
+    "road": "Regent Park Road",
+    "what": "Left side below the canopy of the tan house: a car",
+    "lon": 74.8023544,
+    "lat": 12.9777297,
+    "to": [
+      74.802318,
+      12.9777239
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hzBA_pcg3hQIvQ3o4dzSRw&heading=215&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s2",
+    "kind": "parking-place",
+    "road": "Regent Park Road",
+    "what": "Left side in the drive of the pink house: a car",
+    "lon": 74.8020576,
+    "lat": 12.9776968,
+    "to": [
+      74.8020154,
+      12.9776922
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gGy4spU25UrUyC5rI6VWrA&heading=215&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s3",
+    "kind": "overhead-wires",
+    "road": "Regent Park Road",
+    "what": "Right side, along the high wall to the transformer",
+    "lon": 74.8031419,
+    "lat": 12.9779056,
+    "to": [
+      74.8026515,
+      12.9778553
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R7BpuYrlYedsMi9t4DYs6w&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s4",
+    "kind": "overhead-wires",
+    "road": "Regent Park Road",
+    "what": "Right side, to the banana plants",
+    "lon": 74.8026515,
+    "lat": 12.9778553,
+    "to": [
+      74.8023565,
+      12.9778245
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rw9dvV4-XNB9CG_kAfH9WQ&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s5",
+    "kind": "overhead-wires",
+    "road": "Regent Park Road",
+    "what": "Right side, over the lane",
+    "lon": 74.8023565,
+    "lat": 12.9778245,
+    "to": [
+      74.8019097,
+      12.9777723
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hzBA_pcg3hQIvQ3o4dzSRw&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s6",
+    "kind": "overhead-wires",
+    "road": "Regent Park Road",
+    "what": "Right side, before the yellow house",
+    "lon": 74.8019097,
+    "lat": 12.9777723,
+    "to": [
+      74.8017392,
+      12.9777543
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gGy4spU25UrUyC5rI6VWrA&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-s7",
+    "kind": "ground",
+    "road": "Regent Park Road",
+    "what": "Both sides beside the road",
+    "lon": 74.8031419,
+    "lat": 12.9779056,
+    "to": [
+      74.8027007,
+      12.9778629
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R7BpuYrlYedsMi9t4DYs6w&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

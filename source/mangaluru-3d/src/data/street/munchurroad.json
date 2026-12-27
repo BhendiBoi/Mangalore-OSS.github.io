@@ -1,0 +1,219 @@
+[
+  {
+    "id": "munchurroad-s1",
+    "kind": "parking-place",
+    "road": "Munchur Road",
+    "what": "Right side on red earth: motorcycles at the workshop",
+    "lon": 74.7953051,
+    "lat": 13.0046238,
+    "to": [
+      74.7953432,
+      13.0046245
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s2",
+    "kind": "parking-place",
+    "road": "Munchur Road",
+    "what": "Right side beside the dark wall: a car",
+    "lon": 74.7956841,
+    "lat": 13.0047622,
+    "to": [
+      74.7957195,
+      13.0047721
+    ],
+    "vehicles": "cars",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wPOKnPdeNjrpyCOEBF82NA&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s3",
+    "kind": "overhead-wires",
+    "road": "Munchur Road",
+    "what": "Left side, along the wall of the campus, part 1 from NH 66",
+    "lon": 74.7947367,
+    "lat": 13.0045727,
+    "to": [
+      74.7951498,
+      13.0046845
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KGk0IYB5uwSKXhq_V7-Zxg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s4",
+    "kind": "overhead-wires",
+    "road": "Munchur Road",
+    "what": "Left side, along the wall of the campus, part 2 from NH 66",
+    "lon": 74.7951498,
+    "lat": 13.0046845,
+    "to": [
+      74.7955639,
+      13.0047941
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KGk0IYB5uwSKXhq_V7-Zxg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s5",
+    "kind": "overhead-wires",
+    "road": "Munchur Road",
+    "what": "Left side, further along the wall, part 1 from NH 66",
+    "lon": 74.7955639,
+    "lat": 13.0047941,
+    "to": [
+      74.7959768,
+      13.0049099
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s6",
+    "kind": "overhead-wires",
+    "road": "Munchur Road",
+    "what": "Left side, further along the wall, part 2 from NH 66",
+    "lon": 74.7959768,
+    "lat": 13.0049099,
+    "to": [
+      74.796392,
+      13.0050204
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s7",
+    "kind": "advert",
+    "road": "Munchur Road",
+    "what": "Right side: blue board of the workshop",
+    "lon": 74.7953175,
+    "lat": 13.0046346,
+    "where": "own-frame",
+    "about": "motorcycles",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s8",
+    "kind": "ground",
+    "road": "Munchur Road",
+    "what": "Left side beside the wall: high grass, part 1 from NH 66",
+    "lon": 74.794737,
+    "lat": 13.0045718,
+    "to": [
+      74.7953202,
+      13.0047314
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wPOKnPdeNjrpyCOEBF82NA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s9",
+    "kind": "ground",
+    "road": "Munchur Road",
+    "what": "Left side beside the wall: high grass, part 2 from NH 66",
+    "lon": 74.7953202,
+    "lat": 13.0047314,
+    "to": [
+      74.7959033,
+      13.0048904
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wPOKnPdeNjrpyCOEBF82NA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s10",
+    "kind": "ground",
+    "road": "Munchur Road",
+    "what": "Left side beside the wall: high grass, part 3 from NH 66",
+    "lon": 74.7959033,
+    "lat": 13.0048904,
+    "to": [
+      74.7964888,
+      13.0050432
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wPOKnPdeNjrpyCOEBF82NA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-s11",
+    "kind": "drain",
+    "road": "Munchur Road",
+    "what": "Right side: small ditch below slabs before the gates",
+    "lon": 74.7949624,
+    "lat": 13.004552,
+    "to": [
+      74.7950338,
+      13.0045716
+    ],
+    "form": "open",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KGk0IYB5uwSKXhq_V7-Zxg&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

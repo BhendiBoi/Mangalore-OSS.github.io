@@ -1,0 +1,110 @@
+[
+  {
+    "id": "regentroad-1",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, left side as one leaves NH 66, 15 to 67 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8031748,
+    "lat": 12.9778514,
+    "to": [
+      74.8026956,
+      12.9778031
+    ],
+    "length_m": 52.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rw9dvV4-XNB9CG_kAfH9WQ&heading=215&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-2",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, left side as one leaves NH 66, 67 to 120 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8026956,
+    "lat": 12.9778031,
+    "to": [
+      74.8022162,
+      12.9777481
+    ],
+    "length_m": 52.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rw9dvV4-XNB9CG_kAfH9WQ&heading=215&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-3",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, left side as one leaves NH 66, 120 to 172 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8022162,
+    "lat": 12.9777481,
+    "to": [
+      74.8017368,
+      12.9776949
+    ],
+    "length_m": 52.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rw9dvV4-XNB9CG_kAfH9WQ&heading=215&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-4",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, right side as one leaves NH 66, 15 to 67 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8031698,
+    "lat": 12.9779045,
+    "to": [
+      74.8026891,
+      12.977856
+    ],
+    "length_m": 52.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hzBA_pcg3hQIvQ3o4dzSRw&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-5",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, right side as one leaves NH 66, 67 to 120 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8026891,
+    "lat": 12.977856,
+    "to": [
+      74.8022101,
+      12.977801
+    ],
+    "length_m": 52.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hzBA_pcg3hQIvQ3o4dzSRw&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentroad-6",
+    "kind": "no-footpath",
+    "what": "Regent Park Road, right side as one leaves NH 66, 120 to 172 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8022101,
+    "lat": 12.977801,
+    "to": [
+      74.8017307,
+      12.9777479
+    ],
+    "length_m": 52.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hzBA_pcg3hQIvQ3o4dzSRw&heading=315&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

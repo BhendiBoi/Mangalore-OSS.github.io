@@ -1513,16 +1513,8 @@
             12.9862395
           ],
           [
-            74.8018341,
-            12.9862407
-          ],
-          [
-            74.8021491,
-            12.9862493
-          ],
-          [
-            74.8025447,
-            12.9862426
+            74.8017613,
+            12.9862399
           ]
         ]
       },
@@ -1537,9 +1529,7 @@
         "line_heights_m": [
           -3.69,
           -3.69,
-          -3.66,
-          -3.58,
-          -3.48
+          -3.68
         ],
         "basis_line": "measured",
         "basis_width": "estimated",
@@ -1551,7 +1541,7 @@
           "sv-e97",
           "aerial-2"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {
@@ -9661,116 +9651,6 @@
           "sv-e98"
         ],
         "note": "Blue rails and signs on the upper floor."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              74.8019653,
-              12.9863743
-            ],
-            [
-              74.8019933,
-              12.9862861
-            ],
-            [
-              74.8020991,
-              12.9863176
-            ],
-            [
-              74.8020707,
-              12.9864072
-            ],
-            [
-              74.8019653,
-              12.9863743
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "buildings",
-        "code_id": "skorangeh",
-        "name": "Orange house beside the lane",
-        "kind": "building",
-        "storeys": 2,
-        "ground_floor_height_m": 3.4,
-        "floor_height_m": 3.1,
-        "height_m": 8.4,
-        "basis_front": "estimated",
-        "basis_depth": "estimated",
-        "basis_height": "estimated",
-        "draw": {
-          "style": "balcony",
-          "roof": "gable",
-          "wall": "#d99a66",
-          "trim": "#8a4a34",
-          "bay": 3.2,
-          "old": 0.4
-        },
-        "seen": "yes",
-        "sources": [
-          "sv-e96"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              74.8021461,
-              12.9863833
-            ],
-            [
-              74.8021726,
-              12.9862979
-            ],
-            [
-              74.8022784,
-              12.9863294
-            ],
-            [
-              74.8022515,
-              12.9864162
-            ],
-            [
-              74.8021461,
-              12.9863833
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "buildings",
-        "code_id": "skredh",
-        "name": "Red house with three floors further along the lane",
-        "kind": "building",
-        "storeys": 3,
-        "ground_floor_height_m": 3.4,
-        "floor_height_m": 3.1,
-        "height_m": 10.6,
-        "basis_front": "estimated",
-        "basis_depth": "estimated",
-        "basis_height": "estimated",
-        "draw": {
-          "style": "balcony",
-          "roof": "flat",
-          "wall": "#b5604c",
-          "trim": "#e0d4c4",
-          "bay": 3.2,
-          "old": 0.4
-        },
-        "seen": "yes",
-        "sources": [
-          "sv-e96"
-        ]
       }
     },
     {

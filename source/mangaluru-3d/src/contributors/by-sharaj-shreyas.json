@@ -2,7 +2,7 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sharaj-shreyas",
   "github": "sharaj-shreyas",
-  "did": "NH 66 in Surathkal: Honnakatte junction to 2,858 m north",
+  "did": "NH 66 in Surathkal, 5,358 m, and twelve roads that join it",
   "areas": [
     "honnakatte",
     "honnakattenorth",
@@ -10,7 +10,24 @@
     "regentpark",
     "iddya",
     "surathkal",
-    "surathkalnorth"
+    "surathkalnorth",
+    "subhashitanagar",
+    "thadambail",
+    "munchur",
+    "nitkhostels",
+    "srinivasnagar",
+    "munchurroad",
+    "beachroad",
+    "subhashitaroad",
+    "fieldroad",
+    "marketroad",
+    "vidyanagar",
+    "shivagiri",
+    "cross2nd",
+    "fisheries",
+    "regentroad",
+    "marutiroad",
+    "campusroad"
   ],
   "made_with": [
     {

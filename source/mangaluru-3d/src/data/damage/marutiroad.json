@@ -1,0 +1,110 @@
+[
+  {
+    "id": "marutiroad-1",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, left side as one leaves NH 66, 13 to 58 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8032012,
+    "lat": 12.9796824,
+    "to": [
+      74.8035938,
+      12.9797919
+    ],
+    "length_m": 44.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUPqE8FIlgyfonIjC2B1rA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-2",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, left side as one leaves NH 66, 58 to 102 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8035938,
+    "lat": 12.9797919,
+    "to": [
+      74.8039701,
+      12.9799464
+    ],
+    "length_m": 44.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUPqE8FIlgyfonIjC2B1rA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-3",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, left side as one leaves NH 66, 102 to 147 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8039701,
+    "lat": 12.9799464,
+    "to": [
+      74.8041104,
+      12.9802852
+    ],
+    "length_m": 40.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUPqE8FIlgyfonIjC2B1rA&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-4",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, right side as one leaves NH 66, 13 to 58 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8032141,
+    "lat": 12.9796223,
+    "to": [
+      74.8036131,
+      12.9797334
+    ],
+    "length_m": 45.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-5",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, right side as one leaves NH 66, 58 to 102 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8036131,
+    "lat": 12.9797334,
+    "to": [
+      74.803996,
+      12.9798904
+    ],
+    "length_m": 45.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-6",
+    "kind": "no-footpath",
+    "what": "Road to Maruti Nagar, right side as one leaves NH 66, 102 to 147 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.803996,
+    "lat": 12.9798904,
+    "to": [
+      74.8041712,
+      12.9802703
+    ],
+    "length_m": 46.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

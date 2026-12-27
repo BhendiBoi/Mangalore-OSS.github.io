@@ -1339,12 +1339,8 @@
             12.9796251
           ],
           [
-            74.8034064,
-            12.979684
-          ],
-          [
-            74.8036645,
-            12.9797562
+            74.8032074,
+            12.9796378
           ]
         ]
       },
@@ -1359,8 +1355,7 @@
         "line_heights_m": [
           -13.2,
           -13.3,
-          -13.45,
-          -13.55
+          -13.33
         ],
         "basis_line": "measured",
         "basis_width": "estimated",
@@ -1371,7 +1366,7 @@
           "sv-e65",
           "aerial-4"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {
@@ -1518,12 +1513,8 @@
             12.97785
           ],
           [
-            74.8029957,
-            12.9778444
-          ],
-          [
-            74.8026819,
-            12.977826
+            74.8031749,
+            12.9778489
           ]
         ]
       },
@@ -1538,7 +1529,6 @@
         "line_heights_m": [
           -15.6,
           -15.6,
-          -15.6,
           -15.6
         ],
         "basis_line": "measured",
@@ -1550,7 +1540,7 @@
           "sv-w56",
           "aerial-2"
         ],
-        "note": "Paved with small blocks near the flats. What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "Paved with small blocks near the flats. It goes on in the place of its own name."
       }
     },
     {
@@ -5337,41 +5327,6 @@
             12.9779034
           ],
           [
-            74.8031382,
-            12.9778881
-          ],
-          [
-            74.8029891,
-            12.9778891
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "walls",
-        "kind": "wall",
-        "height_m": 1.15,
-        "thickness_m": 0.4,
-        "material": "rubble",
-        "basis_position": "measured",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w56",
-          "sv-w57"
-        ],
-        "note": "Wall of dark rough stones along Regent Park Road"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            74.8032346,
-            12.9779034
-          ],
-          [
             74.8032169,
             12.9779484
           ]
@@ -5673,36 +5628,6 @@
           "sv-e63"
         ],
         "note": "Wall with an iron rail on higher ground"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            74.8034858,
-            12.9793766
-          ],
-          [
-            74.8034067,
-            12.9795813
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "walls",
-        "kind": "wall",
-        "height_m": 1.6,
-        "thickness_m": 0.25,
-        "material": "laterite",
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-e65"
-        ],
-        "note": "Wall with pillars before the apartments"
       }
     },
     {

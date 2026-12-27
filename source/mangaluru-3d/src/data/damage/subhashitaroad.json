@@ -1,0 +1,56 @@
+[
+  {
+    "id": "subhashitaroad-1",
+    "kind": "no-footpath",
+    "what": "Subhashitanagar Road, left side as one leaves NH 66, 18 to 71 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7989024,
+    "lat": 12.9961516,
+    "to": [
+      74.7993889,
+      12.99619
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QHPqvTEsDrAyJHHXnFvp1Q&heading=35&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitaroad-2",
+    "kind": "no-footpath",
+    "what": "Subhashitanagar Road, left side as one leaves NH 66, 71 to 123 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7993889,
+    "lat": 12.99619,
+    "to": [
+      74.7998738,
+      12.9961995
+    ],
+    "length_m": 52.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QHPqvTEsDrAyJHHXnFvp1Q&heading=35&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitaroad-3",
+    "kind": "no-footpath",
+    "what": "Subhashitanagar Road, left side as one leaves NH 66, 123 to 176 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7998738,
+    "lat": 12.9961995,
+    "to": [
+      74.8003611,
+      12.9961814
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QHPqvTEsDrAyJHHXnFvp1Q&heading=35&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

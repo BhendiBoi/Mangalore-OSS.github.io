@@ -1,0 +1,110 @@
+[
+  {
+    "id": "fisheries-1",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, left side as one leaves NH 66, 14 to 67 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8038931,
+    "lat": 12.9741999,
+    "to": [
+      74.8034171,
+      12.974097
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i-CcGuvb45ivhzntyHN2gg&heading=210&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fisheries-2",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, left side as one leaves NH 66, 67 to 119 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8034171,
+    "lat": 12.974097,
+    "to": [
+      74.8029343,
+      12.9740282
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i-CcGuvb45ivhzntyHN2gg&heading=210&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fisheries-3",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, left side as one leaves NH 66, 119 to 172 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8029343,
+    "lat": 12.9740282,
+    "to": [
+      74.8024509,
+      12.9739821
+    ],
+    "length_m": 52.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i-CcGuvb45ivhzntyHN2gg&heading=210&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fisheries-4",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, right side as one leaves NH 66, 14 to 67 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8038783,
+    "lat": 12.9742521,
+    "to": [
+      74.8034068,
+      12.9741503
+    ],
+    "length_m": 52.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3nnWfiRqmEcCQ1XwdO2o6w&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fisheries-5",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, right side as one leaves NH 66, 67 to 119 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8034068,
+    "lat": 12.9741503,
+    "to": [
+      74.8029289,
+      12.9740822
+    ],
+    "length_m": 52.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3nnWfiRqmEcCQ1XwdO2o6w&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fisheries-6",
+    "kind": "no-footpath",
+    "what": "Fisheries Road, right side as one leaves NH 66, 119 to 172 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8029289,
+    "lat": 12.9740822,
+    "to": [
+      74.8024457,
+      12.9740361
+    ],
+    "length_m": 52.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3nnWfiRqmEcCQ1XwdO2o6w&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

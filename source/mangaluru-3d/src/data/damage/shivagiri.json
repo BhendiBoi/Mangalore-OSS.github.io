@@ -1,0 +1,146 @@
+[
+  {
+    "id": "shivagiri-1",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, left side as one leaves NH 66, 20 to 66 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.804677,
+    "lat": 12.9731936,
+    "to": [
+      74.8050919,
+      12.9731339
+    ],
+    "length_m": 45.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0uzNA9Tzm4iS4HTbrWcyOA&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-2",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, left side as one leaves NH 66, 66 to 111 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8050919,
+    "lat": 12.9731339,
+    "to": [
+      74.8053687,
+      12.973389
+    ],
+    "length_m": 41.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0uzNA9Tzm4iS4HTbrWcyOA&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-3",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, left side as one leaves NH 66, 111 to 156 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8053687,
+    "lat": 12.973389,
+    "to": [
+      74.8057559,
+      12.9735739
+    ],
+    "length_m": 46.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0uzNA9Tzm4iS4HTbrWcyOA&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-4",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, left side as one leaves NH 66, 156 to 202 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8057559,
+    "lat": 12.9735739,
+    "to": [
+      74.8061488,
+      12.9737076
+    ],
+    "length_m": 45.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0uzNA9Tzm4iS4HTbrWcyOA&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-5",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, right side as one leaves NH 66, 20 to 66 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8046677,
+    "lat": 12.9731329,
+    "to": [
+      74.8050828,
+      12.9730731
+    ],
+    "length_m": 45.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BQ6-_0WeAApmSjq5RL384Q&heading=110&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-6",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, right side as one leaves NH 66, 66 to 111 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8050828,
+    "lat": 12.9730731,
+    "to": [
+      74.8054151,
+      12.9733477
+    ],
+    "length_m": 47.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BQ6-_0WeAApmSjq5RL384Q&heading=110&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-7",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, right side as one leaves NH 66, 111 to 156 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8054151,
+    "lat": 12.9733477,
+    "to": [
+      74.8057742,
+      12.9735151
+    ],
+    "length_m": 43.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BQ6-_0WeAApmSjq5RL384Q&heading=110&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "shivagiri-8",
+    "kind": "no-footpath",
+    "what": "Shivagiri Nagar Road, right side as one leaves NH 66, 156 to 202 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8057742,
+    "lat": 12.9735151,
+    "to": [
+      74.806173,
+      12.9736509
+    ],
+    "length_m": 45.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BQ6-_0WeAApmSjq5RL384Q&heading=110&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

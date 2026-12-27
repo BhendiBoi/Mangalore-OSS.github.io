@@ -1,0 +1,110 @@
+[
+  {
+    "id": "fieldroad-1",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, left side as one leaves NH 66, 8 to 59 m from it: no footpath, people walk on the road",
+    "lon": 74.7927855,
+    "lat": 13.0092281,
+    "to": [
+      74.7923249,
+      13.0091824
+    ],
+    "length_m": 50.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=195&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-2",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, left side as one leaves NH 66, 59 to 109 m from it: no footpath, people walk on the road",
+    "lon": 74.7923249,
+    "lat": 13.0091824,
+    "to": [
+      74.7918809,
+      13.0090636
+    ],
+    "length_m": 49.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=195&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-3",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, left side as one leaves NH 66, 109 to 160 m from it: no footpath, people walk on the road",
+    "lon": 74.7918809,
+    "lat": 13.0090636,
+    "to": [
+      74.7914372,
+      13.0089193
+    ],
+    "length_m": 50.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=195&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-4",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, right side as one leaves NH 66, 8 to 59 m from it: no footpath, people walk on the road",
+    "lon": 74.7927804,
+    "lat": 13.0092766,
+    "to": [
+      74.7923147,
+      13.0092301
+    ],
+    "length_m": 50.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=305&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-5",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, right side as one leaves NH 66, 59 to 109 m from it: no footpath, people walk on the road",
+    "lon": 74.7923147,
+    "lat": 13.0092301,
+    "to": [
+      74.7918628,
+      13.0091091
+    ],
+    "length_m": 50.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=305&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-6",
+    "kind": "no-footpath",
+    "what": "Road across the low land near NITK, right side as one leaves NH 66, 109 to 160 m from it: no footpath, people walk on the road",
+    "lon": 74.7918628,
+    "lat": 13.0091091,
+    "to": [
+      74.7914227,
+      13.0089659
+    ],
+    "length_m": 50.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=edH1M6dSAtVAq9JL6DCmDw&heading=305&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

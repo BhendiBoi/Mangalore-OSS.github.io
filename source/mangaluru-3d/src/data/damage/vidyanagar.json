@@ -1,0 +1,164 @@
+[
+  {
+    "id": "vidyanagar-1",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, left side as one leaves NH 66, 0 to 54 m from it: no footpath, people walk on the red earth beside the road",
+    "lon": 74.8056878,
+    "lat": 12.9682322,
+    "to": [
+      74.8061471,
+      12.9684085
+    ],
+    "length_m": 53.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GUf08lWFFdfIZQh0IA2DDg&heading=9&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-2",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, left side as one leaves NH 66, 54 to 107 m from it: no footpath, people walk on the red earth beside the road",
+    "lon": 74.8061471,
+    "lat": 12.9684085,
+    "to": [
+      74.8065892,
+      12.9686125
+    ],
+    "length_m": 53.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GUf08lWFFdfIZQh0IA2DDg&heading=9&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-3",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, left side as one leaves NH 66, 107 to 161 m from it: no footpath, people walk on the red earth beside the road",
+    "lon": 74.8065892,
+    "lat": 12.9686125,
+    "to": [
+      74.8070304,
+      12.9688301
+    ],
+    "length_m": 53.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GUf08lWFFdfIZQh0IA2DDg&heading=9&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-4",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, left side as one leaves NH 66, 161 to 214 m from it: no footpath, people walk on the red earth beside the road",
+    "lon": 74.8070304,
+    "lat": 12.9688301,
+    "to": [
+      74.8074772,
+      12.9690369
+    ],
+    "length_m": 53.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GUf08lWFFdfIZQh0IA2DDg&heading=9&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-5",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, left side as one leaves NH 66, 214 to 268 m from it: no footpath, people walk on the red earth beside the road",
+    "lon": 74.8074772,
+    "lat": 12.9690369,
+    "to": [
+      74.8079284,
+      12.9692384
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GUf08lWFFdfIZQh0IA2DDg&heading=9&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-6",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, right side as one leaves NH 66, 0 to 45 m from it: no footpath, people walk on the edge of the road between parked motorcycles",
+    "lon": 74.8057307,
+    "lat": 12.9681225,
+    "to": [
+      74.806115,
+      12.9682694
+    ],
+    "length_m": 44.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zvEizwjmuvVsdUG8DdVOZA&heading=124&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-7",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, right side as one leaves NH 66, 45 to 89 m from it: no footpath, people walk on the edge of the road between parked motorcycles",
+    "lon": 74.806115,
+    "lat": 12.9682694,
+    "to": [
+      74.8064933,
+      12.968436
+    ],
+    "length_m": 45.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zvEizwjmuvVsdUG8DdVOZA&heading=124&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-8",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, right side as one leaves NH 66, 89 to 134 m from it: no footpath, people walk on the edge of the road between parked motorcycles",
+    "lon": 74.8064933,
+    "lat": 12.968436,
+    "to": [
+      74.8068639,
+      12.9686161
+    ],
+    "length_m": 44.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zvEizwjmuvVsdUG8DdVOZA&heading=124&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "vidyanagar-9",
+    "kind": "no-footpath",
+    "what": "Vidya Nagar Road, right side as one leaves NH 66, 214 to 268 m from it: no footpath, people walk on the earth beside the road",
+    "lon": 74.8075279,
+    "lat": 12.9689304,
+    "to": [
+      74.8079791,
+      12.969132
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mcxuKYl4nl12chtK4jfGAw&heading=119&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

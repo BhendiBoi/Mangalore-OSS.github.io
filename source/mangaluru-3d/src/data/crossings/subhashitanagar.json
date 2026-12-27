@@ -1,0 +1,27 @@
+[
+  {
+    "id": "subhashitanagar-x1",
+    "kind": "zebra-crossing",
+    "road": "Road to Subhashitanagar",
+    "what": "Road to Subhashitanagar, a little way in: white bars",
+    "lon": 74.7990305,
+    "lat": 12.9961212,
+    "to": [
+      74.7990247,
+      12.9961644
+    ],
+    "width_m": 3,
+    "bars": 8,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eQvvgGVVmRf6HLL-7AnQ5g&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]

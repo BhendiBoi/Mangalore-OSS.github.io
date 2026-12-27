@@ -1,0 +1,338 @@
+[
+  {
+    "id": "munchur-1",
+    "kind": "no-footpath",
+    "what": "West side, 3,858 to 3,874 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7957945,
+    "lat": 13.0010107,
+    "to": [
+      74.7957362,
+      13.0011455
+    ],
+    "length_m": 16.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QYSs7sNdHvXdluDFVOR_5w&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-2",
+    "kind": "no-footpath",
+    "what": "West side, 3,898 to 3,936 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.795651,
+    "lat": 13.0013449,
+    "to": [
+      74.7955116,
+      13.0016554
+    ],
+    "length_m": 37.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r-RQCQlJXZTHvy3ZnUaW3w&heading=247&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-3",
+    "kind": "no-footpath",
+    "what": "West side, 3,967 to 3,999 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7953931,
+    "lat": 13.001909,
+    "to": [
+      74.7952688,
+      13.0021706
+    ],
+    "length_m": 31.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vh31Uxum0L041DZGQI3nAg&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-4",
+    "kind": "no-footpath",
+    "what": "West side, 4,030 to 4,073 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7951474,
+    "lat": 13.0024236,
+    "to": [
+      74.7949773,
+      13.0027741
+    ],
+    "length_m": 42.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YqZH4jfgpHd5_na50ElQBQ&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-5",
+    "kind": "no-footpath",
+    "what": "West side, 4,086 to 4,100 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7949256,
+    "lat": 13.00288,
+    "to": [
+      74.7948699,
+      13.0029939
+    ],
+    "length_m": 14.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=m4VoqFPjS_rJKrWTwQx_gw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-6",
+    "kind": "no-footpath",
+    "what": "West side, 4,126 to 4,157 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.794766,
+    "lat": 13.0032056,
+    "to": [
+      74.7946419,
+      13.0034578
+    ],
+    "length_m": 31.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Plvqh5pJP6nD_jtRYjvFKw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-7",
+    "kind": "no-footpath",
+    "what": "West side, 4,187 to 4,246 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7945216,
+    "lat": 13.0037019,
+    "to": [
+      74.7944033,
+      13.0039421
+    ],
+    "length_m": 29.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nWESaWrY41rOvBmG8cyIsg&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-8",
+    "kind": "no-footpath",
+    "what": "West side, 4,187 to 4,246 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7944033,
+    "lat": 13.0039421,
+    "to": [
+      74.7942852,
+      13.0041824
+    ],
+    "length_m": 29.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nWESaWrY41rOvBmG8cyIsg&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-9",
+    "kind": "no-footpath",
+    "what": "West side, 4,270 to 4,303 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7941893,
+    "lat": 13.0043782,
+    "to": [
+      74.7940578,
+      13.0046472
+    ],
+    "length_m": 33.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-Z5teCPtcBE4m4x1J-P_JQ&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-10",
+    "kind": "no-footpath",
+    "what": "West side, 4,322 to 4,358 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7939821,
+    "lat": 13.0048024,
+    "to": [
+      74.7938391,
+      13.0050958
+    ],
+    "length_m": 36.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eQjj_tbjYIzrzh5AGGUjmQ&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-11",
+    "kind": "no-footpath",
+    "what": "East side, 3,886 to 3,926 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7959945,
+    "lat": 13.0013692,
+    "to": [
+      74.7958468,
+      13.0017043
+    ],
+    "length_m": 40.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Eq33e1VpBfp6RIo3fvJcLg&heading=67&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-12",
+    "kind": "no-footpath",
+    "what": "East side, 3,974 to 4,030 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7956618,
+    "lat": 13.0021012,
+    "to": [
+      74.7954421,
+      13.0025607
+    ],
+    "length_m": 56.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PQVEol75sdnfcmRp7BZHYA&heading=65&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-13",
+    "kind": "no-footpath",
+    "what": "East side, 4,046 to 4,100 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7953789,
+    "lat": 13.0026914,
+    "to": [
+      74.7951638,
+      13.0031326
+    ],
+    "length_m": 54.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tKgm6MIWTp6qdSm98-u-Gg&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-14",
+    "kind": "no-footpath",
+    "what": "East side, 4,106 to 4,158 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7951399,
+    "lat": 13.0031815,
+    "to": [
+      74.7949316,
+      13.0036051
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lsU89U-mhyDoZwp4A0YVGA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-15",
+    "kind": "no-footpath",
+    "what": "East side, 4,160 to 4,172 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7949235,
+    "lat": 13.0036215,
+    "to": [
+      74.7948754,
+      13.0037191
+    ],
+    "length_m": 12.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dCv_gOjEuTSx-MNNADIePw&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-16",
+    "kind": "no-footpath",
+    "what": "East side, 4,284 to 4,340 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7944276,
+    "lat": 13.0046307,
+    "to": [
+      74.7942049,
+      13.0050872
+    ],
+    "length_m": 56.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vlAI4Eo5cWdslWd6KTPz6w&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-17",
+    "kind": "no-footpath",
+    "what": "East side, 4,340 to 4,358 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7942049,
+    "lat": 13.0050872,
+    "to": [
+      74.7941333,
+      13.005234
+    ],
+    "length_m": 18.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XXctFfjHT5f_mGNxgrcEkg&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-18",
+    "kind": "broken-surface",
+    "what": "Edge of the northbound carriageway at the opening of the rail before the hotel: earth and loose stones",
+    "lon": 74.7953549,
+    "lat": 13.0021266,
+    "length_m": 8,
+    "width_m": 1.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YY4gnw9CnqwPN26P3eSmXw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchur-19",
+    "kind": "broken-surface",
+    "what": "Edge of the southbound carriageway at the mouth of Munchur Road: asphalt broken off along the slabs",
+    "lon": 74.7944647,
+    "lat": 13.0043875,
+    "length_m": 9,
+    "width_m": 1.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WyaLzHxEBuE_Ff3H2sZ9WQ&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

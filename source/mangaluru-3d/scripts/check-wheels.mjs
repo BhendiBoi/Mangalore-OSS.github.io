@@ -11,10 +11,15 @@ import { makePaths } from '../src/traffic.js'; import { OPEN } from '../src/rout
 const only = process.argv[2], part = process.argv[3], bad = [];
 /** A lane of the traffic as points about 7 m apart, from near one place to near another. */
 const PATHS = makePaths(), along = (k, a, b) => { const P = PATHS[k], s0 = P.nearest(...a).s, s1 = P.nearest(...b).s, o = []; for (let s = s0; s < s1; s += 7) o.push(P.at(s)); return [...o, P.at(s1)]; };
-/** Beside the flyover only the northbound carriageway stays on the ground, under a name of its own: whoever drives north goes on there, whoever comes south begins at the foot of the ramp. */
+/** Beside the flyover only the northbound carriageway stays on the ground, under a name of its own: whoever drives north goes on there, whoever comes south drives over the flyover. */
 /** From the road on the ground before the ramp up over the flyover, in its middle. */
 const over = () => { const D = DECKS.all[0], R = road('surathkal-4'), o = [30, 37, 44, 51, 58].map((s) => R.at(s, 5.6).slice(0, 2)); for (let s = D.length - 3; s > 16; s -= 7) o.push(D.road.at(s, 0).slice(0, 2)); return o; };
-const highway = (side) => { const R = OPEN.map((o) => road(o.id)).filter((q) => q.name === 'NH 66' || (side < 0 && q.name.startsWith('NH 66, northbound'))), o = []; for (const q of R) for (let s = q === R[0] ? 14 : 4; s < q.length - (q === R.at(-1) ? 14 : 3); s += 7) o.push(q.at(s, side * (side < 0 ? q.left : q.right) / 2).slice(0, 2)); return o; };
+const highway = (side) => { const R = OPEN.map((o) => road(o.id)).filter((q) => q.name === 'NH 66' || (side < 0 && q.name.startsWith('NH 66, northbound'))), D = side > 0 && road('subhashitanagar-2') && DECKS.all[0].road, o = [];
+  for (const q of R) { for (let s = q === R[0] ? 14 : 4; s < q.length - (q === R.at(-1) ? 14 : 3); s += 7) o.push(q.at(s, side * (side < 0 ? q.left : q.right) / 2).slice(0, 2)); if (D && q.id === 'surathkal-4') for (let s = D.length - 3; s > 3; s -= 7) o.push(D.at(s, 0).slice(0, 2)); } return o; };
+/** The side roads of NH 66 around Surathkal, from their mouth to 8 m before the barricades and back: in the middle where there is one lane, on the left (x metres from the middle) where there are two. */
+const SIDE = [['Market Road', 'marketroad', 4.6], ['Vidya Nagar Road', 'vidyanagar', 2.4], ['Shivagiri Nagar Road', 'shivagiri'], ['2nd Cross Road', 'cross2nd'], ['Fisheries Road', 'fisheries'], ['Regent Park Road', 'regentroad'], ['Road to Maruti Nagar', 'marutiroad'], ['Road beside the college campus', 'campusroad'], ['Munchur Road', 'munchurroad'], ['NITK Beach Road', 'beachroad'], ['Subhashitanagar Road', 'subhashitaroad'], ['Road across the low land', 'fieldroad']].flatMap(([name, id, x = 0]) => {
+  const R = OPEN.map((o) => road(o.id)).filter((q) => q.id.replace(/-\d+$/, '') === id), line = (d) => R.flatMap((q, i) => { const o = []; for (let s = i ? 2 : 4; s < q.length - (i === R.length - 1 ? 8 : 2); s += 6) o.push(q.at(s, d).slice(0, 2)); return o; }), by = x ? ['auto', 'car', 'bus'] : ['auto', 'car'];
+  return R.length ? x ? [{ name: `Side road: ${name}, out`, one: true, by, at: line(-x) }, { name: `Side road: ${name}, in`, one: true, by, at: line(x).reverse() }] : [{ name: `Side road: ${name}`, by, at: line(0) }] : []; });
 /** Round Temple Square: up its west side, along the north, down the east side, over the open ground at its south end and up again, then into Car Street as far as the barricades. */
 const square = () => { const line = (id, a, b, x = 0) => { const R = road(id), o = []; for (let s = a; s < Math.min(R.length, R.length + b); s += 6) o.push(R.at(s, x).slice(0, 2)); return o; }; return [...line('carstreetnorth-3', 20, -2), ...line('carstreetnorth-4', 3, 0), ...line('templesquare-1', 2, -2), ...line('templesquare-2', 3, -3), [-728.4, -636.5], ...line('templesquare-3', 6, -2), [-731.6, -680], [-739, -682.4], [-747, -681], [-750.6, -674], ...line('templesquare-1', 16, -6), ...line('templesquare-4', 5, -9)]; };
 // A bus turns into College Road as a bus must: out to the far side of the hill road first, then between the car at the west kerb (-47.2, -452.2) and the rickshaw across from it (-41.9, -452.6). There are 2.9 m between them, and a bus is 2.5 m wide.
@@ -47,8 +52,10 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'NH 66 at Surathkal, to the north', one: true, by: ['auto', 'car', 'bus'], at: highway(-1) },
   { name: 'NH 66 at Surathkal, back to the south', one: true, by: ['auto', 'car', 'bus'], at: highway(1).reverse() },
   { name: 'NH 66 at Surathkal: up the flyover, over it to its northern end and down again', by: ['auto', 'car', 'bus'], at: over() },
+  ...SIDE,
   { name: 'Hampankatta: round the end of the bank', one: true, by: ['auto', 'car'], at: along('hlink', [-99, -727], [-140, -692]) },
 ];
+if (part && !WAYS.some((w) => w.name.includes(part))) { console.log(`WRONG:\n  no way has "${part}" in its name, nothing was driven`); process.exit(1); }
 const tools = () => { const P = __drive.play, wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a)), keys = (w, s, a, d) => { P.press('KeyW', w); P.press('KeyS', s); P.press('KeyA', a); P.press('KeyD', d); };
   window.__wheel = {
     to(P1) { const M = P.me; const o = { run: 0, held: null, hit: [], top: 0, off: 0 }; let near = 1e9, still = 0; const from = [M.e, M.n];

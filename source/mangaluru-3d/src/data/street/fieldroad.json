@@ -1,0 +1,80 @@
+[
+  {
+    "id": "fieldroad-s1",
+    "kind": "overhead-wires",
+    "road": "Road across the low land near NITK",
+    "what": "Left side, from the transformer into the wood",
+    "lon": 74.7927294,
+    "lat": 13.0092143,
+    "to": [
+      74.7921799,
+      13.0091351
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0QoIlkO_i_abHOq0fkH2nQ&heading=195&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-s2",
+    "kind": "overhead-wires",
+    "road": "Road across the low land near NITK",
+    "what": "Left side, along the wall below the trees",
+    "lon": 74.7921799,
+    "lat": 13.0091351,
+    "to": [
+      74.7914573,
+      13.0089168
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xbBdko8Ag8yES7yh_BJj7A&heading=195&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-s3",
+    "kind": "ground",
+    "road": "Road across the low land near NITK",
+    "what": "The road itself: red earth, two tracks of wheels",
+    "lon": 74.7927683,
+    "lat": 13.0092509,
+    "to": [
+      74.7920936,
+      13.00916
+    ],
+    "surface": "earth",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0QoIlkO_i_abHOq0fkH2nQ&heading=305&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fieldroad-s4",
+    "kind": "ground",
+    "road": "Road across the low land near NITK",
+    "what": "The road itself further on: red earth below trees",
+    "lon": 74.7920936,
+    "lat": 13.00916,
+    "to": [
+      74.79143,
+      13.0089426
+    ],
+    "surface": "earth",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xbBdko8Ag8yES7yh_BJj7A&heading=305&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

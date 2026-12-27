@@ -111,7 +111,7 @@ export function cornershop(k, S, b, h) {
 - Models are code, not `.glb` files. Night light, rain, dirt and the light version for phones come from the materials, and a finished file would not have them.
 - Use the materials that are there (`plaster`, `conc`, `tile`, `glass`, `metal`, `wood`, `paint` and more, see `docs/PLACE-FORMAT.md`). Text goes on with `word`.
 - For anything by chance use `rr` and `rnd` from `src/surfaces.js`, never `Math.random`. The house has to look the same on every visit.
-- Insides of public places, such as a mall, are a second part that loads when somebody comes close: see "Parts" in `docs/PLACE-FORMAT.md`. Ask first in an issue. No insides of homes, schools or offices unless they agreed.
+- Insides of public places, such as a mall, are a second part that loads when somebody comes close: see "Parts" in `docs/PLACE-FORMAT.md`. Ask first in an issue. No insides of homes, schools or offices unless they agreed (AGENTS.md, "What we map").
 
 ### Sources, and how sure you are
 

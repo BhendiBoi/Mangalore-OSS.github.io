@@ -1,5 +1,5 @@
 // What the 3D map can show. Each layer is a question somebody may ask of the city: where are potholes, where do street lights stand, what is already built?
-// Only things that were seen or reported; nothing invented for the race. The one exception is the view "Imagined lines": three ideas of our own for a tram or a metro, which say on every card that they are imagined and show only when somebody opens that view.
+// Only things that were seen or reported; nothing invented for the race. The one exception is the view "Imaginations": three ideas of our own for a tram or a metro, which say on every card that they are imagined and show only when somebody opens that view.
 // load() gives points {e, n, y?, t: heading, more: [lines], link?, old?: repaired since} and, for stretches, `to`. A new layer is one more entry here.
 import { toMetres } from '../geo.js';
 const day = (s) => { const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s || ''); return m ? `${m[3] ? +m[3] + ' ' : ''}${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m[2] - 1]} ${m[1]}` : s || ''; };
@@ -50,6 +50,6 @@ export const VIEWS = [
   { id: 'parking', name: 'Parking', icon: 'parked', layers: ['parking'], says: (c) => [['parking', num(c.parking, 'place')], ' where people park, on the road, the footpath or a yard.'] },
   { id: 'lamps', name: 'Street lights', icon: 'heatlight', layers: ['lamps'], says: (c) => [['lamps', num(c.lamps, 'street light')], ' along the streets built so far. Dark gaps have none that we could see.'] },
   { id: 'trees', name: 'Trees', icon: 'leaves', layers: ['trees'], says: (c) => [['trees', num(c.trees, 'tree')], ' placed one by one from pictures.'] },
-  { id: 'ideas', name: 'Imagined lines', icon: 'tramlong', layers: ['tramline', 'metroup', 'metrodown'], says: () => ['Imagined, nobody\u2019s plan: a ', ['tramline', 'tram'], ', a ', ['metroup', 'metro on pillars'], ' and a ', ['metrodown', 'metro under the street'], ', State Bank to KSRTC.'] },
+  { id: 'ideas', name: 'Imaginations', icon: 'tramlong', layers: ['tramline', 'metroup', 'metrodown'], says: () => ['Imagined, nobody\u2019s plan: a ', ['tramline', 'tram'], ', a ', ['metroup', 'metro on pillars'], ' and a ', ['metrodown', 'metro under the street'], ', State Bank to KSRTC.'] },
 ];
 export const houses = async () => JSON.parse((await import('../../../../data/mangaluru-3d/layers/buildings.geojson?raw')).default).features.filter((f) => f.properties.status !== 'removed').map((f) => ({ p: f.geometry.coordinates[0].slice(0, -1).map((c) => toMetres(...c)), H: f.properties.height_m || 6 }));

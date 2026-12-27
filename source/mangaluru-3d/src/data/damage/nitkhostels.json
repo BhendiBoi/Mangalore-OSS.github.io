@@ -1,0 +1,320 @@
+[
+  {
+    "id": "nitkhostels-1",
+    "kind": "no-footpath",
+    "what": "West side, 4,372 to 4,430 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7937834,
+    "lat": 13.0052099,
+    "to": [
+      74.793552,
+      13.0056822
+    ],
+    "length_m": 58.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-2",
+    "kind": "no-footpath",
+    "what": "West side, 4,430 to 4,465 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.793552,
+    "lat": 13.0056822,
+    "to": [
+      74.7934119,
+      13.0059672
+    ],
+    "length_m": 35.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d67mqZbvAUqra0zkbIylBw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-3",
+    "kind": "no-footpath",
+    "what": "West side, 4,480 to 4,536 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7933519,
+    "lat": 13.0060893,
+    "to": [
+      74.7931342,
+      13.0065591
+    ],
+    "length_m": 57.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-4",
+    "kind": "no-footpath",
+    "what": "West side, 4,545 to 4,600 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7931031,
+    "lat": 13.0066346,
+    "to": [
+      74.7929409,
+      13.0071276
+    ],
+    "length_m": 57.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zTjQb-BR5Ze93zWEvYWXOA&heading=253&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-5",
+    "kind": "no-footpath",
+    "what": "West side, 4,600 to 4,618 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7929409,
+    "lat": 13.0071276,
+    "to": [
+      74.7929011,
+      13.0072907
+    ],
+    "length_m": 18.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7CSVN3zGJhwedrgawX_ONQ&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-6",
+    "kind": "no-footpath",
+    "what": "West side, 4,620 to 4,680 m north of Honnakatte junction, part 1 of 2: no footpath, only a narrow verge behind the crash barrier",
+    "lon": 74.7929368,
+    "lat": 13.0073168,
+    "to": [
+      74.7928847,
+      13.0075902
+    ],
+    "length_m": 30.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-7",
+    "kind": "no-footpath",
+    "what": "West side, 4,620 to 4,680 m north of Honnakatte junction, part 2 of 2: no footpath, only a narrow verge behind the crash barrier",
+    "lon": 74.7928847,
+    "lat": 13.0075902,
+    "to": [
+      74.7928483,
+      13.0078659
+    ],
+    "length_m": 30.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-8",
+    "kind": "no-footpath",
+    "what": "East side, 4,358 to 4,400 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7941333,
+    "lat": 13.005234,
+    "to": [
+      74.7939658,
+      13.0055765
+    ],
+    "length_m": 42.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hqmEkoG77V4eMLqqYHYbGA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-9",
+    "kind": "no-footpath",
+    "what": "East side, 4,410 to 4,460 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7939258,
+    "lat": 13.0056581,
+    "to": [
+      74.7937258,
+      13.0060654
+    ],
+    "length_m": 50.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DQZfzem-BMQp75hxeKyXRA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-10",
+    "kind": "no-footpath",
+    "what": "East side, 4,460 to 4,500 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7937258,
+    "lat": 13.0060654,
+    "to": [
+      74.7935677,
+      13.006389
+    ],
+    "length_m": 39.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6ILKxTzgmW9BCYDtAGXM2w&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-11",
+    "kind": "no-footpath",
+    "what": "East side, 4,500 to 4,558 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7935677,
+    "lat": 13.006389,
+    "to": [
+      74.7933658,
+      13.0068594
+    ],
+    "length_m": 56.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5II2lBlqmATvLCAooGFquQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-12",
+    "kind": "no-footpath",
+    "what": "East side, 4,558 to 4,610 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7933658,
+    "lat": 13.0068594,
+    "to": [
+      74.7932347,
+      13.0072933
+    ],
+    "length_m": 50.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yYTnEL_jQJv-ApV6d2Ii3A&heading=73&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-13",
+    "kind": "no-footpath",
+    "what": "East side, 4,610 to 4,660 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7932347,
+    "lat": 13.0072933,
+    "to": [
+      74.793153,
+      13.007722
+    ],
+    "length_m": 48.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hQtEkzPzRemwi99L4jYpcA&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-14",
+    "kind": "no-footpath",
+    "what": "East side, 4,660 to 4,715 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.793153,
+    "lat": 13.007722,
+    "to": [
+      74.7931105,
+      13.0081987
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bRvRtAEdOz2vi136yI9Lvw&heading=86&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-15",
+    "kind": "no-footpath",
+    "what": "East side, 4,715 to 4,770 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931105,
+    "lat": 13.0081987,
+    "to": [
+      74.7931042,
+      13.0086876
+    ],
+    "length_m": 54.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xkXiYoz54HR6FROw_z7JjA&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-16",
+    "kind": "no-footpath",
+    "what": "East side, 4,770 to 4,815 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931042,
+    "lat": 13.0086876,
+    "to": [
+      74.7931117,
+      13.0090921
+    ],
+    "length_m": 44.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NSAJIv7PWp037Zg3QrxUIg&heading=91&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-17",
+    "kind": "broken-surface",
+    "what": "Edge of the northbound carriageway at the gap in the rail: earth and loose stones",
+    "lon": 74.7934387,
+    "lat": 13.00605,
+    "length_m": 11,
+    "width_m": 1.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d67mqZbvAUqra0zkbIylBw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-18",
+    "kind": "broken-surface",
+    "what": "Divider near 4,665 m: the kerb is missing, bare earth lies up to the edge line",
+    "lon": 74.7929841,
+    "lat": 13.0077513,
+    "length_m": 9,
+    "width_m": 1.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

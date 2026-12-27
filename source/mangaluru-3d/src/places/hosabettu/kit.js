@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { on, side, word, win, slope } from '../../route/parts.js';
 import { hexa, bush } from '../../route/shape.js';
 import { ribbon } from '../../route/props.js';
-import { road } from '../../route/roads.js';
+import { road, around } from '../../route/roads.js';
 import { groundHeight } from '../../terrain.js';
 import { rr, pick, setSeed } from '../../surfaces.js';
 import { place, north } from './line.js';
@@ -17,8 +17,10 @@ export const front = (k, s0, t0, s1, t1, f) => { const m = k.m, a = place(s0, t0
 export const depth = (b) => Math.hypot(b.p[2][0] - b.p[1][0], b.p[2][1] - b.p[1][1]), begin = (k, b, h, seed) => { setSeed(seed); return [on(k, b.p[0], b.p[1], h), depth(b)]; };
 export const shut = (k, x, y, w, h, c, dark, z = 0.02) => { k.box('metal', x, y, z, w, h, 0.05, c); for (let q = y + 0.1; q < y + h - 0.05; q += 0.13) k.box('metal', x + 0.02, q, z + 0.05, w - 0.04, 0.035, 0.018, dark); };
 export const plain = (o) => ({ unlit: true, bg2: o.bg, ...o });
-export const shrub = (P, s, t, r, o = {}) => { const [e, n] = place(s, t); bush(P, e, groundHeight(e, n), n, r, { h: r * 1.35, N: 30, size: 0.46, ...o }); };
-export const wild = (P, s0, s1, t0, t1, n, a = 0.4, b = 0.9) => { for (let i = 0; i < n; i++) P.tuft(...place(rr(s0, s1), rr(t0, t1)), rr(a, b) * 0.62); };
+/** Nothing grows on a side road that was built later and holds its ground (src/terrain.js). */
+const bare = (e, n) => around(e, n).some((q) => q.R.holds && q.gap < 0.3);
+export const shrub = (P, s, t, r, o = {}) => { const [e, n] = place(s, t); if (bare(e, n)) return; bush(P, e, groundHeight(e, n), n, r, { h: r * 1.35, N: 30, size: 0.46, ...o }); };
+export const wild = (P, s0, s1, t0, t1, n, a = 0.4, b = 0.9) => { for (let i = 0; i < n; i++) { const [e, q] = place(rr(s0, s1), rr(t0, t1)), h = rr(a, b) * 0.62; if (!bare(e, q)) P.tuft(e, q, h); } };
 export const weeds = (P, s0, s1, t0, t1, n, a = 0.4, b = 0.8) => { for (let i = 0; i < n; i++) shrub(P, rr(s0, s1), rr(t0, t1), rr(a, b), { kind: 'fine', tone: rr(1.05, 1.6), N: 22 }); };
 /** Hedge of tall leafy bushes over a field, h0 to h1 high. */
 export const thicket = (P, s0, s1, t0, t1, n, h0, h1, kind = 'broad') => { for (let i = 0; i < n; i++) shrub(P, rr(s0, s1), rr(t0, t1), rr(1, 1.9), { h: rr(h0, h1), kind: i % 5 ? kind : 'fine', tone: rr(0.72, 1.12), N: 46, size: 0.52 }); };

@@ -1646,16 +1646,8 @@
             12.9894878
           ],
           [
-            74.8012081,
-            12.9893727
-          ],
-          [
-            74.8014474,
-            12.9892497
-          ],
-          [
-            74.8017027,
-            12.989095
+            74.8011797,
+            12.9893863
           ]
         ]
       },
@@ -1672,14 +1664,15 @@
           -4.11,
           -4.4,
           -4.43,
-          -4.56,
-          -4.84,
-          -5.39
+          -4.54
         ],
         "basis_line": "measured",
         "basis_width": "estimated",
         "basis_heights": "estimated",
-        "draw": {},
+        "draw": {
+          "slab": true,
+          "grey": 0.35
+        },
         "seen": "yes",
         "sources": [
           "sv-e112",
@@ -1687,7 +1680,7 @@
           "sv-e115",
           "aerial-1"
         ],
-        "note": "It goes off to the south-east; many vehicles stand along its northern edge. What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes off to the south-east; many vehicles stand along its northern edge. It goes on in the place of its own name."
       }
     },
     {
@@ -1777,12 +1770,8 @@
             12.989282
           ],
           [
-            74.8011732,
-            12.9892812
-          ],
-          [
-            74.801345,
-            12.9892915
+            74.801109,
+            12.9892816
           ]
         ]
       },
@@ -1799,8 +1788,7 @@
           -4.65,
           -4.59,
           -4.6,
-          -4.66,
-          -4.73
+          -4.63
         ],
         "basis_line": "measured",
         "basis_width": "estimated",
@@ -1811,7 +1799,7 @@
           "sv-e112",
           "aerial-1"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {

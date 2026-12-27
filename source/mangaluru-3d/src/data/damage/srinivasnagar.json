@@ -1,0 +1,407 @@
+[
+  {
+    "id": "srinivasnagar-1",
+    "kind": "no-footpath",
+    "what": "West side, 4,940 to 5,000 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7927872,
+    "lat": 13.0102249,
+    "to": [
+      74.7927859,
+      13.0104965
+    ],
+    "length_m": 30.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B4Bo-Q6-itXtOtpoLkk4KQ&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-2",
+    "kind": "no-footpath",
+    "what": "West side, 4,940 to 5,000 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7927859,
+    "lat": 13.0104965,
+    "to": [
+      74.7927857,
+      13.0107686
+    ],
+    "length_m": 30.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B4Bo-Q6-itXtOtpoLkk4KQ&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-3",
+    "kind": "no-footpath",
+    "what": "West side, 5,000 to 5,078 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7927857,
+    "lat": 13.0107686,
+    "to": [
+      74.7927875,
+      13.0111217
+    ],
+    "length_m": 39.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HtxX9-K8Ypb8INwUp8LIOw&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-4",
+    "kind": "no-footpath",
+    "what": "West side, 5,000 to 5,078 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7927875,
+    "lat": 13.0111217,
+    "to": [
+      74.79279,
+      13.0114742
+    ],
+    "length_m": 39.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HtxX9-K8Ypb8INwUp8LIOw&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-5",
+    "kind": "no-footpath",
+    "what": "West side, 5,103 to 5,160 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7927912,
+    "lat": 13.0116996,
+    "to": [
+      74.7927902,
+      13.0122135
+    ],
+    "length_m": 56.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=icvNxI0gX1e5gSz30GoODQ&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-6",
+    "kind": "no-footpath",
+    "what": "West side, 5,205 to 5,226 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.7927946,
+    "lat": 13.012619,
+    "to": [
+      74.7928005,
+      13.0128086
+    ],
+    "length_m": 21.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VfjmO7QkltqjonD-jWkosg&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-7",
+    "kind": "no-footpath",
+    "what": "West side, 5,226 to 5,300 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the edge of the concrete",
+    "lon": 74.7927913,
+    "lat": 13.0128084,
+    "to": [
+      74.7927891,
+      13.0131423
+    ],
+    "length_m": 36.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dZEi5HInq8gf_PWVt9aUCw&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-8",
+    "kind": "no-footpath",
+    "what": "West side, 5,226 to 5,300 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the edge of the concrete",
+    "lon": 74.7927891,
+    "lat": 13.0131423,
+    "to": [
+      74.7927854,
+      13.0134757
+    ],
+    "length_m": 36.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dZEi5HInq8gf_PWVt9aUCw&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-9",
+    "kind": "no-footpath",
+    "what": "West side, 5,300 to 5,357 m north of Honnakatte junction: no footpath, people walk on the edge of the concrete",
+    "lon": 74.7927762,
+    "lat": 13.0134754,
+    "to": [
+      74.7927552,
+      13.0139793
+    ],
+    "length_m": 55.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GNGMChPb4nUU0ZFm_D6raA&heading=268&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-10",
+    "kind": "no-footpath",
+    "what": "East side, 4,858 to 4,900 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931141,
+    "lat": 13.0094833,
+    "to": [
+      74.7931095,
+      13.0098644
+    ],
+    "length_m": 42.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YKC4eDf8dwn6R6uk9FoXYQ&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-11",
+    "kind": "no-footpath",
+    "what": "East side, 4,900 to 4,980 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.793115,
+    "lat": 13.0098644,
+    "to": [
+      74.7931106,
+      13.0102264
+    ],
+    "length_m": 40.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Tjc3g3s5cwcqjfeqq8d4Cw&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-12",
+    "kind": "no-footpath",
+    "what": "East side, 4,900 to 4,980 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7931106,
+    "lat": 13.0102264,
+    "to": [
+      74.7931064,
+      13.0105876
+    ],
+    "length_m": 40.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Tjc3g3s5cwcqjfeqq8d4Cw&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-13",
+    "kind": "no-footpath",
+    "what": "East side, 4,980 to 5,036 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931119,
+    "lat": 13.0105877,
+    "to": [
+      74.793108,
+      13.0110924
+    ],
+    "length_m": 55.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PgX3IJm0EeW_aCHq6qkahA&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-14",
+    "kind": "no-footpath",
+    "what": "East side, 5,036 to 5,098 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.7931135,
+    "lat": 13.0110924,
+    "to": [
+      74.7931127,
+      13.0113726
+    ],
+    "length_m": 31.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5RpmPhAiOu0go7lk8CVVsw&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-15",
+    "kind": "no-footpath",
+    "what": "East side, 5,036 to 5,098 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7931127,
+    "lat": 13.0113726,
+    "to": [
+      74.7931117,
+      13.0116535
+    ],
+    "length_m": 31.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5RpmPhAiOu0go7lk8CVVsw&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-16",
+    "kind": "no-footpath",
+    "what": "East side, 5,098 to 5,130 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931172,
+    "lat": 13.0116534,
+    "to": [
+      74.7931122,
+      13.0119437
+    ],
+    "length_m": 32.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j4iaweLD-nFIOqcpC5T0AQ&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-17",
+    "kind": "no-footpath",
+    "what": "East side, 5,130 to 5,172 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7931177,
+    "lat": 13.0119437,
+    "to": [
+      74.7931099,
+      13.0123244
+    ],
+    "length_m": 42.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nZ3a2CR_C4jJqVw5y8qZEQ&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-18",
+    "kind": "no-footpath",
+    "what": "East side, 5,210 to 5,262 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.7931108,
+    "lat": 13.0126688,
+    "to": [
+      74.7930961,
+      13.0131398
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OzCfueuTK_EYLWU-cIk9lg&heading=89&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-19",
+    "kind": "no-footpath",
+    "what": "East side, 5,262 to 5,300 m north of Honnakatte junction: no footpath, people walk on the edge of the concrete",
+    "lon": 74.7931016,
+    "lat": 13.0131399,
+    "to": [
+      74.7930875,
+      13.0134845
+    ],
+    "length_m": 38.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dZEi5HInq8gf_PWVt9aUCw&heading=89&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-20",
+    "kind": "no-footpath",
+    "what": "East side, 5,300 to 5,357 m north of Honnakatte junction: no footpath, people walk on the edge of the concrete",
+    "lon": 74.7930931,
+    "lat": 13.0134846,
+    "to": [
+      74.7930557,
+      13.0140108
+    ],
+    "length_m": 58.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GNGMChPb4nUU0ZFm_D6raA&heading=88&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-21",
+    "kind": "broken-surface",
+    "what": "Before the eastern gate, in the opening of the divider: asphalt broken open in long patches",
+    "lon": 74.7930073,
+    "lat": 13.0124321,
+    "length_m": 9,
+    "width_m": 2.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aBMch-o7iZlZz1AHF68Hag&heading=89&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-22",
+    "kind": "broken-surface",
+    "what": "Southbound slabs near 5,280 m: cracked across, a rough mend",
+    "lon": 74.7929749,
+    "lat": 13.013282,
+    "length_m": 6,
+    "width_m": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dZEi5HInq8gf_PWVt9aUCw&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "srinivasnagar-23",
+    "kind": "broken-surface",
+    "what": "Edge where the asphalt meets the slabs, northbound: a broken lip",
+    "lon": 74.792823,
+    "lat": 13.0127909,
+    "length_m": 4,
+    "width_m": 2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VfjmO7QkltqjonD-jWkosg&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

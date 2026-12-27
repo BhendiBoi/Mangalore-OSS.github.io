@@ -1,0 +1,118 @@
+[
+  {
+    "id": "cross2nd-s1",
+    "kind": "overhead-wires",
+    "road": "2nd Cross Road",
+    "what": "Right side, along the wall",
+    "lon": 74.8044234,
+    "lat": 12.9742568,
+    "to": [
+      74.8048603,
+      12.9743543
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=320NQLkFoQLyKjB2S_SFSA&heading=125&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-s2",
+    "kind": "overhead-wires",
+    "road": "2nd Cross Road",
+    "what": "Over the road at the open plot",
+    "lon": 74.8048603,
+    "lat": 12.9743543,
+    "to": [
+      74.8050297,
+      12.9745486
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O5w36gAluk94V5V6lGmkGw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-s3",
+    "kind": "overhead-wires",
+    "road": "2nd Cross Road",
+    "what": "Left side, before the houses",
+    "lon": 74.8050297,
+    "lat": 12.9745486,
+    "to": [
+      74.8054142,
+      12.9746439
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u3urbSpA2z7wZPCm42KReQ&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-s4",
+    "kind": "overhead-wires",
+    "road": "2nd Cross Road",
+    "what": "Over the road to the grass",
+    "lon": 74.8054142,
+    "lat": 12.9746439,
+    "to": [
+      74.8055448,
+      12.9745952
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HVH6V_MacPiR_dCvu83-nw&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-s5",
+    "kind": "ground",
+    "road": "2nd Cross Road",
+    "what": "Open plot of earth",
+    "lon": 74.8050967,
+    "lat": 12.9744548,
+    "to": [
+      74.8052203,
+      12.9745408
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O5w36gAluk94V5V6lGmkGw&heading=100&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-s6",
+    "kind": "drain",
+    "road": "2nd Cross Road",
+    "what": "The stream goes below the road between the plot and the yellow house",
+    "lon": 74.8052019,
+    "lat": 12.9746295,
+    "to": [
+      74.8052209,
+      12.9745596
+    ],
+    "form": "culvert",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u3urbSpA2z7wZPCm42KReQ&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

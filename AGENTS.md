@@ -120,7 +120,7 @@ Keep passwords and keys out of that environment: whatever runs in it can then re
 
 ## Before you begin
 
-1. **Look through the [open issues](https://github.com/Mangalore-OSS/Mangalore-OSS.github.io/issues) first.** Is your place already named there? Then choose another one, or ask that person whether you can share it.
+1. **Look through the [open issues](https://github.com/Mangalore-OSS/Mangalore-OSS.github.io/issues) first.** Is your place already named there? Then choose another one, or ask that person whether you can share it. An idea without a place, or an **imagination** (something you would love to see in the city, as the tram line is), goes into the [ideas thread](https://github.com/Mangalore-OSS/Mangalore-OSS.github.io/issues/66).
 2. **Open an issue** and name the place, from where to where, so that two people do not build the same one.
 3. Take a stretch of about **150 metres with both sides**. Finish it before you begin the next.
 
@@ -292,6 +292,8 @@ Only where the owner agreed, or where everybody may walk in, such as a mall. The
 A stair, escalator or lift that stands **outdoors** and belongs to the street (a foot bridge, for example) is written the same way.
 
 ### Creative parts
+
+To the people who use the map, the ones that stand in the city itself are called **Imaginations**: the tram line, the metro, the cycle lanes. Use that word in everything people read. In the code and the data they stay `creative`, `invented` or `proposed`. An imagination is off by default, carries its label, and stays out of the data of the real city.
 
 | To add | How | Choices | File |
 | --- | --- | --- | --- |
