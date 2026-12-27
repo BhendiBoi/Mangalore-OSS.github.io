@@ -8871,63 +8871,6 @@
         "coordinates": [
           [
             [
-              74.8049853,
-              12.9731707
-            ],
-            [
-              74.8050089,
-              12.9730463
-            ],
-            [
-              74.8050995,
-              12.9730628
-            ],
-            [
-              74.8050758,
-              12.9731873
-            ],
-            [
-              74.8049853,
-              12.9731707
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "buildings",
-        "code_id": "hbwhb",
-        "name": "White house with balconies behind the palms",
-        "kind": "building",
-        "storeys": 3,
-        "ground_floor_height_m": 3.4,
-        "floor_height_m": 3.2,
-        "height_m": 11,
-        "basis_front": "estimated",
-        "basis_depth": "estimated",
-        "basis_height": "estimated",
-        "draw": {
-          "style": "balcony",
-          "roof": "flat",
-          "wall": "#e6e2d6",
-          "trim": "#9a5a46",
-          "bay": 3.4,
-          "old": 0.3
-        },
-        "seen": "yes",
-        "sources": [
-          "sv-e28",
-          "aerial-2"
-        ],
-        "note": "Seen above the trees."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               74.8046732,
               12.9731016
             ],
