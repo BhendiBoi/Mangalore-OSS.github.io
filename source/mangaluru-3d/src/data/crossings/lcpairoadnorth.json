@@ -1,0 +1,3 @@
+[
+  {"id":"lcpairoadnorth-x1","kind":"raised-crossing","road":"L C Pai Road","what":"Before the glass front, 10 m before Kodialguttu Road: fresh white bars on a low rise over the whole road","lon":74.8458507,"lat":12.8814883,"to":[74.8459345,12.8814648],"width_m":3.2,"bars":11,"condition":"clear","dropped_kerb":"none","signal":"none","raised":"yes","height_cm":8,"ramp_m":0.6,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=b7m17C0r_ml9CMKF6acUFA&viewpoint=12.8816131,74.8459042&heading=198","basis_position":"measured","note":"That the road rises was judged from the bent lines of the bars (BG heading 16, BI heading 198); height and ramps by eye."}
+]

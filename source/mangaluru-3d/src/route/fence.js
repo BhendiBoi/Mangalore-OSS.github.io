@@ -15,7 +15,9 @@ const ALL = eastOf([
   // Jail Road to its bend by the institute
   { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4' }, { id: 'jail-5' },
   // and on past the fork and the church to its end at L C Pai Road; the side roads are shut at their mouths. For computers
-  { id: 'jail-6' }, { id: 'jail-7' }, { id: 'jail-8' }, { id: 'jail-9', side: 8 }, { id: 'jail-10', to: 19.5, shut: ['to'] }, { id: 'jail-fork', to: 34, shut: ['to'] }, { id: 'jail-shrine', to: 16, shut: ['to'] }, { id: 'jail-south', to: 32, shut: ['to'] },
+  { id: 'jail-6' }, { id: 'jail-7' }, { id: 'jail-8' }, { id: 'jail-9', side: 8 }, { id: 'jail-10' }, { id: 'jail-fork', to: 34, shut: ['to'] }, { id: 'jail-shrine', to: 16, shut: ['to'] }, { id: 'jail-south', to: 32, shut: ['to'] },
+  // L C Pai Road from there past the mall, Pinto's Lane and Kodialguttu Road, which are shut at their mouths. For computers
+  { id: 'lcpai-1' }, { id: 'lcpai-2' }, { id: 'lcpai-3' }, { id: 'lcpai-pinto', to: 16, shut: ['to'] }, { id: 'lcpai-4' }, { id: 'lcpai-5', to: 75, shut: ['to'] }, { id: 'lcpai-kodial', to: 15, shut: ['to'] }, { id: 'lcpai-drive', to: 8, shut: ['to'] },
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern', to: 299, shut: ['to'] }, { id: 'pvs-lalbagh' },
   // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built, the same evening on to the north end of Kapikad. For computers
   { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', side: 6 }, ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kapikadnorth-${i}`, side: 6, ...(i === 6 ? { shut: ['to'] } : {}) })),
@@ -42,7 +44,7 @@ const ALL = eastOf([
   ...[{ id: 'surathkalnorth-flyover1', shut: ['from'] }, { id: 'surathkalnorth-flyover2' }, { id: 'surathkal-flyover1' }, { id: 'surathkal-flyover2' }].filter((o) => road(o.id)).map((o) => ({ ...o, side: 0 })),
 ]);
 /** Phones keep to the one route for now, Bunts Hostel, Court Road, City Centre: KRR Road ends just past the mouth of Court Road, KS Rao Road by Bishop's House. PVS Circle and Inland Ornate are for computers (decided on 2026-12-23, until a phone has shown that it can carry both). */
-const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(carstreet|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
+const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(carstreet|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|lcpai|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
 /** What is open on phones, whatever this page runs on: the map of the whole city says so (scripts/bake-mapgo.mjs). */
 export const ON_PHONES = ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })); const ONE = LEAN.on ? ON_PHONES : null;
 export const OPEN = ONE || ALL;
