@@ -33,7 +33,7 @@ const HIDDEN = { width_m: 0.6, length_m: 0.8 }, SHAPE = (r) => (r.form === 'grat
 
 /** Takes the place as fromMap() gives it and adds what is drawn on top. */
 export function draw(P) {
-  Object.assign(P, { computers: true /* closed on phones: they do not build it */, cleared: CLEARED, standing: STANDING, boards: [], marks: [], lids: [], bollards: [], cabinets: [], tufts: [], shrubs: [], pots: [], paves: [...CORNERS], zebras: P.zebras });
+  Object.assign(P, { computers: true /* closed on phones: they do not build it */, seed: 7630 /* a dice of its own, so that no parked vehicle elsewhere moves */, cleared: CLEARED, standing: STANDING, boards: [], marks: [], lids: [], bollards: [], cabinets: [], tufts: [], shrubs: [], pots: [], paves: [...CORNERS], zebras: P.zebras });
   // bed of the stream on both sides of the road (CB 275, CB 95): the far end is not known, so it rises again behind the houses
   P.dips = [{ at: [100.3, 727.4], deg: 270, drop: 4.1, run: 0.7, keep: 27, back: 3, wide: 1.9, edge: 0.8 }, { at: [113.2, 727.1], deg: 91, drop: 3.2, run: 0.9, keep: 7, back: 3, wide: 1.1, edge: 1 }];
   // the compound behind the retaining wall lies 2.6 to 3 m over the footpath: cars stand there right behind the rail (CJ 35, CI 35)

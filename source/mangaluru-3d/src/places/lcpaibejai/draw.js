@@ -38,7 +38,7 @@ const SHAPE = (r) => (r.form === 'grate' ? 'grate' : r.lid === 'round' ? 'round'
 
 /** Takes the place as fromMap() gives it and adds what is drawn on top. */
 export function draw(P) {
-  Object.assign(P, { computers: true /* closed on phones: they do not build it */, cleared: CLEARED, standing: STANDING, boards: [], marks: [], lids: [], bollards: [], cabinets: [], tufts: [], shrubs: [], pots: [], zebras: [] /* its bars run between two white lines, so they are painted below */ });
+  Object.assign(P, { computers: true /* closed on phones: they do not build it */, seed: 7650 /* a dice of its own, so that no parked vehicle elsewhere moves */, cleared: CLEARED, standing: STANDING, boards: [], marks: [], lids: [], bollards: [], cabinets: [], tufts: [], shrubs: [], pots: [], zebras: [] /* its bars run between two white lines, so they are painted below */ });
   const roads = Object.fromEntries(P.roads.map((R) => [R.id, R])), M = (k, pts, o) => P.marks.push({ k, pts: pts.map(([s, t]) => EN(s, t)), ...o });
   for (const r of RECORDS) { if (r.state !== 'seen' || r.kind !== 'drain' || r.to) continue; const [e, n] = toMetres(r.lon, r.lat);
     if (/^Pair/.test(r.what)) { for (const q of [-0.46, 0.46]) JOINTS.push([[e + SIN * q - COS * 0.8, n + COS * q + SIN * 0.8], [e + SIN * q + COS * 0.8, n + COS * q - SIN * 0.8], 0.86, '#5a5d5e']); continue; }
