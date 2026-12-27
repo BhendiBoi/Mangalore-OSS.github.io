@@ -1,0 +1,25 @@
+// The streets for the map of the whole city (src/map3d/go.js): where each one runs, how much of it is open to whom, how far it is built, and the names of the areas.
+// All of it comes from src/route/fence.js, dataset/progress.json, src/data/passes.js and the places. Writes src/map3d/streets.json. Run it after opening or building a street, and after export-dataset.mjs.
+// node scripts/bake-mapgo.mjs            node scripts/bake-mapgo.mjs --check   only says whether the file still fits
+import { readFileSync, writeFileSync } from 'node:fs';
+import { roads, road } from '../src/route/roads.js'; import { OPEN, ON_PHONES, WALKS, WHEELS } from '../src/route/fence.js'; import { AREAS, stage } from '../src/data/passes.js'; import { PLACES } from '../src/places/index.js';
+const json = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url))), r2 = (v) => Math.round(v * 100) / 100, FILE = new URL('../src/map3d/streets.json', import.meta.url);
+const area = Object.fromEntries(json('../../../data/mangaluru-3d/layers/roads.geojson').features.map((f) => [f.properties.code_id, f.properties.area])), D = json('../../../data/mangaluru-3d/progress.json'), known = new Set([...D.streets_built, ...D.begun_only]);
+
+/** [from, to, where the barricades stand at each end]: from and to keep the 9 m before a closed end free, as long as something is left. */
+const range = (o, R) => { if (!o) return undefined; const a = o.from ?? 0, b = Math.min(o.to ?? R.length, R.length), x = a + (o.shut?.includes('from') ? 9 : 0.5), y = b - (o.shut?.includes('to') ? 9 : 0.5); return (y - x > 1 ? [x, y, a, b] : [(a + b) / 2 - 0.6, (a + b) / 2 + 0.6, a, b]).map(r2); };
+const find = (list, id) => list.find((o) => o.id === id);
+const streets = roads.filter((R) => find(OPEN, R.id) || known.has(R.name)).map((R) => ({ id: R.id, name: R.name, w: [R.left, R.right].map(r2), ...(R.median ? { m: R.median.w || 1 } : {}), open: range(find(OPEN, R.id), R), phone: range(find(ON_PHONES, R.id), R), ...(AREAS[area[R.id]] && stage(AREAS[area[R.id]]) !== 'blocks' ? {} : { begun: 1 }), p: R.pts.map((p) => p.slice(0, 2).map(r2)) }));
+const ways = [...WHEELS.map((w) => ({ ...w, wheels: 1 })), ...WALKS].map((w) => ({ id: w.id, name: w.name, w: [r2(w.w / 4), r2(w.w / 4)], ...(w.wheels ? { wheels: 1 } : {}), p: w.pts }));
+
+/** The name of a place, as short as people say it: "Hosabettu, Surathkal" is in Surathkal, "Kapikad north" is Kapikad, "Lalbagh to Bejai" begins at Lalbagh. */
+const short = (label) => { const [a, b] = label.split(', '), t = b && !/\bto\b/.test(b) ? b : a; return t.replace(/ to .*$/, '').replace(/ and .*$/, '').replace(/ by .*$/, '').replace(/ (road|north|south|east|west|junction|circle|entrance)$/, ''); };
+const spots = new Map(); for (const p of PLACES) { const mine = (p.roads || []).map((r) => road(r.id)).filter((R) => R && streets.some((s) => s.id === R.id)); if (!mine.length) continue; const open = mine.filter((R) => find(OPEN, R.id)), best = (open.length ? open : mine).sort((x, y) => !!find(ON_PHONES, y.id) - !!find(ON_PHONES, x.id) || y.length - x.length)[0] /* the longest, on a phone too if there is one */, k = short(p.label); if (!spots.has(k)) spots.set(k, []); spots.get(k).push({ R: best, L: mine.reduce((s, R) => s + R.length, 0) }); }
+/** Each name stands on the middle of a street of its own; where two places share a name, on the middle one. */
+const areas = [...spots].map(([name, S]) => { const { R } = S[Math.floor((S.length - 1) / 2)], o = find(OPEN, R.id), s = ((o?.from ?? 0) + Math.min(o?.to ?? R.length, R.length)) / 2, [e, n] = R.at(s); return { name, e: r2(e), n: r2(n), L: S.reduce((x, q) => x + q.L, 0) }; });
+// the lonely ones first: begin with the longest, then always the one that is furthest from all names already there
+{ const rest = areas.splice(0).sort((a, b) => b.L - a.L), far = (a) => Math.min(...areas.map((b) => Math.hypot(a.e - b.e, a.n - b.n))); areas.push(rest.shift()); while (rest.length) { rest.sort((a, b) => far(b) - far(a)); areas.push(rest.shift()); } for (const a of areas) delete a.L; }
+
+const line = (L) => '[\n' + L.map((o) => '  ' + JSON.stringify(o)).join(',\n') + '\n ]', text = `{\n "about": "Streets for the map of the whole city. Made by scripts/bake-mapgo.mjs, not by hand. w: metres to the left and right of the middle; open, phone: [from, to, barricade, barricade] in metres along the street; begun: not all of it is there yet; p: corners, metres east and north.",\n "roads": ${line(streets)},\n "ways": ${line(ways)},\n "areas": ${line(areas)}\n}\n`;
+if (process.argv.includes('--check')) { let old = ''; try { old = readFileSync(FILE, 'utf8'); } catch { /* not there yet */ } console.log(old === text ? 'the streets of the map fit' : 'the streets have changed: node scripts/bake-mapgo.mjs'); process.exitCode = old === text ? 0 : 1; }
+else { writeFileSync(FILE, text); console.log(`${streets.length} pieces of street, ${streets.filter((s) => s.open).length} open, ${streets.filter((s) => s.phone).length} on phones, ${ways.length} ways besides, ${(text.length / 1024).toFixed(0)} KB\n${areas.map((a) => a.name).join(', ')}`); }

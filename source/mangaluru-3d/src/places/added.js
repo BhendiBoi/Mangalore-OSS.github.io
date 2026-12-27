@@ -19,9 +19,11 @@ import honnakatte from './honnakatte/place.json' with { type: 'json' };
 import stationroad from './stationroad/place.json' with { type: 'json' };
 import kapikadnorth from './kapikadnorth/place.json' with { type: 'json' };
 import honnakattenorth from './honnakattenorth/place.json' with { type: 'json' };
+import hosabettu from './hosabettu/place.json' with { type: 'json' };
 import { withStreet as honnakattenorthStreet } from './honnakattenorth/street.js';
+import { withStreet as hosabettuStreet } from './hosabettu/street.js';
 import { goesOn } from './goeson.js';
 
 /** Kapikad north draws the walks of its first 6 m itself, where the street gets wider (kapikadnorth/build.js). */
 const joined = (p) => (p.id === 'kapikadnorth' ? { ...p, roads: p.roads.map((R) => (R.id === 'kapikadnorth-1' ? { ...R, foot: { l: { ...R.foot.l, own: true }, r: { ...R.foot.r, own: true } } } : R)) } : p);
-export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, stationroad, kapikadnorth].map((p) => joined(goesOn(fromMap(p)))), withRoad(fromMap(theresa)), jail(fromMap(jailroad)), honnakatteStreet(fromMap(honnakatte)), honnakattenorthStreet(fromMap(honnakattenorth))];
+export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, stationroad, kapikadnorth].map((p) => joined(goesOn(fromMap(p)))), withRoad(fromMap(theresa)), jail(fromMap(jailroad)), honnakatteStreet(fromMap(honnakatte)), honnakattenorthStreet(fromMap(honnakattenorth)), hosabettuStreet(fromMap(hosabettu))];
