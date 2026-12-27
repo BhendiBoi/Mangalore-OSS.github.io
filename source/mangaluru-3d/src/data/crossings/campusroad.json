@@ -1,0 +1,27 @@
+[
+  {
+    "id": "campusroad-x1",
+    "kind": "zebra-crossing",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Road beside the college campus, Surathkal, 33 m from NH 66: white bars",
+    "lon": 74.8019,
+    "lat": 12.9862961,
+    "to": [
+      74.8019051,
+      12.9862367
+    ],
+    "width_m": 2.6,
+    "bars": 8,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]

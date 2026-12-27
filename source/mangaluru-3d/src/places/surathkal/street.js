@@ -3,6 +3,7 @@
 import { place, compass } from '../hosabettu/line.js';
 import { EARTH, DUST, GREEN, GREY, DARK, BRICK, RED, run, patch, strip, long, paint, pieces, silt } from '../hosabettu/marks.js';
 import { upTo } from '../sideroads/line.js';
+import { way as campusroad } from '../campusroad/street.js';
 import { way as marketroad } from '../marketroad/street.js';
 const SAND = 'rgba(172,134,106,.85)', PALE = 'rgba(172,152,128,.8)', TAR = 'rgba(96,94,92,.55)', BLOCKS = 'rgba(146,128,116,.8)';
 const zebra = (s, a, b) => { const o = []; for (let t = a; t < b; t += 0.95) o.push({ k: 'paint', pts: run([[s - 1.5, t], [s, t], [s + 1.5, t]]), w: 0.46, a: 0.6 }); return o; };
@@ -44,5 +45,5 @@ export function withStreet(p) {
   const rise = (s) => { const [e, n] = place(s, s > 2104 ? -5.6 : 0); let best = [1e9, 0]; for (let i = 1; i < L.length; i++) { const a = L[i - 1], b = L[i], x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))), d = Math.hypot(a[0] + x * u - e, a[1] + y * u - n); if (d < best[0]) best = [d, a[2] + (b[2] - a[2]) * u]; } return best[1]; };
   const pads = []; /* the ground goes on in ../surathkalnorth */
   for (let s = 1858; s < 2357.9;) { const q = Math.min(2358, s + 25); for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [q + 0.1, b], [q + 0.1, a]].map(([u, t]) => place(u, t)), h: rise((s + q) / 2) }); s = q; }
-  return Object.assign(p, { marks: upTo(marks, [marketroad]), standing, pads, seed: 6604 /* parked vehicles: src/traffic.js */ });
+  return Object.assign(p, { marks: upTo(marks, [marketroad, campusroad]), standing, pads, seed: 6604 /* parked vehicles: src/traffic.js */ });
 }

@@ -39,11 +39,11 @@ const ALL = eastOf([
   // Its flyover, from north to south, the way it is driven. Room up there is between the parapets (side: 0); its northern end is not built yet and closed
   ...[{ id: 'surathkalnorth-flyover1', shut: ['from'] }, { id: 'surathkalnorth-flyover2' }, { id: 'surathkal-flyover1' }, { id: 'surathkal-flyover2' }].filter((o) => road(o.id)).map((o) => ({ ...o, side: 0 })),
   // Roads that join NH 66 in Surathkal: open as far as they are built. For computers
-  ...[['marketroad', 3], ['vidyanagar', 3], ['shivagiri', 3], ['cross2nd', 2], ['fisheries', 2], ['regentroad', 2], ['marutiroad', 2]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}`, side: 6, ...(i === k - 1 ? { shut: ['to'] } : {}) }))),
+  ...[['marketroad', 3], ['vidyanagar', 3], ['shivagiri', 3], ['cross2nd', 2], ['fisheries', 2], ['regentroad', 2], ['marutiroad', 2], ['campusroad', 2]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}`, side: 6, ...(i === k - 1 ? { shut: ['to'] } : {}) }))),
   { id: 'surathkalnorth-market', side: 6 }, { id: 'surathkalnorth-south', side: 5 }, { id: 'honnakatte-vidya', side: 6 },
 ]);
 /** Phones keep to the one route for now, Bunts Hostel, Court Road, City Centre: KRR Road ends just past the mouth of Court Road, KS Rao Road by Bishop's House. PVS Circle and Inland Ornate are for computers (decided on 2026-12-23, until a phone has shown that it can carry both). */
-const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(marutiroad|regentroad|fisheries|cross2nd|shivagiri|vidyanagar|marketroad|carstreet|templesquare|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
+const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(campusroad|marutiroad|regentroad|fisheries|cross2nd|shivagiri|vidyanagar|marketroad|carstreet|templesquare|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
 /** What is open on phones, whatever this page runs on: the map of the whole city says so (scripts/bake-mapgo.mjs). */
 export const ON_PHONES = ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })); const ONE = LEAN.on ? ON_PHONES : null;
 export const OPEN = ONE || ALL;

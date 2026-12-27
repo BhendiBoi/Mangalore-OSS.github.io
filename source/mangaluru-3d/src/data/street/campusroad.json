@@ -1,0 +1,226 @@
+[
+  {
+    "id": "campusroad-s1",
+    "kind": "parking-place",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Left side below the porch of the school: scooters",
+    "lon": 74.8019726,
+    "lat": 12.986313,
+    "to": [
+      74.8021866,
+      12.9863283
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s2",
+    "kind": "parking-place",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Left side on red earth after the school: cars",
+    "lon": 74.8022326,
+    "lat": 12.98633,
+    "to": [
+      74.802343,
+      12.9863376
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s3",
+    "kind": "parking-place",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side along the wall: motorcycles",
+    "lon": 74.8021255,
+    "lat": 12.9862365,
+    "to": [
+      74.8022268,
+      12.9862402
+    ],
+    "vehicles": "bikes",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s4",
+    "kind": "parking-place",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side along the wall: cars",
+    "lon": 74.8022639,
+    "lat": 12.9862361,
+    "to": [
+      74.8023653,
+      12.986239
+    ],
+    "vehicles": "cars",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s5",
+    "kind": "parking-place",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side along the wall: cars and a van",
+    "lon": 74.8025026,
+    "lat": 12.9862437,
+    "to": [
+      74.8026961,
+      12.9862497
+    ],
+    "vehicles": "cars",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OrBSeak6x00TX8IFFg-R5w&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s6",
+    "kind": "overhead-wires",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side, to the row of motorcycles",
+    "lon": 74.8017682,
+    "lat": 12.9862007,
+    "to": [
+      74.8022509,
+      12.9862384
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s7",
+    "kind": "overhead-wires",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side, along the wall to the transformer",
+    "lon": 74.8022509,
+    "lat": 12.9862384,
+    "to": [
+      74.8029044,
+      12.9862501
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OrBSeak6x00TX8IFFg-R5w&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s8",
+    "kind": "overhead-wires",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Right side, to the crossing",
+    "lon": 74.802921,
+    "lat": 12.9862494,
+    "to": [
+      74.8030649,
+      12.9862508
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7R2jPm92DZGfslahDjMqDA&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s9",
+    "kind": "advert",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Large picture for a silk shop on a frame behind the wall",
+    "lon": 74.8018466,
+    "lat": 12.9861648,
+    "where": "own-frame",
+    "about": "sarees",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s10",
+    "kind": "ground",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Both sides beside the road, part 1 from NH 66",
+    "lon": 74.8018227,
+    "lat": 12.9862154,
+    "to": [
+      74.8022638,
+      12.9862398
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-s11",
+    "kind": "ground",
+    "road": "Road beside the college campus, Surathkal",
+    "what": "Both sides beside the road, part 2 from NH 66",
+    "lon": 74.8022638,
+    "lat": 12.9862398,
+    "to": [
+      74.8027054,
+      12.9862472
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zGkIQPHwPJbmIqQK3qmofw&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "campusroad-1",
+    "kind": "no-footpath",
+    "what": "Road beside the college campus, Surathkal, left side as one leaves NH 66, 68 to 116 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8022241,
+    "lat": 12.9863115,
+    "to": [
+      74.8026625,
+      12.9863242
+    ],
+    "length_m": 47.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OrBSeak6x00TX8IFFg-R5w&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-2",
+    "kind": "no-footpath",
+    "what": "Road beside the college campus, Surathkal, left side as one leaves NH 66, 116 to 163 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8026625,
+    "lat": 12.9863242,
+    "to": [
+      74.8031004,
+      12.9863309
+    ],
+    "length_m": 47.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OrBSeak6x00TX8IFFg-R5w&heading=30&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-3",
+    "kind": "no-footpath",
+    "what": "Road beside the college campus, Surathkal, right side as one leaves NH 66, 17 to 66 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8017582,
+    "lat": 12.9862138,
+    "to": [
+      74.8022052,
+      12.9862439
+    ],
+    "length_m": 48.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-4",
+    "kind": "no-footpath",
+    "what": "Road beside the college campus, Surathkal, right side as one leaves NH 66, 66 to 114 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.8022052,
+    "lat": 12.9862439,
+    "to": [
+      74.802653,
+      12.9862571
+    ],
+    "length_m": 48.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "campusroad-5",
+    "kind": "no-footpath",
+    "what": "Road beside the college campus, Surathkal, right side as one leaves NH 66, 114 to 163 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.802653,
+    "lat": 12.9862571,
+    "to": [
+      74.8031016,
+      12.986264
+    ],
+    "length_m": 48.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eivrrWeT8vejaioIcLv64A&heading=140&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
