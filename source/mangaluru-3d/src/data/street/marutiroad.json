@@ -1,0 +1,182 @@
+[
+  {
+    "id": "marutiroad-s1",
+    "kind": "parking-place",
+    "road": "Road to Maruti Nagar",
+    "what": "Right side before the garden: a car",
+    "lon": 74.8033709,
+    "lat": 12.9796549,
+    "to": [
+      74.8034142,
+      12.9796705
+    ],
+    "vehicles": "cars",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s2",
+    "kind": "parking-place",
+    "road": "Road to Maruti Nagar",
+    "what": "Right side before the apartments: a car",
+    "lon": 74.8036095,
+    "lat": 12.9797247,
+    "to": [
+      74.8036446,
+      12.9797358
+    ],
+    "vehicles": "cars",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s3",
+    "kind": "parking-place",
+    "road": "Road to Maruti Nagar",
+    "what": "Left side before the park: a motorcycle",
+    "lon": 74.803423,
+    "lat": 12.9797321,
+    "to": [
+      74.8034353,
+      12.979736
+    ],
+    "vehicles": "bikes",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s4",
+    "kind": "overhead-wires",
+    "road": "Road to Maruti Nagar",
+    "what": "Right side, before the apartments to the orange house",
+    "lon": 74.8032269,
+    "lat": 12.9796065,
+    "to": [
+      74.8038249,
+      12.9798066
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s5",
+    "kind": "overhead-wires",
+    "road": "Road to Maruti Nagar",
+    "what": "Right side, over the houses to the white flats",
+    "lon": 74.8038249,
+    "lat": 12.9798066,
+    "to": [
+      74.8040745,
+      12.9799385
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUPqE8FIlgyfonIjC2B1rA&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s6",
+    "kind": "overhead-wires",
+    "road": "Road to Maruti Nagar",
+    "what": "Over the road to the north",
+    "lon": 74.8040745,
+    "lat": 12.9799385,
+    "to": [
+      74.8040934,
+      12.9802149
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yBFsa-xIbCVDvoDwy97ucw&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s7",
+    "kind": "ground",
+    "road": "Road to Maruti Nagar",
+    "what": "Right side beside the road",
+    "lon": 74.8032243,
+    "lat": 12.9796188,
+    "to": [
+      74.8034949,
+      12.9796903
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=120&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s8",
+    "kind": "drain",
+    "road": "Road to Maruti Nagar",
+    "what": "Left side: open drain between the road and the wall of the park",
+    "lon": 74.8033505,
+    "lat": 12.9797168,
+    "to": [
+      74.803412,
+      12.9797362
+    ],
+    "form": "open",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7NIipK_rpLBgxtoarH554g&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marutiroad-s9",
+    "kind": "drain",
+    "road": "Road to Maruti Nagar",
+    "what": "Round lid in the road",
+    "lon": 74.8040817,
+    "lat": 12.9800764,
+    "form": "manhole",
+    "width_m": 0.9,
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yBFsa-xIbCVDvoDwy97ucw&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
