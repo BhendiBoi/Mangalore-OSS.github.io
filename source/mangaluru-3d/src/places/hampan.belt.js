@@ -10,9 +10,9 @@ import { BUILDINGS } from './index.js';
 
 /** [lowest, highest, metres between two, e, n, e, n ...] */
 export const ROWS = [
-  [11, 15, 9, -318, -1000, -338, -1042, -372, -1078, -392, -1110, -408, -1152, -430, -1196, -452, -1236, -470, -1286], // behind the college and its yard
+  [11, 15, 9, -318, -1000, -338, -1042, -372, -1078, -392, -1110, -408, -1152, -430, -1196, -452, -1236], // behind the college and its yard; further south stand the houses of Railway Station Road, seen from close by on 26 December 2026
   [9, 12, 8, -350, -1012, -380, -1042], [9, 12, 8, -420, -1078, -434, -1100],
-  [12, 16, 8, -474, -1190, -480, -1216, -488, -1246, -496, -1276], // behind the fence on the east side of Maidan Road (M1, heading 100)
+  [12, 16, 8, -474, -1190, -480, -1216], // behind the fence on the east side of Maidan Road (M1, heading 100)
   [11, 15, 9, -566, -1236, -572, -1262, -578, -1290], // Gandhi Park, east of the Town Hall, whose front stands free (J19, heading 195; W2, heading 160; c14 (-614.4, -1196.3) heading 150, May 2025)
   [11, 14, 9, -758, -1196, -776, -1226, -812, -1250, -850, -1270], // end of the view down Bunder Road and over the maidan (J19, headings 195 and 280)
   [12, 15, 8, -250, -954, -285, -962, -318, -960, -338, -978], // behind the white school

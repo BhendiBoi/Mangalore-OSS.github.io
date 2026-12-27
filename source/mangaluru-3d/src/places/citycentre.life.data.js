@@ -167,8 +167,9 @@ export const WALKS = {
   f5: [{ pts: [[56.2, 90.2], [47.8, 95.6], [38.6, 95.4], [24, 96.4], [17, 92], [16.6, 60], [16.6, 30]], n: 11, w: 0.8 }], f7: [],
 };
 /** Clothes of those who walk: one call for each. */
+/** The mall is generally crowded (told by the project's owner, 26 Dec 2026). In the film (?film) more people walk there than the live city can move on every machine. */ const FULL = typeof location !== 'undefined' && new URLSearchParams(location.search).has('film') ? 4 : 1;
 export const passer = () => pick([man, man, man, boy, boy, woman, woman, woman, girl, girl, burka, () => old({ outfit: 'churidar', sex: 'f' }), () => old({ sex: 'm', outfit: 'shirt' })])({});
-export const walkers = Object.fromEntries(Object.entries(WALKS).map(([fl, L]) => [fl, L.flatMap(({ n, ...w }) => Array.from({ length: n }, () => ({ ...w, opts: passer() })))]));
+export const walkers = Object.fromEntries(Object.entries(WALKS).map(([fl, L]) => [fl, L.flatMap(({ n, ...w }) => Array.from({ length: Math.round(n * FULL) }, () => ({ ...w, opts: passer() })))]));
 
 /** Everything a walker bumps into: [floor, x0, x1, u0, u1, height]. */
 export const BLOCKS = [

@@ -24,7 +24,7 @@ import * as WEST from '../places/krr.west.js';
 import * as BISHOP from '../places/bishop.build.js';
 import * as JUNCTION from '../places/junction.build.js';
 import { northside, southside } from '../places/junction.street.js';
-import { barriers } from './fence.js';
+import { barriers, OPEN } from './fence.js';
 import { barrier } from './barrier.js';
 import { makePaths } from '../traffic.js';
 import * as PVS from '../places/pvs.build.js';
@@ -33,6 +33,7 @@ import * as ORNATE from '../places/ornate.build.js';
 import * as JYOTI from '../places/jyoti.build.js';
 import { own as JYTREE } from '../places/jyoti.trees.js';
 import { ADDED_MODELS } from '../places/added.models.js';
+import { ADDED } from '../places/added.js';
 
 /** Side of a square, metres. */ export const CELL = 120;
 /** Side of the lots its houses, walls and street things are drawn in: a quarter of a square. Phones: one lot, as few draw calls as possible. */ const LOT = LEAN.on ? 0 : CELL / 2;
@@ -42,17 +43,19 @@ const mid = (P) => [0, 1].map((i) => P.reduce((s, v) => s + v[i], 0) / P.length)
 const inPoly = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };
 /** Does a footpath or divider reach into this piece of the road? Many end part of the way: a piece without one draws nothing, and a square with nothing else in it would stand empty. The courts have grass at the edge everywhere. */
 const edged = (R, a, b) => /^court/.test(R.id) || [R.foot.l, R.foot.r, R.median].some((f) => f && Math.min(f.to ?? R.length, b) - Math.max(f.from || 0, a) >= 0.4);
+/** Phones: streets written as map files of which no road is open there (src/route/fence.js). Nothing of them is built, also where one comes close to the phones' route behind other houses, as Jail Road does by Court Road: nobody gets there. By the id of the place; empty on computers. */
+export const SHUT = new Set(LEAN.on ? ADDED.filter((p) => !p.roads.some((r) => OPEN.some((o) => o.id === r.id))).map((p) => p.id) : []);
 /** Everything that has to be drawn, sorted into squares. */
 export function squares() {
   const M = new Map(), at = (e, n) => { const i = Math.floor(e / CELL), j = Math.floor(n / CELL), k = i + ',' + j; if (!M.has(k)) M.set(k, { i, j, e: (i + 0.5) * CELL, n: (j + 0.5) * CELL, todo: [] }); return M.get(k).todo; }, add = (p, t, o) => at(p[0], p[1]).push([t, o]);
   for (const p of PLACES) {
-    for (const b of p.buildings || []) add(mid(b.p), 'building', b); for (const l of p.lamps || []) if (!l.drawn) add([l.e, l.n], 'lamp', l); for (const h of p.hoardings || []) add(h.a, 'hoarding', h); for (const g of p.gates || []) add(g.a, 'gate', g); for (const r of p.rails || []) add(r.pts[0], 'rail', r); for (const s of p.stands || []) add([s.e, s.n], 'shelter', s); for (const d of p.lids || []) add([d.e, d.n], 'lid', d); for (const d of p.bollards || []) add([d.e, d.n], 'bollard', d); for (const d of p.cabinets || []) add([d.e, d.n], 'cabinet', d); for (const t of p.tufts || []) add([t.e, t.n], 'tuft', t); for (const t of p.trees || []) add([t.e, t.n], 'tree', t);
+    if (SHUT.has(p.id)) continue; for (const b of p.buildings || []) add(mid(b.p), 'building', b); for (const l of p.lamps || []) if (!l.drawn) add([l.e, l.n], 'lamp', l); for (const h of p.hoardings || []) add(h.a, 'hoarding', h); for (const g of p.gates || []) add(g.a, 'gate', g); for (const r of p.rails || []) add(r.pts[0], 'rail', r); for (const s of p.stands || []) add([s.e, s.n], 'shelter', s); for (const d of p.lids || []) add([d.e, d.n], 'lid', d); for (const d of p.bollards || []) add([d.e, d.n], 'bollard', d); for (const d of p.cabinets || []) add([d.e, d.n], 'cabinet', d); for (const t of p.tufts || []) add([t.e, t.n], 'tuft', t); for (const t of p.trees || []) add([t.e, t.n], 'tree', t);
     for (const w of p.walls || []) add(w.pts ? w.pts[0] : road(w.along).at((w.from + w.to) / 2), 'wall', w); if (p.poles?.length) for (let i = 0; i < p.poles.length; i += 1) add(p.poles[i], 'pole', { place: p, i });
   }
   // Woods: trees strewn over a bank, never on a road, a building, a wall or each other.
   setSeed(3307); const T = PLACES.flatMap((p) => p.trees || []).map((t) => [t.e, t.n]), W = PLACES.flatMap((p) => p.woods || []);
   for (const [id, side, a, b, near, far, gap] of W) { const R = road(id), sg = side === 'L' ? -1 : 1, w = sg < 0 ? R.left : R.right, n = (b - a) * (far - near) / gap ** 2 * 1.5; for (let i = 0; i < n; i++) { const [e, q] = R.at(rr(a, b), sg * (w + rr(near, far))), g = around(e, q)[0]; if (g.gap < 2.6 || (e > SITE.e0 && e < SITE.e1 && q > SITE.n0 && q < SITE.n1) || T.some((t) => Math.hypot(t[0] - e, t[1] - q) < gap) || BUILDINGS.some((o) => inPoly(o.p, e, q) || o.p.some((p, j) => { const z = o.p[(j + 1) % o.p.length], L = Math.hypot(z[0] - p[0], z[1] - p[1]), t = Math.max(0, Math.min(1, ((e - p[0]) * (z[0] - p[0]) + (q - p[1]) * (z[1] - p[1])) / L / L)); return Math.hypot(p[0] + (z[0] - p[0]) * t - e, p[1] + (z[1] - p[1]) * t - q) < 2.4; }))) continue; T.push([e, q]); const o = { e, n: q, kind: ['broad', 'fine', 'banyan', 'broad', 'palm', 'rain'][Math.floor(rr(0, 5.4))], s: rr(0.78, 1.25), wild: g.gap > 9 }; if (!onDrive(e, q) && !onRow(e, q) && !PLACES.some((p) => p.sideGap?.(e, q) < 1)) add([e, q], 'tree', o); } } // the drive to the courts and the placeholders of side streets stay free; the numbers are drawn all the same, so no other tree moves
-  for (const R of roads) if (R.id !== 'court-1' && R.id !== 'krr-1' && (R.foot.l || R.foot.r || R.median || /^court/.test(R.id))) /* a road without footpath or divider has no edge to draw */ for (let s = 0; s < R.length; s += 40) if (edged(R, s, Math.min(R.length, s + 40))) add(R.at(Math.min(R.length, s + 20)), 'edge', [R, s, Math.min(R.length, s + 40)]);
+  for (const R of roads) if (!SHUT.has(R.place) && R.id !== 'court-1' && R.id !== 'krr-1' && (R.foot.l || R.foot.r || R.median || /^court/.test(R.id))) /* a road without footpath or divider has no edge to draw */ for (let s = 0; s < R.length; s += 40) if (edged(R, s, Math.min(R.length, s + 40))) add(R.at(Math.min(R.length, s + 20)), 'edge', [R, s, Math.min(R.length, s + 40)]);
   for (const b of barriers(makePaths())) add([b.e, b.n], 'barrier', b);
   return [...M.values()];
 }

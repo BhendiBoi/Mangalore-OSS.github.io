@@ -6,6 +6,13 @@
 // It takes over markup that is already in the page (index.html), so there is something to see before any script has run.
 const PLAN = { full: [['Laying the ground', 700], ['Stacking laterite', 520], ['Raising the buildings', 140], ['Growing the banyan', 350], ['Stringing the wires', 60], ['Filling in the town', 380], ['Letting the traffic in', 4400], ['Scattering leaves', 160], ['Separating touching surfaces', 380], ...Array(17).fill(['Laying the roads', 260]), ...Array(5).fill(['Building along the road', 670]), ['Drawing the distance', 400], ['Mixing the last textures', 500], ['Compiling light', 900]] };
 PLAN.race = [...PLAN.full.slice(5, 8), ...Array(5).fill(['Laying the roads', 260]), ...PLAN.full.slice(26)];
+// First cold Pixel run. Repeated notes count the actual batches at Bunts Hostel.
+PLAN.phone = [
+  ['Filling in the town', 680], ['Letting the traffic in', 5600], ['Scattering leaves', 1100],
+  ['Laying the roads', 1600], ['Laying the roads', 2200],
+  ['Building along the road', 3800], ['Building along the road', 3500], ['Building along the road', 1600],
+  ['Mixing the last textures', 400], ['Drawing reflections', 5900], ['Compiling light', 2400], ['Getting ready to drive', 1700]
+];
 const REELS = [['', '1'], ['', ...'123456789'], [...'0123456789'], ['.'], [...'0123456789']], shown = (v) => { const t = Math.floor(v * 10 + 1e-6), n = Math.floor(t / 10); return [n > 99 ? 1 : 0, n > 99 ? 10 : Math.floor(n / 10), n % 10, 0, t % 10]; };
 export function loader({ root = document.body, place = '', kind = 'full' } = {}) {
   let el = root.querySelector('.u-load'); if (!el) { el = document.createElement('div'); el.className = 'u-load'; el.innerHTML = '<h1></h1><div class="u-pct"></div><p role="status"></p>'; root.append(el); }
@@ -20,13 +27,14 @@ export function loader({ root = document.body, place = '', kind = 'full' } = {})
   const go = (P) => { const last = P[P.length - 1][0] || 1; run = { t: performance.now(), P }; const stops = [[0, shown(P[0][1])]]; for (let k = 1; k < P.length; k++) { const [a, x] = P[k - 1], [b, y] = P[k]; for (let v = Math.floor(x * 10) + 1; v <= y * 10 + 1e-6; v++) stops.push([a + (b - a) * (v / 10 - x) / (y - x || 1), shown(v / 10)]); }
     reels.forEach((r, c) => { const K = []; let was = null; for (const [t, d] of stops) if (d[c] !== was) { was = d[c]; K.push({ transform: `translateY(${-was * 100 / REELS[c].length}%)`, offset: Math.min(1, t / last), easing: 'steps(1, end)' }); } K.push({ transform: K[K.length - 1].transform, offset: 1 }); const old = r.anim; r.anim = r.animate(K, { duration: last, fill: 'forwards' }); old?.cancel(); }); };
   const say = (note) => { if (note !== undefined && p.textContent !== note) p.textContent = note; }, told = (v) => box.setAttribute('aria-valuenow', Math.round(v)); told(from); go([[0, from], [1, from]]);
+  const poll = kind === 'phone' ? setInterval(() => told(now()), 200) : null;
   const toward = (end, ms) => { const v = now(), gap = Math.max(0, end - v); go([[0, v], [ms, v + gap * 0.88], [ms * 2.5, v + gap * 0.96], [ms * 8 + 4000, v + gap * 0.995]]); };
   return {
     el,
     step(note) { const t = performance.now(); if (took.length) { took[took.length - 1][1] = t - took[took.length - 1][2]; const real = t - took[0][2], thought = i >= 0 ? (ends[i] - (ends[i - took.length] ?? from)) / (100 - from) * sum : 0; if (thought > 250) pace = Math.min(6, Math.max(0.25, real / thought)); } took.push([note, 0, t]);
-      let k = i + 1; while (k < plan.length && plan[k][0] !== note) k++; if (k < plan.length) i = k; /* a step more than planned stays where it is */ const end = Math.min(99.4, ends[Math.max(0, i)]); toward(end, Math.max(120, plan[Math.max(0, i)][1] * pace)); say(note); told(i > 0 ? ends[i - 1] : from); return end / 100; },
+      let k = i + 1; while (k < plan.length && plan[k][0] !== note) k++; if (k < plan.length) i = k; /* a step more than planned stays where it is */ const end = Math.min(99.4, ends[Math.max(0, i)]); toward(end, Math.max(120, plan[Math.max(0, i)][1] * pace)); say(note); told(kind === 'phone' ? now() : i > 0 ? ends[i - 1] : from); return end / 100; },
     /** For whoever knows the share: goes there at once. */ set(v, note) { go([[0, now()], [400, Math.max(now(), Math.min(1, v || 0) * 100)]]); told(v * 100); say(note); },
-    done() { if (over) return; over = true; const t = performance.now(); if (took.length) { took[took.length - 1][1] = t - took[took.length - 1][2]; if (t - t0 < 240000 && !document.hidden) try { localStorage.setItem(KEY, JSON.stringify(took.map(([n, ms]) => [n, Math.round(ms)]))); } catch { /* full or shut */ } } el.classList.add('full'); go([[0, now()], [450, 100]]); told(100); el.classList.add('gone'); setTimeout(() => el.remove(), 1500); },
-    fail(t) { for (const r of reels) r.anim?.pause(); el.classList.add('bad'); p.textContent = t; },
+    done() { if (over) return; over = true; clearInterval(poll); const t = performance.now(); if (took.length) { took[took.length - 1][1] = t - took[took.length - 1][2]; if (t - t0 < 240000 && !document.hidden) try { localStorage.setItem(KEY, JSON.stringify(took.map(([n, ms]) => [n, Math.round(ms)]))); } catch { /* full or shut */ } } el.classList.add('full'); go([[0, now()], [450, 100]]); told(100); el.classList.add('gone'); setTimeout(() => el.remove(), 1500); },
+    fail(t) { clearInterval(poll); for (const r of reels) r.anim?.pause(); el.classList.add('bad'); p.textContent = t; },
   };
 }

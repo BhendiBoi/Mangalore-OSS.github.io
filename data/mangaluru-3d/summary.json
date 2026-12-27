@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 338,
-  "lamp_heads": 477,
-  "poles_with_two_heads": 139,
+  "poles": 355,
+  "lamp_heads": 504,
+  "poles_with_two_heads": 149,
   "poles_whose_existence_is_a_guess": 106,
   "other_lights": {
    "floodlight": 89,
@@ -270,10 +270,10 @@
     "last_light_to_road_end_m": 26
    },
    "Maidan Road": {
-    "poles": 33,
-    "heads": 33,
-    "lights_per_100_m": 6.37,
-    "spacing_median_m": 13.3,
+    "poles": 34,
+    "heads": 34,
+    "lights_per_100_m": 6.56,
+    "spacing_median_m": 13.8,
     "longest_dark_gap_m": 61.8,
     "longest_dark_gap_between": [
      "mlr-light-0384",
@@ -451,17 +451,17 @@
     "last_light_to_road_end_m": 24.9
    },
    "Railway Station Road": {
-    "poles": 3,
-    "heads": 3,
-    "lights_per_100_m": 4.55,
-    "spacing_median_m": 9.2,
-    "longest_dark_gap_m": 12.3,
+    "poles": 9,
+    "heads": 9,
+    "lights_per_100_m": 4.01,
+    "spacing_median_m": 20.6,
+    "longest_dark_gap_m": 33.2,
     "longest_dark_gap_between": [
-     "mlr-light-0357",
-     "mlr-light-0356"
+     "mlr-light-0493",
+     "mlr-light-0492"
     ],
-    "road_start_to_first_light_m": 0,
-    "last_light_to_road_end_m": 47.6
+    "road_start_to_first_light_m": 54.8,
+    "last_light_to_road_end_m": 0
    },
    "Road going south at Hamilton Circle": {
     "poles": 2,
@@ -579,17 +579,17 @@
     "last_light_to_road_end_m": null
    },
    "Bejai Kavoor Road": {
-    "poles": 30,
-    "heads": 58,
-    "lights_per_100_m": 4.32,
-    "spacing_median_m": 24.8,
-    "longest_dark_gap_m": 27,
+    "poles": 34,
+    "heads": 66,
+    "lights_per_100_m": 4.01,
+    "spacing_median_m": 24.9,
+    "longest_dark_gap_m": 39,
     "longest_dark_gap_between": [
-     "mlr-light-0455",
-     "mlr-light-0454"
+     "mlr-light-0497",
+     "mlr-light-0498"
     ],
-    "road_start_to_first_light_m": 12.8,
-    "last_light_to_road_end_m": 9.5
+    "road_start_to_first_light_m": 9.5,
+    "last_light_to_road_end_m": 28.8
    },
    "Side road off Jail Road": {
     "poles": 0,
@@ -602,17 +602,17 @@
     "last_light_to_road_end_m": null
    },
    "NH 66": {
-    "poles": 4,
-    "heads": 8,
-    "lights_per_100_m": 2.53,
-    "spacing_median_m": 29.6,
+    "poles": 10,
+    "heads": 20,
+    "lights_per_100_m": 2.79,
+    "spacing_median_m": 30.1,
     "longest_dark_gap_m": 58.1,
     "longest_dark_gap_between": [
      "mlr-light-0487",
      "mlr-light-0488"
     ],
     "road_start_to_first_light_m": 19,
-    "last_light_to_road_end_m": 26.8
+    "last_light_to_road_end_m": 18.4
    },
    "Vidya Nagar Road": {
     "poles": 0,
@@ -633,12 +633,42 @@
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": null,
     "last_light_to_road_end_m": null
+   },
+   "Lane west of NH 66 beside the marble yard": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Second lane west of NH 66": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way in to a car wash": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 16.229,
+  "named_roads_km": 16.834,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -984,13 +1014,13 @@
     "no_footpath_recorded_m": 411.2
    },
    "Railway Station Road": {
-    "length_m": 66,
-    "width_min_m": 8.6,
-    "width_median_m": 8.6,
-    "width_max_m": 8.6,
-    "width_measured_share": 0,
-    "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 132
+    "length_m": 224.2,
+    "width_min_m": 8,
+    "width_median_m": 9,
+    "width_max_m": 10.8,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 262.9,
+    "no_footpath_recorded_m": 185.4
    },
    "Road going south at Hamilton Circle": {
     "length_m": 129.7,
@@ -1083,13 +1113,13 @@
     "no_footpath_recorded_m": 194.2
    },
    "Bejai Kavoor Road": {
-    "length_m": 694.3,
+    "length_m": 847.3,
     "width_min_m": 14.7,
     "width_median_m": 17.9,
     "width_max_m": 22,
-    "width_measured_share": 1,
-    "footpath_recorded_m": 555.4,
-    "no_footpath_recorded_m": 833.2
+    "width_measured_share": 0.97,
+    "footpath_recorded_m": 732.3,
+    "no_footpath_recorded_m": 962.3
    },
    "Side road off Jail Road": {
     "length_m": 13.6,
@@ -1101,13 +1131,13 @@
     "no_footpath_recorded_m": 27.2
    },
    "NH 66": {
-    "length_m": 158,
+    "length_m": 358,
     "width_min_m": 18.8,
-    "width_median_m": 18.8,
-    "width_max_m": 19.9,
+    "width_median_m": 19.1,
+    "width_max_m": 20,
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 316
+    "no_footpath_recorded_m": 716.1
    },
    "Vidya Nagar Road": {
     "length_m": 26.8,
@@ -1126,48 +1156,75 @@
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
     "no_footpath_recorded_m": 53.9
+   },
+   "Lane west of NH 66 beside the marble yard": {
+    "length_m": 24.5,
+    "width_min_m": 3.4,
+    "width_median_m": 3.4,
+    "width_max_m": 3.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 48.9
+   },
+   "Second lane west of NH 66": {
+    "length_m": 38.5,
+    "width_min_m": 3.8,
+    "width_median_m": 3.8,
+    "width_max_m": 3.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 77
+   },
+   "Way in to a car wash": {
+    "length_m": 30.6,
+    "width_min_m": 4.6,
+    "width_median_m": 4.6,
+    "width_max_m": 4.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 61.2
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
  },
  "footpaths": {
-  "stretches": 222,
-  "recorded_m": 10117.1
+  "stretches": 242,
+  "recorded_m": 10556.9
  },
  "crossings_and_dividers": {
   "zebra_crossings": 38,
   "raised_crossings": 1,
   "speed_humps_and_bumps": 3,
-  "divider_m": 5702.9
+  "divider_m": 6035.7
  },
  "other_street_things": {
-  "drain": 332,
-  "street-furniture": 211,
-  "ground": 197,
-  "advert": 168,
-  "parking-place": 163,
-  "footpath-width": 134,
-  "overhead-wires": 104,
-  "road-marking": 93,
-  "access-aid": 23
+  "drain": 339,
+  "ground": 245,
+  "street-furniture": 216,
+  "advert": 201,
+  "parking-place": 183,
+  "footpath-width": 155,
+  "overhead-wires": 128,
+  "road-marking": 117,
+  "access-aid": 24
  },
  "buildings": {
-  "count": 1048,
+  "count": 1094,
   "height_median_m": 9.9,
   "height_max_m": 79,
-  "footprint_m2": 298810
+  "footprint_m2": 305774
  },
  "trees": {
-  "counted_one_by_one": 2305,
+  "counted_one_by_one": 2445,
   "by_kind": {
-   "broad": 1344,
-   "palm": 561,
-   "fine": 171,
-   "rain": 122,
-   "banyan": 62,
-   "mast": 24,
+   "broad": 1424,
+   "palm": 608,
+   "fine": 184,
+   "rain": 124,
+   "banyan": 63,
+   "mast": 20,
    "banana": 10,
-   "mango": 6,
+   "mango": 7,
    "flower": 2,
    "araucaria": 1,
    "badam": 1,
@@ -1176,7 +1233,7 @@
   "wooded_patches": 22
  },
  "poles": {
-  "line-pole": 337,
+  "line-pole": 360,
   "bench": 15,
   "transformer": 13,
   "traffic-signal": 5,
@@ -1185,8 +1242,8 @@
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 365,
-  "length_m": 10279.1
+  "count": 399,
+  "length_m": 10916.4
  },
  "signs_and_hoardings": {
   "hoarding": 143,
@@ -1208,39 +1265,39 @@
   "police-kiosk": 3
  },
  "basis": {
-  "share_measured": 0.142,
+  "share_measured": 0.145,
   "share_mapped": 0.001,
-  "share_estimated": 0.857,
+  "share_estimated": 0.853,
   "values": {
-   "measured": 1871,
-   "mapped": 14,
-   "estimated": 11267
+   "measured": 2040,
+   "mapped": 20,
+   "estimated": 11982
   },
   "by_layer": {
    "roads": {
-    "measured": 329,
+    "measured": 342,
     "mapped": 1,
-    "estimated": 195
+    "estimated": 230
    },
    "road-widths": {
-    "measured": 70,
+    "measured": 74,
     "mapped": 0,
     "estimated": 0
    },
    "footpaths": {
-    "measured": 81,
+    "measured": 93,
     "mapped": 0,
-    "estimated": 363
+    "estimated": 391
    },
    "crossings-and-dividers": {
-    "measured": 89,
+    "measured": 91,
     "mapped": 0,
-    "estimated": 42
+    "estimated": 48
    },
    "road-damage": {
-    "measured": 2,
+    "measured": 3,
     "mapped": 0,
-    "estimated": 111
+    "estimated": 134
    },
    "road-humps": {
     "measured": 0,
@@ -1248,29 +1305,29 @@
     "estimated": 3
    },
    "street-things": {
-    "measured": 72,
+    "measured": 99,
     "mapped": 0,
-    "estimated": 1873
+    "estimated": 2046
    },
    "street-lights": {
-    "measured": 310,
+    "measured": 320,
     "mapped": 0,
-    "estimated": 608
+    "estimated": 632
    },
    "poles": {
-    "measured": 118,
+    "measured": 133,
     "mapped": 0,
-    "estimated": 456
+    "estimated": 487
    },
    "buildings": {
-    "measured": 368,
-    "mapped": 13,
-    "estimated": 2763
+    "measured": 411,
+    "mapped": 19,
+    "estimated": 2852
    },
    "trees": {
-    "measured": 158,
+    "measured": 188,
     "mapped": 0,
-    "estimated": 3893
+    "estimated": 4143
    },
    "woods": {
     "measured": 0,
@@ -1303,9 +1360,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 98,
+    "measured": 110,
     "mapped": 0,
-    "estimated": 619
+    "estimated": 675
    },
    "signs-and-hoardings": {
     "measured": 176,

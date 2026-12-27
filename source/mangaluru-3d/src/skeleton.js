@@ -41,7 +41,7 @@ export function first({ renderer, el, height, buildings, view, light = false }) 
     for (const r of roads) { let last = -1; for (let s = 0; s <= r.length + 7.9; s += 8) { const a = Math.min(s, r.length), l = r.at(a, -r.left), q = r.at(a, r.right); if (!near(l[0], l[1])) { last = -1; continue; } const k = pos.length / 3; for (const [e, n] of [l, q]) { pos.push(e, height(e, n) + 0.12, -n); tone.push(1); } if (last >= 0) ix.push(last, last + 1, k, k, last + 1, k + 1); last = k; } }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('tone', new THREE.Float32BufferAttribute(tone, 1)); g.setIndex(ix);
     const land = new THREE.Mesh(g, new THREE.ShaderMaterial({ side: THREE.DoubleSide, vertexShader: 'attribute float tone; varying float t, d; void main(){ t=tone; vec4 p=viewMatrix*vec4(position,1.); d=length(p.xyz); gl_Position=projectionMatrix*p; }', fragmentShader: `varying float t, d; void main(){ float f=exp(-d*d/${(R * R * 0.42).toFixed(1)}); gl_FragColor=vec4(mix(vec3(.105,.093,.082),mix(vec3(.15,.138,.125),vec3(.29,.27,.248),t),f),1.); }` })); land.frustumCulled = false; scene.add(land); scene.background = new THREE.Color().setStyle('#1b1815');
-    let up = 0, gone = false; const draw = () => { const w = innerWidth, h = innerHeight, r = Math.min(devicePixelRatio, 1.5), old = renderer.getPixelRatio(), was = renderer.outputColorSpace; renderer.setPixelRatio(r); renderer.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < h ? 74 : 58; cam.updateProjectionMatrix(); u.rise.value = up; renderer.setRenderTarget(null); renderer.render(scene, cam); cv.width = Math.round(w * r); cv.height = Math.round(h * r); cv.getContext('2d').drawImage(renderer.domElement, 0, 0, cv.width, cv.height); renderer.outputColorSpace = was; renderer.setPixelRatio(old); };
+    let up = 0, gone = false; const draw = () => { const w = innerWidth, h = innerHeight, r = Math.min(devicePixelRatio, 1.5), old = renderer.getPixelRatio(), was = renderer.outputColorSpace; if (light) renderer.setDrawingBufferSize(w, h, r); else { renderer.setPixelRatio(r); renderer.setSize(w, h, false); } cam.aspect = w / h; cam.fov = w < h ? 74 : 58; cam.updateProjectionMatrix(); u.rise.value = up; renderer.setRenderTarget(null); renderer.render(scene, cam); cv.width = Math.round(w * r); cv.height = Math.round(h * r); cv.getContext('2d').drawImage(renderer.domElement, 0, 0, cv.width, cv.height); renderer.outputColorSpace = was; renderer.setPixelRatio(old); };
     draw(); el.classList.add('sketch');
     return { step(v) { if (gone || v <= up) return; up = v; draw(); if (v >= 1) { gone = true; for (const m of [houses, land]) { m.geometry.dispose(); m.material.dispose(); } } } };
   } catch (e) { console.warn('no picture for the first screen: ' + e.message); return null; }
@@ -49,18 +49,44 @@ export function first({ renderer, el, height, buildings, view, light = false }) 
 
 /** The blocks of all squares in the open city. buildings: the list of all houses, cell: side of a square (both as in src/route/build.js); stands({ i, j }): is that square there, light or full? far: metres beyond which nothing is drawn (phones only ever build what is near). */
 export class Shapes {
-  constructor(scene, buildings, cell, { stands, far = 1e4, tiles = [], tile = 60, bare = () => false, height = terrainHeight }) {
+  constructor(scene, buildings, cell, { stands, far = 1e4, tiles = [], tile = 60, bare = () => false, height = terrainHeight, defer = false }) {
     const S = new Map(); for (const b of buildings) { const [i, j] = [0, 1].map((k) => Math.floor(b.p.reduce((s, v) => s + v[k], 0) / b.p.length / cell)), k = `${i}_${j}`; if (!S.has(k)) S.set(k, { q: { i, j }, b: [] }); S.get(k).b.push(b); } this.list = [...S.values()]; this.stands = stands; this.t = 0; this.wait = 0; const N = this.list.length;
     this.u = { rise: { value: 1 }, reach: { value: 1e6 }, eye: { value: new THREE.Vector3() }, gone: { value: new Float32Array(N) }, time: { value: 0 }, sweep: { value: calm() ? 0 : 1 }, night: AIR.night, far: { value: far }, haze: { value: new THREE.Color() }, thick: { value: 0 } };
     this.mesh = new THREE.Mesh(blocks(this.list.flatMap((s, q) => s.b.map((b) => ({ p: b.p, y: floorOf(b), H: tall(b), q }))), 0.15), new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: this.u, vertexShader: VERT(N), fragmentShader: `uniform float time, sweep, night, far, thick; uniform vec3 haze; ${LOOK}
       void main(){ float dice=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715)))); if(dice<max(vG,smoothstep(far*.72,far,vF))) discard;
-        float s=sin((vP.x*.8+vP.z*.6)*.028+vP.y*.02-time*1.9), band=sweep*smoothstep(.55,1.,s); vec3 c=vec3(.40,.385,.365)*skin()*mix(1.,.045,night); c*=1.+band*.55; gl_FragColor=vec4(mix(haze,c,exp(-thick*thick*vF*vF)),1.); }` })); this.mesh.name = 'skeleton'; this.mesh.frustumCulled = false; this.mesh.castShadow = this.mesh.receiveShadow = false; this.scene = scene; scene.add(this.mesh); this.tiles = tiles; this.bare = bare; this.floor = this.ground(tiles, tile, height); if (this.floor) scene.add(this.floor); this.look(true);
+        float s=sin((vP.x*.8+vP.z*.6)*.028+vP.y*.02-time*1.9), band=sweep*smoothstep(.55,1.,s); vec3 c=vec3(.40,.385,.365)*skin()*mix(1.,.045,night); c*=1.+band*.55; gl_FragColor=vec4(mix(haze,c,exp(-thick*thick*vF*vF)),1.); }` })); this.mesh.name = 'skeleton'; this.mesh.frustumCulled = false; this.mesh.castShadow = this.mesh.receiveShadow = false; this.scene = scene; scene.add(this.mesh); this.tiles = tiles; this.bare = bare; this.steps = this.finish(tile, height);
+    if (!defer) for (const _ of this.steps) void _;
+  }
+  *finish(tile, height) {
+    this.floor = yield* this.ground(this.tiles, tile, height);
+    if (this.floor) this.scene.add(this.floor);
+    this.look(true);
   }
   /** Ground and roads where the real ones are not laid yet, tile by tile. Only for tiles that are missing when this is made. */
-  ground(tiles, size, height) {
+  *ground(tiles, size, height) {
     const T = tiles.filter((t) => this.bare(t)); if (!T.length) return null; const of = (e, n) => { for (let i = 0; i < T.length; i++) { const t = T[i]; if (e >= t.e0 && e < t.e0 + size && n >= t.n0 && n < t.n0 + size) return i; } return -1; }; const pos = [], tone = [], sq = [], ix = [], K = 5;
-    T.forEach((t, q) => { const k = pos.length / 3; for (let j = 0; j <= K; j++) for (let i = 0; i <= K; i++) { const e = t.e0 + i * size / K, n = t.n0 + j * size / K; pos.push(e, height(e, n) - 0.12, -n); tone.push(0); sq.push(q); if (i < K && j < K) { const a = k + j * (K + 1) + i; ix.push(a, a + 1, a + K + 1, a + K + 1, a + 1, a + K + 2); } } });
-    for (const r of roads) for (let s = 0; s < r.length; s += 6) { const m = r.at(s + 3, 0), q = of(m[0], m[1]); if (q < 0) continue; const k = pos.length / 3; for (const a of [s, Math.min(r.length, s + 6)]) for (const x of [-r.left, 0, r.right]) { const [e, n] = r.at(a, x); pos.push(e, height(e, n) + 0.06, -n); tone.push(1); sq.push(q); } ix.push(k, k + 1, k + 3, k + 3, k + 1, k + 4, k + 1, k + 2, k + 4, k + 4, k + 2, k + 5); }
+    for (let q = 0; q < T.length; q++) { if (q % 12 === 0) yield; const t = T[q]; const k = pos.length / 3; for (let j = 0; j <= K; j++) for (let i = 0; i <= K; i++) { const e = t.e0 + i * size / K, n = t.n0 + j * size / K; pos.push(e, height(e, n) - 0.12, -n); tone.push(0); sq.push(q); if (i < K && j < K) { const a = k + j * (K + 1) + i; ix.push(a, a + 1, a + K + 1, a + K + 1, a + 1, a + K + 2); } } }
+    for (const r of roads) {
+      // Adjacent bands share a cross section. Keep the same six corners
+      // and indices per band, but sample their common edge only once.
+      let last = -1;
+      for (let s = 0; s < r.length; s += 6) {
+        if (s % 384 === 0) yield;
+        const m = r.at(s + 3, 0), q = of(m[0], m[1]);
+        if (q < 0) continue;
+        const k = pos.length / 3;
+        for (const a of [s, Math.min(r.length, s + 6)]) {
+          if (a === last) {
+            for (let i = 0; i < 9; i++) pos.push(pos[pos.length - 9]);
+          } else for (const x of [-r.left, 0, r.right]) {
+            const [e, n] = r.at(a, x);
+            pos.push(e, height(e, n) + 0.06, -n);
+          }
+          tone.push(1, 1, 1); sq.push(q, q, q); last = a;
+        }
+        ix.push(k, k + 1, k + 3, k + 3, k + 1, k + 4, k + 1, k + 2, k + 4, k + 4, k + 2, k + 5);
+      }
+    }
     const g = new THREE.BufferGeometry(); for (const [name, a, n] of [['position', pos, 3], ['tone', tone, 1], ['sq', sq, 1]]) g.setAttribute(name, new THREE.Float32BufferAttribute(a, n)); g.setIndex(ix); this.T = T; this.g = { value: new Float32Array(T.length) }; const N = T.length;
     const m = new THREE.Mesh(g, new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: { ...this.u, bare: this.g }, vertexShader: `attribute float tone, sq; uniform float bare[${N}]; varying float vT, vF, vG; varying vec3 vP; void main(){ vT=tone; vP=position; vF=distance(position,cameraPosition); vG=1.-bare[int(sq+.5)]; vec4 v=viewMatrix*vec4(position,1.); v.xyz*=1.-.03*tone; gl_Position=projectionMatrix*v; }`, fragmentShader: `uniform float time, sweep, night, far, thick; uniform vec3 haze; varying float vT, vF, vG; varying vec3 vP; void main(){ float dice=fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715)))); if(dice<max(vG,smoothstep(far*.72,far,vF))) discard; float s=sin((vP.x*.8+vP.z*.6)*.028+vP.y*.02-time*1.9), band=sweep*smoothstep(.55,1.,s); vec3 c=mix(vec3(.20,.19,.175),vec3(.31,.298,.28),vT)*mix(1.,.045,night)*(1.+band*.4); gl_FragColor=vec4(mix(haze,c,exp(-thick*thick*vF*vF)),1.); }` })); m.name = 'skeleton'; m.frustumCulled = false; return m;
   }
