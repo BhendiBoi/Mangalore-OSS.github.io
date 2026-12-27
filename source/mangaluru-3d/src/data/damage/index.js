@@ -35,5 +35,6 @@ import surathkalnorth from './surathkalnorth.json' with { type: 'json' };
 import subhashitanagar from './subhashitanagar.json' with { type: 'json' };
 import thadambail from './thadambail.json' with { type: 'json' };
 import munchur from './munchur.json' with { type: 'json' };
+import nitkhostels from './nitkhostels.json' with { type: 'json' };
 /** All records, with e and n in metres added (and to: the other end, for a stretch). reported: from the list kept by the Mangalore Potholes project. */
-export const DAMAGE = [route, jyoti, hill, mgroad, maidan, market, hampankatta, clocktower, campus, balmatta, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, surathkalnorth, carstreetcross, carstreetnorth, reported, subhashitanagar, thadambail, munchur].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });
+export const DAMAGE = [route, jyoti, hill, mgroad, maidan, market, hampankatta, clocktower, campus, balmatta, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, surathkalnorth, carstreetcross, carstreetnorth, reported, subhashitanagar, thadambail, munchur, nitkhostels].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });

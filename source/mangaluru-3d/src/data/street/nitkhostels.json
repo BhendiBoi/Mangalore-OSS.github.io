@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "nitkhostels-s1",
+    "kind": "parking-place",
+    "road": "NH 66",
+    "what": "East side beside the green sheets: motorcycles",
+    "lon": 74.7939871,
+    "lat": 13.0055665,
+    "to": [
+      74.79398,
+      13.0056435
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DQZfzem-BMQp75hxeKyXRA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s2",
+    "kind": "parking-place",
+    "road": "NH 66",
+    "what": "East side before the closed gate: scooters",
+    "lon": 74.7931144,
+    "lat": 13.0091282,
+    "to": [
+      74.7931177,
+      13.0092011
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=91&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s3",
+    "kind": "parking-place",
+    "road": "NH 66",
+    "what": "East side along the campus wall: cars, covered motorcycles",
+    "lon": 74.7931119,
+    "lat": 13.0092916,
+    "to": [
+      74.7931086,
+      13.0094743
+    ],
+    "vehicles": "mixed",
+    "where": "shoulder",
+    "official": "informal",
+    "seen_count": 5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s4",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,357 to 4,380 m north of Honnakatte junction",
+    "lon": 74.7939859,
+    "lat": 13.0051508,
+    "to": [
+      74.7938912,
+      13.0053448
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s5",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,380 to 4,428 m north of Honnakatte junction",
+    "lon": 74.7938912,
+    "lat": 13.0053448,
+    "to": [
+      74.7937015,
+      13.0057318
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s6",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,428 to 4,477 m north of Honnakatte junction",
+    "lon": 74.7937015,
+    "lat": 13.0057318,
+    "to": [
+      74.7935034,
+      13.0061349
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s7",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,477 to 4,526 m north of Honnakatte junction",
+    "lon": 74.7935034,
+    "lat": 13.0061349,
+    "to": [
+      74.7933152,
+      13.0065335
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s8",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,526 to 4,573 m north of Honnakatte junction",
+    "lon": 74.7933152,
+    "lat": 13.0065335,
+    "to": [
+      74.7931616,
+      13.0069324
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s9",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,573 to 4,620 m north of Honnakatte junction",
+    "lon": 74.7931616,
+    "lat": 13.0069324,
+    "to": [
+      74.793051,
+      13.0073374
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s10",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,620 to 4,666 m north of Honnakatte junction",
+    "lon": 74.793051,
+    "lat": 13.0073374,
+    "to": [
+      74.7929789,
+      13.0077488
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s11",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,666 to 4,713 m north of Honnakatte junction",
+    "lon": 74.7929789,
+    "lat": 13.0077488,
+    "to": [
+      74.7929418,
+      13.0081756
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s12",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,713 to 4,761 m north of Honnakatte junction",
+    "lon": 74.7929418,
+    "lat": 13.0081756,
+    "to": [
+      74.7929339,
+      13.008604
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s13",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,761 to 4,808 m north of Honnakatte junction",
+    "lon": 74.7929339,
+    "lat": 13.008604,
+    "to": [
+      74.7929408,
+      13.0090325
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s14",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "From lamp to lamp in the divider, 4,808 to 4,855 m north of Honnakatte junction",
+    "lon": 74.7929408,
+    "lat": 13.0090325,
+    "to": [
+      74.7929481,
+      13.0094573
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s15",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, over the high grass",
+    "lon": 74.7937304,
+    "lat": 13.005151,
+    "to": [
+      74.7932398,
+      13.0057554
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s16",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, behind the bushes",
+    "lon": 74.7932398,
+    "lat": 13.0057554,
+    "to": [
+      74.7930794,
+      13.0062535
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d67mqZbvAUqra0zkbIylBw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s17",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, behind the bushes to the gate of bricks",
+    "lon": 74.7930794,
+    "lat": 13.0062535,
+    "to": [
+      74.792927,
+      13.0068216
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=231RbigN0u-T7XyZ9cTxiw&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s18",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, behind the teak trees",
+    "lon": 74.792927,
+    "lat": 13.0068216,
+    "to": [
+      74.7927097,
+      13.0071769
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zTjQb-BR5Ze93zWEvYWXOA&heading=253&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s19",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, behind the big rain tree",
+    "lon": 74.7927097,
+    "lat": 13.0071769,
+    "to": [
+      74.7927628,
+      13.007889
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s20",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, over the low trees beside the bank",
+    "lon": 74.7927628,
+    "lat": 13.007889,
+    "to": [
+      74.792676,
+      13.0086153
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KKVepnMwp0J-26haUn4qUA&heading=266&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s21",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "West side, over the low trees to the pole with heavy cables",
+    "lon": 74.792676,
+    "lat": 13.0086153,
+    "to": [
+      74.7927366,
+      13.0092241
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=04hZa0eRfVAjbZaP6Ilxdw&heading=270&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s22",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, through the woods",
+    "lon": 74.7942314,
+    "lat": 13.0050957,
+    "to": [
+      74.7940275,
+      13.0055214
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hqmEkoG77V4eMLqqYHYbGA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s23",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, over the round well",
+    "lon": 74.7940275,
+    "lat": 13.0055214,
+    "to": [
+      74.7937553,
+      13.0060552
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DQZfzem-BMQp75hxeKyXRA&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s24",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, along the woods",
+    "lon": 74.7937553,
+    "lat": 13.0060552,
+    "to": [
+      74.7934827,
+      13.006645
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6ILKxTzgmW9BCYDtAGXM2w&heading=64&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s25",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, along the woods",
+    "lon": 74.7934827,
+    "lat": 13.006645,
+    "to": [
+      74.7933347,
+      13.0070545
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yYTnEL_jQJv-ApV6d2Ii3A&heading=73&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s26",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, along the woods to the pair of poles, part 1 from the south",
+    "lon": 74.7933347,
+    "lat": 13.0070545,
+    "to": [
+      74.7932231,
+      13.0074416
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hQtEkzPzRemwi99L4jYpcA&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s27",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, along the woods to the pair of poles, part 2 from the south",
+    "lon": 74.7932231,
+    "lat": 13.0074416,
+    "to": [
+      74.7931485,
+      13.0078329
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hQtEkzPzRemwi99L4jYpcA&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s28",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, before the hostel",
+    "lon": 74.7931485,
+    "lat": 13.0078329,
+    "to": [
+      74.7931254,
+      13.0081504
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GvaHCYeo3bsCvCdiWChUYA&heading=83&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s29",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, along the campus wall",
+    "lon": 74.7931254,
+    "lat": 13.0081504,
+    "to": [
+      74.7931235,
+      13.0085632
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xkXiYoz54HR6FROw_z7JjA&heading=90&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s30",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, over the closed gate, part 1 from the south",
+    "lon": 74.7931235,
+    "lat": 13.0085632,
+    "to": [
+      74.7931295,
+      13.008977
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=91&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s31",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "East side, over the closed gate, part 2 from the south",
+    "lon": 74.7931295,
+    "lat": 13.008977,
+    "to": [
+      74.7931372,
+      13.0093972
+    ],
+    "wires": "few",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=91&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s32",
+    "kind": "overhead-wires",
+    "road": "NH 66",
+    "what": "Across the road from the pole with heavy cables",
+    "lon": 74.7927366,
+    "lat": 13.0092241,
+    "to": [
+      74.7929364,
+      13.0088155
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=60DQFTA65n46cIAzuWEayg&heading=271&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s33",
+    "kind": "advert",
+    "road": "NH 66",
+    "what": "West side: single big letters on a low wall beside the gate of bricks",
+    "lon": 74.7930042,
+    "lat": 13.0067452,
+    "where": "own-frame",
+    "about": "building centre",
+    "languages": "English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=231RbigN0u-T7XyZ9cTxiw&heading=248&pitch=0&fov=90",
+    "basis_position": "measured"
+  },
+  {
+    "id": "nitkhostels-s34",
+    "kind": "advert",
+    "road": "NH 66",
+    "what": "East side: small poster on the slab of the round well",
+    "lon": 74.7939217,
+    "lat": 13.0056622,
+    "where": "own-frame",
+    "about": "drinks",
+    "languages": "not-seen",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DQZfzem-BMQp75hxeKyXRA&heading=64&pitch=0&fov=90",
+    "basis_position": "measured"
+  },
+  {
+    "id": "nitkhostels-s35",
+    "kind": "advert",
+    "road": "NH 66",
+    "what": "East side: red sign on a post, an arrow to the post office",
+    "lon": 74.7931113,
+    "lat": 13.0092573,
+    "where": "own-frame",
+    "about": "post office",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=91&pitch=0&fov=90",
+    "basis_position": "measured"
+  },
+  {
+    "id": "nitkhostels-s36",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Northbound carriageway: broken line between the lanes, nearly gone, part 1 from the south",
+    "lon": 74.7939212,
+    "lat": 13.0051745,
+    "to": [
+      74.7936439,
+      13.0057407
+    ],
+    "marking": "lane-line",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s37",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Northbound carriageway: broken line between the lanes, nearly gone, part 2 from the south",
+    "lon": 74.7936439,
+    "lat": 13.0057407,
+    "to": [
+      74.7933664,
+      13.0063078
+    ],
+    "marking": "lane-line",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s38",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Northbound carriageway: broken line between the lanes, nearly gone, part 3 from the south",
+    "lon": 74.7933664,
+    "lat": 13.0063078,
+    "to": [
+      74.7931237,
+      13.0068947
+    ],
+    "marking": "lane-line",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s39",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Northbound carriageway: broken line between the lanes, nearly gone, part 4 from the south",
+    "lon": 74.7931237,
+    "lat": 13.0068947,
+    "to": [
+      74.7929674,
+      13.0075098
+    ],
+    "marking": "lane-line",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s40",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: broken line between the lanes, part 1 from the south",
+    "lon": 74.7930486,
+    "lat": 13.0076148,
+    "to": [
+      74.7929894,
+      13.008227
+    ],
+    "marking": "lane-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s41",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: broken line between the lanes, part 2 from the south",
+    "lon": 74.7929894,
+    "lat": 13.008227,
+    "to": [
+      74.7929867,
+      13.0088449
+    ],
+    "marking": "lane-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s42",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: broken line between the lanes, part 3 from the south",
+    "lon": 74.7929867,
+    "lat": 13.0088449,
+    "to": [
+      74.7929979,
+      13.009466
+    ],
+    "marking": "lane-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s43",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: solid line along the shoulder, part 1 from the south",
+    "lon": 74.7930859,
+    "lat": 13.0076205,
+    "to": [
+      74.7930272,
+      13.0082285
+    ],
+    "marking": "edge-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s44",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: solid line along the shoulder, part 2 from the south",
+    "lon": 74.7930272,
+    "lat": 13.0082285,
+    "to": [
+      74.7930245,
+      13.0088443
+    ],
+    "marking": "edge-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s45",
+    "kind": "road-marking",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: solid line along the shoulder, part 3 from the south",
+    "lon": 74.7930245,
+    "lat": 13.0088443,
+    "to": [
+      74.7930357,
+      13.0094657
+    ],
+    "marking": "edge-line",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jYtlP82yUnUbUK041Tno6A&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s46",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway: asphalt, even, part 1 from the south",
+    "lon": 74.7939388,
+    "lat": 13.0051427,
+    "to": [
+      74.7936576,
+      13.0057171
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s47",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway: asphalt, even, part 2 from the south",
+    "lon": 74.7936576,
+    "lat": 13.0057171,
+    "to": [
+      74.7933758,
+      13.0062921
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s48",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway: asphalt, even, part 3 from the south",
+    "lon": 74.7933758,
+    "lat": 13.0062921,
+    "to": [
+      74.7931283,
+      13.0068867
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s49",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway: asphalt, even, part 4 from the south",
+    "lon": 74.7931283,
+    "lat": 13.0068867,
+    "to": [
+      74.7929692,
+      13.0075101
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tEYbwNQbOq5D3BTOGAeVng&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s50",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway on the bank: asphalt, darker mends, part 1 from the south",
+    "lon": 74.7929692,
+    "lat": 13.0075101,
+    "to": [
+      74.7928959,
+      13.008169
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s51",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway on the bank: asphalt, darker mends, part 2 from the south",
+    "lon": 74.7928959,
+    "lat": 13.008169,
+    "to": [
+      74.7928906,
+      13.0088283
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s52",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Northbound carriageway on the bank: asphalt, darker mends, part 3 from the south",
+    "lon": 74.7928906,
+    "lat": 13.0088283,
+    "to": [
+      74.7929022,
+      13.0094847
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s53",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway: asphalt, cracks along the lanes, part 1 from the south",
+    "lon": 74.7940219,
+    "lat": 13.0051817,
+    "to": [
+      74.7937406,
+      13.0057563
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s54",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway: asphalt, cracks along the lanes, part 2 from the south",
+    "lon": 74.7937406,
+    "lat": 13.0057563,
+    "to": [
+      74.7934595,
+      13.00633
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s55",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway: asphalt, cracks along the lanes, part 3 from the south",
+    "lon": 74.7934595,
+    "lat": 13.00633,
+    "to": [
+      74.7932159,
+      13.0069146
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s56",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway: asphalt, cracks along the lanes, part 4 from the south",
+    "lon": 74.7932159,
+    "lat": 13.0069146,
+    "to": [
+      74.7930599,
+      13.0075265
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s57",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: asphalt, a dark strip along the shoulder, part 1 from the south",
+    "lon": 74.7930599,
+    "lat": 13.0075265,
+    "to": [
+      74.792988,
+      13.0081727
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s58",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: asphalt, a dark strip along the shoulder, part 2 from the south",
+    "lon": 74.792988,
+    "lat": 13.0081727,
+    "to": [
+      74.7929827,
+      13.0088269
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s59",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Southbound carriageway on the bank: asphalt, a dark strip along the shoulder, part 3 from the south",
+    "lon": 74.7929827,
+    "lat": 13.0088269,
+    "to": [
+      74.7929944,
+      13.0094841
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=355&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s60",
+    "kind": "ground",
+    "road": "Old road beside the northbound carriageway",
+    "what": "Old road: asphalt with earth on it, part 1 from the south",
+    "lon": 74.7938582,
+    "lat": 13.0051048,
+    "to": [
+      74.793597,
+      13.0056383
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s61",
+    "kind": "ground",
+    "road": "Old road beside the northbound carriageway",
+    "what": "Old road: asphalt with earth on it, part 2 from the south",
+    "lon": 74.793597,
+    "lat": 13.0056383,
+    "to": [
+      74.793335,
+      13.0061723
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s62",
+    "kind": "ground",
+    "road": "Old road beside the northbound carriageway",
+    "what": "Old road: asphalt with earth on it, part 3 from the south",
+    "lon": 74.793335,
+    "lat": 13.0061723,
+    "to": [
+      74.7930904,
+      13.006727
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s63",
+    "kind": "ground",
+    "road": "Old road beside the northbound carriageway",
+    "what": "Old road: asphalt with earth on it, part 4 from the south",
+    "lon": 74.7930904,
+    "lat": 13.006727,
+    "to": [
+      74.7929179,
+      13.0073128
+    ],
+    "surface": "asphalt",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s64",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the old road: grass, part 1 from the south",
+    "lon": 74.7938839,
+    "lat": 13.0051169,
+    "to": [
+      74.7936258,
+      13.0056443
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s65",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the old road: grass, part 2 from the south",
+    "lon": 74.7936258,
+    "lat": 13.0056443,
+    "to": [
+      74.7933667,
+      13.0061721
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s66",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the old road: grass, part 3 from the south",
+    "lon": 74.7933667,
+    "lat": 13.0061721,
+    "to": [
+      74.7931243,
+      13.0067175
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s67",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the old road: grass, part 4 from the south",
+    "lon": 74.7931243,
+    "lat": 13.0067175,
+    "to": [
+      74.7929516,
+      13.0072922
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=245&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s68",
+    "kind": "ground",
+    "road": "Old road beside the northbound carriageway",
+    "what": "Verge behind the crash barrier: earth, rubbish",
+    "lon": 74.7929368,
+    "lat": 13.0073168,
+    "to": [
+      74.7928407,
+      13.0079469
+    ],
+    "surface": "earth",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3cgDZ6W17tmc5I-53dGCvg&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s69",
+    "kind": "ground",
+    "road": "Service road east of the carriageway",
+    "what": "Service road: asphalt, part 1 from the south",
+    "lon": 74.7941067,
+    "lat": 13.0052215,
+    "to": [
+      74.7938153,
+      13.0058166
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s70",
+    "kind": "ground",
+    "road": "Service road east of the carriageway",
+    "what": "Service road: asphalt, part 2 from the south",
+    "lon": 74.7938153,
+    "lat": 13.0058166,
+    "to": [
+      74.7935255,
+      13.0064097
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s71",
+    "kind": "ground",
+    "road": "Service road east of the carriageway",
+    "what": "Service road: asphalt, part 3 from the south",
+    "lon": 74.7935255,
+    "lat": 13.0064097,
+    "to": [
+      74.793284,
+      13.0070075
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s72",
+    "kind": "ground",
+    "road": "Service road east of the carriageway",
+    "what": "Service road: asphalt, part 4 from the south",
+    "lon": 74.793284,
+    "lat": 13.0070075,
+    "to": [
+      74.7931379,
+      13.0076283
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s73",
+    "kind": "ground",
+    "road": "Service road east of the bank",
+    "what": "Service road below the wall of the bank: asphalt, part 1 from the south",
+    "lon": 74.7931379,
+    "lat": 13.0076283,
+    "to": [
+      74.7930794,
+      13.0082367
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s74",
+    "kind": "ground",
+    "road": "Service road east of the bank",
+    "what": "Service road below the wall of the bank: asphalt, part 2 from the south",
+    "lon": 74.7930794,
+    "lat": 13.0082367,
+    "to": [
+      74.7930772,
+      13.0088555
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s75",
+    "kind": "ground",
+    "road": "Service road east of the bank",
+    "what": "Service road below the wall of the bank: asphalt, part 3 from the south",
+    "lon": 74.7930772,
+    "lat": 13.0088555,
+    "to": [
+      74.7930884,
+      13.0094835
+    ],
+    "surface": "asphalt",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s76",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the service road: grass, part 1 from the south",
+    "lon": 74.7940768,
+    "lat": 13.0052075,
+    "to": [
+      74.7937593,
+      13.0058556
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s77",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the service road: grass, part 2 from the south",
+    "lon": 74.7937593,
+    "lat": 13.0058556,
+    "to": [
+      74.7934464,
+      13.006501
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s78",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the service road: grass, part 3 from the south",
+    "lon": 74.7934464,
+    "lat": 13.006501,
+    "to": [
+      74.7932043,
+      13.0071599
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s79",
+    "kind": "ground",
+    "road": "NH 66",
+    "what": "Strip between the carriageway and the service road: grass, part 4 from the south",
+    "lon": 74.7932043,
+    "lat": 13.0071599,
+    "to": [
+      74.7930736,
+      13.0078531
+    ],
+    "surface": "grass",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WTckd5cTP-imtJ3Xy7k6lw&heading=335&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s80",
+    "kind": "ground",
+    "road": "Service road east of the bank",
+    "what": "Before the closed gate: blocks under dry leaves",
+    "lon": 74.7931177,
+    "lat": 13.0091101,
+    "to": [
+      74.7931203,
+      13.0092463
+    ],
+    "surface": "pavers",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=91&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s81",
+    "kind": "ground",
+    "road": "Service road east of the bank",
+    "what": "Along the campus wall: earth, cut grass",
+    "lon": 74.7931207,
+    "lat": 13.0092644,
+    "to": [
+      74.7931233,
+      13.0094742
+    ],
+    "surface": "earth",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s82",
+    "kind": "ground",
+    "road": "Road to the beach",
+    "what": "Mouth of the road to the beach: red earth",
+    "lon": 74.7938188,
+    "lat": 13.0051164,
+    "to": [
+      74.793765,
+      13.0051011
+    ],
+    "surface": "earth",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6BuZtV_SmGrsloHYsyoYJw&heading=244&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "nitkhostels-s83",
+    "kind": "drain",
+    "road": "NH 66",
+    "what": "Grass-grown ditch at the foot of the wall of the bank",
+    "lon": 74.7930528,
+    "lat": 13.009012,
+    "to": [
+      74.79306,
+      13.0094108
+    ],
+    "form": "open",
+    "width_m": 0.5,
+    "basis_size": "estimated",
+    "carries": "not-seen",
+    "condition": "good",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bwNylOcNNcGeO7vd-JyFKw&heading=0&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
