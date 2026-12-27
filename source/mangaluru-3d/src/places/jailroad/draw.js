@@ -35,8 +35,8 @@ const LANE = 3.2, DASH = 1, KERB = 0.3, WHITE = 'rgba(226,225,218,.82)', WORN = 
 /** Where the line at the south kerb stops, by metres east: the mouth of the side road. */
 const MOUTH = [-195.5, -183.5];
 
-const side = (pts, d) => pts.map((p, i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)], L = Math.hypot(b[0] - a[0], b[1] - a[1]); return [p[0] - (b[1] - a[1]) / L * d, p[1] + (b[0] - a[0]) / L * d]; }); // d metres to the left
-const run = (pts, step, gap) => { const out = []; let s = 0; for (let i = 1; i < pts.length; i++) { const [a, b] = [pts[i - 1], pts[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]), at = (t) => [a[0] + (b[0] - a[0]) * t / L, a[1] + (b[1] - a[1]) * t / L]; for (; s + step <= L; s += step + gap) out.push([at(s), at(s + step)]); s = Math.max(0, s - L); } return out; };
+export const side = (pts, d) => pts.map((p, i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)], L = Math.hypot(b[0] - a[0], b[1] - a[1]); return [p[0] - (b[1] - a[1]) / L * d, p[1] + (b[0] - a[0]) / L * d]; }); // d metres to the left
+export const run = (pts, step, gap) => { const out = []; let s = 0; for (let i = 1; i < pts.length; i++) { const [a, b] = [pts[i - 1], pts[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]), at = (t) => [a[0] + (b[0] - a[0]) * t / L, a[1] + (b[1] - a[1]) * t / L]; for (; s + step <= L; s += step + gap) out.push([at(s), at(s + step)]); s = Math.max(0, s - L); } return out; };
 
 /** Takes the place as fromMap() gives it and adds what is drawn on top. */
 export function draw(P) {

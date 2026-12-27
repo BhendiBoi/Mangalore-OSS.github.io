@@ -1,0 +1,371 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "lcpairoad",
+  "place": {
+    "id": "lcpairoad",
+    "name": "L C Pai Road, from Jail Road past Pinto's Lane",
+    "about": "L C Pai Road from the end of Jail Road down past the shopping mall and the old rows of shops to the bend after Pinto's Lane; 160 m, both sides.",
+    "status": "built",
+    "made": {
+      "by": "Mangalore OSS",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-27"
+    },
+    "views": [
+      {
+        "id": "lcpairoad",
+        "name": "L C Pai Road by the mall",
+        "lon": 74.8451937,
+        "lat": 12.8798466,
+        "heading_deg": 5
+      },
+      {
+        "id": "lcpairoad-pinto",
+        "name": "L C Pai Road at Pinto's Lane",
+        "lon": 74.8453283,
+        "lat": 12.8809287,
+        "heading_deg": 205
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-ai",
+        "type": "street-view",
+        "title": "L C Pai Road, position AI, 7 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2vA4z8iY_GPuaCqjkTDEeQ&viewpoint=12.8797521,74.8451895&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-aj",
+        "type": "street-view",
+        "title": "L C Pai Road, position AJ, 17 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1DKuB96hC96z5lqBCRoGaQ&viewpoint=12.8798457,74.8451935&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-ak",
+        "type": "street-view",
+        "title": "L C Pai Road, position AK, 27 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cN-JHXI5pKy07sb-8uluAQ&viewpoint=12.8799364,74.8452&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-al",
+        "type": "street-view",
+        "title": "L C Pai Road, position AL, 37 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bMldKoiL50nUrkSZa2rYpA&viewpoint=12.8800265,74.8452061&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          185,
+          275
+        ]
+      },
+      {
+        "id": "sv-am",
+        "type": "street-view",
+        "title": "L C Pai Road, position AM, 46 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1OgVUtnRNJchem96TpCjHQ&viewpoint=12.8801123,74.8452121&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-an",
+        "type": "street-view",
+        "title": "L C Pai Road, position AN, 56 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3jUYHAUmAYwFG5KyAz0uVw&viewpoint=12.8802011,74.845219&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-ao",
+        "type": "street-view",
+        "title": "L C Pai Road, position AO, 67 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JvpMG6eRQbI-k_jMXMZ9Rg&viewpoint=12.8803,74.8452277&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          185,
+          275
+        ]
+      },
+      {
+        "id": "sv-ap",
+        "type": "street-view",
+        "title": "L C Pai Road, position AP, 78 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ej1AXLqc4bnRW2Pje7awwQ&viewpoint=12.8803962,74.8452349&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-aq",
+        "type": "street-view",
+        "title": "L C Pai Road, position AQ, 88 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i8J-2JYne_XFOl2O5bmHtA&viewpoint=12.8804871,74.8452383&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-ar",
+        "type": "street-view",
+        "title": "L C Pai Road, position AR, 98 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QNoZxt68Q40xEEaTmqBAtA&viewpoint=12.8805792,74.8452442&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          5,
+          95,
+          185,
+          275
+        ]
+      },
+      {
+        "id": "sv-as",
+        "type": "street-view",
+        "title": "L C Pai Road, position AS, 108 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hYtqL-vPd4YLHCuVya0F5g&viewpoint=12.880669,74.8452557&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          10,
+          95,
+          275
+        ]
+      },
+      {
+        "id": "sv-at",
+        "type": "street-view",
+        "title": "L C Pai Road, position AT, 118 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivJuAjmtONVm7WVhtPg2pA&viewpoint=12.8807573,74.8452676&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          15,
+          105,
+          285
+        ]
+      },
+      {
+        "id": "sv-au",
+        "type": "street-view",
+        "title": "L C Pai Road, position AU, 128 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BDJIdZm30fBiT7SxgNLcuQ&viewpoint=12.8808451,74.8452854&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          25,
+          115,
+          195,
+          295
+        ]
+      },
+      {
+        "id": "sv-av",
+        "type": "street-view",
+        "title": "L C Pai Road, position AV, 138 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8KWoGdc9hmfU9uLO49Y_XQ&viewpoint=12.8809292,74.8453287&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          115,
+          205,
+          295
+        ]
+      },
+      {
+        "id": "sv-aw",
+        "type": "street-view",
+        "title": "L C Pai Road, position AW, 159 m after the end of Jail Road",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HcsSadan3mjkPbT8mRI63g&viewpoint=12.8810628,74.8454562&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          45,
+          135,
+          225,
+          315
+        ]
+      }
+    ],
+    "passes": {
+      "roads": "part",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "night and rain, for which no picture was found; backs of the buildings; Pinto's Lane beyond its mouth; the houses along the bend after the car yard, which belong to the next stretch; a small signboard with a clock on the flower bed"
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    },
+    "hides_map_buildings": []
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452122,12.8796929],[74.8452094,12.8797562],[74.8452122,12.8798466],[74.8452163,12.879928],[74.8452227,12.8800184],[74.8452287,12.8801088],[74.8452352,12.8801992]]},"properties":{"layer":"roads","code_id":"lcpai-1","name":"L C Pai Road","kind":"road","surface":"concrete","width_left_m":4.6,"width_right_m":4.6,"line_heights_m":[-1.35,-1.84,-2.56,-3.14,-3.69,-4.3,-4.9],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"Goes on from the end of Jail Road along the forecourt of the mall. Kerb to edge 9.0 to 9.5 m, read at five places. Altitude 39 at AI falling to 36 at AN. Street View gives whole metres only (41 = 0); the slope between is eased.","seen":"yes","sources":["sv-ai","sv-aj","sv-ak","sv-al","sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452352,12.8801992],[74.8452421,12.8802896],[74.8452485,12.88038],[74.8452541,12.8804704],[74.8452601,12.8805608],[74.8452679,12.8806512],[74.845279,12.8807416],[74.8452914,12.8808139]]},"properties":{"layer":"roads","code_id":"lcpai-2","name":"L C Pai Road","kind":"road","surface":"concrete","width_left_m":4.65,"width_right_m":4.65,"line_heights_m":[-4.9,-5.54,-6.09,-6.68,-7.24,-7.79,-8.27,-8.67],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"To the mouth of Pinto's Lane. About 9.4 m wide. Altitude 36 at AN falling to 33 at AT. Street View gives whole metres only (41 = 0); the slope between is eased.","seen":"yes","sources":["sv-an","sv-ao","sv-ap","sv-aq","sv-ar","sv-as","sv-at"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452914,12.8808139],[74.84532,12.8808772],[74.845355,12.8809314],[74.84539,12.8809766],[74.8454333,12.8810236],[74.8455217,12.8810896]]},"properties":{"layer":"roads","code_id":"lcpai-3","name":"L C Pai Road","kind":"road","surface":"concrete","width_left_m":4.5,"width_right_m":4.5,"line_heights_m":[-8.67,-9.08,-9.46,-9.72,-10,-10.38],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"The bend past Pinto's Lane, seen as far as 20 m beyond position AV; the last 10 m of the line follow the map. Altitude 32 at AU, 31 at AV. Street View gives whole metres only (41 = 0); the slope between is eased.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8453319,12.8808455],[74.8453955,12.8808311],[74.8454646,12.880813],[74.8455568,12.8807895],[74.8456673,12.8807597]]},"properties":{"layer":"roads","code_id":"lcpai-pinto","name":"Pinto's Lane","kind":"lane","surface":"concrete","width_left_m":3.4,"width_right_m":3.4,"line_heights_m":[-9,-9.1,-9.2,-9.3,-9.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"Only its mouth. South edge read as far as 12 m in, north edge along the stone wall; beyond that the line is taken from the map.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452521,12.879749],[74.8452518,12.879755],[74.8452545,12.8798445],[74.8452586,12.8799251],[74.845265,12.8800157],[74.845271,12.8801059],[74.8452775,12.8801963]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lcpai-1","side":"right","width_m":2.5,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Red blocks with grey bands across, between a kerb painted black and yellow in part and the houses.","seen":"yes","sources":["sv-ai","sv-aj","sv-ak","sv-al","sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452779,12.880196],[74.8452848,12.8802866],[74.8452913,12.8803775],[74.8452968,12.8804677],[74.8453028,12.8805572],[74.8453104,12.8806462],[74.8453149,12.8806823]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lcpai-2","side":"right","width_m":2,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Red blocks with grey bands across, between a kerb painted black and yellow in part and the houses. It gets narrower along the long house, 1.4 m at its north end.","seen":"yes","sources":["sv-an","sv-ao","sv-ap","sv-aq","sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451701,12.8798532],[74.845174,12.8799309],[74.8451805,12.8800211],[74.8451865,12.8801117],[74.8451929,12.8802021]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lcpai-1","side":"left","width_m":1.7,"material":"concrete","basis_line":"measured","basis_width":"measured","note":"Strip of old concrete slabs over the drain, about 0.1 m above the road, with small holes to lift them by; no kerb behind it.","seen":"yes","sources":["sv-aj","sv-ak","sv-al","sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451925,12.8802023],[74.8451994,12.8802925],[74.8452058,12.8803825],[74.8452113,12.8804731],[74.8452174,12.8805643],[74.8452254,12.8806562],[74.8452303,12.8806969]]},"properties":{"layer":"footpaths","kind":"footpath","road":"lcpai-2","side":"left","width_m":1.5,"material":"concrete","basis_line":"measured","basis_width":"measured","note":"Strip of old concrete slabs over the drain, about 0.1 m above the road, with small holes to lift them by; no kerb behind it. It goes on over the mouths of both drives.","seen":"yes","sources":["sv-an","sv-ao","sv-ap","sv-aq","sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8454701,12.880841],[74.8454572,12.880785]]},"properties":{"layer":"crossings-and-dividers","kind":"zebra-crossing","road":"lcpai-pinto","width_m":2.5,"basis_position":"estimated","note":"Faded bars across Pinto's Lane; seen from 20 m. Its record is lcpairoad-x1.","seen":"yes","sources":["sv-au"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451559,12.8799289]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.2,"heads":1,"arm_deg":95,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Sodium lamp on a bracket of the concrete line pole.","seen":"yes","sources":["sv-aj","sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451725,12.880154]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.6,"heads":1,"arm_deg":95,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Sodium lamp on a bracket of the concrete line pole.","seen":"yes","sources":["sv-ak","sv-al","sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451974,12.8804749]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.6,"heads":1,"arm_deg":20,"basis_position":"measured","basis_height":"estimated","note":"Tube light on a bracket of the concrete line pole.","seen":"yes","sources":["sv-ao","sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451707,12.8798539]},"properties":{"layer":"street-lights","kind":"street-light","height_m":3.7,"heads":1,"arm_deg":60,"basis_position":"measured","basis_height":"estimated","note":"Short post with one square floodlight for the forecourt of the mall.","seen":"yes","sources":["sv-ai","sv-aj"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451725,12.8801467]},"properties":{"layer":"street-lights","kind":"street-light","height_m":3.1,"heads":1,"arm_deg":60,"basis_position":"measured","basis_height":"estimated","note":"Short post with one square floodlight for the forecourt of the mall.","seen":"yes","sources":["sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451735,12.8801603]},"properties":{"layer":"street-lights","kind":"street-light","height_m":3.1,"heads":1,"arm_deg":100,"basis_position":"measured","basis_height":"estimated","note":"Short post with one square floodlight for the forecourt of the mall.","seen":"yes","sources":["sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453559,12.8807352]},"properties":{"layer":"street-lights","kind":"street-light","height_m":8.5,"heads":2,"arm_deg":285,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post in the flower bed at the corner of Pinto's Lane, three LED heads on short arms.","seen":"yes","sources":["sv-as","sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452287,12.880926]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":285,"basis_position":"measured","basis_height":"estimated","note":"Thin steel post with one long LED head at the entrance of the car yard.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452002,12.8808727]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":60,"basis_position":"measured","basis_height":"estimated","note":"Thin steel post with one long LED head behind the white wall of the car yard.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451606,12.8798493]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"First of two poles side by side, with coils of cable and black cable ends.","seen":"yes","sources":["sv-ai","sv-aj","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451412,12.8798557]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"Second of the two, behind it.","seen":"yes","sources":["sv-aj","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451559,12.8799289]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"Carries a sodium lamp.","seen":"yes","sources":["sv-aj","sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451725,12.880154]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"Coils of cable, a sodium lamp and a banner on it.","seen":"yes","sources":["sv-ak","sv-al","sv-am","sv-an"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451891,12.8804143]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"Coils of cable and two meter boxes on it.","seen":"yes","sources":["sv-an","sv-ao","sv-ap"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8451974,12.8804749]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"Coils of cable, meter boxes, a tube light.","seen":"yes","sources":["sv-ao","sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452158,12.88069]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"measured","basis_height":"estimated","note":"Two big coils of cable on it.","seen":"yes","sources":["sv-aq","sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452453,12.8808627]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Beside the entrance of the car yard; the wires fan out from it.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454683,12.8808528]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"measured","basis_height":"estimated","note":"North side of Pinto's Lane.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453015,12.8799117]},"properties":{"layer":"trees","kind":"broad","height_m":13,"drawn_size":1.6,"basis_position":"measured","basis_height":"estimated","note":"Large dense tree that has grown out of the ruin; dark leaves; the species was not settled.","seen":"yes","sources":["sv-ai","sv-aj","sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452978,12.8799352]},"properties":{"layer":"trees","kind":"broad","height_m":10,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Lighter tree beside it in the ruin; the species was not settled.","seen":"yes","sources":["sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8450942,12.8797173]},"properties":{"layer":"trees","kind":"broad","height_m":8.8,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Mango: wide crown of long leaves behind the gate.","seen":"yes","sources":["sv-ai"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8449671,12.8796839]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the mango.","seen":"yes","sources":["sv-ai"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8449026,12.8798918]},"properties":{"layer":"trees","kind":"palm","height_m":14,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the white house.","seen":"yes","sources":["sv-ai","sv-ak"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453633,12.8805147]},"properties":{"layer":"trees","kind":"palm","height_m":15,"drawn_size":1.2,"basis_position":"measured","basis_height":"estimated","note":"Coconut behind the long house.","seen":"yes","sources":["sv-ap","sv-aq","sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453835,12.8805264]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Second coconut beside it.","seen":"yes","sources":["sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454877,12.8805291]},"properties":{"layer":"trees","kind":"palm","height_m":12,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the long house.","seen":"yes","sources":["sv-ap","sv-aq"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.845437,12.8804885]},"properties":{"layer":"trees","kind":"palm","height_m":10,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the long house.","seen":"yes","sources":["sv-ao","sv-ap"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454646,12.8804252]},"properties":{"layer":"trees","kind":"palm","height_m":11,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the long house.","seen":"yes","sources":["sv-ap","sv-aq"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454969,12.8803981]},"properties":{"layer":"trees","kind":"broad","height_m":10,"drawn_size":1.3,"basis_position":"estimated","basis_height":"estimated","note":"Dark round crown behind the long house; probably a mango.","seen":"yes","sources":["sv-ap","sv-aq"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453909,12.8805743]},"properties":{"layer":"trees","kind":"broad","height_m":9,"drawn_size":1.2,"basis_position":"estimated","basis_height":"estimated","note":"Dense dark crown beside the drive to the tower; the species was not settled.","seen":"yes","sources":["sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453513,12.8806286]},"properties":{"layer":"trees","kind":"fine","height_m":11,"drawn_size":1.3,"basis_position":"measured","basis_height":"estimated","note":"Fine leaves on flat, layered branches, in the bed before the tower; the species was not settled.","seen":"yes","sources":["sv-ar","sv-as","sv-at"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453605,12.8806674]},"properties":{"layer":"trees","kind":"fine","height_m":8.5,"drawn_size":1.2,"basis_position":"measured","basis_height":"estimated","note":"The same kind, beside it, with a wider crown.","seen":"yes","sources":["sv-ar","sv-as","sv-at"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.845179,12.8810553]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1.1,"basis_position":"measured","basis_height":"estimated","note":"Coconut at the edge of the car yard.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452333,12.8810489]},"properties":{"layer":"trees","kind":"palm","height_m":14,"drawn_size":1.2,"basis_position":"measured","basis_height":"estimated","note":"Coconut at the edge of the car yard.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8452822,12.881039]},"properties":{"layer":"trees","kind":"palm","height_m":15.5,"drawn_size":1.2,"basis_position":"measured","basis_height":"estimated","note":"Coconut behind the end of the white wall.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8453411,12.8811258]},"properties":{"layer":"trees","kind":"palm","height_m":12.5,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the white wall.","seen":"yes","sources":["sv-au"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454149,12.8811755]},"properties":{"layer":"trees","kind":"palm","height_m":11,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the white wall.","seen":"yes","sources":["sv-au"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8454738,12.8809133]},"properties":{"layer":"trees","kind":"broad","height_m":7.5,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Light green, large leaves, behind the stone wall; the species was not settled.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8455383,12.8809495]},"properties":{"layer":"trees","kind":"broad","height_m":13,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Tall open crown behind the stone wall; the species was not settled.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8456397,12.8810761]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the red house, seen from 35 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8456858,12.8810218]},"properties":{"layer":"trees","kind":"palm","height_m":12,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the red house, seen from 35 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8457042,12.8809585]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the red house, seen from 35 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8456305,12.8808862]},"properties":{"layer":"trees","kind":"palm","height_m":11,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut behind the red house, seen from 35 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451596,12.8796821],[74.8451292,12.8796929]]},"properties":{"layer":"walls","kind":"wall","height_m":2.3,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#a9b0b8","cap":"#e0d3b2"},"note":"The grey wall turns in to the gate.","seen":"yes","sources":["sv-ai"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451292,12.8796947],[74.845155,12.8797481]]},"properties":{"layer":"walls","kind":"gate","height_m":1.9,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"leaf":"none","post":"#e6dcc0","cap":"#ded2b2","pillars_m":2.4},"note":"Second gate to the yard of the friary; both black leaves stood open.","seen":"yes","sources":["sv-ai","sv-aj"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.845155,12.879749],[74.8451596,12.8798014],[74.8451642,12.8798457]]},"properties":{"layer":"walls","kind":"wall","height_m":2.1,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#a9b0b8","cap":"#e0d3b2"},"note":"Grey with cream pillars and cap; ends in a higher cream pillar.","seen":"yes","sources":["sv-ai","sv-aj"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451569,12.8798593],[74.8451449,12.8798674],[74.8451007,12.8798683],[74.8450223,12.8798611]]},"properties":{"layer":"walls","kind":"fence","height_m":1.7,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"color":"#22252a"},"note":"Black bars on a foot of concrete along the passage beside the mall.","seen":"yes","sources":["sv-aj","sv-ak"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.84519,12.8804785],[74.8451559,12.8804722],[74.8450951,12.8804523]]},"properties":{"layer":"walls","kind":"wall","height_m":2.4,"thickness_m":0.23,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#a9a69e"},"note":"Grey mossy wall between the forecourt of the mall and the drive; a large board stands before it.","seen":"yes","sources":["sv-ap","sv-aq"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451891,12.8804866],[74.8451836,12.8805309]]},"properties":{"layer":"walls","kind":"gate","height_m":1.8,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"leaf":"none","post":"#a9abaa","cap":"#8f9190","pillars_m":1.9},"note":"Mouth of the drive between the mall and the cream house; its black leaf stood open. A long board spans it on two thin posts.","seen":"yes","sources":["sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451969,12.8805355],[74.8451997,12.8805653],[74.8452011,12.880596],[74.8452043,12.8806313]]},"properties":{"layer":"walls","kind":"wall","height_m":0.5,"thickness_m":0.3,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#c9c3a0"},"note":"Low mossy wall with cream pillars, red-brown caps, and black bars between them, 1.2 m high in all.","seen":"yes","sources":["sv-aq","sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452057,12.8806367],[74.8452131,12.8806846]]},"properties":{"layer":"walls","kind":"gate","height_m":1.1,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"leaf":"bars","color":"#1f2124","post":"#ddd8bd","cap":"#8a5a48","pillars_m":1.35},"note":"Low black gate; one leaf stood half open.","seen":"yes","sources":["sv-ar","sv-as","sv-at"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8453402,12.8805653],[74.8453504,12.8806241],[74.8454149,12.880615]]},"properties":{"layer":"walls","kind":"wall","height_m":1.35,"thickness_m":0.12,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#6f5650"},"note":"Brown boards with a lattice on top, 1.7 m high in all, before the yard of the tower.","seen":"yes","sources":["sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8455586,12.881039],[74.8455236,12.8810191],[74.8454867,12.8809929],[74.845437,12.8809486],[74.845401,12.8809224],[74.8453817,12.8808916],[74.8453983,12.8808772],[74.8454923,12.8808636],[74.845612,12.8808356]]},"properties":{"layer":"walls","kind":"wall","height_m":1.15,"thickness_m":0.35,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{},"note":"Old rough wall round the corner of Pinto's Lane, blackened, plants on it; thin bars and banners above it in part.","seen":"yes","sources":["sv-at","sv-au","sv-av","sv-aw"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452103,12.8808627],[74.8451513,12.8808654],[74.8450039,12.8808618]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.2,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#dfe2e2"},"note":"White wall on the south side of the car yard, white rails on top.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452287,12.8809269],[74.8452416,12.8809766],[74.8452555,12.8810218]]},"properties":{"layer":"walls","kind":"rail","height_m":1,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"color":"#e6e8e8"},"note":"White steel rails along the front of the car yard.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8451467,12.8810634],[74.8452066,12.8810381],[74.8452555,12.8810227],[74.8452693,12.8810363]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.2,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#b9bec4"},"note":"Grey-white wall between the car yard and the white house.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8452693,12.8810363],[74.8453117,12.8810688],[74.8453577,12.881095]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.2,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#ddd6c6"},"note":"Cream wall up to the pillar of a black gate; clipped trees stand before it.","seen":"yes","sources":["sv-au","sv-av","sv-aw"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451541,12.8798701],[74.8451596,12.879928],[74.8451661,12.8800184],[74.8451735,12.8801088],[74.845179,12.8801992],[74.8451854,12.8802896],[74.8451928,12.88038],[74.8451974,12.8804568],[74.8451956,12.8804758],[74.8451559,12.8804695],[74.8451219,12.8804577],[74.84512,12.8803167],[74.8451182,12.8802173],[74.8451228,12.8800726],[74.84512,12.8799732],[74.845109,12.8799063],[74.8450223,12.8799009],[74.8450223,12.8798665],[74.8451449,12.8798692],[74.8451541,12.8798701]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"cobble","basis_position":"measured","note":"Forecourt of the mall: wavy red and grey blocks, 13 or so parking bays marked with orange lines, a paved way in along the south side of the mall.","seen":"yes","sources":["sv-aj","sv-ak","sv-al","sv-am","sv-an","sv-ao","sv-ap"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451569,12.8796929],[74.8451716,12.8796929],[74.8451688,12.8797562],[74.8451569,12.8797472],[74.8451311,12.8796947],[74.8451569,12.8796929]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","note":"Slabs and blocks before the second gate of the friary.","seen":"yes","sources":["sv-ai"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451292,12.8796966],[74.8451532,12.879749],[74.8451578,12.8798014],[74.8451624,12.8798466],[74.8449763,12.8798466],[74.8449763,12.8796929],[74.8451292,12.8796966]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"estimated","note":"Yard of the friary with a sheet roof for cars.","seen":"yes","sources":["sv-ai","sv-aj"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451965,12.8804885],[74.8451946,12.8805318],[74.8451827,12.8805309],[74.8451532,12.8805246],[74.8450039,12.8805608],[74.8450039,12.880512],[74.8451513,12.8804794],[74.8451891,12.8804857],[74.8451965,12.8804885]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Paved drive uphill to the house behind; how far it goes was not seen.","seen":"yes","sources":["sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451974,12.8805373],[74.8452039,12.8806313],[74.8452122,12.8806837],[74.8451716,12.8806783],[74.8450592,12.8807054],[74.8450592,12.8806783],[74.8451679,12.8806674],[74.8451587,12.8805373],[74.8451974,12.8805373]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Paved yard before the cream house, with the lane beside it.","seen":"yes","sources":["sv-ar","sv-as"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452269,12.8806919],[74.8452343,12.8807416],[74.8452462,12.8807958],[74.8452591,12.8808365],[74.8452481,12.8808455],[74.8452416,12.8808284],[74.8452306,12.8807922],[74.8452333,12.8807597],[74.8452223,12.8807054],[74.8452269,12.8806919]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"measured","note":"Broken concrete before the row of old shops, level with the road.","seen":"yes","sources":["sv-as","sv-at","sv-au"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452564,12.8808392],[74.8452757,12.8808772],[74.8452942,12.8809115],[74.8453218,12.8809585],[74.8453559,12.8810019],[74.8453135,12.8810535],[74.8452702,12.8810327],[74.8452555,12.88102],[74.8452066,12.8810354],[74.8451513,12.881058],[74.8451053,12.8808862],[74.8452112,12.8808645],[74.8452416,12.8808555],[74.8452564,12.8808392]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Yard of a car dealer: grey blocks in a basket pattern, level with the road; cars stand on both sides of the rail.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453236,12.8807578],[74.8453356,12.8807814],[74.8453485,12.8807859],[74.8453835,12.8807814],[74.845437,12.8807832],[74.8454462,12.880841],[74.8453964,12.8808708],[74.8453817,12.880888],[74.8453974,12.8809224],[74.845354,12.8809224],[74.8452988,12.8808229],[74.8453236,12.8807578]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"measured","note":"Open mouth of Pinto's Lane.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8455015,12.8807036],[74.8457503,12.880691],[74.8457503,12.8807009],[74.845612,12.880728],[74.845437,12.8807578],[74.8453817,12.8807506],[74.8453669,12.8806647],[74.8454204,12.8806602],[74.8454222,12.8807145],[74.8455015,12.8807036]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Pale paved ground round the tower of flats.","seen":"yes","sources":["sv-as","sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453725,12.8801739],[74.8453725,12.8802136],[74.8453356,12.8802136],[74.8452997,12.8802118],[74.8452988,12.8801748],[74.8453071,12.8801739],[74.8453725,12.8801739]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","note":"Way in under the first floor, two-wheelers stand there.","seen":"yes","sources":["sv-an","sv-ao"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453448,12.8798502],[74.8453356,12.8799461],[74.8452785,12.8799515],[74.8452748,12.8798466],[74.8453448,12.8798502]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"measured","note":"Ruin between the old house and the yellow shed: earth, rubble, weeds.","seen":"yes","sources":["sv-aj","sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.845103,12.8799018],[74.8451394,12.8804369],[74.8449831,12.8804472],[74.8449467,12.879912],[74.845103,12.8799018]]]},"properties":{"layer":"buildings","code_id":"lcpmall","name":"Shopping mall with offices above","kind":"building","storeys":5,"ground_floor_height_m":4.1,"floor_height_m":2.8,"height_m":16.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#c9ccce","model":true},"note":"Four upper floors that stand out over the shops: silver panels, a curtain of blue glass on the south part, bands of windows on the north part, a bent sheet roof over all. The shops stand on a raised walk with steel rails; as the street falls, a second row of shops comes out below it in the north. The names of the shops are left out. The back was not seen.","seen":"yes","sources":["sv-ai","sv-aj","sv-ak","sv-al","sv-am","sv-an","sv-ao","sv-ap","sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451569,12.8805255],[74.8451716,12.8806756],[74.8449698,12.8806947],[74.8449551,12.8805446],[74.8451569,12.8805255]]]},"properties":{"layer":"buildings","code_id":"lcpassisi","name":"Cream house with slanting struts","kind":"building","storeys":3,"ground_floor_height_m":2.7,"floor_height_m":3.2,"height_m":12,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#e6d5a2","model":true},"note":"Shops with shutters below, a glazed first floor with a balcony, a sheet skirt on brown struts, windows in deep frames above, a sheet roof. A small figure in a niche and all names are left out.","seen":"yes","sources":["sv-ap","sv-aq","sv-ar","sv-as","sv-at","sv-au"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452204,12.8807018],[74.8452333,12.8807859],[74.8451422,12.8807993],[74.8451293,12.8807153],[74.8452204,12.8807018]]]},"properties":{"layer":"buildings","code_id":"lcprow1","name":"Old row of shops","kind":"building","storeys":3,"ground_floor_height_m":3,"floor_height_m":3,"height_m":11.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#d3c4b2","model":true},"note":"Shops under a red gutter, corrugated green sheets and a net above them, a bent sheet roof on trusses over a terrace. What the shops sell is not recorded.","seen":"yes","sources":["sv-aq","sv-ar","sv-as","sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452278,12.8807904],[74.845249,12.8808374],[74.8451357,12.8808564],[74.8451145,12.8808094],[74.8452278,12.8807904]]]},"properties":{"layer":"buildings","code_id":"lcprow2","name":"Old shop with two tiled gables","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.7,"height_m":7.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#d9cdb8","model":true},"note":"Open shop below, red stripes and two windows above; two tiled gables towards the car yard with an outside stair.","seen":"yes","sources":["sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451053,12.8808826],[74.8451495,12.8810327],[74.8450698,12.8810553],[74.8450256,12.8809052],[74.8451053,12.8808826]]]},"properties":{"layer":"buildings","code_id":"lcpcars","name":"Pavilion of a car dealer","kind":"building","storeys":1,"ground_floor_height_m":5,"floor_height_m":3,"height_m":6.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#22439c","model":true},"note":"Blue panels under a red roof edge that slants down at the north end, glass between. The brand is left out.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8451421,12.8810806],[74.8452665,12.8811095],[74.845241,12.8812151],[74.8451166,12.8811861],[74.8451421,12.8810806]]]},"properties":{"layer":"buildings","code_id":"lcpvilla","name":"White house behind the car yard","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":3.2,"height_m":9,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#e4ded2","model":true},"note":"Its long side stands towards the car yard, with a low tiled gable at the right end and a square stair tower. Seen from 18 to 30 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8449671,12.879768],[74.8449578,12.8798267],[74.8448668,12.879813],[74.844876,12.8797542],[74.8449671,12.879768]]]},"properties":{"layer":"buildings","code_id":"lcpwhite","name":"White house of the friary","kind":"building","storeys":2,"ground_floor_height_m":4,"floor_height_m":3.2,"height_m":10.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"gable","wall":"#e9e8e3","model":true},"note":"White gable with one window over a porch, behind the cars.","seen":"yes","sources":["sv-ai","sv-ak"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452896,12.8799867],[74.8452849,12.8799542],[74.8453214,12.8799492],[74.8453261,12.8799818],[74.8452896,12.8799867]]]},"properties":{"layer":"buildings","code_id":"lcphut","name":"Yellow shed","kind":"building","storeys":1,"ground_floor_height_m":2.1,"floor_height_m":3,"height_m":3,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"tile","wall":"#c3a55c","model":true},"note":"Mossy yellow wall with one shuttered window; half of the tiles of its roof have fallen.","seen":"yes","sources":["sv-ak","sv-al"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452988,12.8800762],[74.8452859,12.8799949],[74.845386,12.8799796],[74.8453989,12.880061],[74.8452988,12.8800762]]]},"properties":{"layer":"buildings","code_id":"lcptiled","name":"White tiled house","kind":"building","storeys":1,"ground_floor_height_m":3.6,"floor_height_m":3,"height_m":4.9,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"tile","wall":"#e0d8c6","model":true},"note":"Hipped roof of tiles, a brown roller shutter, a small brown window; a wing of brown stone behind the shed.","seen":"yes","sources":["sv-ak","sv-al","sv-am"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453015,12.8801657],[74.8452951,12.8800961],[74.8454144,12.8800855],[74.8454208,12.8801551],[74.8453015,12.8801657]]]},"properties":{"layer":"buildings","code_id":"lcporange","name":"Orange house with a red gable","kind":"building","storeys":3,"ground_floor_height_m":3.4,"floor_height_m":3.2,"height_m":10.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#d08f63","model":true},"note":"Three shops under a red sheet, a floor with windows, a low floor under a wide sheet roof with a red gable. Names and trades are left out.","seen":"yes","sources":["sv-al","sv-am","sv-an","sv-ao"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453117,12.8803402],[74.8453025,12.8801757],[74.8454129,12.8801697],[74.8454221,12.8803343],[74.8453117,12.8803402]]]},"properties":{"layer":"buildings","code_id":"lcparches","name":"Cream house with brown arches","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":4,"height_m":8.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#ebe2cf","model":true},"note":"Shops with dark shutters over yellow steps; above them flat arches between brown strips; a terrace under a sheet roof; a stair tower; a way in below at the south end with two brown gates.","seen":"yes","sources":["sv-am","sv-an","sv-ao","sv-ap"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8453098,12.8805454],[74.845308,12.8803474],[74.8453771,12.8803468],[74.8453789,12.8805448],[74.8453098,12.8805454]]]},"properties":{"layer":"buildings","code_id":"lcplong","name":"Long house with a red sheet roof","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3,"height_m":4.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"gable","wall":"#d9bf86","model":true},"note":"One storey under one long roof: a plain part in the south, a yellow part with a blue door, a pink and grey part with an eating place in the north.","seen":"yes","sources":["sv-ao","sv-ap","sv-aq","sv-ar"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8454241,12.8807108],[74.8454185,12.8806042],[74.8458009,12.8805563],[74.8458148,12.8806674],[74.8454241,12.8807108]]]},"properties":{"layer":"buildings","code_id":"lcptower","name":"Tower of flats at the corner of Pinto's Lane","kind":"building","storeys":13,"ground_floor_height_m":4.6,"floor_height_m":3.05,"height_m":42,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#d9d3c4","model":true},"note":"Shops below under a small tiled roof, twelve floors above: pierced blocks and balconies on the narrow front, bays that step back along the lane. The name on it is left out. How far it goes back was read from two positions, about 3 m.","seen":"yes","sources":["sv-ap","sv-aq","sv-ar","sv-as","sv-at","sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8461372,12.8800817],[74.8460359,12.8801088],[74.8460635,12.8801901],[74.84587,12.8802444],[74.8457871,12.8799913],[74.846082,12.8799099],[74.8461372,12.8800817]]]},"properties":{"layer":"buildings","code_id":"lcpflats","name":"Tower of flats with round balconies","kind":"building","storeys":11,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":35,"basis_front":"mapped","basis_depth":"mapped","basis_height":"estimated","draw":{"style":"balcony","roof":"overhang","wall":"#d9d5ca","trim":"#eceae4","bay":4.2,"old":0.1},"note":"Its outline is that of the map of OpenStreetMap; pale with long rounded balconies, red-brown lower down in part, a strip of blue glass that is not drawn.","seen":"yes","sources":["sv-ak","sv-al","sv-am","sv-ao","sv-ap","sv-aq"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8447551,12.8808139],[74.844839,12.8810616],[74.8447078,12.8811043],[74.844624,12.8808566],[74.8447551,12.8808139]]]},"properties":{"layer":"buildings","code_id":"lcpflatsw","name":"Block of flats behind the car yard","kind":"building","storeys":11,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":34,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"balcony","roof":"flat","wall":"#c9b3a4","trim":"#efede8","bay":3.8,"old":0.1},"note":"About ten floors, brown-pink with white; read from two positions close together, so its distance is only good to about 10 m.","seen":"yes","sources":["sv-au","sv-av"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8454913,12.8809811],[74.8455135,12.8809513],[74.84562,12.8810273],[74.8455979,12.8810572],[74.8454913,12.8809811]]]},"properties":{"layer":"buildings","code_id":"lcpred","name":"Red house behind the stone wall","kind":"building","storeys":2,"ground_floor_height_m":2.8,"floor_height_m":2.6,"height_m":6.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"tile","wall":"#b5483c","model":true},"note":"Red gable with a tiled roof and a lean-to on the side of the street.","seen":"yes","sources":["sv-au","sv-av","sv-aw"]}}
+  ]
+}

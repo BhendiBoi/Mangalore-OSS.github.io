@@ -175,14 +175,23 @@
   "Road to Maruti Nagar",
   "Way to the houses in the south-east",
   "Drive of the apartments",
-  "Road beside the college campus, Surathkal"
+  "Road beside the college campus, Surathkal",
+  "L C Pai Road",
+  "Pinto's Lane",
+  "Kodialguttu Road",
+  "Drive to flats, L C Pai Road",
+  "Lane to the east off L C Pai Road",
+  "Lane to the south-west off L C Pai Road",
+  "Old road to the north-west off L C Pai Road",
+  "Lane beside the first house off L C Pai Road",
+  "Slip road to George Fernandes Road"
  ],
  "streets_of_the_city_km": 1255.9,
  "share_percent": 0.27,
  "wards": 66,
  "area_km2": 125.7,
- "area_built_km2": 1.28,
- "area_share_percent": 1.02,
+ "area_built_km2": 1.326,
+ "area_share_percent": 1.06,
  "area_how": "Land within 30 m of the middle of a finished street or 8 m of a building of the dataset. Streets only begun are not counted. With 15 or 50 m instead, the share moves by a few hundredths of a percent.",
  "length_by_kind_km": {
   "unclassified": 202.2,
@@ -199,7 +208,7 @@
  "how": "All public streets of OpenStreetMap from trunk road down to residential, inside the 60 wards. Service lanes, private drives, tracks and footpaths are left out. The two sides of a divided road count once. Lanes missing from the map are missing here too, so the real share is a little lower.",
  "source": "OpenStreetMap contributors, ODbL",
  "map_date": "2026-12-22",
- "streets_begun_km": 49.23,
- "streets_in_3d_km": 32.5,
- "in_3d_percent": 2.6
+ "streets_begun_km": 50.83,
+ "streets_in_3d_km": 33.7,
+ "in_3d_percent": 2.7
 }

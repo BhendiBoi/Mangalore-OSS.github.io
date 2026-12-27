@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 604,
-  "lamp_heads": 968,
-  "poles_with_two_heads": 364,
+  "poles": 635,
+  "lamp_heads": 1004,
+  "poles_with_two_heads": 369,
   "poles_whose_existence_is_a_guess": 106,
   "other_lights": {
    "floodlight": 89,
@@ -328,12 +328,12 @@
    "George Fernandes Road": {
     "poles": 1,
     "heads": 1,
-    "lights_per_100_m": 0.21,
+    "lights_per_100_m": 0.1,
     "spacing_median_m": null,
     "longest_dark_gap_m": null,
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": 0,
-    "last_light_to_road_end_m": 482
+    "last_light_to_road_end_m": 1015.1
    },
    "Lalbagh Road": {
     "poles": 0,
@@ -1824,12 +1824,105 @@
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": 71,
     "last_light_to_road_end_m": 75.1
+   },
+   "L C Pai Road": {
+    "poles": 27,
+    "heads": 31,
+    "lights_per_100_m": 3.4,
+    "spacing_median_m": 24.8,
+    "longest_dark_gap_m": 107.4,
+    "longest_dark_gap_between": [
+     "mlr-light-0766",
+     "mlr-light-0768"
+    ],
+    "road_start_to_first_light_m": 17.6,
+    "last_light_to_road_end_m": 30.8
+   },
+   "Pinto's Lane": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Kodialguttu Road": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 2.63,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 2.4,
+    "last_light_to_road_end_m": 35.6
+   },
+   "Drive to flats, L C Pai Road": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 2.69,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 3.6,
+    "last_light_to_road_end_m": 33.6
+   },
+   "Lane to the east off L C Pai Road": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 3.34,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 1,
+    "last_light_to_road_end_m": 29
+   },
+   "Lane to the south-west off L C Pai Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Old road to the north-west off L C Pai Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the first house off L C Pai Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Slip road to George Fernandes Road": {
+    "poles": 1,
+    "heads": 2,
+    "lights_per_100_m": 8.46,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 4.2,
+    "last_light_to_road_end_m": 7.6
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 52.56,
+  "named_roads_km": 54.158,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -2076,13 +2169,13 @@
     "no_footpath_recorded_m": 163.6
    },
    "George Fernandes Road": {
-    "length_m": 482,
-    "width_min_m": 17.6,
+    "length_m": 1015.1,
+    "width_min_m": 12.5,
     "width_median_m": 17.6,
-    "width_max_m": 17.6,
+    "width_max_m": 20.1,
     "width_measured_share": 0,
-    "footpath_recorded_m": 310,
-    "no_footpath_recorded_m": 654
+    "footpath_recorded_m": 332.5,
+    "no_footpath_recorded_m": 1697.8
    },
    "Lalbagh Road": {
     "length_m": 156.1,
@@ -3370,44 +3463,125 @@
     "width_measured_share": 1,
     "footpath_recorded_m": 0,
     "no_footpath_recorded_m": 292.1
+   },
+   "L C Pai Road": {
+    "length_m": 794.9,
+    "width_min_m": 9,
+    "width_median_m": 9.2,
+    "width_max_m": 16.1,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 1091.8,
+    "no_footpath_recorded_m": 498.1
+   },
+   "Pinto's Lane": {
+    "length_m": 37.6,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 75.2
+   },
+   "Kodialguttu Road": {
+    "length_m": 38,
+    "width_min_m": 6.2,
+    "width_median_m": 6.2,
+    "width_max_m": 6.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 76.1
+   },
+   "Drive to flats, L C Pai Road": {
+    "length_m": 37.2,
+    "width_min_m": 4.6,
+    "width_median_m": 4.6,
+    "width_max_m": 4.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 74.4
+   },
+   "Lane to the east off L C Pai Road": {
+    "length_m": 30,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 59.9
+   },
+   "Lane to the south-west off L C Pai Road": {
+    "length_m": 43.6,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 87.2
+   },
+   "Old road to the north-west off L C Pai Road": {
+    "length_m": 36.3,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 72.7
+   },
+   "Lane beside the first house off L C Pai Road": {
+    "length_m": 35.8,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 71.6
+   },
+   "Slip road to George Fernandes Road": {
+    "length_m": 11.8,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 1.02,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 23.6
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
  },
  "footpaths": {
-  "stretches": 260,
-  "recorded_m": 11087.2
+  "stretches": 298,
+  "recorded_m": 12201.5
  },
  "crossings_and_dividers": {
-  "zebra_crossings": 46,
-  "raised_crossings": 2,
-  "speed_humps_and_bumps": 10,
-  "divider_m": 10381.3
+  "zebra_crossings": 47,
+  "raised_crossings": 5,
+  "speed_humps_and_bumps": 11,
+  "divider_m": 10425.4
  },
  "other_street_things": {
-  "ground": 685,
-  "advert": 614,
-  "overhead-wires": 499,
-  "parking-place": 378,
-  "drain": 358,
-  "street-furniture": 244,
-  "road-marking": 243,
-  "footpath-width": 171,
-  "access-aid": 24
+  "ground": 773,
+  "advert": 699,
+  "overhead-wires": 563,
+  "drain": 485,
+  "parking-place": 415,
+  "street-furniture": 264,
+  "road-marking": 261,
+  "footpath-width": 238,
+  "access-aid": 32
  },
  "buildings": {
-  "count": 1698,
+  "count": 1775,
   "height_median_m": 8.8,
   "height_max_m": 79,
-  "footprint_m2": 439374
+  "footprint_m2": 453215
  },
  "trees": {
-  "counted_one_by_one": 5126,
+  "counted_one_by_one": 5444,
   "by_kind": {
-   "broad": 3034,
-   "palm": 1353,
-   "fine": 475,
-   "rain": 153,
+   "broad": 3224,
+   "palm": 1451,
+   "fine": 503,
+   "rain": 155,
    "banyan": 69,
    "mast": 20,
    "banana": 10,
@@ -3420,17 +3594,17 @@
   "wooded_patches": 22
  },
  "poles": {
-  "line-pole": 780,
+  "line-pole": 859,
+  "transformer": 18,
   "bench": 15,
-  "transformer": 14,
   "traffic-signal": 5,
   "blinker": 1,
   "camera-post": 1,
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 807,
-  "length_m": 23488.7
+  "count": 929,
+  "length_m": 24862.3
  },
  "signs_and_hoardings": {
   "hoarding": 144,
@@ -3452,19 +3626,19 @@
   "police-kiosk": 3
  },
  "basis": {
-  "share_measured": 0.137,
-  "share_mapped": 0.011,
-  "share_estimated": 0.852,
+  "share_measured": 0.157,
+  "share_mapped": 0.01,
+  "share_estimated": 0.833,
   "values": {
-   "measured": 3579,
-   "mapped": 294,
-   "estimated": 22231
+   "measured": 4438,
+   "mapped": 296,
+   "estimated": 23586
   },
   "by_layer": {
    "roads": {
-    "measured": 542,
+    "measured": 584,
     "mapped": 6,
-    "estimated": 720
+    "estimated": 768
    },
    "road-widths": {
     "measured": 74,
@@ -3472,49 +3646,49 @@
     "estimated": 0
    },
    "footpaths": {
-    "measured": 100,
+    "measured": 164,
     "mapped": 0,
-    "estimated": 420
+    "estimated": 432
    },
    "crossings-and-dividers": {
-    "measured": 138,
+    "measured": 143,
     "mapped": 0,
-    "estimated": 56
+    "estimated": 57
    },
    "road-damage": {
-    "measured": 3,
+    "measured": 27,
     "mapped": 0,
-    "estimated": 430
+    "estimated": 441
    },
    "road-humps": {
-    "measured": 3,
+    "measured": 4,
     "mapped": 0,
     "estimated": 7
    },
    "street-things": {
-    "measured": 375,
+    "measured": 673,
     "mapped": 0,
-    "estimated": 3412
+    "estimated": 3783
    },
    "street-lights": {
-    "measured": 355,
+    "measured": 386,
     "mapped": 0,
-    "estimated": 1095
+    "estimated": 1126
    },
    "poles": {
-    "measured": 230,
+    "measured": 304,
     "mapped": 0,
-    "estimated": 1231
+    "estimated": 1323
    },
    "buildings": {
-    "measured": 998,
-    "mapped": 288,
-    "estimated": 3808
+    "measured": 1110,
+    "mapped": 290,
+    "estimated": 3925
    },
    "trees": {
-    "measured": 319,
+    "measured": 430,
     "mapped": 0,
-    "estimated": 9374
+    "estimated": 9899
    },
    "woods": {
     "measured": 0,
@@ -3547,9 +3721,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 266,
+    "measured": 363,
     "mapped": 0,
-    "estimated": 1335
+    "estimated": 1482
    },
    "signs-and-hoardings": {
     "measured": 176,

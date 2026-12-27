@@ -1,0 +1,3 @@
+[
+  {"id":"lcpairoad-x1","kind":"zebra-crossing","road":"Pinto's Lane","what":"Across Pinto's Lane about 15 m from L C Pai Road: short bars, nearly worn away","lon":74.8454701,"lat":12.880841,"to":[74.8454572,12.880785],"width_m":2.5,"condition":"faded","dropped_kerb":"not-seen","signal":"none","raised":"not-seen","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=BDJIdZm30fBiT7SxgNLcuQ&viewpoint=12.8808451,74.8452854&heading=115","basis_position":"estimated","note":"Seen from one position 20 m away."}
+]

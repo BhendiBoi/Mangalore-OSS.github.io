@@ -17,6 +17,8 @@ const BUSY = [[312, 86, 34, 6], [204, 50, 24, 2.4], [262, 62, 26, 2], [126, 2, 3
 for (const p of PLACES) if (p.busy && OPEN.some((o) => p.roads.some((r) => r.id === o.id))) BUSY.push(...p.busy); // a place can bring its own
 const inPoly = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };
 
+/** Planted traffic islands with a kerb round them: nobody walks through the flowers. */
+const ISLES = PLACES.flatMap((p) => p.islands || []);
 /** Where a pair of feet can stand. Everything that never moves is worked out once per 20 cm. */
 function ground(height, fleet, grid) {
   const near = new Map(), key = (i, j) => i * 8192 + j, add = (e, n, r, o) => { for (let i = Math.floor((e - r) / 4); i <= Math.floor((e + r) / 4); i++) for (let j = Math.floor((n - r) / 4); j <= Math.floor((n + r) / 4); j++) { const k = key(i, j); (near.get(k) || near.set(k, []).get(k)).push(o); } }, seen = new Map();
@@ -24,6 +26,7 @@ function ground(height, fleet, grid) {
   const homes = BUILDINGS.map((b) => ({ p: b.p, b: [Math.min(...b.p.map((v) => v[0])), Math.max(...b.p.map((v) => v[0])), Math.min(...b.p.map((v) => v[1])), Math.max(...b.p.map((v) => v[1]))] }));
   /** 0 free, 1 on a lane, 2 solid */
   const look = (e, n) => { const k = Math.round(e * 5) * 65536 + Math.round(n * 5); let v = seen.get(k); if (v !== undefined) return v; v = 0; for (const [a, b] of [[0, 0], [0.26, 0], [-0.26, 0], [0, 0.26], [0, -0.26]]) if (grid.at(e + a, n + b)) { v = 2; break; }
+    if (!v) for (const q of ISLES) if (inPoly(q, e, n)) { v = 2; break; }
     if (!v) for (const h of homes) if (e > h.b[0] && e < h.b[1] && n > h.b[2] && n < h.b[3] && inPoly(h.p, e, n)) { v = 2; break; }
     if (!v) for (const o of near.get(key(Math.floor(e / 4), Math.floor(n / 4))) || []) { if (o.lane) { if (!v) { const x = e - o.e, y = n - o.n, a = x * o.s - y * o.c; if (Math.abs(x * o.c + y * o.s) < 0.9 && a > -o.l && a < o.r) v = 1; } } else { const x = e - o.e, y = n - o.n; if (Math.abs(x * o.c + y * o.s) < o.l + 0.3 && Math.abs(x * o.s - y * o.c) < o.w + 0.3) { v = 2; break; } } } if (!v) { const h = height(e, n); for (const [a, b] of [[0.27, 0], [-0.27, 0], [0, 0.27], [0, -0.27]]) if (Math.abs(height(e + a, n + b) - h) > 0.45) { v = 2; break; } } /* at the foot or on the edge of a wall */ seen.set(k, v); return v; };
   const line = (a, b, ok = (v) => v === 0) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), m = Math.max(1, Math.ceil(L / 0.25)); let h = height(a[0], a[1]); for (let i = 0; i <= m; i++) { const e = a[0] + (b[0] - a[0]) * i / m, n = a[1] + (b[1] - a[1]) * i / m; if (!ok(look(e, n))) return false; const g = height(e, n); if (Math.abs(g - h) > 0.3) return false; h = g; } return true; };
