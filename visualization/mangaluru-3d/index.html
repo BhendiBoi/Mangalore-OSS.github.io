@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>State Bank to Lalbagh, Mangaluru</title>
 <meta name="description" content="Drive, ride or walk through a true-scale 3D copy of central Mangaluru: State Bank, the clock tower, Hampankatta, City Centre, Bunts Hostel, PVS Circle, MG Road and Lalbagh. Work in progress.">
-<!-- With nothing asked for in the address, the page opens at the start of the race. ?view=krrwest and the like open the city. This stands before the choice for phones, which reads the address. -->
-<script>if (!location.search) history.replaceState(null, '', '?race');</script>
+<!-- Apps such as Facebook and Instagram add their own words to a shared link. They are taken out first, so that the page opens as it was shared. With nothing asked for in the address, the page opens at the start of the race. ?view=krrwest and the like open the city. This stands before the choice for phones, which reads the address. -->
+<script>
+(function sharedLink(){
+    const all = location.search.slice(1).split('&'), kept = all.filter((p) => p && !/^(utm_\w+|fbclid|gclid|igsh|igshid|mibextid|rdt_cid|share_id|ref|ref_source|si)(=|$)/.test(p));
+    if (kept.length < all.length) history.replaceState(null, '', '?' + (kept.join('&') || 'race') + location.hash);
+})();
+</script>
 <script>
 (function phoneEntry(){
     const q=new URLSearchParams(location.search);
