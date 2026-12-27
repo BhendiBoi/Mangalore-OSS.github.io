@@ -1698,16 +1698,8 @@
             12.9961185
           ],
           [
-            74.7989898,
-            12.9961347
-          ],
-          [
-            74.7992829,
-            12.9961737
-          ],
-          [
-            74.7997038,
-            12.9962321
+            74.7989021,
+            12.9961217
           ]
         ]
       },
@@ -1722,9 +1714,7 @@
         "line_heights_m": [
           -16.61,
           -16.61,
-          -16.61,
-          -16.57,
-          -16.52
+          -16.61
         ],
         "basis_line": "measured",
         "basis_width": "measured",
@@ -1735,7 +1725,7 @@
           "sv-e141",
           "aerial-3"
         ],
-        "note": "A worn zebra crossing lies on it. What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "A worn zebra crossing lies on it. It goes on in the place of its own name."
       }
     },
     {
@@ -7346,28 +7336,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.7990117,
-          12.9961634
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 1.08,
-        "height_m": 14,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-e141"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           74.798974,
           12.9962901
         ]
@@ -7377,28 +7345,6 @@
         "kind": "palm",
         "drawn_size": 0.97,
         "height_m": 12.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-e141"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.7992402,
-          12.996196
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.08,
-        "height_m": 10,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -10768,24 +10714,24 @@
         "coordinates": [
           [
             [
-              74.7990364,
-              12.9960951
+              74.7990365,
+              12.9960941
             ],
             [
-              74.7990769,
-              12.9959154
+              74.7990773,
+              12.9959116
             ],
             [
-              74.7993107,
-              12.9959663
+              74.799311,
+              12.9959338
             ],
             [
-              74.7992703,
-              12.9961457
+              74.7992736,
+              12.9961138
             ],
             [
-              74.7990364,
-              12.9960951
+              74.7990365,
+              12.9960941
             ]
           ]
         ]

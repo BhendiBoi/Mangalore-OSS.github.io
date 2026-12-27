@@ -1,0 +1,52 @@
+[
+  {
+    "id": "subhashitaroad-x1",
+    "kind": "zebra-crossing",
+    "road": "Subhashitanagar Road",
+    "what": "Subhashitanagar Road, 29 m from NH 66: white bars",
+    "lon": 74.799,
+    "lat": 12.9961577,
+    "to": [
+      74.7990056,
+      12.9961037
+    ],
+    "width_m": 3,
+    "bars": 7,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jnzGJcyRgmN_wC0IYKvqHQ&heading=35&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  },
+  {
+    "id": "subhashitaroad-x2",
+    "kind": "zebra-crossing",
+    "road": "Subhashitanagar Road",
+    "what": "Subhashitanagar Road, 143 m from NH 66: white bars",
+    "lon": 74.800057,
+    "lat": 12.996192,
+    "to": [
+      74.8000545,
+      12.9961396
+    ],
+    "width_m": 3,
+    "bars": 7,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xOrLjvdM-NUNkziYb25Asw&heading=35&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]
