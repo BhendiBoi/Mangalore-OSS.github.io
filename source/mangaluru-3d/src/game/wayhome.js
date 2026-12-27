@@ -46,8 +46,8 @@ export function buildWayHome(o) {
       // a vehicle may be stopped by what stands before the edge: a barricade, a parked car
       const blocked = !walk && left < 9 && Math.abs(me.v) < 0.3 && w.y > 0.3 && room(me.e + Math.sin(me.h) * 3, me.n + Math.cos(me.h) * 3, how) < left - 1;
       // before the barricades of a closed end: whoever gets no nearer although they go on, also backwards, also slowly along them
-      const end = (walk ? w.x || w.y : Math.abs(w.y) > 0.3) && !play.indoors ? endAhead(me.e, me.n, walk ? me.dir : me.h + (w.y < 0 ? Math.PI : 0), how, walk && Math.abs(me.v) < 0.4, up) : null, nearer = end !== null && (close === null || end < close - 0.3 || end > close + 2); if (end === null || nearer) close = end; if (nearer && !off) edge = 0;
-      const pushing = off || blocked || (end !== null && !nearer) || (t - seen < 0.3 && (w.x || w.y)); edge = pushing ? edge + dt : Math.max(0, edge - dt * 2); if (edge < PUSH) return; edge = 0;
+      const ahead = (walk ? w.x || w.y : Math.abs(w.y) > 0.3) && !play.indoors ? endAhead(me.e, me.n, walk ? me.dir : me.h + (w.y < 0 ? Math.PI : 0), how, walk && Math.abs(me.v) < 0.4, up) : null, nearer = ahead !== null && (close === null || ahead < close - 0.3 || ahead > close + 2); if (ahead === null || nearer) close = ahead; if (nearer && !off) edge = 0;
+      const pushing = off || blocked || (ahead !== null && !nearer) || (t - seen < 0.3 && (w.x || w.y)); edge = pushing ? edge + dt : Math.max(0, edge - dt * 2); if (edge < PUSH) return; edge = 0;
       if (walk) { if (api.start(true)) o.hint('The open streets end here. Running back; steer to take over'); return; }
       const q = laneBack(o.traffic.paths, me, me.type, play.clear, o.traffic.closed); if (q) { play.turnRound(q); o.hint('The open streets end here. Turned round for you'); } else if (o.back()) o.hint('The open streets end here. Back on the road');
     },
