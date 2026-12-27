@@ -8,11 +8,12 @@ import { thin } from './fine.js';
 import { LEAN, light as slim, weld, pack, settle, drop, coarse } from './lean.js';
 import { AIR } from './reveal.js';
 import { crewMaterial, RIDERS, TONES } from './people/riders.js';
-import { SHELTER } from './people/cross.js';
+import { readyModel } from './ready/vehicles.js';
+import { obstacles } from './ready/traffic.js';
 import { curtains, curtainMats } from './vehicle/curtain.js';
 import { Herds } from './vehicle/herd.js';
 import { lesser } from './vehicle/lesser.js';
-import { Traffic, FLEET, crowdFleet, busy, parking, boxOf, AROUND, MOST } from './traffic.js';
+import { Traffic, FLEET, crowdFleet, busy, parking, AROUND, MOST } from './traffic.js';
 
 const FAR = LEAN.on ? 0.42 : 0.34, FULL = LEAN.on ? FAR : 1, NEAR_AT = 24, TINY_AT = LEAN.on ? 28 : 65, SLIM = LEAN.on ? 0.14 : 0.09, SEEN = LEAN.on ? 150 : 260, SEEN_MOVING = LEAN.on ? 230 : 420, TICK = LEAN.on ? 1 / 30 : 1 / 60, // phones: beyond TINY_AT metres a light model loses every bit narrower than SLIM metres
   LESS = [[0.25, 0.022], [0.06, 0.08], [0.02, 0.2, true]], LESS_AT = [35, 90, 200], // computers: the light shape with a quarter of its triangles from 35 m, a very plain one from 90 m, a block with its colours from 200 m; corners move by at most so many metres, less than one point of the picture
@@ -29,7 +30,11 @@ const models = new Map(); // one model per kind and dress; every copy on the roa
 export function lodVehicle(kind, o) { let r; for (const c = lodSteps(kind, o); !(r = c.next()).done;) ; return r.value; }
 function* lodSteps(kind, o) {
   const k = kind + JSON.stringify(o); let m = models.get(k), g, f;
-  if (!m) { Q.k = FULL; g = make(kind, o); Q.k = 1; yield null; Q.k = FAR; f = make(kind, o); Q.k = 1; unused(f, g); models.set(k, (m = { near: g.userData.model, far: f.userData.model, color: '#' + g.userData.mats.body.color.getHexString() })); yield null; } else { g = assemble(m.near, { color: m.color }); f = assemble(m.far, { color: m.color }); }
+  if (!m && LEAN.on) {
+    const v = readyModel(k);
+    if (v) models.set(k, m = { near: v, far: v, color: v.color });
+  }
+  if (!m) { Q.k = FULL; g = make(kind, o); Q.k = 1; yield null; Q.k = FAR; f = LEAN.on ? g : make(kind, o); Q.k = 1; unused(f, g); models.set(k, (m = { near: g.userData.model, far: f.userData.model, color: '#' + g.userData.mats.body.color.getHexString() })); yield null; } else { g = assemble(m.near, { color: m.color }); f = assemble(m.far, { color: m.color }); }
   const a = meshes(g), b = meshes(f); a.forEach((q, i) => { q.geometry = q.userData.near = slim(q.geometry); q.userData.far = slim(b[i].geometry); }); g.userData.meshes = a; g.userData.lod = 1; return dress(g);
 }
 const setLod = (g, near) => { if (g.userData.lod === near) return; g.userData.lod = near; for (const m of g.userData.meshes) m.geometry = near ? m.userData.near : m.userData.far; };
@@ -53,14 +58,19 @@ const DRESS = { // back: people on the back seat of an auto
 ...Object.fromEntries(Object.entries(RIDERS).map(([k, l]) => [k, l.map((o) => ({ rider: true, ...o }))])),
 };
 
+export function movingDress(kind, seen) {
+    const i = (seen[kind] = (seen[kind] ?? -1) + 1);
+    return { color: PAINT[kind]?.[i % PAINT[kind].length], v: DRESS[kind]?.[i % DRESS[kind].length] };
+}
+export const parkedDress = p => p.two ? null : { color: p.color, ...(p.v || {}), ...(p.kind === 'auto' || p.kind === 'eauto' ? {} : { crew: false }), v: p.kind === 'auto' || p.kind === 'eauto' ? { ...(p.empty ? { driver: false } : {}), ...(p.kind === 'auto' ? DRESS.auto[(p.i || 0) % DRESS.auto.length] : {}), back: 0 } : p.v };
 const CLOSE = 30; // metres within which one is a full model with turning wheels
-export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 'auto', hour = 12, near = null }) { // near = [e, n, metres]: only what stands or drives there is built now, the rest by later() while the page is already open
-  const parked = parking(EDGE, LAMPS), boxes = [...parked.map((p) => Object.assign(boxOf(p.e, p.n, p.h, p.L, p.W), { of: p })), SHELTER], T = new Traffic(crowdFleet(MOST), boxes), root = new THREE.Group(); root.name = 'traffic'; scene.add(root); const herds3 = new Herds(scene, root, { all: WHOLE });
+export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 'auto', hour = 12, near = null, prepared = null, defer = false }) { // near = [e, n, metres]: only what stands or drives there is built now, the rest by later() while the page is already open
+  const parked = prepared?.parked ?? parking(EDGE, LAMPS), boxes = prepared?.boxes ?? obstacles(parked), T = prepared?.T ?? new Traffic(crowdFleet(MOST), boxes), root = new THREE.Group(); root.name = 'traffic'; scene.add(root); const herds3 = new Herds(scene, root, { all: WHOLE });
   const hang = (to, L) => { const k = curtains(); k.position.z = -L / 2; to.add(k); return k; }; for (const m of curtainMats()) mats.add(m);
   // ---- moving: full models only close by, handed from one vehicle to the next; the rest are light copies, one herd per kind and dress
-  const seen = {}, kinds = new Map(), cars = T.cars, want = { level, hour, share: 1, n: 0 };
+  const seen = {}, kinds = new Map(), cars = T.all, want = { level, hour, share: 1, n: 0 };
   const movers = cars.map((c) => {
-    const i = (seen[c.kind] = (seen[c.kind] ?? -1) + 1), o = { color: PAINT[c.kind]?.[i % PAINT[c.kind].length], v: DRESS[c.kind]?.[i % DRESS[c.kind].length] }, key = c.kind + JSON.stringify(o); let K = kinds.get(key); if (!K) kinds.set(key, (K = { kind: c.kind, o, idle: [], n: 0, all: 0 })); K.all++;
+    const o = movingDress(c.kind, seen), key = c.kind + JSON.stringify(o); let K = kinds.get(key); if (!K) kinds.set(key, (K = { kind: c.kind, o, idle: [], n: 0, all: 0 })); K.all++;
     const P = new THREE.Object3D(), body = new THREE.Object3D(); P.add(body); P.userData = { body }; return { c, K, g: P, far: P, E: { m: P.matrix, cast: false }, own: null, pitch: 0, lean: 0, d: 0, hidden: true };
   });
   let env3 = null; const shine = () => { if (env3) for (const q of mats) if (!q.envMap) q.envMap = env3; }; // what is built later reflects the street too
@@ -85,11 +95,13 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   const full = (m) => { const K = m.K; let g = K.idle.pop(); if (!g) { g = lodVehicle(K.kind, K.o); lone(g); if (K.kind === 'auto') g.userData.hood = hang(g.userData.body, g.userData.L); root.add(g); if (env3) for (const q of g.userData.meshes) q.material.envMap = env3; } m.own = m.g = g; g.userData.onCar?.(m.c); g.visible = true; }, light = (m) => { m.own.visible = false; m.K.idle.push(m.own); m.own = null; m.g = m.far; };
   // ---- parked: bikes as instances, everything else one mesh plus glass
   const herds = {}, P = new THREE.Group(), tones = ['#17181b', '#8e1c1e', '#1f3f8c', '#3b3d40', '#c9c9c6', '#5b1630', '#24507a', '#b5451c', '#101114', '#7d7f82'], O = new THREE.Object3D(); root.add(P); const lodded = [], hoods = [], cabins = []; // cabins: the light inside parked buses that stand with it on
-  const DRIVERLESS = { driver: false }; for (const p of parked) { p.dress = p.two ? null : { color: p.color, ...(p.v || {}), ...(p.kind === 'auto' || p.kind === 'eauto' ? {} : { crew: false }), v: p.kind === 'auto' || p.kind === 'eauto' ? { ...(p.empty ? DRIVERLESS : {}), ...(p.kind === 'auto' ? DRESS.auto[(p.i || 0) % DRESS.auto.length] : {}), back: 0 } : p.v }; (herds[p.kind + (p.two ? '' : JSON.stringify(p.dress))] ||= []).push(p); }
+  for (const p of parked) { p.dress = parkedDress(p); (herds[p.kind + (p.two ? '' : JSON.stringify(p.dress))] ||= []).push(p); }
   // Every parked vehicle is a copy in a herd: a detailed one close by, a light one further off, none out of sight.
   let lx = 1e9, lz = 1e9; const flocks = [];
   function* flockSteps(list) {
-    const { kind, two, dress: o } = list[0]; Q.k = FULL; const g = make(kind, two ? { color: '#ffffff' } : o); if (two) g.userData.mats.body.color.set('#ffffff'); else if (o.v?.lights && kind.startsWith('bus')) { const { uCab, uInZ, uTZ, uHL } = g.userData.lit, z = g.userData.L / 2; cabins.push(uCab); uInZ.value.x -= z; uInZ.value.y -= z; uTZ.value -= z; for (const h of uHL.value) h.z -= z; } /* the light is measured from the front of the vehicle; in these copies the shape is counted from its middle */ Q.k = 1; yield null; const near = still(g); yield null; Q.k = FAR; const f = make(kind, two ? {} : o); Q.k = 1; yield null; const far = still(f); unused(f, g); yield null;
+    const { kind, two, dress: o } = list[0]; const dress = two ? { color: '#ffffff' } : o;
+    const model = LEAN.on && readyModel(kind + JSON.stringify(dress));
+    Q.k = FULL; const g = model ? assemble(model, { color: model.color }) : make(kind, dress); if (two) g.userData.mats.body.color.set('#ffffff'); else if (o.v?.lights && kind.startsWith('bus')) { const { uCab, uInZ, uTZ, uHL } = g.userData.lit, z = g.userData.L / 2; cabins.push(uCab); uInZ.value.x -= z; uInZ.value.y -= z; uTZ.value -= z; for (const h of uHL.value) h.z -= z; } /* the light is measured from the front of the vehicle; in these copies the shape is counted from its middle */ Q.k = 1; yield null; const near = still(g); yield null; Q.k = FAR; const f = LEAN.on ? g : make(kind, two ? {} : o); Q.k = 1; yield null; const far = still(f); unused(f, g); yield null;
     const B = g.userData.mats.body, W = g.userData.mats.glass, H = herdOf({ light: far, near, nearAt: two ? 11 : NEAR_AT, crew: near.crew && crewMaterial(kind, true), mats: g.userData.mats, max: list.length, U: g.userData, seen: SEEN, two, tint: two }); for (const I of H.all) dressed(I);
     const A = [[near.solid, B], [near.glass, W], [near.crew, near.crew && H.h.steps[0].I.at(-1).material]].filter(([q]) => q).map(([geometry, material]) => ({ geometry, material, castShadow: !material.transparent, customDepthMaterial: material.transparent ? undefined : depthFor(material), renderOrder: material.transparent ? 2 : 0 })); yield null; // what a single one is made of, for src/game/crash
     const M = list.map((p) => { const at = p.y === undefined ? height : () => p.y; /* on a floor of its own */ if (two) { const a = p.h, f = [Math.sin(a), Math.cos(a)], q = Math.atan2(at(p.e + f[0] * 0.65, p.n + f[1] * 0.65) - at(p.e - f[0] * 0.65, p.n - f[1] * 0.65), 1.3); O.position.set(p.e, at(p.e, p.n) + 0.012, -p.n); O.rotation.set(q, -a, 0.15 + ((p.i * 13) % 7 - 3) * 0.006, 'YXZ'); } else { O.userData = g.userData; seat(O, p.e, p.n, p.h, at); }
@@ -122,9 +134,11 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   /** Every kind and every group of parked ones not built yet, the nearest to e, n first. */
   const todo = [...[...kinds.values()].map((K) => ({ steps: () => kindSteps(K), d: (e, n) => Math.min(...movers.filter((m) => m.K === K && T.cars.includes(m.c)).map((m) => Math.hypot(m.c.e - e, m.c.n - n)), 9e3) })), ...Object.values(herds).map((list) => ({ steps: () => flockSteps(list), d: (e, n) => Math.min(...list.map((p) => Math.hypot(p.e - e, p.n - n))) }))];
   function* build(e, n, r = Infinity) { while (todo.length) { let b = 0, d = Infinity; todo.forEach((q, i) => { const x = q.d(e(), n()); if (x < d) { d = x; b = i; } }); if (d > r) return; yield* todo.splice(b, 1)[0].steps(); yield root; } }
-  let whole = false, since = 0; const count = (now) => { const b = busy(want.level, want.hour); T.jam = b.jam; want.n = Math.min(MOST, Math.round(FLEET.length * b.k * (whole ? 1 : AROUND) * want.share)); T.fill(cars, want.n, now); }; count(true);
-  let left = 0; for (let i = 0; i < (near ? 90 : 240); i++) T.step(1 / 30); // start with traffic already spread out
-  for (const _ of near ? build(() => near[0], () => near[1], near[2]) : build(() => 0, () => 0)) void _;
+  let whole = false, since = 0; const count = (now) => { const b = busy(want.level, want.hour); T.jam = b.jam; want.n = Math.min(MOST, Math.round(FLEET.length * b.k * (whole ? 1 : AROUND) * want.share)); T.fill(cars, want.n, now); };
+  let left = 0;
+  if (prepared) want.n = T.cars.length;
+  else { count(true); for (let i = 0; i < (near ? 90 : 240); i++) T.step(1 / 30); } // start with traffic already spread out
+  if (!defer) for (const _ of near ? build(() => near[0], () => near[1], near[2]) : build(() => 0, () => 0)) void _;
   return {
     /** The vehicles that `near` left out. e() and n(): where the player is. Yields the root after each finished kind, null in between. */ later: (e, n, r) => build(e, n, r), get missing() { return todo.length; }, /** Is one of those left out within r metres? */ waits: (e, n, r) => todo.some((q) => q.d(e, n) < r),
     T, movers, root, mats, flocks, herds: herds3, boxes, lodded, /** Sort the parked vehicles again: some were taken away (p.away) or came back. */ look() { lx = 1e9; },

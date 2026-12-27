@@ -9,6 +9,9 @@ import * as bejaijunction from './bejaijunction/build.js';
 import * as theresa from './theresa/build.js';
 import { hpcreamth } from './theresa/front.js';
 import * as honnakatte from './honnakatte/build.js';
+import * as stationroad from './stationroad/build.js';
+import * as kapikadnorth from './kapikadnorth/build.js';
+import * as honnakattenorth from './honnakattenorth/build.js';
 import * as jailroad from './jailroad/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...jailroad };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...jailroad };

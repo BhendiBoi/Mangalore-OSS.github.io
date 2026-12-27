@@ -53,6 +53,14 @@ export function rounder(g, X, from, [R, S, caps]) {
   return out;
 }
 
+export function measurePieces(P, all, from, D) {
+  for (let i = 0; i < from.length - 1; i++) {
+    const q = widthOf(P, all, from[i], from[i + 1]);
+    D.set([q.x, q.y, q.z, q.r, q.w], i * 5);
+  }
+  return D;
+}
+
 export class Fine {
   constructor(camera) { this.camera = camera; this.list = []; this.px = 0.9; this.at = 0; this.eye = new THREE.Vector3(1e9, 0, 0); this.left = 0; this.high = 1000; }
   /** Take on every merged mesh under `root` that is worth it. */
@@ -60,7 +68,8 @@ export class Fine {
     root.updateMatrixWorld(true); root.traverse((m) => {
       const g = m.geometry, S = g?.userData.pieces; if (!m.isMesh || m.isInstancedMesh || !S || (S.length < 12 && !g.userData.share) || m.userData.fine) return;
       const old = g.index.array, all = old instanceof Uint32Array && g.attributes.position.count < 65535 ? Uint16Array.from(old) : old, P = g.attributes.position.array, N = S.length, from = new Uint32Array(N + 1), D = new Float32Array(N * 5); for (let i = 0; i < N; i++) from[i] = S[i]; from[N] = all.length;
-      for (let i = 0; i < N; i++) { const q = widthOf(P, all, from[i], from[i + 1]); D.set([q.x, q.y, q.z, q.r, q.w], i * 5); }
+      if (LEAN.on && g.userData.phoneWidths?.length === D.length) D.set(g.userData.phoneWidths);
+      else measurePieces(P, all, from, D);
       g.computeBoundingSphere(); const a = new THREE.BufferAttribute(all.slice(), 1); a.setUsage(THREE.DynamicDrawUsage); g.userData.whole = all; g.setIndex(a); m.userData.fine = true; this.list.push({ m, g, all, from, D, a, n: all.length, inv: m.matrixWorld.clone().invert(), less: null });
     }); for (const q of this.list) if (this.gone && !q.off) for (const _ of this.sift(q)) void _; this.left = this.list.length; return this;
   }

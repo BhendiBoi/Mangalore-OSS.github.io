@@ -58,6 +58,7 @@ const POLES = [ // e, n, height, area, file, more
   [183.6, 67.4, 7.7, 'bunts', 'bunts.yard.js'], [185.3, 3.6, 9.2, 'krrwest', 'krr.build.js'], [188.4, 4.1, 9.2, 'krrwest', 'krr.build.js'], [126.1, 17.1, 8.6, 'krrwest', 'krr.west.js'], [128.6, 17.9, 8.6, 'krrwest', 'krr.west.js'],
   ...[[341.6, 9.2], [345.6, -3], [350.6, -17.4], [339.6, 26.8]].map(([e, n]) => [e, n, 8.4, 'bunts', 'bunts.hill.js', { material: 'concrete' }]),
   [-450.6, -239.6, 6.6, 'bishop', 'bishop.build.js', { material: 'steel', note: 'carries radio boxes' }], [-396.1, -246.8, 9.4, 'bishop', 'bishop.build.js'], [-398.7, -246.8, 9.4, 'bishop', 'bishop.build.js'], [-300.6, -383.5, 9.6, 'ksr', 'ksr.north.js'], [-325.9, -547, 9.2, 'ksr', 'ksr.south.js'], [-330.2, -589.9, 9.2, 'ksr', 'ksr.south.js'], [-332.8, -589.9, 9.2, 'ksr', 'ksr.south.js'],
+  [-506.4, -1261.6, 9.4, 'statebank', 'statebank.maidan.station.js', { b: MEA, material: 'steel', note: 'carries a frame with switches; read from two positions, along the road good to about 1.5 m' }],
 ];
 const PLANT = [ // kind, e, n, height, area, file, note
   ...CAMPUS.PLANT,

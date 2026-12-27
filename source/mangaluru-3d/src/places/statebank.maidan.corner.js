@@ -8,9 +8,10 @@ import { hexa, kerb, plate, bush } from '../route/shape.js';
 import { on, side, tank, ball } from '../route/parts.js';
 import { near, cyl, board, streak, full } from './mgroad.kit.js';
 import { stand } from './hampan.street.js';
-import { heaps, tarp, wire } from './clocktower.things.js';
+import { heaps, tarp } from './clocktower.things.js';
 import { by, HALF, FENCE } from './statebank.maidan.data.js';
 import DATA from './statebank.maidan.data.js';
+import { station } from './statebank.maidan.station.js';
 
 const g = groundHeight, len = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]), BRICK = '#84402f', CREAM = '#cfc6b0', STEEL = ['#8d9294', '#9a9fa0', '#7f8587'];
 /** The same work on the four walls of a house L wide and D deep: f(length of the wall, number), frame in the middle of the wall, z outwards. */
@@ -48,7 +49,7 @@ export const HOUSES = {
   sbmbrick2(k, S, L, H) { setSeed(7403); tiledhouse(k, L, 8, H, 5.7, 7.6, 0.95); for (const x of [1.2, 4.2, 7.2]) { k.box('dark', x, 1.1, 0.01, 1.3, 1.9, 0.04, '#1f1c1b'); for (let i = 0; i < 6; i++) k.box('wood', x + 0.04 + i * 0.24, 1.1, 0.05, 0.04, 1.9, 0.03, '#5b4436'); k.box('plaster', x - 0.1, 1, 0.02, 1.5, 0.1, 0.12, CREAM); } void S; },
   sbmyard(k, S, L, H) { setSeed(7411); tiledhouse(k, L, 7, H, 3.2, 4.8, 0.8); void S; },
   /** Flat roof that stands out more than a metre on all sides, black water tanks on it; the part at the north end rises above the rest, with posts under its broad slab (heading 106). */
-  sbmwhite(k, S, L, H) { near(k, 1.6, H + 0.32, -1.4, 0, () => { k.box('plaster', 0, 0, -6, 7.4, 1.9, 6, '#d3d3cb'); hexa(k, 'plaster', [[-1.5, 1.9, -7.4], [8.9, 1.9, -7.4], [8.9, 1.9, 1.5], [-1.5, 1.9, 1.5]], [[-1.5, 2.16, -7.4], [8.9, 2.16, -7.4], [8.9, 2.16, 1.5], [-1.5, 2.16, 1.5]], '#c9c9c0'); for (const x of [-0.6, 0.5, 5.8, 8]) k.box('plaster', x - 0.12, -0.3, 0.7, 0.24, 2.2, 0.24, '#dcdad0'); k.box('dark', 2.4, 0.5, 0.01, 1.7, 0.9, 0.03, '#5f7f96'); streak(k, 0.2, 7.2, 1.9, 1.1, 0.02, 8); }); round(k, L, 12, (w) => k.box('plaster', -w / 2 - 1.3, H, -0.4, w + 2.6, 0.32, 1.7, '#d9d7cd')); for (const [x, z] of [[4, -3], [5.6, -3.4], [12.8, -5], [18.6, -3.2], [20.2, -3.4]]) tank(k, x, H + 0.35, z, 0.62, 1.35); void S; },
+  sbmwhite(k, S, L, H) { near(k, 1.6, H + 0.32, -1.4, 0, () => { k.box('plaster', 0, 0, -6, 7.4, 1.9, 6, '#d3d3cb'); hexa(k, 'plaster', [[-1.5, 1.9, -7.4], [8.9, 1.9, -7.4], [8.9, 1.9, 1.5], [-1.5, 1.9, 1.5]], [[-1.5, 2.16, -7.4], [8.9, 2.16, -7.4], [8.9, 2.16, 1.5], [-1.5, 2.16, 1.5]], '#c9c9c0'); for (const x of [-0.6, 0.5, 5.8, 8]) k.box('plaster', x - 0.12, -0.3, 0.7, 0.24, 2.2, 0.24, '#dcdad0'); k.box('dark', 2.4, 0.5, 0.01, 1.7, 0.9, 0.03, '#5f7f96'); streak(k, 0.2, 7.2, 1.9, 1.1, 0.02, 8); }); round(k, L, 12, (w) => k.box('plaster', -w / 2 - 1.3, H, -0.4, w + 2.6, 0.32, 1.7, '#d9d7cd')); for (const [x, z] of [[4, -3], [5.6, -3.4], [10.6, -5]]) tank(k, x, H + 0.35, z, 0.62, 1.35); void S; },
 };
 
 /** Lamp of Maidan Road: grey pole, thick up to 6 m, a small bent arm there, above it one long thin bow with the lamp at its end; small plates and stickers on the shaft. */
@@ -93,20 +94,16 @@ function slab(k, pts, wide, { colors = ['#3b362f', '#a77c38', '#4a4238', '#97753
 /** East side: footpath before the brick-red house, worn nose of the kerb, mouth of Railway Station Road, dark blue hoarding with bikes, cartons and people below it (heading 106). */
 export function eastside(k, S, P) {
   setSeed(7405);
-  slab(k, [[-524.7, -1235.6], [-526.2, -1240], [-527.8, -1245.2], [-529, -1249.4], [-528.9, -1252.4], [-527.9, -1254.6], [-524.8, -1256.7], [-515, -1261], [-505, -1265.4]], [2.6, 2.4, 2, 2, 2.2, 1.8, 2, 2.4, 2.6], { colors: ['#4a4238', '#7d6f5a', '#554b40', '#8a7446'] });
+  slab(k, [[-524.7, -1235.6], [-526.2, -1240], [-527.8, -1245.2], [-529, -1249.4], [-528.9, -1252.4], [-527.9, -1254.6], [-526, -1256.3], [-523.8, -1257.2], [-520.06, -1258.34]], [2.6, 2.4, 2, 2, 2.2, 1.8, 2, 2.6, 3.55], { colors: ['#4a4238', '#7d6f5a', '#554b40', '#8a7446'] });
   rail(k, [[-524.9, -1237], [-526.4, -1241.8], [-527.6, -1246]], { plates: [2] }); lamps(k, -1236, -1262);
-  // south kerb of the station road and the corner of Maidan Road
-  const S1 = [[-500, -1277], [-508, -1273.4], [-518.2, -1268.8], [-526.4, -1267.2], [-531, -1269.2], [-533.4, -1272], [-535.1, -1276]]; slab(k, S1, [3, 3.2, 3.4, 3.4, 3.4, 3.8, 5]);
+  // south corner of the station road and Maidan Road; the road itself: statebank.maidan.station.js
+  const S1 = [[-519.94, -1268.31], [-523.4, -1267.4], [-526.4, -1267.2], [-531, -1269.2], [-533.4, -1272], [-535.1, -1276]]; slab(k, S1, [2.6, 2.6, 3.2, 3.4, 3.8, 5]);
   bigboard(k, [-524.5, -1268.6], [-535.2, -1274.5], 2.4, 6.1, (w, h) => { S.add(k.m, 0, 0.95, 0.02, w, h - 0.95, { word: ' ', art: 'word', bg: '#1b2c5c', fg: '#fff', sharp: 0.4 }); S.add(k.m, 0.7, 3.5, 0.045, w * 0.42, 1.9, { word: 'GOLD & SILVER', word2: 'ಚಿನ್ನ ಬೆಳ್ಳಿ', split: 0.55, art: 'word', bg: '#1b2c5c', bg2: '#1b2c5c', fg: '#d9c48a', fg2: '#e8e4d8', sharp: 0.7 });
     for (const [x0, x1, c] of [[0.46, 0.62, '#2f5f9a'], [0.6, 0.72, '#4a86b8'], [0.7, 0.8, '#2a4a86'], [0.86, 0.98, '#3f76ad']]) plate(k, 'paint', [[w * x0, 0.96], [w * x1, 0.96], [w * (x1 + 0.02), h - 0.05], [w * (x0 + 0.05), h - 0.05]], 0.03, 0.036, c); for (const [x, y, q, c] of [[0.55, 2.6, 0.62, '#d9b13f'], [0.55, 2.6, 0.4, '#1b2c5c'], [0.78, 3, 0.8, '#c9d3dc'], [0.78, 3, 0.56, '#2a4a86'], [0.9, 2.3, 0.4, '#d9b13f']]) { const o = new THREE.CylinderGeometry(q, q, 0.012, 28); o.rotateX(Math.PI / 2); o.translate(w * x, y, 0.045 + q * 0.004 + (c === '#1b2c5c' || c === '#2a4a86' ? 0.014 : 0)); k.add('paint', o, c); } k.box('paint', 0, 0, 0, w, 0.95, 0.02, '#c9cdd4'); S.add(k.m, 0.4, 0.12, 0.03, w - 0.8, 0.7, { word: 'NEW SHOWROOM NEAR THE CLOCK TOWER', art: 'word', bg: '#c9cdd4', fg: '#24306b', sharp: 0.7 }); });
   { const w = on(k, [-522.4, -1268.8], [-534.4, -1275.4], g(-528, -1272)); k.box('coursed', 0, -0.4, -1.3, w, 2.1, 0.3, '#4d4a45'); k.box('conc', -0.05, 1.7, -1.36, w + 0.1, 0.1, 0.42, '#5a564f'); streak(k, 0.2, w - 0.2, 1.7, 1.2, -0.98, 9); // dark wall, before it white cartons and boards
     for (let i = 0; i < 12; i++) { const x = rr(1, w - 1.6); k.box('paint', x, 0.02 + (i % 3 === 2 ? 0.34 : 0), rr(-0.85, -0.4), rr(0.4, 0.75), rr(0.28, 0.42), rr(0.3, 0.45), pick(['#d8d6ce', '#c9c2b0', '#b08a5e', '#e2e0d9'])); } for (const [x, c] of [[2.2, '#d9d6cc'], [5.6, '#c9ced4'], [8.8, '#d8d2c0']]) k.box('paint', x, 0, -0.95, 1.1, 1.5, 0.04, c, [-0.14, 0, 0]); }
   rail(k, [[-519.5, -1269.4], [-526.2, -1268], [-530.6, -1269.9]], { plates: [] });
-  // utility pole with cross-arms further down, wires over the road
-  k.frame(-514.6, g(-514.6, -1259), -1259, 0.4); k.tube('conc', [[0, -0.4, 0], [0, 8.6, 0]], 0.14, '#8f887c', 7, 0.1); for (const y of [7.4, 8.2]) { k.box('metal', -0.9, y, -0.05, 1.8, 0.09, 0.09, '#5a463a'); for (const x of [-0.8, -0.3, 0.3, 0.8]) cyl(k, 'paint', x, y + 0.09, 0, 0.04, 0.14, '#6b4a3a', 7); }
-  const y = g(-514.6, -1259); for (const d of [-0.8, -0.3, 0.3, 0.8]) { wire(k, [-514.6 + d * 0.9, y + 8.4, -1259 - d * 0.4], [-486 + d, y + 8.3, -1271 - d * 0.4], 0.7); }
-  wire(k, [-503, y + 9.6, -1270], [-531, y + 9.2, -1200], 0.8, 0.012); // one thin wire level over the roofs (heading 106)
-  for (let i = 0; i < 20; i++) P.tuft(rr(-522, -500), -1281 + rr(-3, 3), rr(0.3, 0.7));
+  station(k, S, P);
 }
 
 /** Clothes for sale along the fence of the park (heading 280 at (-527.8, -1194.7)): shirts and cloths hung close together on the bars, below them and behind the rail low heaps on sheets on the ground; no roof of cloth. */

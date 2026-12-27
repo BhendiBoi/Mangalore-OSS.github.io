@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 import { Kit } from '../kit.js';
 import { Parts, softBox, Q, hull, curve } from './hull.js';
-import { autoRickshaw } from './three.js';
+import { autoSteps } from './three.js';
 import { car } from './cars.js';
 import { assemble } from './index.js';
 import { person, steered } from '../people/index.js';
@@ -55,7 +55,19 @@ function lined(mat, key, glsl) {
     sh.fragmentShader = sh.fragmentShader.replace(/if\(!gl_FrontFacing\) diffuseColor\.rgb=[^;]*;/, `if(!gl_FrontFacing){ vec3 P=vLP; vec3 inC=mp.rgb*mix(vec3(1.),tint,pt)*.7; ${glsl} diffuseColor.rgb=inC; }`).replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n if(!gl_FrontFacing) roughnessFactor=.85;').replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\n if(!gl_FrontFacing) metalnessFactor=0.;').replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n if(!gl_FrontFacing) material.clearcoat=0.;'); } }; return m;
 }
 /** The person in front, twice: whole, and without a head for when you sit in their place. The hands follow the bar or wheel. */
-function driver(C, rec, base, handsAt, range) { return [false, true].map((headless) => { const m = steered(rec, { ...base, headless }, handsAt, range, 'near'); m.frustumCulled = false; C.add(m); return m; }); }
+function driver(...args) {
+  const steps = driverSteps(...args);
+  for (;;) { const r = steps.next(); if (r.done) return r.value; }
+}
+function* driverSteps(C, rec, base, handsAt, range) {
+  const pair = [];
+  for (const headless of [false, true]) {
+    const m = steered(rec, { ...base, headless }, handsAt, range, 'near');
+    m.frustumCulled = false; C.add(m); pair.push(m);
+    yield;
+  }
+  return pair;
+}
 const steerTo = (mesh, k) => { if (!mesh) return; mesh.morphTargetInfluences[0] = Math.max(0, -k); mesh.morphTargetInfluences[1] = Math.max(0, k); };
 
 /** Rain on a windscreen. The drops lie on the glass itself (its own curved shape, and only where glass is drawn), so none sit on a pillar or stop short of the frame.
@@ -98,10 +110,15 @@ function windscreen(C, { bottom, top, arms, amp, mid }) { // bottom/top = [y, z]
 
 // ------------------------------------------------------------------ auto-rickshaw
 export function heroAuto() {
-  Q.k = 1; const v = autoRickshaw({ cabin: true, driver: false, band: '#8a1d1d', name: 'ಶುಭ ಯಾತ್ರೆ', word: 'KUDLA', seat: '#4a1f1c' }), G = assemble(v, { color: '#e79b12' }), body = G.userData.body, L = v.L, C = new THREE.Group(); C.position.z = -L / 2; body.add(C);
+  const steps = heroAutoSteps();
+  for (;;) { const r = steps.next(); if (r.done) return r.value; }
+}
+export function* heroAutoSteps() {
+  Q.k = 1; const v = yield* autoSteps({ cabin: true, driver: false, band: '#8a1d1d', name: 'ಶುಭ ಯಾತ್ರೆ', word: 'KUDLA', seat: '#4a1f1c' }), G = assemble(v, { color: '#e79b12' }), body = G.userData.body, L = v.L, C = new THREE.Group(); C.position.z = -L / 2; body.add(C);
   body.children[0].material = lined(G.userData.mats.body, 'autoin', `
     if(P.y>.985&&P.z>.6){ float s=abs(P.x)>.5?P.y:P.x; vec2 q=vec2(P.z,s)/.06; vec2 d=abs(fract(vec2(q.x+q.y,q.x-q.y)*.5)-.5); float e=min(.5-d.x,.5-d.y); inC=mix(vec3(.2,.15,.1),vec3(.33,.265,.19),smoothstep(0.,.1,e)); inC*=.8+.2*rvN(vec3(P.xz*140.,P.y*140.)); for(int i=0;i<4;i++){ float z0=.95+float(i)*.45-step(2.5,float(i))*.1; inC=mix(inC,vec3(.045,.02,.018),1.-smoothstep(.011,.015,abs(P.z-z0))); } if(P.y<1.04) inC=vec3(.05,.02,.018); }
     else if(P.y<.985) inC=vec3(.03,.031,.034)*(.85+.3*rvN(P*60.));`);
+  yield;
   const k = new Cab(C), black = '#1c1d20', YEL = '#d98f14', YEL2 = '#cf8510', seat = '#6b2a25', pipe = '#d9c9a4';
   // floor: ribbed rubber, sills, worn edge strips
   k.box('mat', -0.55, 0.392, 0.62, 1.1, 0.012, 1.25, '#4a4745'); k.soft('steel', 0, 0.402, 1.44, 1.1, 0.02, 0.05, '#8d8f90'); for (const s of [-1, 1]) { k.box('steel', s * 0.565 - 0.015, 0.4, 0.86, 0.03, 0.014, 0.78, '#a6a8a8'); for (let i = 0; i < 7; i++) k.cyl('steel', s * 0.565, 0.416, 0.92 + i * 0.11, 0.006, 0.004, '#6d6f70'); }
@@ -112,6 +129,7 @@ export function heroAuto() {
   k.cushion('fabric', 0.13, 1.076, 0.47, 0.15, 0.022, 0.09, '#b9632f', [0, 0.35, 0], 0.005); k.cyl('vinyl', 0.4, 1.17, 0.5, 0.034, 0.2, '#9cc7dc', [0, 0, 0], 0.034); k.cyl('vinyl', 0.4, 1.285, 0.5, 0.016, 0.03, '#2c62b4'); k.soft('paint', 0.18, 1.075, 0.53, 0.055, 0.014, 0.036, '#c8a02a', 0.002, [0, 0.4, 0]); k.soft('paint', 0.27, 1.077, 0.54, 0.06, 0.02, 0.085, '#e9e4d6', 0.003, [0, -0.3, 0]); for (let i = 0; i < 5; i++) k.cyl('chrome', 0.05 + R() * 0.09, 1.07, 0.5 + R() * 0.07, 0.012, 0.003, i % 2 ? '#c9b26a' : '#c4c7c8');
   // windscreen frame from inside: rubber bead, header rail, wiper motor and arm
   k.tube('rubber', [[-0.445, 1.13, 0.375], [-0.47, 1.57, 0.555], [0, 1.6, 0.565], [0.47, 1.57, 0.555], [0.445, 1.13, 0.375], [0, 1.12, 0.365], [-0.445, 1.13, 0.375]], 0.012, '#101112', 8); k.soft('plastic', 0.1, 1.125, 0.45, 0.1, 0.06, 0.08, '#1a1b1d', 0.02);
+  yield;
   // canopy hoops and side rails
   const hoop = (z, y0) => { const { X, T: top } = v.fn, H = top(z) - 0.035, p = [], w = X(1.52, z) - 0.03; for (const [a, y] of [[X(y0, z) - 0.03, y0], [X(1.3, z) - 0.03, Math.max(y0, 1.3)], [w, 1.52], [w - 0.05, H - 0.035], [w - 0.2, H], [0, H + 0.012]]) if (!p.length || y > p[p.length - 1][1] + 0.001 || a < p[p.length - 1][0] - 0.02) p.push([a, y, z]); const q = p.concat(p.slice(0, -1).reverse().map(([a, y, c]) => [-a, y, c])); k.tube('steel', q, 0.011, '#3a3c3f', 10); };
   hoop(0.95, 1.54); hoop(1.4, 1.54); hoop(1.85, 1.0); hoop(2.2, 1.0); for (const s of [-1, 1]) { k.tube('chrome', [[s * 0.535, 1.5, 0.82], [s * 0.53, 1.525, 1.4], [s * 0.53, 1.52, 1.84]], 0.011, '#c9cccd', 10); for (const z of [0.95, 1.4, 1.84]) k.soft('steel', s * 0.538, 1.53, z, 0.02, 0.05, 0.035, '#55585a', 0.005); }
@@ -125,17 +143,20 @@ export function heroAuto() {
   { const y = 1.055, z = 1.47; k.tube('paint', [[-0.575, y, z], [-0.2, y + 0.004, z], [0.2, y - 0.003, z], [0.575, y, z]], 0.0145, '#d8d5cb', 12); for (let i = 0; i < 26; i++) { const x = rr(-0.55, 0.55), a = rr(0, 6.28); k.soft('steel', x, y + Math.cos(a) * 0.0135, z + Math.sin(a) * 0.0135, rr(0.006, 0.026), 0.0022, rr(0.003, 0.009), R() < 0.5 ? '#5f5650' : '#80695a', 0.001, [a, 0, 0]); }
     k.tube('paint', [[-0.575, 0.66, z], [0.575, 0.66, z]], 0.013, '#c98a17', 10); for (const s of [-1, 1]) { k.tube('paint', [[s * 0.575, 0.41, z], [s * 0.58, 1.0, z], [s * 0.55, 1.55, z]], 0.014, '#d6941a', 10); k.ring('steel', s * 0.572, y, z, 0.02, 0.006, '#565452', [0, Math.PI / 2, 0]); }
     k.soft('vinyl', 0.03, 1.03, 1.437, 0.66, 0.31, 0.022, '#2a2522', 0.01, [-0.05, 0, 0]); for (const [a, b] of [[[-0.298, 0.878, 1.449], [-0.298, 1.182, 1.434]], [[0.358, 0.878, 1.449], [0.358, 1.182, 1.434]], [[-0.298, 1.182, 1.434], [0.358, 1.182, 1.434]], [[-0.298, 0.878, 1.449], [0.358, 0.878, 1.449]]]) k.tube('vinyl', [a, b], 0.0045, '#5d564d', 6); for (const x of [-0.2, 0.27]) { k.tube('steel', [[x, 0.93, 1.45], [x, 0.66, z]], 0.012, '#8a6a30', 8); k.cyl('steel', x, 0.93, 1.455, 0.016, 0.014, '#77706a', [Math.PI / 2, 0, 0], 0.016, 6); k.soft('steel', x, y, 1.462, 0.045, 0.05, 0.03, '#4c4946', 0.004); } }
+  yield;
   // passenger bench across the full width, back rest, side pads, shelf with speakers
   k.soft('plastic', 0, 0.55, 2.02, 1.12, 0.33, 0.42, '#1a1b1e', 0.02); k.cushion('quilt', 0, 0.755, 1.98, 1.16, 0.12, 0.5, seat, [-0.03, 0, 0], 0.03); k.tube('vinyl', [[-0.56, 0.797, 1.738], [0.56, 0.797, 1.738]], 0.0065, pipe, 8); k.cushion('quilt', 0, 1.04, 2.29, 1.12, 0.09, 0.46, seat, [Math.PI / 2 - 0.17, 0, 0], 0.03); k.tube('vinyl', [[-0.55, 1.275, 2.295], [0.55, 1.275, 2.295]], 0.0065, pipe, 8);
   for (const s of [-1, 1]) { k.cushion('quilt', s * 0.575, 0.93, 2.0, 0.045, 0.14, 0.4, seat, [0, 0, 0], 0); k.soft('plastic', s * 0.36, 1.335, 2.4, 0.26, 0.15, 0.13, '#141517', 0.02); k.cyl('steel', s * 0.36, 1.335, 2.333, 0.06, 0.012, '#3a3c3e', [Math.PI / 2, 0, 0]); k.ball('rubber', s * 0.36, 1.335, 2.33, 0.036, 0.036, 0.012, '#0d0e0f'); k.ring('chrome', s * 0.36, 1.335, 2.327, 0.063, 0.005, '#c9ccce'); }
   // pedal, reverse lever, choke knob, fuses
   k.tube('steel', [[0.17, 0.4, 0.68], [0.17, 0.48, 0.7], [0.17, 0.52, 0.745]], 0.009, '#777a7c', 8); k.soft('rubber', 0.17, 0.525, 0.752, 0.07, 0.014, 0.085, '#141516', 0.006, [0.55, 0, 0]); k.tube('steel', [[-0.3, 0.42, 1.06], [-0.32, 0.62, 1.02]], 0.007, '#8b8e90', 8); k.ball('plastic', -0.32, 0.635, 1.018, 0.019, 0.019, 0.019, '#b3201e');
+  yield;
   // garland along the header, lemon and chillies, small framed lamp picture, tassels
   for (let i = 0; i <= 34; i++) { const x = -0.4 + i * 0.8 / 34, y = 1.555 - 0.05 * Math.sin(Math.PI * ((i / 34 * 2) % 1)); k.ball('petal', x, y, 0.575, 0.015, 0.0135, 0.014, i % 3 ? '#ef8f16' : '#e9b51f'); } for (const x of [-0.4, 0, 0.4]) for (let i = 0; i < 4; i++) k.ball('petal', x, 1.54 - i * 0.02, 0.578, 0.013, 0.012, 0.013, i % 2 ? '#f3efe2' : '#d9531d');
   k.tube('fabric', [[-0.27, 1.55, 0.585], [-0.27, 1.34, 0.6]], 0.0015, '#1c1c1c', 5); k.ball('petal', -0.27, 1.4, 0.598, 0.021, 0.025, 0.021, '#d9cf36'); for (let i = 0; i < 6; i++) k.tube('petal', [[-0.27, 1.37 - i * 0.009, 0.6], [-0.27 + (i % 2 ? 1 : -1) * 0.03, 1.355 - i * 0.009, 0.605], [-0.27 + (i % 2 ? 1 : -1) * 0.045, 1.335 - i * 0.009, 0.6]], 0.005, '#3f7a2a', 6);
   // side mirrors' stalks inside, interior mirror
   k.tube('steel', [[0, 1.62, 0.6], [0, 1.59, 0.63]], 0.006, '#777', 8); k.soft('plastic', 0, 1.57, 0.64, 0.19, 0.05, 0.018, '#141517', 0.02, [0.18, 0, 0]);
   for (const s of [-1, 1]) { k.tube('steel', [[s * 0.475, 1.33, 0.55], [s * 0.43, 1.335, 0.59], [s * 0.39, 1.4, 0.61], [s * 0.378, 1.455, 0.612]], 0.006, '#1b1c1e', 8); k.cyl('plastic', s * 0.377, 1.455, 0.616, 0.049, 0.02, '#141517', [Math.PI / 2, 0, s * 0.32], 0.049, 28); k.cyl('steel', s * 0.475, 1.33, 0.548, 0.014, 0.012, '#8d8a86', [Math.PI / 2, 0, 0], 0.014, 6); }
+  yield;
   k.done();
   for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.CircleGeometry(0.044, 28), new THREE.MeshStandardMaterial({ color: '#dfe4e6', metalness: 1, roughness: 0.04 })); m.position.set(s * 0.375, 1.455, 0.628); m.rotation.y = -s * 0.32; C.add(m); m.name = 'mirror'; }
   { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.172, 0.036), new THREE.MeshStandardMaterial({ color: '#dfe4e6', metalness: 1, roughness: 0.03 })); m.position.set(0, 1.57, 0.651); m.rotation.x = 0.18; C.add(m); m.name = 'mirror'; }
@@ -144,6 +165,7 @@ export function heroAuto() {
   card(C, 0.158, 0.111, 1900, (x, w, h) => { x.fillStyle = '#eceade'; x.fillRect(0, 0, w, h); x.fillStyle = '#23457f'; x.fillRect(0, 0, w, h * 0.2); T(x, 'DRIVER DISPLAY CARD', w / 2, h * 0.11, h * 0.1, '#fff'); x.fillStyle = '#b9b5a5'; x.fillRect(w * 0.05, h * 0.28, w * 0.25, h * 0.5); x.fillStyle = '#8c6a52'; x.beginPath(); x.arc(w * 0.175, h * 0.45, h * 0.1, 0, 7); x.fill(); x.fillStyle = '#6a6f7a'; x.fillRect(w * 0.09, h * 0.58, w * 0.17, h * 0.2); ['NAME  — — — —', 'PERMIT  0000', 'STAND  BUNTS HOSTEL', 'HELPLINE 112'].forEach((s, i) => T(x, s, w * 0.36, h * (0.33 + i * 0.14), h * 0.075, '#23262b', 'Arial, sans-serif', 700, 'left')); T(x, 'sample card', w * 0.5, h * 0.92, h * 0.055, '#77736a', 'Arial, sans-serif', 400); }, 0.2, 1.124, 1.4505, [-0.05, 0, 0]);
   card(C, 0.27, 0.081, 1300, (x, w, h) => { x.fillStyle = '#d9a514'; x.fillRect(0, 0, w, h); T(x, 'ಧೂಮಪಾನ ನಿಷೇಧ', w / 2, h * 0.3, h * 0.32, '#141414', '"Kannada Sangam MN","Noto Sans Kannada",sans-serif'); T(x, 'NO SMOKING', w / 2, h * 0.72, h * 0.32, '#141414'); }, 0.035, 0.955, 1.4585, [-0.05, 0, 0]);
   const strip = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.008, 0.012), new THREE.MeshStandardMaterial({ color: '#dfe9f2', emissive: '#7fb4ff', emissiveIntensity: 0 })); strip.position.set(0, 1.655, 1.84); C.add(strip);
+  yield;
   // fare meter: upright black box behind the driver, facing the back seat, turned a little towards its middle; three rows of green figures that follow the trip
   const MX = -0.4, MY = 1.19, MZ = 1.5, MA = 0.3, face = (x, y, z) => [MX + x * Math.cos(MA) + z * Math.sin(MA), MY + y, MZ - x * Math.sin(MA) + z * Math.cos(MA)];
   { const q = new Cab(C), r = [0, MA, 0]; q.soft('plastic', ...face(0, 0, 0), 0.15, 0.19, 0.08, '#17181a', 0.014, r); q.soft('plastic', ...face(0, 0, 0.041), 0.142, 0.182, 0.006, '#232529', 0.01, r); q.soft('plastic', ...face(0, 0.112, -0.01), 0.1, 0.045, 0.035, '#1d1e21', 0.008, r); for (const x of [-0.06, 0.06]) for (const y of [-0.082, 0.082]) q.cyl('steel', ...face(x, y, 0.045), 0.0045, 0.004, '#a5a8a8', [Math.PI / 2, 0, MA]);
@@ -153,13 +175,15 @@ export function heroAuto() {
     [['FARE  ₹', fare.toFixed(1).padStart(5, '0')], ['KM', km.toFixed(1)], ['WAITING  MIN', String(mm).padStart(2, '0') + '.00']].forEach(([a, b], i) => { const y = h * (0.07 + i * 0.27); T(x, a, w * 0.09, y + h * 0.025, h * 0.045, '#c9ccc6', 'Arial, sans-serif', 700, 'left'); x.fillStyle = '#05120b'; x.fillRect(w * 0.08, y + h * 0.055, w * 0.84, h * 0.175); x.font = `900 ${h * 0.17}px "Courier New", monospace`; T(x, '888.8'.slice(0, Math.max(b.length, 3)), w * 0.88, y + h * 0.15, h * 0.17, '#0b2417', '"Courier New", monospace', 900, 'right'); T(x, b, w * 0.88, y + h * 0.15, h * 0.17, '#3dff9a', '"Courier New", monospace', 900, 'right'); });
     ['HIRE', 'STOP', 'NIGHT'].forEach((t, i) => { x.fillStyle = i ? '#3a1512' : '#ff4a30'; x.beginPath(); x.arc(w * (0.14 + i * 0.3), h * 0.92, h * 0.014, 0, 7); x.fill(); T(x, t, w * (0.18 + i * 0.3), h * 0.922, h * 0.036, '#c9ccc6', 'Arial, sans-serif', 700, 'left'); }); meter.userData.t.needsUpdate = true; }; drawMeter(40, 0);
   const glass = windscreen(C, { bottom: [1.13, 0.352], top: [1.575, 0.53], arms: [[0.1, 0.0, 0.4]], amp: 0.95, mid: -0.2 });
+  yield;
   // handlebar: turns on the raked column
   const pivot = new THREE.Vector3(0, 1.0, 0.59), axis = new THREE.Vector3(0, 0.94, 0.34).normalize(), bar = new THREE.Group(); bar.position.copy(pivot); C.add(bar);
   { const b = new Cab(bar), o = (x, y, z) => [x, y - pivot.y, z - pivot.z]; b.tube('plastic', [o(-0.33, 1.0, 0.735), o(-0.22, 1.022, 0.67), o(-0.1, 1.035, 0.62), o(0, 1.038, 0.61), o(0.1, 1.035, 0.62), o(0.22, 1.022, 0.67), o(0.33, 1.0, 0.735)], 0.017, '#17181a', 14); b.soft('plastic', ...o(0, 1.03, 0.6), 0.2, 0.11, 0.16, '#23704a', 0.04, [-0.5, 0, 0]); b.soft('plastic', ...o(0, 1.075, 0.625), 0.17, 0.02, 0.13, '#26282c', 0.018, [0.62, 0, 0]); b.tube('steel', [o(0, 1.0, 0.59), o(0, 0.45, 0.4)], 0.028, '#2a2c2f', 12);
     for (const s of [-1, 1]) { b.tube('rubber', [o(s * 0.345, 0.996, 0.744), o(s * 0.235, 1.017, 0.68)], 0.021, '#131415', 14); for (let i = 0; i < 9; i++) { const t = i / 8; b.ring('rubber', ...o(s * (0.34 - 0.1 * t), 0.997 + 0.02 * t, 0.741 - 0.058 * t), 0.0212, 0.0022, '#1f2022', [0, s * 1.04, 0]); } b.soft('plastic', ...o(s * 0.2, 1.027, 0.662), 0.055, 0.045, 0.05, '#1a1b1d', 0.01, [0, -s * 0.5, 0]); b.soft('paint', ...o(s * 0.2, 1.052, 0.67), 0.012, 0.008, 0.012, s > 0 ? '#c7251d' : '#d9b01f', 0.002); b.tube('steel', [o(s * 0.2, 1.018, 0.64), o(s * 0.26, 1.004, 0.63), o(s * 0.35, 0.985, 0.675)], 0.0055, '#b9bcbd', 8); b.tube('rubber', [o(s * 0.19, 1.02, 0.645), o(s * 0.14, 0.95, 0.6), o(s * 0.05, 0.86, 0.55)], 0.0045, '#0f1011', 6); } b.done(bar); }
   const sp = dial(bar, 0.05, 80, 'km/h', 0, 0.137, 0.058, [-0.72, 0, 0]); { const b = new Cab(bar); b.ring('chrome', 0, 0.137, 0.058, 0.052, 0.005, '#d0d3d4', [-0.72, 0, 0]); b.cyl('plastic', 0, 0.115, 0.034, 0.053, 0.05, '#141517', [Math.PI / 2 - 0.72, 0, 0]); b.ball('paint', -0.066, 0.075, 0.062, 0.0055, 0.0055, 0.0055, '#2fae4a'); b.ball('paint', 0.066, 0.075, 0.062, 0.0055, 0.0055, 0.0055, '#d9a51c'); b.done(bar); }
+  yield;
   // two versions of the person in front: whole, for the back-seat view; without a head, when you are the driver
-  const hands = (a) => [-1, 1].map((s) => { const p = new THREE.Vector3(s * 0.292, 1.036, 0.746).sub(pivot).applyAxisAngle(axis, -a).add(pivot); return p.toArray(); }), [whole, self] = driver(C, person(12, { role: 'auto', sex: 'm', age: 41, style: 'short', cap: null }), { pose: 'auto', hip: [0, 0.85, 1.2], lean: 0.1, feet: [[-0.17, 0.4, 0.87], [0.17, 0.4, 0.88]], head: { turn: 0, pitch: -0.02 } }, hands, 0.6); self.visible = false;
+  const hands = (a) => [-1, 1].map((s) => { const p = new THREE.Vector3(s * 0.292, 1.036, 0.746).sub(pivot).applyAxisAngle(axis, -a).add(pivot); return p.toArray(); }), [whole, self] = yield* driverSteps(C, person(12, { role: 'auto', sex: 'm', age: 41, style: 'short', cap: null }), { pose: 'auto', hip: [0, 0.85, 1.2], lean: 0.1, feet: [[-0.17, 0.4, 0.87], [0.17, 0.4, 0.88]], head: { turn: 0, pitch: -0.02 } }, hands, 0.6); self.visible = false;
   G.userData.meshes = null; G.userData.cabin = {
     seats: { front: { eye: [0, 1.45, 1.16], yaw: 0 }, back: { eye: [0.19, 1.4, 2.15], yaw: 0 } }, whole, self, group: C,
     update({ v: sv, steer, fare = 40, km = 0, wait = 0 }) { const a = Math.max(-0.6, Math.min(0.6, steer)); bar.quaternion.setFromAxisAngle(axis, -a); steerTo(whole, a / 0.6); steerTo(self, a / 0.6); sp.set(Math.abs(sv) * 3.6, NIGHT.value); drawMeter(fare, km, wait); glass.update(); strip.material.emissiveIntensity = NIGHT.value * 1.6; },

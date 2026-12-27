@@ -8,6 +8,7 @@ import { raised, ROW, near, board, cyl, streak, local, lit } from './mgroad.kit.
 import { gabled, long, hoarding, pyramid } from './clocktower.shapes.js';
 import DATA from './statebank.maidan.data.js';
 import { HOUSES } from './statebank.maidan.corner.js';
+import { STATION_HOUSES } from './statebank.maidan.station.js';
 import { yards } from './statebank.maidan.yards.js';
 import { GROUPS, shelter } from './statebank.maidan.street.js';
 
@@ -36,7 +37,7 @@ const EXTRA = {
   sbmred(k, S, L, H, o, P) { void P; const D = 10.9; long(k, -0.4, L + 0.4, D, H, 2.7, { wall: '#a8473a', c: '#a0583f' }); k.box('paint', 0, 0, 0.004, L, 0.5, 0.02, '#8a3a30'); },
   // empty steel frame on the roof (heading 200)
   sbmframe(k, S, L, H) { near(k, 1.5, H, -1.4, 0, () => { const w = L - 3, h = 6.4; for (let i = 0; i <= 5; i++) { k.box('metal', w * i / 5 - 0.06, 0, -0.06, 0.12, h, 0.12, '#6d6157'); k.tube('metal', [[w * i / 5, 0, -3], [w * i / 5, h * 0.75, 0]], 0.05, '#6d6157', 5); } for (let j = 0; j <= 5; j++) k.box('metal', 0, 0.9 + (h - 1) * j / 5, -0.05, w, 0.08, 0.08, '#75695f'); for (let i = 0; i < 5; i += 2) k.tube('metal', [[w * i / 5, 0.9, 0], [w * (i + 1) / 5, h, 0]], 0.03, '#6d6157', 4); }); },
-  ...HOUSES,
+  ...HOUSES, ...STATION_HOUSES,
   sbmfins(k, S, L, H) {
     k.box('conc', -0.6, H, -0.6, L + 1.2, 0.3, 1.8, '#a9b0b3'); k.box('plaster', -0.1, 3.0, -0.05, L + 0.2, 0.62, 0.95, '#c4c1b6'); streak(k, 0.3, L - 0.3, 3.55, 0.6, 0.905, 60); // pale roof edge, thick band over the ground floor
     k.box('dark', 0.2, 0.3, 0.012, L - 0.4, 2.65, 0.03, '#22242a'); for (let x = 0.2; x < L; x += 4.2) { k.box('plaster', x - 0.22, 0, 0.02, 0.44, 3, 0.5, '#a9a79f'); k.box('conc', x + 0.4, 0, 0.03, 3.2, 0.95, 0.1, '#8b887e'); for (let i = 1; i < 5; i++) k.box('metal', x + 0.3 + i * 0.7, 0.95, 0.04, 0.05, 2, 0.04, '#6d6f70'); }

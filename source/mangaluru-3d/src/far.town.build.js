@@ -8,7 +8,7 @@ import { roads } from './route/roads.js';
 import { layout, land, grain, inland, dice, STREETS, STEP, WATER, NEW } from './data/town.far.js';
 
 const SQ = 360, SEEN = 880 /* metres from the nearest of our streets: beyond that nobody sees it, the band of haze stands before it */, NEAR = 270 /* up to here with roof things */, MID = 600 /* and from here on without the smallest houses */;
-const LAND = [-1920, 1720, -2760, 2160];
+const LAND = [-1920, 1720, -2760, 2880];
 let seed = 7; const rnd = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; }, rr = (a, b) => a + (b - a) * rnd(); // a run of its own: the town may come at any moment and must not move anybody else's dice
 /** Lets the page breathe: goes on for `ms`, then waits for a quiet moment. */
 const easy = (ms) => { let t = performance.now(); return async () => { if (performance.now() - t < ms) return; await new Promise((r) => { (window.requestIdleCallback || ((f) => setTimeout(f, 30)))(r, { timeout: 120 }); }); t = performance.now(); }; };

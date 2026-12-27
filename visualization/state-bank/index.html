@@ -14,12 +14,67 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23f79a32'/%3E%3Ccircle cx='24' cy='8' r='5' fill='%23f79a32'/%3E%3Ccircle cx='16' cy='17' r='12' fill='%23f79a32'/%3E%3Cpath d='M16 6v5M11 7l1 4M21 7l-1 4' stroke='%23332433' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='11.5' cy='17' r='2.6' fill='%23221'/%3E%3Ccircle cx='20.5' cy='17' r='2.6' fill='%23221'/%3E%3Cellipse cx='16' cy='23' rx='5' ry='3.6' fill='%23fff3dc'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-ClZvZduo.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D6eEUyxz.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CbgZp-xB.css">
 </head>
 <body>
   <canvas aria-label="Loading Lalbagh"></canvas>
-  <div id="load"><div class="crest"></div></div>
+  <div id="load">
+    <picture><source media="(max-aspect-ratio: 79/100)" srcset="./assets/lalbagh-tall-6fxY2cGM.webp"><img src="./assets/lalbagh-wide-Bn_nrn0v.webp" alt="" fetchpriority="high" elementtiming="lalbagh"></picture>
+    <h1>Can you make it to State Bank?</h1>
+    <p class="pct" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><b>0</b><i>%</i></p>
+    <div class="way" aria-hidden="true"><span>Lalbagh</span><i><s></s><u class="crest"></u></i><span>State Bank</span></div>
+    <button type="button" class="go">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M14 9.8Q12 8.6 12 11V21Q12 23.4 14 22.2L22.5 17Q24 16 22.5 15Z" fill="currentColor"/>
+      </svg>
+      <span><small>Start at</small> <span>Lalbagh</span></span>
+    </button>
+    <p class="note" role="status"></p>
+  </div>
+  <script>(() => {
+const el = document.querySelector('#load'), bar = el.querySelector('.pct'), digits = bar.querySelector('b'), note = el.querySelector('.note');
+const part = { code: 30, street: 22, build: 22, paint: 18, light: 8 }, have = { code: 0, street: 0, build: 0, paint: 0, light: 0 };
+let over = false; const under = new Map(), asked = new URLSearchParams(location.search), go = el.querySelector('.go');
+let old = {}; try { old = JSON.parse(localStorage.getItem('kudla-roofs-v1')) || {}; } catch {  }
+if (old.chosen && old.place) { go.querySelector('small').textContent = 'Go on from'; go.querySelector('span span').textContent = old.place; }
+go.onclick = () => {
+loading.wanted = true; go.disabled = true; go.querySelector('small').textContent = 'Starting at';
+// A phone lets a page make sound only from within a tap.
+if (old.audio !== false && window.AudioContext) try { loading.sound = new AudioContext(); loading.sound.resume().catch(() => {}); } catch {  }
+if (loading.ready) document.querySelector('#again').click();
+};
+const show = () => {
+const v = Math.floor(Object.keys(part).reduce((sum, k) => sum + part[k] * have[k], 0) + 1e-6);
+digits.textContent = v; bar.setAttribute('aria-valuenow', v); el.style.setProperty('--at', v / 100);
+};
+const loading = window.loading = {
+set(name, share) { if (over) return; have[name] = Math.max(have[name], Math.min(1, share || 0)); show(); },
+async code(address, bytes) {
+try {
+const from = (await fetch(address)).body.getReader();
+for (let n = 0; ;) { const { done, value } = await from.read(); if (done) break; n += value.length; loading.set('code', n / bytes); }
+} catch {  }
+try { await import(new URL(address, document.baseURI).href); } catch (e) { console.error(e); loading.fail(); }
+},
+async first({ low, mid, high, people }) {
+const phone = asked.has('look') ? asked.get('look') === 'phone' : matchMedia('(pointer:coarse)').matches;
+const n = asked.has('level') ? +asked.get('level') : [0, 1, 2].includes(old.detail) ? old.detail : phone ? +(navigator.deviceMemory >= 6 && navigator.hardwareConcurrency >= 6) : 2;
+const ask = (address) => { const url = new URL(address, document.baseURI).href, r = fetch(url); r.catch(() => {}); under.set(url, r); };
+if (people[n]) ask(people[n]);
+// Whoever was here before has these very streets already (diskCache in street.js).
+for (const [address, key] of [low, mid, high][n] || []) (async () => {
+const kept = await window.caches?.match(new URL(key, document.baseURI).href).catch(() => null);
+if (kept?.headers.get('X-Street-File') !== new URL(address, document.baseURI).href) ask(address);
+})();
+},
+early(address) { const url = new URL(address, document.baseURI).href, r = under.get(url); under.delete(url); return r; },
+done() { if (over) return; for (const k in part) loading.set(k, 1); over = true; el.classList.add('gone'); setTimeout(() => { el.hidden = true; }, 520); },
+fail() { if (over) return; over = true; el.classList.add('bad'); note.textContent = 'The game could not load. Check the connection and reload the page.'; },
+};
+})();
+loading.code("./assets/index-oPC1Ry79.js", 1601889);
+loading.first({"low":[["./assets/l2616-fYyVnJ_m.bin","./assets/tramline-cache/low/l2616.bin"],["./assets/l2712-CHe8KEwB.bin","./assets/tramline-cache/low/l2712.bin"],["./assets/l2810-BZZB3HxH.bin","./assets/tramline-cache/low/l2810.bin"]],"mid":[["./assets/m2810-y225Dp3R.bin","./assets/tramline-cache/mid/m2810.bin"],["./assets/m2906-DG7qNcTp.bin","./assets/tramline-cache/mid/m2906.bin"],["./assets/m2712-Dv1k9VTw.bin","./assets/tramline-cache/mid/m2712.bin"],["./assets/m3002-D4AX9V-b.bin","./assets/tramline-cache/mid/m3002.bin"]],"high":[["./assets/2810-BUV2FgNX.bin","./assets/tramline-cache/2810.bin"],["./assets/2906-X9XYthfn.bin","./assets/tramline-cache/2906.bin"],["./assets/2712-DemANMc5.bin","./assets/tramline-cache/2712.bin"],["./assets/3002-VSDqHzX2.bin","./assets/tramline-cache/3002.bin"]],"people":["./assets/people0-D-FZQYsS.bin","./assets/people1-3xuHlJcn.bin","./assets/people2-BCis9FnY.bin"]});</script>
   <header hidden>
     <div class="score"><div class="crest"></div><strong>0</strong></div>
     <div class="route"><span id="stop"></span><span id="metres"></span><i><b></b></i></div>
