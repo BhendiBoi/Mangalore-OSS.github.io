@@ -1,13 +1,7 @@
 // What a map file has no field for yet: marks on the ground and vehicles that stood there. added.js puts it on top of place.json.
 // Read from the Street View positions of 2022 to 2025 whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off.
 import { place, compass } from './line.js';
-const EARTH = 'rgba(152,118,90,.85)', DUST = 'rgba(150,120,94,.75)', GREEN = 'rgba(92,102,56,.6)', GREY = 'rgba(150,143,132,.8)', DARK = 'rgba(58,58,60,.38)', STRIP = 'rgba(158,136,112,.62)', BRICK = 'rgba(158,122,102,.75)', RED = 'rgba(158,110,82,.82)';
-const run = (pts) => pts.map(([s, t]) => place(s, t)), patch = (c, ...pts) => ({ k: 'patch', pts: run(pts), c }), strip = (c, a, b, l, r, step = 9) => { const n = Math.max(1, Math.round((b - a) / step)), S = Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n); return patch(c, ...S.map((s, i) => [s, l + (i % 2) * 0.5]), ...S.reverse().map((s) => [s, r])); };
-/** A long strip in pieces of 60 m, so that it follows the bend and each square of the ground takes only its own. */
-const long = (c, a, b, l, r) => { const o = []; for (let s = a; s < b - 0.5; s += 60) o.push(strip(c, s, Math.min(b, s + 60), l, r)); return o; };
-const paint = (list, t, w, a) => list.map(([p, q]) => ({ k: 'paint', pts: run([[p, t], [(p + q) / 2, t], [q, t]]), w, a }));
-const pieces = (a, b, len, gap) => { const o = []; for (let s = a; s < b - 1; s += len + gap) o.push([s, Math.min(b, s + len)]); return o; };
-const silt = (a, b, t, w, c) => { const o = []; for (let s = a; s < b - 1; s += 50) o.push({ k: 'silt', pts: run([[s, t], [s + 25 < b ? s + 25 : b, t], [Math.min(b, s + 50), t]]), w, c }); return o; };
+import { EARTH, DUST, GREEN, GREY, DARK, STRIP, BRICK, RED, run, patch, strip, long, paint, pieces, silt } from './marks.js';
 const marks = [
   // west: earth beside the asphalt, yards, green where nobody drives, the paved strip north of Fisheries Road
   ...long(EARTH, 358, 706, -12.6, -9.8), strip(STRIP, 706, 764, -15.4, -9.8), strip(STRIP, 764, 790, -14, -9.8), ...long(EARTH, 790, 858, -12, -9.8), patch(DUST, [384, -11], [399.6, -11], [399, -23.6], [385, -23.6]), patch(GREEN, [358, -12.8], [384, -12.8], [384, -60], [358, -60]), patch(GREEN, [400, -13], [411.6, -13], [411.6, -27], [400, -27]), patch(DUST, [425, -11], [485, -11], [485, -25], [425, -22.8]), patch(GREEN, [437, -24], [444, -24], [444, -60], [437, -60]), patch(GREEN, [468, -40], [484, -40], [484, -70], [468, -70]),

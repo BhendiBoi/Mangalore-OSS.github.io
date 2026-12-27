@@ -83,7 +83,7 @@ export const southRow = (j) => j <= -6, southSoon = (n) => n < -240;
 /** The same for the houses between Lalbagh and the mall (src/places/mgroad.mall.build.js): which squares need the code, i, j = column and row of 120 m squares, and from where on it is fetched. */
 export const mallSquare = (i, j) => i >= -5 && i <= -3 && j >= 8 && j <= 11 /* further north are other streets, which need nothing of it */, mallSoon = (e, n) => Math.hypot(e + 470, n - 1090) < 460;
 /** The same for Jail Road and the far view of MG Road beyond the jail: from Bunts Hostel, Court Road and City Centre nobody sees it. */
-export const northSquare = (e, n) => n > 330 || (n > 110 && e < 0), /** the ground there, laid within sight of whoever comes */ northTile = (e, n) => e < 0 && (n > 160 || (n > 110 && e < -400)), nearNorth = (e, n) => n > -190 && e < -130;
+export const northSquare = (e, n) => n > 330 || (n > 110 && e < 0), /** the ground there, laid within sight of whoever comes */ northTile = (e, n) => e < 0 && (n > 160 || (n > 110 && e < -400)), nearNorth = (e, n) => (n > -190 && e < -130) || (n > 160 && e < 0); // the second half: whoever stands in Jail Road itself
 /** Which 32 m squares of walls a page needs (scripts/bake-walls.mjs): 1 on the route of the phones, 2 only on computers, 3 at State Bank, 0 nobody gets there. e, n = middle of the square. */
 export function wallsFor(e, n) { const D = 75, near = (o) => { const r = road(o.id), q = r.near(e, n); return q.d < D + Math.max(r.left, r.right) && q.s > (o.from ?? 0) - D && q.s < (o.to ?? r.length) + D; }; if (ALL.some((o) => PHONES(o) && near(o.id === 'ksr-2' ? { ...o, ...ENDS['ksr-2'] } : o))) return 1; /* the phones' part ends where it did before Hampankatta was opened */ return ALL.some(near) || onWay(e, n) > -D || onWay(e, n, V) > -D ? (n < WEST ? 3 : 2) : 0; }
 /** South of this line, at the clock tower, begins State Bank. Its walls are a file of their own (src/places/walls.west.js), fetched 400 m before anybody can get there, 24 s for a car at 60 km/h; a page that starts at Bunts Hostel does without it. */
@@ -117,13 +117,15 @@ export function backFar(e, n, ok) {
 }
 /** Where each closed end lies: {R, s, out}, out = 1 if the closed side is further along the road, -1 if it is back towards its start. */
 export const CLOSED = R.flatMap(({ r, a, b, sa, sb }) => [...(sa ? [{ R: r, s: a, out: -1 }] : []), ...(sb ? [{ R: r, s: b, out: 1 }] : [])]);
+/** A carriageway that leads up a ramp which is only a model (src/places/surathkal/flyover.js: a road has one height at each place). Barricades across it at its foot, from so many metres to so many to the right of the middle; the carriageway beside it goes on. Not an end of a road, so it is not in CLOSED. */
+const RAMPS = OPEN.some((o) => o.id === 'surathkal-4') && road('surathkal-4') ? [{ R: road('surathkal-4'), s: 68.5, out: 1, from: 0.9, to: 10.6 }] : [];
 /** Where a way for feet goes through a closed end: metres to the right of the middle of the road, or null. There the barricades leave a gap for one person, too narrow for anything on three or four wheels. */
 const footGap = (r, s) => { for (const { pts } of WALKS) for (let i = 1; i < pts.length; i++) { const [a, b] = pts[i - 1], x = pts[i][0] - a, y = pts[i][1] - b, L = Math.hypot(x, y); for (let q = 0; q < L; q += 0.5) { const o = r.near(a + x * q / L, b + y * q / L); if (Math.abs(o.s - s) < 0.4 && o.d < (o.r > 0 ? r.right : r.left)) return o.r; } } return null; };
 /** Barricades across the closed ends, a little uneven, leaving the lanes of the passing traffic free. paths = the lines vehicles follow. */
 export function barriers(paths, busy = (e, n) => LAMPS_ALL.some((l) => Math.hypot(l.e - e, l.n - n) < 0.7)) {
   const P = Object.values(paths).flatMap((p) => p.p), out = []; let k = 0; const j = (a, b) => { k += 1; const f = Math.sin(k * 78.233) * 43758.5453; return a + (b - a) * (f - Math.floor(f)); };
-  for (const { R: r, s, out: o } of CLOSED) { const near = P.filter(([e, n]) => { const c = r.at(s); return Math.hypot(e - c[0], n - c[1]) < 30; }); let gap = footGap(r, s);
-    for (let x = -r.left - 1.4; x < r.right + 1.4; x += 0.35) { const w = j(1.45, 1.75), at = s + j(-0.55, 0.55), c = r.at(Math.max(0, Math.min(r.length, at)), x + w / 2), yaw = c[3] + (o > 0 ? 0 : Math.PI) + j(-0.16, 0.16); // it faces the open side
+  for (const { R: r, s, out: o, from: x0 = -r.left - 1.4, to: x1 = r.right + 1.4 } of [...CLOSED, ...RAMPS]) { const near = P.filter(([e, n]) => { const c = r.at(s); return Math.hypot(e - c[0], n - c[1]) < 30; }); let gap = footGap(r, s);
+    for (let x = x0; x < x1; x += 0.35) { const w = j(1.45, 1.75), at = s + j(-0.55, 0.55), c = r.at(Math.max(0, Math.min(r.length, at)), x + w / 2), yaw = c[3] + (o > 0 ? 0 : Math.PI) + j(-0.16, 0.16); // it faces the open side
       const u = [Math.cos(yaw), -Math.sin(yaw)], ends = [-w / 2, -w / 4, 0, w / 4, w / 2].map((t) => [c[0] + u[0] * t, c[1] + u[1] * t]);
       if (ends.some(([e, n]) => near.some((q) => Math.hypot(q[0] - e, q[1] - n) < 2.15) || busy(e, n))) continue; out.push({ road: r.id, e: c[0], n: c[1], yaw, w, kind: out.length % 3 }); const on = j(0.1, 0.7); x += w + on; if (gap !== null && x > gap - 0.6) { x += 0.9 - on; gap = null; } } }
   return out;

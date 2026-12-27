@@ -229,8 +229,11 @@ A part never decides **where** something stands. That comes from your picture. N
 | Metal box for wires or meters | `cabinets: [{ e, n, w, d, h, up, deg, x, z }]` | size, how high it hangs, where the door faces; `open`; `mast` = height of the steel mast it hangs on | `src/route/props.js` |
 | Street light | `lamps: [{ e, n, H, arm, double, warm }]` | height, arm, one or two heads | `src/route/props.js` |
 | Poles with their wires | `poles: [[e, n], ...]` | in the order of the wires | `src/route/props.js` |
-| Wall, fence, hedge, railing, gate | `walls`, `rails`, `gates` | height, thickness, stone, cap, fence, hedge | `src/route/props.js` |
+| Transformer between two poles | `transformers: [{ a, b, H }]` | height of the poles | `src/route/props.js` |
+| Wall, fence, hedge, railing, gate | `walls`, `rails`, `gates` | height, thickness, stone, cap, fence, hedge, pillars (`piers`), a band of lattice blocks (`band`) | `src/route/props.js` |
+| Closed gate | `gates: [{ a, b, h, leaf }]`, or `kind: "gate"` among the `walls` of `place.json` | leaf `bars` `planks` `sheet` `none`; posts, arch, spikes | `src/route/props.js` |
 | Hoarding | `hoardings: [{ a, b, h0, h, art }]` | pictures in `src/route/art.js`, all invented | `src/route/props.js` |
+| Notice board on two posts | `boards: [{ a, b, y, h, text }]` | height over the ground, colours, second line | `src/route/props.js` |
 | Ordinary building | `buildings: [{ p, fl, style, roof, shops }]` | `punched` `highwindow` `ribbon` `balcony` `fins` `grid` `glass` `chequer` `panels` `arch` `pilaster` `verandah` `blank` | `src/route/facade.js` |
 | Open shop with its goods, or a shutter | `shop(k, x, y, w, h, trade)` | `stores` `nuts` `bakery` `chips` `wine` `juice` `auto` `paint` `cloth` `medical` `mobile`, `false` | `src/route/goods.js` |
 | Window, glass wall, air conditioner, tank, phone mast | `win` `glaze` `ac` `tank` `mast` | size, bars, colours | `src/route/parts.js` |

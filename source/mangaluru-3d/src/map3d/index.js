@@ -8,7 +8,7 @@ import CITY from '../data/city.json';
 import DONE from '../../../../data/mangaluru-3d/progress.json';
 import { pieces, nearest, stands, above, says as answer, RANK, AREAS } from './go.js';
 /** The name of a street; far outside the city with the place it lies in, because NH 66 alone says nothing. */
-const full = ({ q, e, n }) => { if (!q.name || Math.hypot(e, n) < 5000) return q.name; const near = AREAS.map((p) => [Math.hypot(p.e - e, p.n - n), p.name]).sort((x, y) => x[0] - y[0])[0]; return !near || near[0] > 2500 || q.name.includes(near[1]) ? q.name : `${q.name}, ${near[1]}`; };
+const full = ({ q, e, n }) => { if (!q.name || Math.hypot(e, n) < 5000) return q.name; const near = AREAS.map((p) => [Math.hypot(p.e - e, p.n - n), p.of || p.name]).sort((x, y) => x[0] - y[0])[0]; return !near || near[0] > 2500 || q.name.includes(near[1]) ? q.name : `${q.name}, ${near[1]}`; };
 import { LAYERS, VIEWS, houses } from './layers.js';
 import { icon } from '../ui/icons.js';
 import { LEAN } from '../lean.js';

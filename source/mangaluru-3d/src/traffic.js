@@ -219,8 +219,8 @@ export function parking(EDGE, lamps = LAMPS_ALL, paths = null, raw = false /* as
   add('mpv', 23.6, 5.5, 88 * deg, 4.395, 1.735, { color: '#e9eae9' }); 
   // ---- along the routes: [road, side, from, to, what] from the place data
   const CARS = [['hatch', 3.85, 1.735], ['suv', 4, 1.79], ['tall', 3.655, 1.62], ['sedan', 3.995, 1.735], ['hatch', 3.85, 1.735], ['mpv', 4.395, 1.735], ['bigsuv', 4.33, 1.82]], TONE = ['#dfe1e0', '#8b9298', '#23262b', '#8e1c1e', '#d9dbdb', '#5f7f9e'];
-  /** A place with a seed of its own (hosabettu/street.js) draws its vehicles from that, so that adding it moves no vehicle anywhere else. */
-  const drawn = function* () { for (const p of PLACES) { const kept = seed; if (p.seed) seed = p.seed; yield p; if (p.seed) seed = kept; } };
+  /** A place with a seed of its own (hosabettu/street.js) draws its vehicles from that, so that adding it moves no vehicle anywhere else. On phones, where it is closed, its vehicles are left out. */
+  const drawn = function* () { for (const p of PLACES) { if (p.seed && LEAN.on) continue; const kept = seed; if (p.seed) seed = p.seed; yield p; if (p.seed) seed = kept; } };
   for (const p of drawn()) for (const [id, side, a, b, what] of p.parked || []) {
     const R = road(id), sg = side === 'L' ? -1 : 1, half = sg < 0 ? R.left : R.right, foot = sg < 0 ? R.foot.l : R.foot.r, kept = foot && a < (foot.to ?? 1e9);
     for (let s = a; s < b;) {

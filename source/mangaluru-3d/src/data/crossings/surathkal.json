@@ -1,0 +1,52 @@
+[
+  {
+    "id": "surathkal-x1",
+    "kind": "zebra-crossing",
+    "road": "NH 66",
+    "what": "Northbound carriageway, south of the opening of the divider at the junction: white bars",
+    "lon": 74.8016792,
+    "lat": 12.9855402,
+    "to": [
+      74.8017556,
+      12.9855572
+    ],
+    "width_m": 3,
+    "bars": 9,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Bk6gCzFfzkUY_qrCgqVuNg&heading=166&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  },
+  {
+    "id": "surathkal-x2",
+    "kind": "zebra-crossing",
+    "road": "NH 66",
+    "what": "Southbound carriageway, north of the opening of the divider at the junction: white bars",
+    "lon": 74.8016899,
+    "lat": 12.985882,
+    "to": [
+      74.8017691,
+      12.9859028
+    ],
+    "width_m": 3,
+    "bars": 9,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fvh-SC4SEx8wKLs60KRTCg&heading=346&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]
