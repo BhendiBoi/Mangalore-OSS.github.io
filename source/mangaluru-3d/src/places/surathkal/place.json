@@ -10396,13 +10396,13 @@
         "code_id": "skmall",
         "name": "Unfinished building of concrete",
         "kind": "building",
-        "storeys": 3,
-        "ground_floor_height_m": 3.9,
-        "floor_height_m": 3.1,
-        "height_m": 13,
+        "storeys": 2,
+        "ground_floor_height_m": 4.4,
+        "floor_height_m": 4.2,
+        "height_m": 9.4,
         "basis_front": "measured",
         "basis_depth": "estimated",
-        "basis_height": "measured",
+        "basis_height": "estimated",
         "draw": {
           "model": true
         },
