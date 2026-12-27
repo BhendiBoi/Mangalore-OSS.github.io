@@ -32,5 +32,6 @@ import iddya from './iddya.json' with { type: 'json' };
 import surathkal from './surathkal.json' with { type: 'json' };
 import carstreetcross from './carstreetcross.json' with { type: 'json' };
 import carstreetnorth from './carstreetnorth.json' with { type: 'json' };
+import templesquare from './templesquare.json' with { type: 'json' };
 /** All records, with e and n in metres added (and to: the other end, for a stretch). */
-export const STREET = [court, courts, hampankatta, clocktower, mgroad, maidan, stand, balmatta, groundMgroad, groundKsrao, groundJyoti, groundBunts, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, jailroad, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, carstreetcross, carstreetnorth].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });
+export const STREET = [court, courts, hampankatta, clocktower, mgroad, maidan, stand, balmatta, groundMgroad, groundKsrao, groundJyoti, groundBunts, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, jailroad, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, carstreetcross, carstreetnorth, templesquare].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });

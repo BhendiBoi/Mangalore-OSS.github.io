@@ -1,0 +1,171 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "templesquare",
+  "place": {
+    "id": "templesquare",
+    "name": "Temple Square",
+    "about": "Temple Square in the old town, about 40 m by 45 m: a great old tree in a round stone wall, rows of black bollards, cast iron lamps on stone bases, the front of the temple in the east, an old bank house in the north and shop houses in the west.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-27"
+    },
+    "views": [
+      {
+        "id": "templesquare",
+        "name": "Temple Square, the great tree",
+        "lon": 74.8382645,
+        "lat": 12.8697498,
+        "heading_deg": 335
+      },
+      {
+        "id": "templesquare-temple",
+        "name": "Temple Square, the temple front",
+        "lon": 74.8382359,
+        "lat": 12.8701303,
+        "heading_deg": 80
+      },
+      {
+        "id": "templesquare-west",
+        "name": "Temple Square, the shop houses",
+        "lon": 74.8381161,
+        "lat": 12.8699251,
+        "heading_deg": 265
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-square-south",
+        "type": "street-view",
+        "title": "Street View, Temple Square, south edge",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oM1WGxQ-SuzE28tezKsbEg&viewpoint=12.8697498,74.8382645&heading=50&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          50,
+          275,
+          330
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-square-west",
+        "type": "street-view",
+        "title": "Street View, Temple Square, west side",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=v8hZopS9mGgE7Gk0JYHJKg&viewpoint=12.8699251,74.8381161&heading=90&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          90,
+          265,
+          335
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-square-north",
+        "type": "street-view",
+        "title": "Street View, Temple Square, north side",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EvcqExFNwDwRfyLjL62zzQ&viewpoint=12.8701303,74.8382359&heading=0&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-square-east",
+        "type": "street-view",
+        "title": "Street View, Temple Square, east side",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1Lsi1RCigfWbXvrikova7w&viewpoint=12.8699673,74.838366&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          20,
+          90,
+          290
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-square",
+        "type": "map",
+        "title": "OpenStreetMap, area 132058602, the ways round it and the houses beside them",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/132058602",
+        "date_looked": "2026-12-27",
+        "licence": "ODbL 1.0. Used for the course of the roads and the outlines of the houses, moved 2.5 m east and 5.5 m north to fit the pictures."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture shows the square at night or in the rain. Backs and depths of the buildings, the species of the great tree, the temple beyond its street front and the roads beyond their mouths are open. Names on boards are not copied; the figures on the temple front are only hinted at."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381597,12.8696676],[74.8381566,12.8696877],[74.8381534,12.8697078],[74.8381496,12.8697309],[74.838146,12.8697514],[74.8381418,12.8697738],[74.8381377,12.8697974],[74.8381339,12.8698213],[74.8381303,12.8698461],[74.8381267,12.8698719],[74.8381238,12.8698973],[74.8381219,12.8699207],[74.8381218,12.8699478],[74.8381232,12.8699723],[74.8381247,12.8699967]]},"properties":{"layer":"roads","code_id":"templesquare-1","name":"Temple Square","kind":"road","surface":"asphalt","width_left_m":6.2,"width_right_m":5.8,"line_heights_m":[-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-square-south","sv-square-west","osm-square"],"draw":{"slab":false,"grey":0.42,"verge":0.3},"note":"West side of the square: cars stand before the shops on the left, bollards mark the island on the right. Heights: Street View gives 36 and 37 m, whole metres only; kept level at the end of carstreetnorth, -2.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381247,12.8699967],[74.8381299,12.8700186],[74.8381349,12.8700404],[74.8381431,12.8700609],[74.8381559,12.87008],[74.8381717,12.8700978],[74.8381892,12.8701115],[74.8382077,12.8701197],[74.838228,12.870124],[74.83825,12.8701269],[74.8382746,12.8701287],[74.838301,12.8701291],[74.8383274,12.8701296]]},"properties":{"layer":"roads","code_id":"templesquare-2","name":"Temple Square","kind":"road","surface":"asphalt","width_left_m":4.2,"width_right_m":4.6,"line_heights_m":[-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-square-west","sv-square-north","osm-square"],"draw":{"slab":false,"grey":0.42,"verge":0.3},"note":"North side of the square, before the old bank house. Heights: Street View gives 36 and 37 m, whole metres only; kept level at the end of carstreetnorth, -2.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8383606,12.8700871],[74.8383617,12.8700634],[74.8383629,12.8700402],[74.838364,12.8700168],[74.8383648,12.8699923],[74.8383652,12.8699659],[74.8383651,12.8699451],[74.8383648,12.8699221],[74.8383644,12.8698982],[74.8383637,12.8698744],[74.8383629,12.8698515],[74.8383619,12.8698304],[74.8383606,12.8698123],[74.8383564,12.8697812],[74.8383511,12.8697588],[74.8383458,12.8697363]]},"properties":{"layer":"roads","code_id":"templesquare-3","name":"Temple Square","kind":"road","surface":"concrete","width_left_m":3.3,"width_right_m":3.3,"line_heights_m":[-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-square-east","sv-square-south","osm-square"],"draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"East side of the square, narrow between the temple shops and the row of motorcycles. Heights: Street View gives 36 and 37 m, whole metres only; kept level at the end of carstreetnorth, -2.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381247,12.87006],[74.8381032,12.8700712],[74.8380818,12.8700827],[74.8380601,12.8700935],[74.8380381,12.8701025],[74.8380154,12.8701088],[74.8379924,12.8701133],[74.8379691,12.8701169],[74.837946,12.8701205],[74.8379229,12.8701242],[74.8378999,12.8701277],[74.8378769,12.8701308],[74.8378538,12.8701341],[74.8378308,12.8701373],[74.8378077,12.8701405],[74.8377847,12.8701436],[74.8377617,12.8701467]]},"properties":{"layer":"roads","code_id":"templesquare-4","name":"Car Street","kind":"road","surface":"asphalt","width_left_m":4.5,"width_right_m":4.5,"line_heights_m":[-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-square-west","osm-square"],"draw":{"slab":false,"grey":0.42,"verge":0.3},"note":"Mouth of Car Street; only its first metres are drawn. Heights: Street View gives 36 and 37 m, whole metres only; kept level at the end of carstreetnorth, -2.4 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8380902,12.8696774],[74.8380869,12.8696974],[74.8380832,12.8697201],[74.8380798,12.8697399],[74.8380756,12.8697624],[74.8380713,12.8697868],[74.8380674,12.8698116],[74.8380637,12.869837],[74.83806,12.8698637],[74.8380568,12.869891],[74.8380547,12.8699181],[74.8380545,12.8699494],[74.8380561,12.8699762],[74.8380576,12.8700006]]},"properties":{"layer":"footpaths","kind":"footpath","road":"templesquare-1","side":"left","width_m":2.1,"material":"paver","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-square-south","sv-square-west"],"note":"Grey and pink blocks before the shops, black bollards at the edge."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8381691,12.8701551],[74.8381925,12.8701652],[74.8382197,12.8701712],[74.838245,12.8701745],[74.8382724,12.8701765],[74.8383001,12.870177],[74.8383266,12.8701775]]},"properties":{"layer":"footpaths","kind":"footpath","road":"templesquare-2","side":"left","width_m":2.1,"material":"paver","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-square-north"],"note":"Grey and pink blocks before the old bank house, kerb in black and yellow."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380547,12.8699352]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.5,"heads":1,"arm_deg":90,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west"],"note":"Black cast post with a lantern before the shops."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380556,12.8697851]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.5,"heads":1,"arm_deg":90,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-south"],"note":"Black cast post with a lantern before the shops."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8380501,12.8700111]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.5,"heads":1,"arm_deg":90,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west"],"note":"Black cast post with a lantern before the shops, near the corner of Car Street."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.838203,12.8701703]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.5,"heads":1,"arm_deg":180,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north"],"note":"Red-brown cast post with golden ornaments before the old bank house."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8382943,12.8701757]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.5,"heads":1,"arm_deg":180,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north"],"note":"Red-brown cast post with golden ornaments at the corner of the old bank house."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8382298,12.8699976]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.6,"heads":2,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-east","sv-square-north"],"note":"Red-brown cast column with several lanterns (two is the most the form takes) on a stone base, north of the tree."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383071,12.8697833]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.6,"heads":2,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-south","sv-square-west"],"note":"Red-brown cast column with several lanterns (two is the most the form takes) on a stone base, at the south end of the square."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8382251,12.869918]},"properties":{"layer":"trees","kind":"banyan","drawn_size":1.75,"height_m":18,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-square-south","sv-square-north"],"note":"The great tree of the square, a thick trunk of many roots in a round stone wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383145,12.8700527]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.38,"height_m":4.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-east"],"note":"Small tree in the fenced plot."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8385909,12.869749]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-south"],"note":"Behind the low shops."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8382703,12.8700817],[74.8383293,12.8700753],[74.838332,12.8699967],[74.8382758,12.8699985]]},"properties":{"layer":"walls","kind":"fence","height_m":1.5,"thickness_m":0.05,"material":"steel","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north","sv-square-east"],"note":"Iron fence round a small plot in the north-east of the square."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8382758,12.8699985],[74.8382703,12.8700817]]},"properties":{"layer":"walls","kind":"fence","height_m":1.5,"thickness_m":0.05,"material":"steel","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north","sv-square-east"],"note":"West side of the iron fence round a small plot in the north-east of the square."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380381,12.8698195],[74.838403,12.8698195],[74.838403,12.8701811],[74.8380381,12.8701775],[74.8380381,12.8698195]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-square-south","sv-square-west","sv-square-north","sv-square-east"],"note":"The open square: concrete, cars and motorcycles in rows round the great tree."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383366,12.8701811],[74.8384048,12.8701811],[74.8384048,12.8706349],[74.838285,12.8706349],[74.8382841,12.8702796],[74.8383035,12.8701938],[74.8383237,12.8701811],[74.8383366,12.8701811]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-square-north"],"note":"Mouth of the road to the north, along the temple; only its first metres are drawn."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8377617,12.8701034],[74.837946,12.870078],[74.8380381,12.8700618],[74.8380381,12.8701766],[74.8380197,12.8701766],[74.8380141,12.8702823],[74.8378584,12.8702769],[74.8377617,12.8702588],[74.8377617,12.8701034]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-square-west"],"note":"Mouth of Car Street."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380381,12.8696893],[74.8380372,12.8699162],[74.8379266,12.8699158],[74.8379275,12.8696889],[74.8380381,12.8696893]]]},"properties":{"layer":"buildings","code_id":"tstiled","name":"Long tiled shop house on the west side, large boards on its roof","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":2.6,"height_m":7.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west","sv-square-south","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8380372,12.869918],[74.8380344,12.8700455],[74.8378502,12.8700417],[74.8378529,12.8699142],[74.8380372,12.869918]]]},"properties":{"layer":"buildings","code_id":"tsflat","name":"Cream shop block with brown brick pilasters","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":7.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west","sv-square-south","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381837,12.8701856],[74.8382998,12.8701929],[74.8382939,12.8702831],[74.8381778,12.8702758],[74.8381837,12.8701856]]]},"properties":{"layer":"buildings","code_id":"tsbank","name":"Old bank house with arched window niches and a tiled roof between its floors","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":2.9,"height_m":8,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838027,12.8701775],[74.8381597,12.8701847],[74.8381495,12.8703652],[74.8380168,12.870358],[74.838027,12.8701775]]]},"properties":{"layer":"buildings","code_id":"tsbook","name":"Tall book shop, grey metal front with a curved top and a clock","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":4,"height_m":15,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west","sv-square-east","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384076,12.8702805],[74.8383984,12.8700229],[74.8385273,12.8700185],[74.8385365,12.8702761],[74.8384076,12.8702805]]]},"properties":{"layer":"buildings","code_id":"tstemple","name":"Temple front, white with pink-red lines, a small tower over the door","kind":"building","storeys":2,"ground_floor_height_m":5.8,"floor_height_m":4.6,"height_m":11.1,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north","sv-square-east","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383969,12.8700211],[74.8383957,12.8699867],[74.8384786,12.869984],[74.8384798,12.8700183],[74.8383969,12.8700211]]]},"properties":{"layer":"buildings","code_id":"tsside","name":"Side wall of the temple halls","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":7,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-east","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384011,12.8699786],[74.8384122,12.8698267],[74.838482,12.8698316],[74.838471,12.8699835],[74.8384011,12.8699786]]]},"properties":{"layer":"buildings","code_id":"tsjuice","name":"Low tiled shops before the temple hall, a sheet canopy over the road side","kind":"building","storeys":1,"ground_floor_height_m":3.4,"floor_height_m":3,"height_m":5,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-east","sv-square-south","osm-square"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384841,12.8700202],[74.8384914,12.8698123],[74.8387309,12.8698204],[74.8387235,12.8700284],[74.8384841,12.8700202]]]},"properties":{"layer":"buildings","code_id":"tshall","name":"Temple hall under a large sheet roof","kind":"building","storeys":2,"ground_floor_height_m":5,"floor_height_m":4,"height_m":11,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-south","sv-square-east","osm-square"],"draw":{"style":"highwindow","roof":"gable","wall":"#e6e0d6","trim":"#b9b2a4","roofc":"#55585a","bay":4,"old":0.2}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.837863,12.8702787],[74.8379994,12.8702842],[74.8379957,12.8703745],[74.8378593,12.8703691],[74.837863,12.8702787]]]},"properties":{"layer":"buildings","code_id":"tsbrown","name":"Brown five-storey block beside Car Street","kind":"building","storeys":5,"ground_floor_height_m":3.6,"floor_height_m":3.3,"height_m":17,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west","osm-square"],"draw":{"style":"punched","roof":"flat","wall":"#a8654c","trim":"#c9a890","bay":2.4,"old":0.3}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8377617,12.8702607],[74.8378538,12.8702715],[74.8378428,12.8703613],[74.8377507,12.8703504],[74.8377617,12.8702607]]]},"properties":{"layer":"buildings","code_id":"tscream","name":"Cream block beside Car Street","kind":"building","storeys":4,"ground_floor_height_m":3.6,"floor_height_m":3.1,"height_m":13,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-west","osm-square"],"draw":{"style":"balcony","roof":"flat","wall":"#d5cab4","trim":"#a89c88","bay":3,"old":0.35}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382961,12.8706439],[74.8384067,12.8706439],[74.8384067,12.8707072],[74.8382961,12.8707072],[74.8382961,12.8706439]]]},"properties":{"layer":"buildings","code_id":"tsgate","name":"Pink-red and white gate house at the end of the road to the north","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.4,"height_m":11,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-east","osm-square"],"draw":{"style":"arch","roof":"flat","wall":"#c98a80","trim":"#efe6da","bay":2.4,"old":0.2}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8382814,12.8702869],[74.838274,12.8704948],[74.8382003,12.8704923],[74.8382077,12.8702844],[74.8382814,12.8702869]]]},"properties":{"layer":"buildings","code_id":"tsvt","name":"Old tiled houses along the road to the north","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":7.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-square-north","osm-square"],"draw":{"style":"punched","roof":"tile","wall":"#d9cdb6","trim":"#6a4734","bay":2.8,"old":0.5}}}
+  ]
+}
