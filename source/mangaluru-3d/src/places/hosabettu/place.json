@@ -1576,12 +1576,8 @@
             12.9731634
           ],
           [
-            74.8048243,
-            12.9731302
-          ],
-          [
-            74.8052385,
-            12.9731205
+            74.8046638,
+            12.9731622
           ]
         ]
       },
@@ -1596,7 +1592,6 @@
         "line_heights_m": [
           -15.6,
           -15.6,
-          -15.6,
           -15.6
         ],
         "basis_line": "measured",
@@ -1609,7 +1604,7 @@
           "sv-e31",
           "aerial-2"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {
@@ -9069,60 +9064,6 @@
         "coordinates": [
           [
             [
-              74.8048109,
-              12.973102
-            ],
-            [
-              74.8048261,
-              12.973022
-            ],
-            [
-              74.8049529,
-              12.9730452
-            ],
-            [
-              74.8049377,
-              12.9731252
-            ],
-            [
-              74.8048109,
-              12.973102
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "buildings",
-        "code_id": "hblanes",
-        "name": "Shops along Shivagiri Nagar Road",
-        "kind": "building",
-        "storeys": 2,
-        "ground_floor_height_m": 3.4,
-        "floor_height_m": 3,
-        "basis_front": "estimated",
-        "basis_depth": "estimated",
-        "basis_height": "estimated",
-        "draw": {
-          "style": "balcony",
-          "roof": "flat",
-          "wall": "#d8c8ae",
-          "trim": "#a5553f",
-          "bay": 3
-        },
-        "seen": "yes",
-        "sources": [
-          "sv-e31"
-        ],
-        "note": "Behind the office building; only their boards can be seen."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               74.8046491,
               12.973313
             ],
@@ -9166,62 +9107,6 @@
           "sv-e31"
         ],
         "note": "Cream walls, a small shop at its south end."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              74.8049736,
-              12.9733178
-            ],
-            [
-              74.8049941,
-              12.9732204
-            ],
-            [
-              74.8050843,
-              12.9732387
-            ],
-            [
-              74.8050638,
-              12.9733361
-            ],
-            [
-              74.8049736,
-              12.9733178
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "buildings",
-        "code_id": "hbwh3",
-        "name": "White house with three floors",
-        "kind": "building",
-        "storeys": 3,
-        "ground_floor_height_m": 3.4,
-        "floor_height_m": 3.1,
-        "height_m": 10.6,
-        "basis_front": "estimated",
-        "basis_depth": "estimated",
-        "basis_height": "estimated",
-        "draw": {
-          "style": "balcony",
-          "roof": "overhang",
-          "wall": "#e4dfd2",
-          "trim": "#9a8a78",
-          "bay": 3.4,
-          "old": 0.4
-        },
-        "seen": "yes",
-        "sources": [
-          "sv-e31",
-          "sv-e32"
-        ]
       }
     },
     {

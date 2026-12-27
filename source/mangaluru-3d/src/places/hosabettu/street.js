@@ -2,6 +2,8 @@
 // Read from the Street View positions of 2022 to 2025 whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off.
 import { place, compass } from './line.js';
 import { EARTH, DUST, GREEN, GREY, DARK, STRIP, BRICK, RED, run, patch, strip, long, paint, pieces, silt } from './marks.js';
+import { upTo } from '../sideroads/line.js';
+import { way as shivagiri } from '../shivagiri/street.js';
 const marks = [
   // west: earth beside the asphalt, yards, green where nobody drives, the paved strip north of Fisheries Road
   ...long(EARTH, 358, 706, -12.6, -9.8), strip(STRIP, 706, 764, -15.4, -9.8), strip(STRIP, 764, 790, -14, -9.8), ...long(EARTH, 790, 858, -12, -9.8), patch(DUST, [384, -11], [399.6, -11], [399, -23.6], [385, -23.6]), patch(GREEN, [358, -12.8], [384, -12.8], [384, -60], [358, -60]), patch(GREEN, [400, -13], [411.6, -13], [411.6, -27], [400, -27]), patch(DUST, [425, -11], [485, -11], [485, -25], [425, -22.8]), patch(GREEN, [437, -24], [444, -24], [444, -60], [437, -60]), patch(GREEN, [468, -40], [484, -40], [484, -70], [468, -70]),
@@ -28,5 +30,5 @@ export function withStreet(p) {
   for (const w of p.walls) { const m = w.map.material; if (m === 'laterite') w.mat = 'plaster'; /* the picture of the blocks turns nearly black in the shade */ w.color = m === 'plaster' ? '#d6d0c2' : m === 'concrete' ? '#8f8576' : m === 'laterite' ? '#a37a62' : w.map.kind === 'wall' ? '#a3a5a1' : w.color; }
   /* The survey of heights ends 800 m from the middle of the city; see ../honnakatte/street.js. The level land goes on here, the same height, and overlaps the pad of the place before. */
   const S = [345, 420, 500, 580, 660, 740, 820, 900, 1010], pads = [{ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h: p.roads[0].pts[0][2] }];
-  return Object.assign(p, { marks, standing, pads, seed: 6601 /* parked vehicles: src/traffic.js */ });
+  return Object.assign(p, { marks: upTo(marks, [shivagiri]), standing, pads, seed: 6601 /* parked vehicles: src/traffic.js */ });
 }
