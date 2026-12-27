@@ -2,12 +2,11 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-manasshettyn",
   "github": "manasshettyn",
-  "did": "Milagres Cross, Mother Theresa, Jail and L C Pai Road, 1,060 m",
+  "did": "Milagres Cross, Mother Theresa, Jail, L C Pai Rd, MG Road turns",
   "areas": [
     "milagres",
     "theresa",
     "jailroad",
-    "jailroadeast",
     "lcpairoad",
     "lcpairoadnorth",
     "lcpaibend"

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sarwin89",
   "github": "sarwin89",
-  "did": "Balmatta Cross, Bejai road 840 m, Station Rd, Car Street Cross",
+  "did": "Balmatta Cross, Bejai, Station & Jail Rd, Car St, Temple Square",
   "areas": [
     "balmattacross",
     "bejaikapikad",
@@ -13,7 +13,9 @@
     "stationroad",
     "kapikadnorth",
     "carstreetcross",
-    "carstreetnorth"
+    "carstreetnorth",
+    "jailroadeast",
+    "templesquare"
   ],
   "made_with": [
     {
