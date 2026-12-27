@@ -1843,16 +1843,8 @@
             13.0045006
           ],
           [
-            74.7946717,
-            13.004541
-          ],
-          [
-            74.7948372,
-            13.0045788
-          ],
-          [
-            74.7950252,
-            13.0046125
+            74.7946655,
+            13.0045386
           ]
         ]
       },
@@ -1867,9 +1859,7 @@
         "line_heights_m": [
           -3.58,
           -3.62,
-          -3.6,
-          -3.5,
-          -3.43
+          -3.6
         ],
         "basis_line": "measured",
         "basis_width": "measured",
@@ -1880,7 +1870,7 @@
           "sv-e173",
           "aerial-2"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {

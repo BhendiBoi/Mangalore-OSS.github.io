@@ -1,0 +1,146 @@
+[
+  {
+    "id": "munchurroad-1",
+    "kind": "no-footpath",
+    "what": "Munchur Road, left side as one leaves NH 66, 25 to 77 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7946673,
+    "lat": 13.0045474,
+    "to": [
+      74.7951291,
+      13.0046731
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-2",
+    "kind": "no-footpath",
+    "what": "Munchur Road, left side as one leaves NH 66, 77 to 129 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7951291,
+    "lat": 13.0046731,
+    "to": [
+      74.7955918,
+      13.0047968
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-3",
+    "kind": "no-footpath",
+    "what": "Munchur Road, left side as one leaves NH 66, 129 to 181 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7955918,
+    "lat": 13.0047968,
+    "to": [
+      74.7960532,
+      13.004924
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-4",
+    "kind": "no-footpath",
+    "what": "Munchur Road, left side as one leaves NH 66, 181 to 233 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7960532,
+    "lat": 13.004924,
+    "to": [
+      74.7965174,
+      13.0050428
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QiibyEOAF6_IJRS-BoLzgg&heading=20&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-5",
+    "kind": "no-footpath",
+    "what": "Munchur Road, right side as one leaves NH 66, 25 to 77 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.794682,
+    "lat": 13.0044951,
+    "to": [
+      74.7951441,
+      13.004621
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-6",
+    "kind": "no-footpath",
+    "what": "Munchur Road, right side as one leaves NH 66, 77 to 129 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7951441,
+    "lat": 13.004621,
+    "to": [
+      74.7956062,
+      13.0047444
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-7",
+    "kind": "no-footpath",
+    "what": "Munchur Road, right side as one leaves NH 66, 129 to 181 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7956062,
+    "lat": 13.0047444,
+    "to": [
+      74.7960679,
+      13.0048717
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "munchurroad-8",
+    "kind": "no-footpath",
+    "what": "Munchur Road, right side as one leaves NH 66, 181 to 233 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7960679,
+    "lat": 13.0048717,
+    "to": [
+      74.7965308,
+      13.0049902
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z2yUixPCLfH42yFeDaMXgw&heading=130&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
