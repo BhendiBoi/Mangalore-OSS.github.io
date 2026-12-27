@@ -24,6 +24,6 @@ for (const c of CLOSED) { const p = c.R.at(Math.max(0, Math.min(c.R.length, c.s 
     for (const how of Object.keys(LIMITS)) { tally[how] ||= [0, 0]; tally[how][1]++;
       if (how === 'walk') { const q = nearestStreet(end[0], end[1]); if (!q || room(q.e, q.n, 'walk') < 0.5) say(`on foot no way back from the end of ${c.R.id}`); else tally.walk[0]++; continue; }
       const q = laneBack(P, { e: end[0], n: end[1] }, how, () => true); if (!q) { console.log(`  ${how}: no lane leads back near the closed end of ${c.R.id}: back to the last good place instead`); continue; }
-      if (room(q.e, q.n, how) < 1) say(`${how} is set down outside at ${c.R.id}`); const d = Math.hypot(q.e - end[0], q.n - end[1]); if (d < 40 && turn(q.h, into) < 0.6) say(`${how} is set down facing the closed end of ${c.R.id}`); tally[how][0]++; } }
+      if (room(q.e, q.n, how) < 1) say(`${how} is set down outside at ${c.R.id}`); const d = Math.hypot(q.e - end[0], q.n - end[1]); if (d < 40 && turn(q.h, into) < 0.6 && turn(q.h, Math.atan2(end[0] - q.e, end[1] - q.n)) < 1.6 /* the end lies ahead, not behind: a road that forks off at a narrow angle runs almost beside the main road */) say(`${how} is set down facing the closed end of ${c.R.id}`); tally[how][0]++; } }
   for (const [how, [ok, all]] of Object.entries(tally)) console.log(`${how}: a way back from ${ok} of ${all} closed ends`); }
 console.log(bad ? bad + ' faults' : 'fence ok'); if (bad || !globalThis.matchMedia) process.exit(bad ? 1 : 0);

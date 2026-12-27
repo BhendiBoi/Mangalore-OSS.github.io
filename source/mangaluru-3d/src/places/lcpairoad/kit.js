@@ -1,4 +1,4 @@
-// Small helpers for the models along L C Pai Road, used by lcpairoad, lcpairoadnorth and lcpaibend. Nothing here says where something stands.
+// Small helpers for the models along L C Pai Road, used by lcpairoad, lcpairoadnorth, lcpaibend and lcpaipark. Nothing here says where something stands.
 import * as THREE from 'three';
 import { on, at } from '../../route/parts.js';
 import { groundHeight } from '../../terrain.js';

@@ -15,6 +15,7 @@ import hosabettu from './hosabettu.json' with { type: 'json' };
 import surathkal from './surathkal.json' with { type: 'json' };
 import lcpairoad from './lcpairoad.json' with { type: 'json' };
 import lcpairoadnorth from './lcpairoadnorth.json' with { type: 'json' };
+import lcpaipark from './lcpaipark.json' with { type: 'json' };
 import jailroadeast from './jailroadeast.json' with { type: 'json' };
 /** All records; e, n: this side of the road in metres, to: the other side. */
-export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal, jailroadeast, lcpairoad, lcpairoadnorth].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });
+export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal, jailroadeast, lcpairoad, lcpairoadnorth, lcpaipark].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });

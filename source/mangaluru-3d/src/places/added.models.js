@@ -22,8 +22,9 @@ import * as jailroadeast from './jailroadeast/build.js';
 import * as lcpairoad from './lcpairoad/build.js';
 import * as lcpairoadnorth from './lcpairoadnorth/build.js';
 import * as lcpaibend from './lcpaibend/build.js';
+import * as lcpaipark from './lcpaipark/build.js';
 import * as carstreetcross from './carstreetcross/build.js';
 import * as carstreetnorth from './carstreetnorth/build.js';
 import * as templesquare from './templesquare/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...lcpairoad, ...lcpairoadnorth, ...lcpaibend };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...lcpairoad, ...lcpairoadnorth, ...lcpaibend, ...lcpaipark };

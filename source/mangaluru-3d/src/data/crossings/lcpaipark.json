@@ -1,0 +1,3 @@
+[
+  {"id":"lcpaipark-x1","kind":"raised-crossing","road":"L C Pai Road","what":"At the south corner of the park: worn white bars on a strip of dark asphalt over the whole road","lon":74.8452818,"lat":12.8834774,"to":[74.8453639,12.8834979],"width_m":3.2,"bars":9,"condition":"worn","dropped_kerb":"none","signal":"none","raised":"yes","height_cm":6,"ramp_m":0.5,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=m49k0FWow2YwvJpJbvI4EA&viewpoint=12.8834484,74.8453141&heading=75","basis_position":"measured","note":"That the strip rises was judged from the bowed lines of the bars (CQ heading 75 and 345); height, ramps and the number of bars by eye, two cars stood on it."}
+]
