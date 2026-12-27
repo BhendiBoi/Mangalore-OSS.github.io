@@ -1,0 +1,3 @@
+[
+  {"id":"jailroadeast-x1","kind":"raised-crossing","road":"Jail Road","what":"Beside the church, 40 m before the junction: a low rise of dark asphalt over the whole road with fresh white bars; bollards at its north end","lon":74.8450463,"lat":12.879269,"to":[74.8451458,12.8792355],"width_m":3.8,"bars":19,"condition":"clear","dropped_kerb":"none","signal":"none","raised":"yes","height_cm":8,"ramp_m":0.6,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=-9n3eX03AZ7CLuXryqCgOA&viewpoint=12.8791301,74.8450352&heading=25","basis_position":"measured","note":"Height and length of the ramps by eye."}
+]

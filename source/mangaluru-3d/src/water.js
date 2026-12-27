@@ -25,7 +25,7 @@ export function* waterFieldSteps(g, W, D, st, about) {
 /** All of it at once. */
 export function waterField(...a) { let r; for (const c = waterFieldSteps(...a); !(r = c.next()).done;) ; return r.value; }
 
-const TOP = `uniform float uRain,uFlood,uPool,uRun,uScrOn; uniform sampler2D tScr; uniform mat4 uProj; uniform vec4 uArea; uniform vec4 uZeb[4]; varying vec2 vRun; varying vec3 vFlo; varying vec4 vTan; varying vec2 vEdg; float gWater=0.,gFilm=0.;
+const TOP = `uniform float uRain,uFlood,uPool,uRun,uScrOn; uniform sampler2D tScr; uniform mat4 uProj; uniform vec4 uArea; uniform vec4 uZeb[4]; uniform vec2 uBar[4]; varying vec2 vRun; varying vec3 vFlo; varying vec4 vTan; varying vec2 vEdg; float gWater=0.,gFilm=0.;
   float h2(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
   float n2(vec2 x){ vec2 i=floor(x),f=fract(x); f=f*f*(3.-2.*f); ${LEAN.on ? 'return textureLod(uDice,(i+f+.5)/128.,0.).r;' : ''} return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y); }
   // Drops landing in water. Each throws out two or three rings that travel, fade and cross those of its neighbours.
@@ -54,7 +54,7 @@ const DRY = `
   if(vTan.w>1.5){ vec2 q=vRun, fw=fwidth(q)+1e-4; float ok=step(max(fw.x,fw.y),.8)*step(.05,vEdg.x)*pave, wv=(n2(q*vec2(.8,1.1))-.5)*.09, side_=step(-1.5,q.y)+step(1.8,q.y)+step(5.1,q.y), a=min(min(abs(q.y+1.5+wv),abs(q.y-1.8+wv)),abs(q.y-5.1+wv)), c=abs(mod(q.x+wv+side_*.9,5.)-2.5); float w0=.013+.012*n2(q*3.), j=max(smoothstep(w0+fw.y,w0*.5,a),smoothstep(w0+fw.x,w0*.5,c)); float gone=smoothstep(.2,.42,n2(q*vec2(1.3,1.7))*.7+n2(q*6.)*.3), chip=smoothstep(.11,.03,min(a,c))*step(.72,n2(q*vec2(5.,5.))); alb*=1.-(.4*j*gone+.16*chip)*min(1.,2.*vTan.w-3.)*ok*min(1.,.06/max(fw.x,fw.y)); alb*=1.+.07*(h2(vec2(floor((q.x+side_*.9-2.5)/5.),side_))-.5)*ok; }
   else if(vTan.w>.05||vEdg.y>.05){ vec2 q=vRun, fw=fwidth(q)+1e-4; float ok=step(max(fw.x,fw.y),.5)*step(.1,vEdg.x)*pave, wv=(n2(q*vec2(1.7,2.3))-.5)*.05; float a1=abs(q.y+wv), a2=abs(abs(q.y)-3.6+wv), c=abs(mod(q.x+wv+floor(q.y/3.6)*1.7,4.5)-2.25); float j=max(smoothstep(.025+fw.y,.012,min(a1,a2+step(vEdg.x,.8))),smoothstep(.025+fw.x,.012,c)); alb*=1.-.55*j*vTan.w*ok*min(1.,.05/max(fw.x,fw.y));
     float ln=smoothstep(.07+fw.y,.055,abs(vEdg.x-.32+wv*.4))*step(.3,n2(q*vec2(1.4,9.))*.6+n2(q*7.)*.55); alb=mix(alb,vec3(.74,.73,.69),ln*vEdg.y*.85*pave*step(max(fw.x,fw.y),.8)); }
-  { vec2 q=vRun, fw=fwidth(q)+1e-4; if(max(fw.x,fw.y)<.8) for(int i=0;i<4;i++){ vec4 z=uZeb[i]; if(z.y<z.x||q.x<z.x||q.x>z.y||q.y<z.z||q.y>z.w) continue; float x=fract((q.y-z.z)/1.05), b=smoothstep(0.,fw.y+.02,x)*smoothstep(.54+fw.y+.02,.54,x), worn=smoothstep(.18,.5,n2(q*vec2(2.3,5.))*.55+n2(q*17.)*.5); alb=mix(alb,vec3(.8,.78,.72),b*worn*.88*pave); } }
+  { vec2 q=vRun, fw=fwidth(q)+1e-4; if(max(fw.x,fw.y)<.8) for(int i=0;i<4;i++){ vec4 z=uZeb[i]; if(z.y<z.x||q.x<z.x||q.x>z.y||q.y<z.z||q.y>z.w) continue; float x=fract((q.y-z.z)/uBar[i].x), b=smoothstep(0.,fw.y+.02,x)*smoothstep(.54+fw.y+.02,.54,x), worn=smoothstep(.18-uBar[i].y,.5-uBar[i].y,n2(q*vec2(2.3,5.))*.55+n2(q*17.)*.5); alb=mix(alb,vec3(.8,.78,.72),b*worn*.88*pave); } }
   alb=mix(alb,dc.rgb,dc.a*pave); diffuseColor.rgb*=alb;
   ${LEAN.on ? 'vec3 nx=mix(texture2D(cN,w/4.).rgb,texture2D(sN,w/3.).rgb,wt.z+wt.w)*2.-1.;' : 'vec3 nx=(texture2D(cN,w/4.).rgb*wt.x+texture2D(aN,w/3.).rgb*wt.y+texture2D(sN,w/3.).rgb*(wt.z+wt.w))*2.-1.; nx=mix(nx,texture2D(kN,w/2.).rgb*2.-1.,cob);'} gN=vec3(nx.x,0.,-nx.y);`;
 
@@ -92,13 +92,13 @@ const WET = `
     vec2 pc=w*46.; float tick=floor(t*18.), pop=step(.99-.035*uRain,h2(floor(pc)+tick*7.13))*smoothstep(.5,.1,length(fract(pc)-.5))*smoothstep(9.,2.,far_); diffuseColor.rgb+=(pop*.16+.022*smoothstep(4.,26.,far_))*uRain*smoothstep(.1,.7,uRain)+bub.z*.16;
     float fade=.12+.88*exp(-far_*.07); vec2 chop=(vec2(n2(w*19.+t*9.),n2(w*19.+7.-t*9.))-.5)*.1*uRain; vec2 S=rp*.42+sW+chop+bub.xy*.6; gN=mix(gN*mix(1.,.38,gFilm),vec3(S.x,0.,-S.y)*fade,gWater); gN+=vec3(rp.x,0.,-rp.y)*.1*fade*gFilm*(1.-gWater); }`;
 
-/** zebras: up to four [from, to, left, right] in the road's running metres.
+/** zebras: up to four [from, to, left, right, bar, fresh] in the road's running metres; bar: metres from one bar to the next, fresh: 0.3 where the paint is hardly worn, else 0.
     S: painted surfaces. area: {e0, e1, n0, n1} covered by the two pictures. splat: red concrete, green asphalt, blue soil, red + blue cobble, black verge. */
 export function groundMaterial(S, area, splat, decal, zebras = []) {
   const m = new THREE.MeshStandardMaterial({ roughness: 0.92 }), own = { tSplat: tex(splat), tDecal: tex(decal, true) }; settle(own.tSplat, own.tDecal); m.userData.key = 'ground'; m.addEventListener('dispose', () => { own.tSplat.dispose(); own.tDecal.dispose(); });
   m.userData.patch = (sh) => {
     const U = { ...own, cA: S.concrete.map, cN: S.concrete.normalMap, aA: S.asphalt.map, aN: S.asphalt.normalMap, sA: S.soil.map, sN: S.soil.normalMap, vA: S.verge.map, kA: S.cobble.map, kN: S.cobble.normalMap }; for (const n in U) sh.uniforms[n] = { value: U[n] };
-    Object.assign(sh.uniforms, { uArea: { value: new THREE.Vector4(area.e0, area.n0, area.e1 - area.e0, area.n1 - area.n0) }, uRain: AIR.rain, uFlood: AIR.flood, uPool: AIR.pool, uRun: AIR.run, tScr: AIR.scr, uScrOn: AIR.scrOn, uProj: AIR.proj, uZeb: { value: Array.from({ length: 4 }, (_, i) => new THREE.Vector4(...(zebras[i] || [1, 0, 0, 0]))) } });
+    Object.assign(sh.uniforms, { uArea: { value: new THREE.Vector4(area.e0, area.n0, area.e1 - area.e0, area.n1 - area.n0) }, uRain: AIR.rain, uFlood: AIR.flood, uPool: AIR.pool, uRun: AIR.run, tScr: AIR.scr, uScrOn: AIR.scrOn, uProj: AIR.proj, uZeb: { value: Array.from({ length: 4 }, (_, i) => new THREE.Vector4(...(zebras[i] || [1, 0, 0, 0]).slice(0, 4))) }, uBar: { value: Array.from({ length: 4 }, (_, i) => new THREE.Vector2(zebras[i]?.[4] ?? 1.05, zebras[i]?.[5] ?? 0)) } });
     sh.vertexShader = 'attribute vec2 run; attribute vec3 flo; attribute vec4 way; attribute vec2 edg; varying vec2 vRun; varying vec3 vFlo; varying vec4 vTan; varying vec2 vEdg;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vRun=run; vFlo=flo; vTan=way; vEdg=edg;');
     sh.fragmentShader = sh.fragmentShader.replace('void main() {', `uniform sampler2D ${Object.keys(U).join(',')};\n${TOP}\nvoid main() {`).replace('#include <map_fragment>', DRY + WET)
       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor=mix(mix(roughnessFactor,.15+.12*wt.z,gFilm),.05+.05*uRain,gWater);')

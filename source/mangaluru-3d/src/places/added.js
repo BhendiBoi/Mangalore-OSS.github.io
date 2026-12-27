@@ -5,6 +5,7 @@ import { fromMap } from './frommap.js';
 import { withStreet } from './milagres/street.js';
 import { withRoad } from './theresa/street.js';
 import { draw as jail } from './jailroad/draw.js';
+import { draw as jaileast } from './jailroadeast/draw.js';
 import { withStreet as honnakatteStreet } from './honnakatte/street.js';
 import balmattacross from './balmattacross/place.json' with { type: 'json' };
 import milagres from './milagres/place.json' with { type: 'json' };
@@ -15,6 +16,7 @@ import bejaikavoor from './bejaikavoor/place.json' with { type: 'json' };
 import bejaijunction from './bejaijunction/place.json' with { type: 'json' };
 import theresa from './theresa/place.json' with { type: 'json' };
 import jailroad from './jailroad/place.json' with { type: 'json' };
+import jailroadeast from './jailroadeast/place.json' with { type: 'json' };
 import honnakatte from './honnakatte/place.json' with { type: 'json' };
 
-export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction].map(fromMap), withRoad(fromMap(theresa)), jail(fromMap(jailroad)), honnakatteStreet(fromMap(honnakatte))];
+export const ADDED = [fromMap(balmattacross), withStreet(fromMap(milagres)), ...[bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction].map(fromMap), withRoad(fromMap(theresa)), jail(fromMap(jailroad)), jaileast(fromMap(jailroadeast)), honnakatteStreet(fromMap(honnakatte))];

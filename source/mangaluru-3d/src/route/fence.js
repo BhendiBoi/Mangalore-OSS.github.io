@@ -13,7 +13,9 @@ const ALL = eastOf([
   // MG Road towards Lalbagh, open as far as its houses stand
   { id: 'pvs-mg-2' }, { id: 'pvs-mg-3' }, { id: 'pvs-mg-4' }, { id: 'pvs-mg-5' }, { id: 'pvs-mg-6' }, { id: 'pvs-mg-7' }, { id: 'pvs-mg-8' }, { id: 'pvs-mg-9' }, { id: 'pvs-mg-10' }, { id: 'pvs-mg-11' }, { id: 'pvs-mg-12' }, { id: 'pvs-mg-13' }, { id: 'pvs-mg-14', to: 34, shut: ['to'] },
   // Jail Road to its bend by the institute
-  { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4', past: 11 }, { id: 'jail-5', to: 11, shut: ['to'] },
+  { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4' }, { id: 'jail-5' },
+  // and on past the fork and the church to its end at L C Pai Road; the side roads are shut at their mouths. For computers
+  { id: 'jail-6' }, { id: 'jail-7' }, { id: 'jail-8' }, { id: 'jail-9', side: 8 }, { id: 'jail-10', to: 19.5, shut: ['to'] }, { id: 'jail-fork', to: 34, shut: ['to'] }, { id: 'jail-shrine', to: 16, shut: ['to'] }, { id: 'jail-south', to: 32, shut: ['to'] },
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern', to: 299, shut: ['to'] }, { id: 'pvs-lalbagh' },
   // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built. For computers
   { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', shut: ['to'], side: 6 },
