@@ -43,6 +43,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'L C Pai Road: from the high flats back to the white gate house', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [54, 814], [100, 698]) },
   { name: 'L C Pai Road: from the high flats past the park', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [54, 811], [86, 929]) },
   { name: 'L C Pai Road: from the way to the shrine back to the high flats', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [86, 929], [54, 814]) },
+  { name: 'L C Pai Road: from the way to the shrine to the junction at Bejai', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [86, 928], [256, 1018]) },
+  { name: 'L C Pai Road: from the junction at Bejai back to the way to the shrine', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [258, 1012], [86, 929]) },
   { name: 'Maidan Road: from the clock tower to the junction and out to Hamilton Circle', one: true, by: ['auto', 'car', 'bus'], at: along('sbloop', [-606, -1191], [-893.6, -1530]) },
   { name: 'Maidan Road: down from Hampankatta', one: true, by: ['auto', 'car', 'bus'], at: along('hdown', [-507, -1151], [-561, -1326]) },
   { name: 'Maidan Road: Hamilton Circle and out to the south', one: true, by: ['auto', 'car'], at: along('sbdown', [-792, -1606], [-854, -1632]) },
