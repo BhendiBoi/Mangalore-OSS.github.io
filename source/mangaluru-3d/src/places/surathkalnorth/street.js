@@ -2,6 +2,8 @@
 // Read from the Street View positions whose links stand in place.json, all but one of November 2025. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. The line and the tools are those of ../hosabettu.
 import { place, compass } from '../hosabettu/line.js';
 import { EARTH, DUST, GREEN, GREY, DARK, BRICK, RED, run, patch, long, paint, pieces, silt } from '../hosabettu/marks.js';
+import { upTo } from '../sideroads/line.js';
+import { way as marketroad } from '../marketroad/street.js';
 const SAND = 'rgba(172,134,106,.85)', PALE = 'rgba(172,152,128,.8)', TAR = 'rgba(96,94,92,.55)', BLOCKS = 'rgba(146,128,116,.8)', CEMENT = 'rgba(176,170,158,.8)', SLATE = 'rgba(92,92,94,.7)';
 const marks = [
   // west: yards of blocks, earth, asphalt; from 2,596 m on a strip of grass, the old road, its shoulder
@@ -29,7 +31,7 @@ const C = ['#a83a34', '#2f5f9e', '#33363a', '#d9d8d2'], W = '#e6e7e5', G = '#8f9
   // under the bridge: long rows of motorcycles between the piers
   ...row(2532, 2546.4, 3.4, 15, 92, ['bike', 'scooter', 'bike'], C), ...row(2551.6, 2566.4, 3.4, 16, 90, ['scooter', 'bike', 'bike'], C), ...row(2571.4, 2586.4, 3.4, 16, 92, ['bike', 'scooter'], C), ...row(2591.4, 2606.4, 3.4, 15, 90, ['bike', 'bike', 'scooter'], C), ...row(2534, 2546.4, 9.4, 12, 268, B2, C), ...row(2551.6, 2566.4, 9.4, 15, 270, ['bike', 'scooter', 'bike'], C), ...row(2571.4, 2582, 9.4, 10, 268, B2, C), ['ace', 2585, 9, 272, { color: '#d9b23a' }], ...row(2593, 2606, 9.4, 11, 270, B2, C), ['auto', 2380, 6, 268], ['auto', 2383.4, 6.2, 272], ['van', 2368, 6, 270, { color: W }],
   // east
-  ['sedan', 2362.4, 17.8, 180, { color: '#b9bdbd' }], ['suv', 2386, 17.8, 182, { color: W }], ...[[2405.4, 33.4], [2405.8, 36.4], [2406.2, 39.4], [2405.8, 42.6]].map(([s, t], i) => ['auto', s, t, 268 + (i % 3) * 4]), ...[[2475.4, 27.4], [2472.6, 30.4], [2469.8, 33.2], [2459.4, 43.4], [2456.4, 46.4], [2447.6, 55.4], [2444.6, 58.4], [2437, 66], [2430, 73.4], [2426.4, 77]].map(([s, t], i) => [['hatch', 'suv', 'sedan', 'auto'][i % 4], s, t, 46 + (i % 3) * 3, ...(i % 4 === 3 ? [] : [{ color: [W, G, K, '#a83a34', W][i % 5] }])]), ...[[2478.6, 24], [2479.6, 23], [2480.6, 22]].map(([s, t]) => ['scooter', s, t, 40]), ['scooter', 2498, 17.8, 200], ['bike', 2503, 18, 190, { color: K }],
+  ['sedan', 2362.4, 17.8, 180, { color: '#b9bdbd' }], ['suv', 2386, 17.8, 182, { color: W }], ...[[2405.4, 33.4], [2405.8, 36.4], [2406.2, 39.4], [2405.8, 42.6]].map(([s, t], i) => ['auto', s, t, 268 + (i % 3) * 4]), ...[[2475.4, 27.4], [2472.6, 30.4], [2469.8, 33.2], [2459.4, 43.4], [2456.4, 46.4], [2447.6, 55.4], [2444.6, 58.4], [2437, 66], [2430, 73.4], [2426.4, 77]].map(([s, t], i) => [['hatch', 'suv', 'sedan', 'auto'][i % 4], s, t, 46 + (i % 3) * 3, ...(i % 4 === 3 ? [] : [{ color: [W, G, K, '#a83a34', W][i % 5] }])]).slice(2) /* the first two stood where one drives into Market Road */, ...[[2478.6, 24], [2479.6, 23], [2480.6, 22]].map(([s, t]) => ['scooter', s, t, 40]), ['scooter', 2498, 17.8, 200], ['bike', 2503, 18, 190, { color: K }],
   ['auto', 2561.4, 17.6, 182], ...row(2573, 2580, 18.4, 6, 268, B2, C), ['hatch', 2592.4, 28, 90, { color: W }], ['suv', 2616.4, 28, 88, { color: G }], ['suv', 2741, 23, 178, { color: K }], ['van', 2745.4, 24.4, 268, { color: W }], ['van', 2750, 24.6, 272, { color: '#dfe6ec' }], ['suv', 2763.6, 22.6, 180, { color: K }], ['suv', 2787, 20.4, 182, { color: W }], ['ace', 2790.4, 26, 262, { color: '#2f6cb8' }], ['hatch', 2826, 22, 178, { color: K }], ...row(2810, 2818, 25.6, 6, 268, B2, C),
 ].map(([k, s, t, turn, o]) => { const [e, n] = place(s, t); return [k, +e.toFixed(2), +n.toFixed(2), Math.round((compass(s) + turn + 720) % 360), ...(o ? [o] : [])]; });
 
@@ -43,5 +45,5 @@ export function withStreet(p) {
   const rise = (s) => { const [e, n] = place(s, -5.6); let best = [1e9, 0]; for (let i = 1; i < L.length; i++) { const a = L[i - 1], b = L[i], x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))), d = Math.hypot(a[0] + x * u - e, a[1] + y * u - n); if (d < best[0]) best = [d, a[2] + (b[2] - a[2]) * u]; } return best[1]; };
   const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([2858, 2880, 2900, 2930, 3100, 3300, 3500, 3800], rise(2858))]; /* as far as one can see from the barricades: with a short one the ground beyond it stands up like a wall */
   for (let s = 2358; s < 2857.9;) { const q = Math.min(2858, s + 25); for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [q + 0.1, b], [q + 0.1, a]].map(([u, t]) => place(u, t)), h: rise((s + q) / 2) }); s = q; }
-  return Object.assign(p, { marks, standing, pads, seed: 6605 /* parked vehicles: src/traffic.js */ });
+  return Object.assign(p, { marks: upTo(marks, [marketroad]), standing, pads, seed: 6605 /* parked vehicles: src/traffic.js */ });
 }

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "marketroad-1",
+    "kind": "no-footpath",
+    "what": "Market Road, left side as one leaves NH 66, 47 to 98 m from it: no footpath, people walk on earth and old concrete before the shops",
+    "lon": 74.8012113,
+    "lat": 12.9894355,
+    "to": [
+      74.8016246,
+      12.9892064
+    ],
+    "length_m": 51.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WctAWL9ihtssxYUQCinwzQ&heading=65&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-2",
+    "kind": "no-footpath",
+    "what": "Market Road, left side as one leaves NH 66, 98 to 150 m from it: no footpath, people walk on earth and old concrete before the shops",
+    "lon": 74.8016246,
+    "lat": 12.9892064,
+    "to": [
+      74.8020378,
+      12.9889774
+    ],
+    "length_m": 51.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WctAWL9ihtssxYUQCinwzQ&heading=65&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-3",
+    "kind": "no-footpath",
+    "what": "Market Road, right side as one leaves NH 66, 47 to 98 m from it: no footpath, people walk on the red earth",
+    "lon": 74.8010978,
+    "lat": 12.9892388,
+    "to": [
+      74.8015039,
+      12.9890138
+    ],
+    "length_m": 50.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-4",
+    "kind": "no-footpath",
+    "what": "Market Road, right side as one leaves NH 66, 98 to 148 m from it: no footpath, people walk on the red earth",
+    "lon": 74.8015039,
+    "lat": 12.9890138,
+    "to": [
+      74.80191,
+      12.9887887
+    ],
+    "length_m": 50.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-5",
+    "kind": "no-footpath",
+    "what": "Market Road, right side as one leaves NH 66, 148 to 199 m from it: no footpath, people walk on the red earth",
+    "lon": 74.80191,
+    "lat": 12.9887887,
+    "to": [
+      74.802316,
+      12.9885637
+    ],
+    "length_m": 50.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-6",
+    "kind": "no-footpath",
+    "what": "Market Road, right side as one leaves NH 66, 199 to 249 m from it: no footpath, people walk on the red earth",
+    "lon": 74.802316,
+    "lat": 12.9885637,
+    "to": [
+      74.8027221,
+      12.9883386
+    ],
+    "length_m": 50.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "marketroad-7",
+    "kind": "no-footpath",
+    "what": "Market Road, right side as one leaves NH 66, 249 to 300 m from it: no footpath, people walk on the red earth",
+    "lon": 74.8027221,
+    "lat": 12.9883386,
+    "to": [
+      74.8031282,
+      12.9881135
+    ],
+    "length_m": 50.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

@@ -1,0 +1,4811 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "marketroad",
+  "place": {
+    "id": "marketroad",
+    "name": "Market Road",
+    "status": "built",
+    "made": {
+      "by": "sharaj-shreyas",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-27"
+    },
+    "about": "Market Road in Surathkal, which leaves NH 66 at the junction below the flyover, from 46 to 300 m, both sides, going on from the place surathkalnorth: two carriageways of concrete with a divider and double street lights; on the left shops with blue glass, a hotel, shelters, a long market row with a shrine, a grey building with three floors and a wooded piece of land behind a wall; on the right two unfinished buildings behind blue sheets, a very big rain tree, low shops and the market hall.",
+    "views": [
+      {
+        "id": "marketroad",
+        "name": "Market Road, looking out from NH 66",
+        "lon": 74.8012523,
+        "lat": 12.9893048,
+        "heading_deg": 119
+      },
+      {
+        "id": "marketroad-shops",
+        "name": "Market Road, shops with blue glass",
+        "lon": 74.8013871,
+        "lat": 12.9892446,
+        "heading_deg": 40
+      },
+      {
+        "id": "marketroad-hotel",
+        "name": "Market Road, hotel and shelters",
+        "lon": 74.8016083,
+        "lat": 12.9891324,
+        "heading_deg": 60
+      },
+      {
+        "id": "marketroad-site",
+        "name": "Market Road, unfinished buildings",
+        "lon": 74.8016233,
+        "lat": 12.9891033,
+        "heading_deg": 190
+      },
+      {
+        "id": "marketroad-row",
+        "name": "Market Road, market row and shrine",
+        "lon": 74.8020773,
+        "lat": 12.9888621,
+        "heading_deg": 60
+      },
+      {
+        "id": "marketroad-trees",
+        "name": "Market Road, rain tree and shops",
+        "lon": 74.8023616,
+        "lat": 12.9886941,
+        "heading_deg": 160
+      },
+      {
+        "id": "marketroad-hall",
+        "name": "Market Road, side of the market hall",
+        "lon": 74.8026505,
+        "lat": 12.988534,
+        "heading_deg": 175
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-m1",
+        "type": "street-view",
+        "title": "Street View on Market Road, 30 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NgK-JTctFY5v1Cn2i6FVhg&viewpoint=12.9894419,74.8010349&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m2",
+        "type": "street-view",
+        "title": "Street View on Market Road, 62 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Seoa3uYLr6dxv0pXgsUhOw&viewpoint=12.9893079,74.8012996&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m3",
+        "type": "street-view",
+        "title": "Street View on Market Road, 102 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WctAWL9ihtssxYUQCinwzQ&viewpoint=12.9891312,74.8016143&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m4",
+        "type": "street-view",
+        "title": "Street View on Market Road, 133 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jgcB0SfQEvv3CT35bYHV3Q&viewpoint=12.9889745,74.8018604&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m5",
+        "type": "street-view",
+        "title": "Street View on Market Road, 166 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kjk_MwNB-sh-9iR74pG95g&viewpoint=12.988826,74.8021179&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m6",
+        "type": "street-view",
+        "title": "Street View on Market Road, 206 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&viewpoint=12.9886469,74.8024431&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-m7",
+        "type": "street-view",
+        "title": "Street View on Market Road, 238 m from NH 66",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r33fPlPREWGqpo9Wwithqw&viewpoint=12.9885108,74.8027004&heading=65&pitch=0&fov=90",
+        "date_of_image": "2025-11",
+        "date_looked": "2026-12-27",
+        "headings_deg": [
+          65,
+          175
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "aerial-1",
+        "type": "map",
+        "title": "Aerial picture in Google Maps; used for the course of the road and the depth of houses",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@12.98895,74.8019,150m/data=!3m1!1e3",
+        "date_looked": "2026-12-27",
+        "licence": "Only positions were read; no picture is kept. The date of the picture is not shown; it is older than the Street View pictures."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "yes",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "The model was compared with Street View once only. All pictures are of November 2025, taken about every 35 m from the left carriageway. Most houses are drawn by the general builder from their measures, colours and boards. Parked vehicles hid the feet of some shops. Backs of houses and the way behind the shelters are from the aerial picture or are estimates. There are no pictures of night and none of rain."
+    },
+    "collected": {
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes",
+      "humps": "yes"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8011352,
+            12.989322
+          ],
+          [
+            74.8012636,
+            12.9892508
+          ],
+          [
+            74.801408,
+            12.9891707
+          ],
+          [
+            74.8015766,
+            12.9890773
+          ],
+          [
+            74.8016488,
+            12.9890373
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "marketroad-1",
+        "name": "Market Road",
+        "kind": "road",
+        "surface": "concrete",
+        "width_left_m": 9,
+        "width_right_m": 7.4,
+        "line_heights_m": [
+          -4.55,
+          -4.7,
+          -4.9,
+          -5.3,
+          -5.5
+        ],
+        "basis_line": "measured",
+        "basis_width": "measured",
+        "basis_heights": "estimated",
+        "draw": {
+          "slab": true,
+          "grey": 0.35
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3",
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "One road along the middle of its divider, two carriageways of concrete. Further from the junction it is State Highway 101. Heights: the altitudes in Street View (whole metres) fall from 37 m at the junction to 35 m and rise again to 37 m; a smooth line was laid through them."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8011512,
+            12.9893131
+          ],
+          [
+            74.8012636,
+            12.9892508
+          ],
+          [
+            74.801408,
+            12.9891707
+          ],
+          [
+            74.8015364,
+            12.9890996
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "crossings-and-dividers",
+        "kind": "divider-kerb",
+        "road": "marketroad-1",
+        "width_m": 1.9,
+        "height_m": 0.32,
+        "paint": "plain",
+        "basis_position": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3"
+        ],
+        "note": "Grass and earth between low kerbs of stone, worn yellow and black."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8016488,
+            12.9890373
+          ],
+          [
+            74.8018334,
+            12.988935
+          ],
+          [
+            74.8020982,
+            12.9887882
+          ],
+          [
+            74.802371,
+            12.988637
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "marketroad-2",
+        "name": "Market Road",
+        "kind": "road",
+        "surface": "concrete",
+        "width_left_m": 9,
+        "width_right_m": 7.4,
+        "line_heights_m": [
+          -5.5,
+          -6.0,
+          -6.1,
+          -5.76
+        ],
+        "basis_line": "measured",
+        "basis_width": "measured",
+        "basis_heights": "estimated",
+        "draw": {
+          "slab": true,
+          "grey": 0.35
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3",
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "Heights: the altitudes in Street View (whole metres) fall from 37 m at the junction to 35 m and rise again to 37 m; a smooth line was laid through them."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8016809,
+            12.9890195
+          ],
+          [
+            74.8018334,
+            12.988935
+          ],
+          [
+            74.8020982,
+            12.9887882
+          ],
+          [
+            74.802371,
+            12.988637
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "crossings-and-dividers",
+        "kind": "divider-kerb",
+        "road": "marketroad-2",
+        "width_m": 1.7,
+        "height_m": 0.32,
+        "paint": "plain",
+        "basis_position": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5",
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Grass and earth between low kerbs of stone, worn yellow and black."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.802371,
+            12.988637
+          ],
+          [
+            74.8024192,
+            12.9886103
+          ],
+          [
+            74.802676,
+            12.988468
+          ],
+          [
+            74.8028686,
+            12.9883612
+          ],
+          [
+            74.8031736,
+            12.9881922
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "marketroad-3",
+        "name": "Market Road",
+        "kind": "road",
+        "surface": "concrete",
+        "width_left_m": 9,
+        "width_right_m": 7.4,
+        "line_heights_m": [
+          -5.76,
+          -5.7,
+          -5.3,
+          -4.9,
+          -4.43
+        ],
+        "basis_line": "measured",
+        "basis_width": "measured",
+        "basis_heights": "estimated",
+        "draw": {
+          "slab": true,
+          "grey": 0.35
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7",
+          "aerial-1"
+        ],
+        "note": "Heights: the altitudes in Street View (whole metres) fall from 37 m at the junction to 35 m and rise again to 37 m; a smooth line was laid through them."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.802371,
+            12.988637
+          ],
+          [
+            74.8024192,
+            12.9886103
+          ],
+          [
+            74.802676,
+            12.988468
+          ],
+          [
+            74.8028686,
+            12.9883612
+          ],
+          [
+            74.8031736,
+            12.9881922
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "crossings-and-dividers",
+        "kind": "divider-kerb",
+        "road": "marketroad-3",
+        "width_m": 1.7,
+        "height_m": 0.32,
+        "paint": "plain",
+        "basis_position": "measured",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5",
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Grass and earth between low kerbs of stone, worn yellow and black."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8016736,
+            12.989117
+          ],
+          [
+            74.8017109,
+            12.9892001
+          ],
+          [
+            74.8018185,
+            12.9892692
+          ],
+          [
+            74.8019531,
+            12.9892528
+          ],
+          [
+            74.802121,
+            12.989195
+          ],
+          [
+            74.8022871,
+            12.9891341
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "marketroad-plaza",
+        "name": "Way to the houses behind the shelters",
+        "kind": "lane",
+        "surface": "concrete",
+        "width_left_m": 3.4,
+        "width_right_m": 3.4,
+        "line_heights_m": [
+          -5.45,
+          -5.43,
+          -5.57,
+          -5.87,
+          -6.04,
+          -6.1
+        ],
+        "basis_line": "measured",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "aerial-1"
+        ],
+        "note": "It goes round the island with the shelters. Its far end is from the aerial picture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8020376,
+              12.9889402
+            ],
+            [
+              74.8024147,
+              12.9887311
+            ],
+            [
+              74.8024293,
+              12.9887563
+            ],
+            [
+              74.8020521,
+              12.9889653
+            ],
+            [
+              74.8020376,
+              12.9889402
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "concrete",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m4"
+        ],
+        "note": "Slabs over a drain, open in one place at the shrine, a rail of pipes behind it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8024308,
+              12.9887222
+            ],
+            [
+              74.8027261,
+              12.9885585
+            ],
+            [
+              74.8027425,
+              12.9885869
+            ],
+            [
+              74.8024471,
+              12.9887505
+            ],
+            [
+              74.8024308,
+              12.9887222
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "concrete",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Slabs, earth on them"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8017075,
+              12.9891023
+            ],
+            [
+              74.8027187,
+              12.9885419
+            ],
+            [
+              74.8027268,
+              12.9885561
+            ],
+            [
+              74.8017157,
+              12.9891165
+            ],
+            [
+              74.8017075,
+              12.9891023
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "parking-lot",
+        "surface": "cobble",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m6"
+        ],
+        "note": "Strip of small paving blocks for parked vehicles"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8027187,
+              12.9885419
+            ],
+            [
+              74.8032162,
+              12.9882661
+            ],
+            [
+              74.8032335,
+              12.988296
+            ],
+            [
+              74.8027359,
+              12.9885718
+            ],
+            [
+              74.8027187,
+              12.9885419
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "parking-lot",
+        "surface": "cobble",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Strip of small paving blocks, buses stop here"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8011858,
+              12.9893915
+            ],
+            [
+              74.8016272,
+              12.9891468
+            ],
+            [
+              74.8016821,
+              12.989242
+            ],
+            [
+              74.8012521,
+              12.9895063
+            ],
+            [
+              74.8011858,
+              12.9893915
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3"
+        ],
+        "note": "Earth and old concrete before the shops, cars and motorcycles stand here"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8017238,
+              12.9891307
+            ],
+            [
+              74.8020288,
+              12.9889616
+            ],
+            [
+              74.802115,
+              12.9891111
+            ],
+            [
+              74.8019636,
+              12.9892158
+            ],
+            [
+              74.801816,
+              12.9892353
+            ],
+            [
+              74.8017238,
+              12.9891307
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "concrete",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m4"
+        ],
+        "note": "Island with the shelters, a kerb round it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8010887,
+              12.9892231
+            ],
+            [
+              74.8031191,
+              12.9880978
+            ],
+            [
+              74.8031382,
+              12.9881308
+            ],
+            [
+              74.8011078,
+              12.9892561
+            ],
+            [
+              74.8010887,
+              12.9892231
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m4",
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Red earth beside the road, vehicles stand on it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8019993,
+              12.9886167
+            ],
+            [
+              74.8030747,
+              12.9880207
+            ],
+            [
+              74.8031191,
+              12.9880978
+            ],
+            [
+              74.8020437,
+              12.9886938
+            ],
+            [
+              74.8019993,
+              12.9886167
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "open-ground",
+        "kind": "forecourt",
+        "surface": "earth",
+        "basis_position": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Red earth before the shops"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8013611,
+              12.9895393
+            ],
+            [
+              74.8014278,
+              12.9895024
+            ],
+            [
+              74.8014686,
+              12.9895732
+            ],
+            [
+              74.801402,
+              12.9896101
+            ],
+            [
+              74.8013611,
+              12.9895393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkclinic",
+        "name": "Low house with a tiled roof behind a wall",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.8,
+        "floor_height_m": 3,
+        "height_m": 5.4,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "tile",
+          "wall": "#e0d2b4",
+          "trim": "#7a5238",
+          "old": 0.3
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8014003,
+              12.9894034
+            ],
+            [
+              74.8014436,
+              12.9893794
+            ],
+            [
+              74.8015208,
+              12.9895131
+            ],
+            [
+              74.8014774,
+              12.9895371
+            ],
+            [
+              74.8014003,
+              12.9894034
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkbar",
+        "name": "Narrow building with blue glass in an orange frame",
+        "kind": "building",
+        "storeys": 4,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 3.2,
+        "height_m": 13.2,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "glass",
+          "roof": "flat",
+          "wall": "#b0563f",
+          "trim": "#c4684e",
+          "glass": "#2458a8",
+          "bay": 1.4,
+          "old": 0.3,
+          "shops": [
+            {
+              "open": true,
+              "name": "MEALS",
+              "board": "#a52a3a",
+              "letters": "#f2d24a"
+            },
+            {
+              "open": true,
+              "name": "JUICE",
+              "board": "#d9b23a",
+              "letters": "#8a2a24"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "aerial-1"
+        ],
+        "note": "A black board on its roof."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8014453,
+              12.9893785
+            ],
+            [
+              74.801495,
+              12.9893509
+            ],
+            [
+              74.8015721,
+              12.9894847
+            ],
+            [
+              74.8015224,
+              12.9895122
+            ],
+            [
+              74.8014453,
+              12.9893785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkstep",
+        "name": "Building with blue glass between brown bands",
+        "kind": "building",
+        "storeys": 4,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 3,
+        "height_m": 12.4,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "ribbon",
+          "roof": "flat",
+          "wall": "#8a4a3c",
+          "trim": "#a05a48",
+          "glass": "#2c5ea6",
+          "bay": 3,
+          "old": 0.4,
+          "shops": [
+            {
+              "open": true,
+              "name": "CHICKEN",
+              "board": "#b5242e",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "BAKERY",
+              "board": "#8a2a4a",
+              "letters": "#f2d24a"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8014966,
+              12.98935
+            ],
+            [
+              74.8015737,
+              12.9893073
+            ],
+            [
+              74.8016372,
+              12.9894175
+            ],
+            [
+              74.8015601,
+              12.9894602
+            ],
+            [
+              74.8014966,
+              12.98935
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkcream",
+        "name": "Cream building with blue glass and small shops",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 3.4,
+        "height_m": 10.4,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "grid",
+          "roof": "flat",
+          "wall": "#d8c48c",
+          "trim": "#c8ae72",
+          "glass": "#2f62a4",
+          "bay": 3.2,
+          "old": 0.3,
+          "shops": [
+            {
+              "open": true,
+              "name": "SWEETS",
+              "board": "#c22f3c",
+              "letters": "#f6efe2"
+            },
+            {
+              "open": true,
+              "name": "MOBILES",
+              "board": "#26282c",
+              "letters": "#e6e4da"
+            },
+            {
+              "open": true,
+              "name": "SHOES",
+              "board": "#c22f3c",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8015812,
+              12.9893094
+            ],
+            [
+              74.8016438,
+              12.9892747
+            ],
+            [
+              74.8017028,
+              12.989377
+            ],
+            [
+              74.8016402,
+              12.9894117
+            ],
+            [
+              74.8015812,
+              12.9893094
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkmed",
+        "name": "Building with a front of blue glass, half of it behind scaffolding",
+        "kind": "building",
+        "storeys": 4,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 3.2,
+        "height_m": 12.8,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "glass",
+          "roof": "flat",
+          "wall": "#c9c4b6",
+          "trim": "#8fa3b5",
+          "glass": "#1f56b0",
+          "bay": 1.6,
+          "old": 0.35,
+          "shops": [
+            {
+              "open": true,
+              "name": "MEDICALS",
+              "board": "#1f8a5a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "ಔಷಧ",
+              "board": "#1f8a5a",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m2"
+        ],
+        "note": "Bamboo stands before its outer end."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8017122,
+              12.9893032
+            ],
+            [
+              74.8019279,
+              12.9893082
+            ],
+            [
+              74.8019861,
+              12.9894421
+            ],
+            [
+              74.8018223,
+              12.9894758
+            ],
+            [
+              74.8017122,
+              12.9893032
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkshanti",
+        "name": "Hotel with five floors, blue glass between white and red bands",
+        "kind": "building",
+        "storeys": 5,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 2.7,
+        "height_m": 14.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "glass",
+          "roof": "flat",
+          "wall": "#d8d6d0",
+          "trim": "#b03a34",
+          "glass": "#1d4fa6",
+          "bay": 1.7,
+          "old": 0.2,
+          "shops": [
+            {
+              "open": true,
+              "name": "CHICKEN",
+              "board": "#c22a2c",
+              "letters": "#f6efe2"
+            },
+            {
+              "open": true,
+              "name": "SKIN CLINIC",
+              "board": "#2b4a9a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "EYE CARE",
+              "board": "#e6e4da",
+              "letters": "#a52a3a"
+            },
+            {
+              "open": true,
+              "name": "TRAVELS",
+              "board": "#26282c",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "SILKS",
+              "board": "#8a2a4a",
+              "letters": "#f2d24a"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "aerial-1"
+        ],
+        "note": "It stands at an angle to the road; its name on the roof."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8020238,
+              12.9893018
+            ],
+            [
+              74.8023016,
+              12.9891997
+            ],
+            [
+              74.8023869,
+              12.9894027
+            ],
+            [
+              74.8021021,
+              12.9895221
+            ],
+            [
+              74.8020238,
+              12.9893018
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkbig",
+        "name": "Long building with six floors, grey galleries",
+        "kind": "building",
+        "storeys": 6,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 2.75,
+        "height_m": 17.2,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "balcony",
+          "roof": "flat",
+          "wall": "#cfc7b2",
+          "trim": "#a59c88",
+          "bay": 4,
+          "old": 0.65,
+          "shops": [
+            {
+              "open": true,
+              "name": "JEWELLERS",
+              "board": "#26282c",
+              "letters": "#e6c24a"
+            },
+            {
+              "open": true,
+              "name": "BANK",
+              "board": "#2f5fa8",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "MEDICALS",
+              "board": "#1f8a5a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "OPTICIANS",
+              "board": "#e6e4da",
+              "letters": "#2b4a9a"
+            },
+            {
+              "open": false
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m4",
+          "aerial-1"
+        ],
+        "note": "Red tiles on a part of the roof, letters on a frame."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.801763,
+              12.9891546
+            ],
+            [
+              74.8018834,
+              12.9890879
+            ],
+            [
+              74.8019333,
+              12.9891744
+            ],
+            [
+              74.801813,
+              12.9892411
+            ],
+            [
+              74.801763,
+              12.9891546
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkstand",
+        "name": "Shelter with a long blue board, a stand for autorickshaws",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3,
+        "floor_height_m": 3,
+        "height_m": 4.6,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#3c4a5e",
+          "trim": "#26304a",
+          "roofc": "#5e6e86",
+          "old": 0.4,
+          "shops": [
+            {
+              "open": true,
+              "name": "AUTO STAND",
+              "board": "#1f3f8a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "board": "#1f3f8a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "board": "#1f3f8a",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ],
+        "note": "Dark pillars, a room with posters at its outer end."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8018887,
+              12.9890787
+            ],
+            [
+              74.8019898,
+              12.9890227
+            ],
+            [
+              74.8020352,
+              12.9891013
+            ],
+            [
+              74.8019341,
+              12.9891574
+            ],
+            [
+              74.8018887,
+              12.9890787
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkstandb",
+        "name": "Open shelter under blue sheets, banners before it",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3,
+        "floor_height_m": 3,
+        "height_m": 4.6,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#8a8f98",
+          "trim": "#4a6a9a",
+          "roofc": "#4a78b4",
+          "old": 0.3,
+          "shops": [
+            {
+              "open": true,
+              "board": "#2a5aa0",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "board": "#2a5aa0",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8019972,
+              12.9890207
+            ],
+            [
+              74.8020261,
+              12.9890047
+            ],
+            [
+              74.8020442,
+              12.9890361
+            ],
+            [
+              74.8020153,
+              12.9890522
+            ],
+            [
+              74.8019972,
+              12.9890207
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkbooth",
+        "name": "Small room in cream and red under a blue roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.6,
+        "floor_height_m": 3,
+        "height_m": 3.2,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "flat",
+          "wall": "#d8c69a",
+          "trim": "#a03a34",
+          "old": 0.4
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8020879,
+              12.988987
+            ],
+            [
+              74.8021617,
+              12.9889461
+            ],
+            [
+              74.8022252,
+              12.9890562
+            ],
+            [
+              74.8021514,
+              12.9890972
+            ],
+            [
+              74.8020879,
+              12.988987
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkgrey",
+        "name": "Grey shed at the end of the market row",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.2,
+        "floor_height_m": 3,
+        "height_m": 5.2,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#a8aaa6",
+          "trim": "#7a7c7a",
+          "roofc": "#5e6266",
+          "old": 0.5,
+          "shops": [
+            {
+              "open": true,
+              "name": "PRINTING",
+              "board": "#5a2a5a",
+              "letters": "#f2e6c0"
+            },
+            {
+              "open": true,
+              "name": "STORES",
+              "board": "#26282c",
+              "letters": "#e6e4da"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.802164,
+              12.9889427
+            ],
+            [
+              74.8023261,
+              12.9888529
+            ],
+            [
+              74.8024169,
+              12.9890102
+            ],
+            [
+              74.8022548,
+              12.9891001
+            ],
+            [
+              74.802164,
+              12.9889427
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrowb",
+        "name": "Yellow market row under a long lean roof",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.2,
+        "floor_height_m": 3,
+        "height_m": 5.3,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#d9b23c",
+          "trim": "#a8483e",
+          "roofc": "#6a5e54",
+          "old": 0.45,
+          "shops": [
+            {
+              "open": true,
+              "name": "PROVISIONS",
+              "board": "#cfcabc",
+              "letters": "#4a4038"
+            },
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "COSTUMES",
+              "board": "#26282c",
+              "letters": "#e6c24a"
+            },
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "XEROX",
+              "board": "#2f5fa8",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "A red canopy of concrete along its front, a ramp of red sheets over the drain, stairs of steel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8023276,
+              12.98885
+            ],
+            [
+              74.8024825,
+              12.9887642
+            ],
+            [
+              74.8025551,
+              12.98889
+            ],
+            [
+              74.8024002,
+              12.9889759
+            ],
+            [
+              74.8023276,
+              12.98885
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrowc",
+        "name": "Market row, outer part",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.1,
+        "floor_height_m": 3,
+        "height_m": 5.2,
+        "basis_front": "measured",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#c9a65a",
+          "trim": "#8a5a48",
+          "roofc": "#6a5e54",
+          "old": 0.5,
+          "shops": [
+            {
+              "open": true,
+              "name": "POOJA ITEMS",
+              "board": "#e6e4da",
+              "letters": "#a52a3a"
+            },
+            {
+              "open": true,
+              "name": "FLOWERS",
+              "board": "#d9b23a",
+              "letters": "#5a2a24"
+            },
+            {
+              "open": true,
+              "name": "TECHNOLOGY",
+              "board": "#26282c",
+              "letters": "#5fc04a"
+            },
+            {
+              "open": true,
+              "name": "HOT CHIPS",
+              "board": "#d9a92c",
+              "letters": "#a5242e"
+            },
+            {
+              "open": true,
+              "name": "ASTROLOGER",
+              "board": "#2b2b2d",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8022417,
+              12.9888644
+            ],
+            [
+              74.8022593,
+              12.9888546
+            ],
+            [
+              74.8022684,
+              12.9888704
+            ],
+            [
+              74.8022508,
+              12.9888801
+            ],
+            [
+              74.8022417,
+              12.9888644
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkshrine",
+        "name": "Small shrine with a stepped tower",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 3,
+        "height_m": 5,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#c98a4a",
+          "trim": "#b0453a",
+          "roofc": "#b98a4a",
+          "old": 0.2
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5"
+        ],
+        "note": "Painted figures in many colours."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8025132,
+              12.9887659
+            ],
+            [
+              74.8026351,
+              12.9886982
+            ],
+            [
+              74.8027032,
+              12.9888163
+            ],
+            [
+              74.8025812,
+              12.9888839
+            ],
+            [
+              74.8025132,
+              12.9887659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mktower",
+        "name": "Grey building with three open floors, orange at its edges",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 3.6,
+        "floor_height_m": 3.3,
+        "height_m": 10.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "ribbon",
+          "roof": "flat",
+          "wall": "#8f887c",
+          "trim": "#a8763e",
+          "glass": "#2b2d2f",
+          "bay": 4,
+          "old": 0.6,
+          "shops": [
+            {
+              "open": true,
+              "name": "HOT CHIPS",
+              "board": "#d9a92c",
+              "letters": "#a5242e"
+            },
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "CELL POINT",
+              "board": "#1f2124",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": false
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "aerial-1"
+        ],
+        "note": "Banners along its galleries."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8026405,
+              12.9886745
+            ],
+            [
+              74.8026822,
+              12.9886514
+            ],
+            [
+              74.8027004,
+              12.9886828
+            ],
+            [
+              74.8026587,
+              12.988706
+            ],
+            [
+              74.8026405,
+              12.9886745
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkhut",
+        "name": "Low hut under sheets before the trees",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.4,
+        "floor_height_m": 3,
+        "height_m": 3,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#8a8478",
+          "trim": "#5e6a7a",
+          "roofc": "#4f79a8",
+          "old": 0.6
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8027029,
+              12.9886358
+            ],
+            [
+              74.802743,
+              12.9886135
+            ],
+            [
+              74.8027612,
+              12.988645
+            ],
+            [
+              74.802721,
+              12.9886672
+            ],
+            [
+              74.8027029,
+              12.9886358
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkroom",
+        "name": "Low room with a red door at the wall of the wooded land",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.7,
+        "floor_height_m": 3,
+        "height_m": 2.9,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "flat",
+          "wall": "#d2c49c",
+          "trim": "#a0523c",
+          "old": 0.6
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8017025,
+              12.9888476
+            ],
+            [
+              74.8013735,
+              12.98903
+            ],
+            [
+              74.8012192,
+              12.9887625
+            ],
+            [
+              74.8015482,
+              12.9885802
+            ],
+            [
+              74.8017025,
+              12.9888476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkmalla",
+        "name": "Unfinished building behind blue sheets, southern part",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 3.8,
+        "floor_height_m": 3.3,
+        "height_m": 10.4,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3",
+          "aerial-1"
+        ],
+        "note": "Bare concrete and red bricks, pillars with rods stand out of the top. It joins the round corner of the building at the junction."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.802017,
+              12.9886401
+            ],
+            [
+              74.801749,
+              12.9887887
+            ],
+            [
+              74.8015403,
+              12.9884268
+            ],
+            [
+              74.8018083,
+              12.9882782
+            ],
+            [
+              74.802017,
+              12.9886401
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkmallb",
+        "name": "Second unfinished building",
+        "kind": "building",
+        "storeys": 3,
+        "ground_floor_height_m": 4.4,
+        "floor_height_m": 3.6,
+        "height_m": 11.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "model": true
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "Bare concrete, black with rain."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8021236,
+              12.9885458
+            ],
+            [
+              74.8020176,
+              12.9886045
+            ],
+            [
+              74.8019677,
+              12.9885179
+            ],
+            [
+              74.8020737,
+              12.9884592
+            ],
+            [
+              74.8021236,
+              12.9885458
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkra",
+        "name": "Low shops under pale sheets",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 2.8,
+        "floor_height_m": 3,
+        "height_m": 4,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#a39a88",
+          "trim": "#7a7266",
+          "roofc": "#b5b1a6",
+          "old": 0.6,
+          "shops": [
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "FRUITS",
+              "board": "#cfcabc",
+              "letters": "#4a4038"
+            },
+            {
+              "open": true,
+              "name": "TEA",
+              "board": "#d9b23a",
+              "letters": "#5a2a24"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8021958,
+              12.9885057
+            ],
+            [
+              74.802126,
+              12.9885444
+            ],
+            [
+              74.8020715,
+              12.98845
+            ],
+            [
+              74.8021413,
+              12.9884113
+            ],
+            [
+              74.8021958,
+              12.9885057
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrb",
+        "name": "Eating house with a room upstairs",
+        "kind": "building",
+        "storeys": 2,
+        "ground_floor_height_m": 3,
+        "floor_height_m": 2.6,
+        "height_m": 6.4,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "punched",
+          "roof": "flat",
+          "wall": "#b8a68c",
+          "trim": "#8a5a48",
+          "bay": 3,
+          "old": 0.6,
+          "shops": [
+            {
+              "open": true,
+              "name": "CAFE",
+              "board": "#d9752c",
+              "letters": "#f6efe2"
+            },
+            {
+              "open": true,
+              "name": "CHICKEN",
+              "board": "#c22f3c",
+              "letters": "#f2f0e6"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "Boards on its roof."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8023609,
+              12.9884101
+            ],
+            [
+              74.8021972,
+              12.9885008
+            ],
+            [
+              74.8021337,
+              12.9883907
+            ],
+            [
+              74.8022974,
+              12.9882999
+            ],
+            [
+              74.8023609,
+              12.9884101
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrc",
+        "name": "Long row of shops for clothes and phones",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.2,
+        "floor_height_m": 3,
+        "height_m": 4.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#b5a68c",
+          "trim": "#5e5448",
+          "roofc": "#8a6a52",
+          "old": 0.6,
+          "shops": [
+            {
+              "open": true,
+              "name": "MOBILES",
+              "board": "#2b4a9a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "VOICE",
+              "board": "#e6e4da",
+              "letters": "#26282c"
+            },
+            {
+              "open": true,
+              "name": "COLLECTION",
+              "board": "#e9e7de",
+              "letters": "#2f5fa8"
+            },
+            {
+              "open": true,
+              "name": "BANGLES",
+              "board": "#c22f3c",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "FOOTWEAR",
+              "board": "#2b2b2d",
+              "letters": "#e6c24a"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m5",
+          "aerial-1"
+        ],
+        "note": "A dark slab along its front, a cloth against the sun."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8025443,
+              12.9883167
+            ],
+            [
+              74.8024014,
+              12.9883959
+            ],
+            [
+              74.8023379,
+              12.9882858
+            ],
+            [
+              74.8024808,
+              12.9882066
+            ],
+            [
+              74.8025443,
+              12.9883167
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrd",
+        "name": "Row of shops with a bakery, low walls of laterite",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.2,
+        "floor_height_m": 3,
+        "height_m": 4.9,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "gable",
+          "wall": "#a8846a",
+          "trim": "#8a4a3c",
+          "roofc": "#a0543c",
+          "old": 0.6,
+          "shops": [
+            {
+              "open": true,
+              "name": "ಬೇಕರಿ BAKERY",
+              "board": "#b5242e",
+              "letters": "#f2d24a"
+            },
+            {
+              "open": true,
+              "name": "SWEETS",
+              "board": "#b5242e",
+              "letters": "#f6efe2"
+            },
+            {
+              "open": true,
+              "name": "STORES",
+              "board": "#3a3a3c",
+              "letters": "#e6e4da"
+            },
+            {
+              "open": false
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "sv-m6",
+          "aerial-1"
+        ],
+        "note": "Steps lead up to the shops."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8026931,
+              12.9882405
+            ],
+            [
+              74.8025518,
+              12.9883188
+            ],
+            [
+              74.8024157,
+              12.9880828
+            ],
+            [
+              74.802557,
+              12.9880045
+            ],
+            [
+              74.8026931,
+              12.9882405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkre",
+        "name": "High grey side wall of the market hall, posters on it",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 5.6,
+        "floor_height_m": 3,
+        "height_m": 6.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "tile",
+          "wall": "#8f8c82",
+          "trim": "#6a675e",
+          "old": 0.8
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ],
+        "note": "Red tiles over it."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8028486,
+              12.9881502
+            ],
+            [
+              74.8026945,
+              12.9882356
+            ],
+            [
+              74.8025765,
+              12.988031
+            ],
+            [
+              74.8027306,
+              12.9879456
+            ],
+            [
+              74.8028486,
+              12.9881502
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrf",
+        "name": "Shops for clothes with black boards",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.8,
+        "floor_height_m": 3,
+        "height_m": 6.6,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "tile",
+          "wall": "#9a8a74",
+          "trim": "#4a4038",
+          "old": 0.5,
+          "shops": [
+            {
+              "open": true,
+              "name": "CLOTHES",
+              "board": "#1d1f22",
+              "letters": "#e6e4da"
+            },
+            {
+              "open": true,
+              "name": "MENS WEAR",
+              "board": "#1d1f22",
+              "letters": "#8fc04a"
+            },
+            {
+              "open": true,
+              "name": "DRESSES",
+              "board": "#1d1f22",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "GIFTS",
+              "board": "#7a2a5a",
+              "letters": "#f2e6c0"
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ],
+        "note": "Red tiles behind."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8030845,
+              12.9880194
+            ],
+            [
+              74.8028518,
+              12.9881484
+            ],
+            [
+              74.8027338,
+              12.9879438
+            ],
+            [
+              74.8029665,
+              12.9878149
+            ],
+            [
+              74.8030845,
+              12.9880194
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkrg",
+        "name": "Row of shops, white and green boards",
+        "kind": "building",
+        "storeys": 1,
+        "ground_floor_height_m": 3.4,
+        "floor_height_m": 3,
+        "height_m": 6.2,
+        "basis_front": "measured",
+        "basis_depth": "mapped",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "blank",
+          "roof": "tile",
+          "wall": "#a8988a",
+          "trim": "#5e5448",
+          "old": 0.5,
+          "shops": [
+            {
+              "open": true,
+              "name": "TEXTILES",
+              "board": "#e9e7de",
+              "letters": "#c22f3c"
+            },
+            {
+              "open": true,
+              "name": "SHOES",
+              "board": "#2f7a5a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": true,
+              "name": "BAGS",
+              "board": "#2b4a9a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": false
+            },
+            {
+              "open": true,
+              "name": "VEGETABLES",
+              "board": "#5f8a3a",
+              "letters": "#f2f0e6"
+            },
+            {
+              "open": false
+            }
+          ]
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ],
+        "note": "What lies further along was not seen well."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8025147,
+              12.9877476
+            ],
+            [
+              74.8023702,
+              12.9878276
+            ],
+            [
+              74.8023067,
+              12.9877175
+            ],
+            [
+              74.8024512,
+              12.9876374
+            ],
+            [
+              74.8025147,
+              12.9877476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkflata",
+        "name": "Tan flats behind the market",
+        "kind": "building",
+        "storeys": 4,
+        "ground_floor_height_m": 3,
+        "floor_height_m": 3,
+        "height_m": 13,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "balcony",
+          "roof": "tile",
+          "wall": "#c49a62",
+          "trim": "#a87a48",
+          "bay": 3.6,
+          "old": 0.4
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Seen over the roofs only."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8023402,
+              12.9878858
+            ],
+            [
+              74.8022118,
+              12.987957
+            ],
+            [
+              74.8021483,
+              12.9878468
+            ],
+            [
+              74.8022767,
+              12.9877757
+            ],
+            [
+              74.8023402,
+              12.9878858
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "buildings",
+        "code_id": "mkflatb",
+        "name": "Tan flats behind the market, second house",
+        "kind": "building",
+        "storeys": 4,
+        "ground_floor_height_m": 3,
+        "floor_height_m": 3,
+        "height_m": 13,
+        "basis_front": "estimated",
+        "basis_depth": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "style": "balcony",
+          "roof": "tile",
+          "wall": "#c49a62",
+          "trim": "#a87a48",
+          "bay": 3.6,
+          "old": 0.4
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "sv-m6"
+        ],
+        "note": "Seen over the roofs only."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8014826,
+          12.9891273
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8019095,
+          12.9888907
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8020066,
+          12.9888369
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8021735,
+          12.9887444
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8023685,
+          12.9886363
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "sv-m5"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8027858,
+          12.988405
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8032312,
+          12.9881582
+        ]
+      },
+      "properties": {
+        "layer": "street-lights",
+        "kind": "street-light",
+        "height_m": 10.4,
+        "heads": 2,
+        "arm_deg": 29,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "In the divider, one arm over each carriageway."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8012457,
+          12.9894953
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m1",
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.801406,
+          12.9893691
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ],
+        "note": "Many cables and coils on it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8016606,
+          12.9892488
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8018321,
+          12.9891018
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ],
+        "note": "It stands before the shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8020676,
+          12.9889775
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ],
+        "note": "Transformer beside it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8021261,
+          12.988943
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8022357,
+          12.988876
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.6,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m4"
+        ],
+        "note": "Brown, of steel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8024769,
+          12.9887507
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8027259,
+          12.9886023
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.802943,
+          12.9884902
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8031677,
+          12.9883657
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8014821,
+          12.9889906
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8017306,
+          12.9888487
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8020448,
+          12.9886039
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8023347,
+          12.9884454
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8025398,
+          12.988342
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 9.4,
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "sv-m6"
+        ],
+        "note": "Double pole"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028448,
+          12.988173
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8030695,
+          12.9880485
+        ]
+      },
+      "properties": {
+        "layer": "poles",
+        "kind": "line-pole",
+        "material": "concrete",
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8014444,
+          12.9890135
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.69,
+        "height_m": 6.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ],
+        "note": "Light green, before the blue sheets."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8014997,
+          12.9889808
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.6,
+        "height_m": 5.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8016192,
+          12.9889125
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.03,
+        "height_m": 9.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ],
+        "note": "High, thin."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.801661,
+          12.9888748
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.69,
+        "height_m": 6.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8015986,
+          12.9889135
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.69,
+        "height_m": 9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8017447,
+          12.988818
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.58,
+        "height_m": 5.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8018313,
+          12.9887846
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.67,
+        "height_m": 6.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ],
+        "note": "Wide low crown in storeys."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8018767,
+          12.9887531
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.69,
+        "height_m": 6.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ],
+        "note": "Wide low crown in storeys."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.801924,
+          12.9887249
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.62,
+        "height_m": 5.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8020006,
+          12.9886741
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.92,
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5"
+        ],
+        "note": "Dark, before the corner of the second building."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8016732,
+          12.9887123
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.85,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8023486,
+          12.9883483
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.48,
+        "height_m": 21,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7"
+        ],
+        "note": "Very big, a wide crown over the shops."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8022046,
+          12.9882932
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.13,
+        "height_m": 16,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.802357,
+          12.9882087
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.29,
+        "height_m": 12,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8026006,
+          12.9879699
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.85,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8013631,
+          12.9894967
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.38,
+        "height_m": 5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8014472,
+          12.9896058
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.801376,
+          12.989666
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8020797,
+          12.9890684
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.65,
+        "height_m": 6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m4",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8026725,
+          12.988719
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.08,
+        "height_m": 10,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8027183,
+          12.9887249
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.51,
+        "height_m": 14,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m6",
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8027458,
+          12.9886992
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.71,
+        "height_m": 15.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "sv-m6"
+        ],
+        "note": "Tall, thin branches."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8027849,
+          12.9886568
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Dense, dark."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028351,
+          12.9886704
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.35,
+        "height_m": 12.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028418,
+          12.9886086
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.87,
+        "height_m": 17,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Tall, thin crown."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028764,
+          12.9886061
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.8,
+        "height_m": 16.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028827,
+          12.9885693
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Red flowers in the crown."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8029307,
+          12.9885864
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.98,
+        "height_m": 18,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Nearly bare."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8029425,
+          12.9885445
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.91,
+        "height_m": 17.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Nearly bare."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8029943,
+          12.9885718
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.98,
+        "height_m": 18,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8030005,
+          12.9885165
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.35,
+        "height_m": 12.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8030462,
+          12.9885223
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.44,
+        "height_m": 13.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.803062,
+          12.9884762
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "fine",
+        "drawn_size": 1.65,
+        "height_m": 15,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8031139,
+          12.9884744
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.33,
+        "height_m": 12.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8031432,
+          12.9884333
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.25,
+        "height_m": 11.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8032022,
+          12.9884255
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.33,
+        "height_m": 12.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8032413,
+          12.9883831
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8028233,
+          12.9887601
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.4,
+        "height_m": 13,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8029206,
+          12.9887269
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.51,
+        "height_m": 14,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8030089,
+          12.988678
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.51,
+        "height_m": 14,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8031052,
+          12.9886246
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.51,
+        "height_m": 14,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.803205,
+          12.9885589
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.4,
+        "height_m": 13,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8033059,
+          12.9885134
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.4,
+        "height_m": 13,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7",
+          "aerial-1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8013848,
+            12.989057
+          ],
+          [
+            74.8015123,
+            12.9889842
+          ],
+          [
+            74.8015836,
+            12.9889426
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 3.3,
+        "thickness_m": 0.1,
+        "material": "steel",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#2c4a86"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m3"
+        ],
+        "note": "Sheets painted blue round the building site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8010915,
+            12.9892278
+          ],
+          [
+            74.801194,
+            12.9891669
+          ],
+          [
+            74.8013848,
+            12.989057
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 3.3,
+        "thickness_m": 0.1,
+        "material": "steel",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#2c4a86"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2",
+          "sv-m1"
+        ],
+        "note": "Sheets painted blue round the building site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8016275,
+            12.9888975
+          ],
+          [
+            74.8017243,
+            12.9888377
+          ],
+          [
+            74.8018027,
+            12.98879
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 3.2,
+        "thickness_m": 0.1,
+        "material": "steel",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#2a4478"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m3",
+          "sv-m4"
+        ],
+        "note": "Sheets painted blue"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8019105,
+            12.9887199
+          ],
+          [
+            74.802013,
+            12.9886589
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 2,
+        "thickness_m": 0.1,
+        "material": "steel",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#2c4a86"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5"
+        ],
+        "note": "Sheets painted blue, one leans"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8012617,
+            12.9895156
+          ],
+          [
+            74.8013259,
+            12.98948
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1.5,
+        "thickness_m": 0.23,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#d6c39a"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ],
+        "note": "Low cream wall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8013661,
+            12.9894286
+          ],
+          [
+            74.8013964,
+            12.9894076
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 1.7,
+        "thickness_m": 0.23,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#d6c39a"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m2"
+        ],
+        "note": "Low cream wall with a round end"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8027455,
+            12.9886142
+          ],
+          [
+            74.8028097,
+            12.9885786
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 2.5,
+        "thickness_m": 0.23,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#b5b3aa"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Old wall, white above and black with rain below, a high frame of concrete round it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8028322,
+            12.9885662
+          ],
+          [
+            74.8029494,
+            12.9885012
+          ],
+          [
+            74.8030943,
+            12.988422
+          ],
+          [
+            74.8032552,
+            12.9883338
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "wall",
+        "height_m": 2.3,
+        "thickness_m": 0.23,
+        "material": "plaster",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#97948a"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Old grey wall round the wooded land"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8028097,
+            12.9885786
+          ],
+          [
+            74.8028322,
+            12.9885662
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "gate",
+        "height_m": 2.4,
+        "thickness_m": 0.23,
+        "material": "steel",
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-m7"
+        ],
+        "note": "Small gate of bars"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8020507,
+            12.988963
+          ],
+          [
+            74.802139,
+            12.9889141
+          ],
+          [
+            74.8022353,
+            12.9888607
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "rail",
+        "height_m": 0.95,
+        "thickness_m": 0.23,
+        "material": "steel",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#b58f45"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m4"
+        ],
+        "note": "Rail of pipes, worn yellow"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8022669,
+            12.9888421
+          ],
+          [
+            74.8023633,
+            12.9887887
+          ],
+          [
+            74.8024605,
+            12.9887369
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "walls",
+        "kind": "rail",
+        "height_m": 0.95,
+        "thickness_m": 0.23,
+        "material": "steel",
+        "basis_position": "measured",
+        "basis_height": "estimated",
+        "draw": {
+          "color": "#b58f45"
+        },
+        "seen": "yes",
+        "sources": [
+          "sv-m5",
+          "sv-m6"
+        ],
+        "note": "Rail of pipes, worn yellow"
+      }
+    }
+  ]
+}

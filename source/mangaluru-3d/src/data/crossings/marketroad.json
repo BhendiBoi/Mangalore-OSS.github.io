@@ -1,0 +1,27 @@
+[
+  {
+    "id": "marketroad-x1",
+    "kind": "zebra-crossing",
+    "road": "Market Road",
+    "what": "Market Road, 98 m from NH 66: white bars",
+    "lon": 74.8015883,
+    "lat": 12.9891601,
+    "to": [
+      74.8015175,
+      12.9890374
+    ],
+    "width_m": 4,
+    "bars": 9,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Seoa3uYLr6dxv0pXgsUhOw&heading=175&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]
