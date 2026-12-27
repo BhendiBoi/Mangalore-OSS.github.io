@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cross2nd-1",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, left side as one leaves NH 66, 11 to 63 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8042951,
+    "lat": 12.9742927,
+    "to": [
+      74.8047644,
+      12.974374
+    ],
+    "length_m": 51.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7sgZhiLchpYCKEOZSEItmA&heading=25&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-2",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, left side as one leaves NH 66, 63 to 114 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8047644,
+    "lat": 12.974374,
+    "to": [
+      74.8051613,
+      12.9746023
+    ],
+    "length_m": 49.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7sgZhiLchpYCKEOZSEItmA&heading=25&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-3",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, left side as one leaves NH 66, 114 to 166 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8051613,
+    "lat": 12.9746023,
+    "to": [
+      74.8056474,
+      12.9746374
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7sgZhiLchpYCKEOZSEItmA&heading=25&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-4",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, right side as one leaves NH 66, 11 to 63 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8043044,
+    "lat": 12.9742429,
+    "to": [
+      74.8047733,
+      12.9743242
+    ],
+    "length_m": 51.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=320NQLkFoQLyKjB2S_SFSA&heading=125&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-5",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, right side as one leaves NH 66, 63 to 114 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8047733,
+    "lat": 12.9743242,
+    "to": [
+      74.8051888,
+      12.9745595
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=320NQLkFoQLyKjB2S_SFSA&heading=125&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "cross2nd-6",
+    "kind": "no-footpath",
+    "what": "2nd Cross Road, right side as one leaves NH 66, 114 to 166 m from it: no footpath, people walk on the road between the walls",
+    "lon": 74.8051888,
+    "lat": 12.9745595,
+    "to": [
+      74.805644,
+      12.9745869
+    ],
+    "length_m": 49.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2022-12",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=320NQLkFoQLyKjB2S_SFSA&heading=125&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

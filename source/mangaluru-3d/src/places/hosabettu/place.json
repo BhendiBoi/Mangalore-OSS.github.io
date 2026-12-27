@@ -1705,12 +1705,8 @@
             12.9742856
           ],
           [
-            74.8045122,
-            12.9743488
-          ],
-          [
-            74.8049141,
-            12.9744512
+            74.8042941,
+            12.9742865
           ]
         ]
       },
@@ -1725,7 +1721,6 @@
         "line_heights_m": [
           -15.6,
           -15.6,
-          -15.6,
           -15.6
         ],
         "basis_line": "measured",
@@ -1738,7 +1733,7 @@
           "sv-e37",
           "aerial-3"
         ],
-        "note": "What lies further along it was not seen; its course there is from the aerial picture."
+        "note": "It goes on in the place of its own name."
       }
     },
     {
@@ -6139,40 +6134,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            74.8042926,
-            12.9742026
-          ],
-          [
-            74.8043933,
-            12.9742681
-          ],
-          [
-            74.8046601,
-            12.9743398
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "walls",
-        "kind": "wall",
-        "height_m": 1.45,
-        "thickness_m": 0.25,
-        "material": "laterite",
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-e36"
-        ],
-        "note": "The same wall along 2nd Cross Road"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             74.8042607,
             12.9743074
           ],
@@ -6196,40 +6157,6 @@
           "sv-e37"
         ],
         "note": "Before the plot with the low white house, blue and white coping"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            74.8042607,
-            12.9743074
-          ],
-          [
-            74.8043682,
-            12.9743457
-          ],
-          [
-            74.8045637,
-            12.9743989
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "walls",
-        "kind": "wall",
-        "height_m": 1.45,
-        "thickness_m": 0.25,
-        "material": "laterite",
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-e37"
-        ],
-        "note": "The same wall along 2nd Cross Road"
       }
     },
     {
@@ -9492,24 +9419,24 @@
         "coordinates": [
           [
             [
-              74.8045763,
-              12.9745211
+              74.8045668,
+              12.9745745
             ],
             [
-              74.8047035,
-              12.9743552
+              74.804694,
+              12.9744086
             ],
             [
-              74.8048089,
-              12.9743881
+              74.8047867,
+              12.9744378
             ],
             [
-              74.8046814,
-              12.9745546
+              74.8046719,
+              12.974608
             ],
             [
-              74.8045763,
-              12.9745211
+              74.8045668,
+              12.9745745
             ]
           ]
         ]
