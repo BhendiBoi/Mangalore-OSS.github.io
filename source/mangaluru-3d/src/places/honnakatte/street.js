@@ -1,6 +1,8 @@
 // What a map file has no field for yet: marks on the ground and vehicles that stood there. added.js puts it on top of place.json.
 // Read from the Street View positions of November 2025 whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off.
 import { place, compass } from './line.js';
+import { upTo } from '../sideroads/line.js';
+import { way as vidyanagar } from '../vidyanagar/street.js';
 const EARTH = 'rgba(158,104,72,.85)', DUST = 'rgba(146,108,80,.72)', GREEN = 'rgba(92,102,56,.6)', PALE = 'rgba(142,122,102,.8)', DARK = 'rgba(58,58,60,.38)';
 const run = (pts) => pts.map(([s, t]) => place(s, t)), patch = (c, ...pts) => ({ k: 'patch', pts: run(pts), c }), strip = (c, a, b, l, r, step = 9) => { const n = Math.max(1, Math.round((b - a) / step)), S = Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n); return patch(c, ...S.map((s, i) => [s, l + (i % 2) * 0.5]), ...S.reverse().map((s) => [s, r])); };
 const marks = [
@@ -36,5 +38,5 @@ export function withStreet(p) {
   const pads = [{ p: [[-160, -240], [-160, 240], [320, 240], [320, -240]].map(([s, t]) => place(s, t)), h: p.roads[0].pts[0][2] }];
   /* What lies before the start belongs to the next stretch: only its near ground, so that the junction does not end in the air. Not recorded. */
   const areas = [{ p: run([[-16, -9.6], [0.4, -9.6], [0.4, 9.4], [1.6, 9.4], [1, 34], [-3.4, 34], [-2.6, 13], [-16, 11.6]]).reverse(), surface: 'asphalt' }, { p: run([[8, 9], [13.4, 9.2], [10.6, 13.4], [9.6, 18.6], [8.6, 18.4]]).reverse(), surface: 'asphalt' }];
-  return Object.assign(p, { marks, standing, pads, areas: [...p.areas, ...areas] });
+  return Object.assign(p, { marks: upTo(marks, [vidyanagar]), standing, pads, areas: [...p.areas, ...areas] });
 }
