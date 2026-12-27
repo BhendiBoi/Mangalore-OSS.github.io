@@ -7,18 +7,9 @@ import { plate, steps, handrail, paving, kerb, arch } from '../../route/shape.js
 import { groundHeight } from '../../terrain.js';
 import { rr, pick, setSeed } from '../../surfaces.js';
 import { CORNERS, UPPER, JOINTS, HEDGE, PAINTED, TINT } from './draw.js';
-import { YB, depth, left, hole, cyl, roll, bars, joints, posts, coil, cableEnd, skewed, laid } from '../lcpairoad/kit.js';
+import { YB, depth, left, hole, cyl, roll, bars, joints, posts, coil, cableEnd, skewed, laid, stand, piece, clump, flowers } from '../lcpairoad/kit.js';
 
 const RED = TINT, MAROON = '#7c3b40', STONE = ['#9c968b', '#a7a095'];
-/** Works on the ground at one place, turned by r. */
-const stand = (k, e, n, r = 0) => k.frame(e, groundHeight(e, n), n, r);
-/** Box between two places on the ground, y0 to y1 above it, th thick to the left of the way. */
-const piece = (k, mat, a, b, y0, y1, th, c) => { const L = on(k, a, b, Math.min(groundHeight(...a), groundHeight(...b))); k.box(mat, 0, y0, 0, L, y1 - y0, th, c); return L; };
-/** Clump of golden cane palms: stems of every height, so that leaves stand from the wall to the tip. */
-function clump(P, e, n, H) { const y = groundHeight(e, n); for (let i = 0, m = 11; i < m; i++) { const a = i * 2.4 + rr(0, 1), t = i / m, q = 0.2 + 1.25 * Math.sqrt(t), h = H * (0.6 - 0.5 * t) * rr(0.85, 1.1), lean = 0.05 + 0.15 * t; P.palms.add('cane', e + Math.cos(a) * q, y, n - Math.sin(a) * q, h, { lean: [Math.cos(a) * h * lean, -Math.sin(a) * h * lean], L: Math.min(2, 0.9 + H * rr(0.14, 0.22)), N: 9, plain: true }); } }
-
-/** Bunches of flowers in the crown of a tree: rows of [east, height over the ground, north, radius]. */
-function flowers(k, e, n, rows, m, s, colors) { for (const [de, h, dn, r] of rows) for (let i = 0; i < m; i++) { const a = rr(0, 6.28), q = r * Math.sqrt(rr(0.1, 1)); k.frame(e + de + Math.cos(a) * q, groundHeight(e, n) + h + rr(-r, r) * 0.8, n + dn + Math.sin(a) * q, rr(0, 3)); for (let j = 0; j < 3; j++) k.box('paint', rr(-s, s), rr(-s, s), rr(-s, s), s * rr(0.7, 1.4), s * rr(0.5, 1), s * rr(0.7, 1.4), pick(colors)); } }
 
 /** From the bend to the paved forecourt, west side: pavement, openings of the cream wall, arched gate, power generator, boards, coils (BC 320, BD 318). Also every band and tactile tile in the footpaths. */
 function streetGate(k) {

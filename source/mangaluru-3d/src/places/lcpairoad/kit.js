@@ -1,8 +1,8 @@
-// Small helpers for the models along L C Pai Road, used by lcpairoad and lcpairoadnorth. Nothing here says where something stands.
+// Small helpers for the models along L C Pai Road, used by lcpairoad, lcpairoadnorth and lcpaibend. Nothing here says where something stands.
 import * as THREE from 'three';
 import { on, at } from '../../route/parts.js';
 import { groundHeight } from '../../terrain.js';
-import { rr } from '../../surfaces.js';
+import { rr, pick } from '../../surfaces.js';
 
 export const DARK = '#1f1d1b', YB = ['#2a2925', '#cf9a35'], SHUT = '#8f9091', depth = (b) => Math.hypot(b.p[2][0] - b.p[1][0], b.p[2][1] - b.p[1][1]);
 export const left = (k, d, f) => { const m = k.m; k.m = at(k, 0, 0, -d, -Math.PI / 2); f(); k.m = m; }; // the wall that faces left: x runs from the back to the front
@@ -28,3 +28,11 @@ export const cableEnd = (k, x, y, z) => { k.tube('dark', [[x, y, z], [x, y + 0.7
 export const skewed = (k, b) => { const L = on(k, b.p[0], b.p[1], 0), [, B, C] = b.p, d = depth(b), u = [(B[0] - b.p[0][0]) / L, (B[1] - b.p[0][1]) / L], o = [(B[0] - C[0]) / d, (B[1] - C[1]) / d], along = o[0] * u[0] + o[1] * u[1], out = o[0] * u[1] - o[1] * u[0]; k.m = k.m.clone().multiply(new THREE.Matrix4().set(1, 0, along, 0, 0, 1, 0, 0, 0, 0, out, 0, 0, 0, 0, 1)); return L; };
 /** Strips laid into the ground, such as joints and bands: [from, to, width, colour]. They follow the ground piece by piece. */
 export function laid(k, strips) { for (const [a, q, w, c] of strips) { const L = Math.hypot(q[0] - a[0], q[1] - a[1]), N = Math.ceil(L / 0.6); for (let i = 0; i < N; i++) { const p = (t) => [a[0] + (q[0] - a[0]) * t, a[1] + (q[1] - a[1]) * t], [A, B] = [p(i / N), p((i + 1) / N)], ya = groundHeight(...A), yb = groundHeight(...B); k.frame(A[0], ya, A[1], Math.atan2(B[1] - A[1], B[0] - A[0])); k.box('conc', 0, Math.min(0, yb - ya) - 0.02, -w / 2, L / N, 0.034 + Math.abs(yb - ya) / 2, w, c); } } }
+/** Works on the ground at one place, turned by r. */
+export const stand = (k, e, n, r = 0) => k.frame(e, groundHeight(e, n), n, r);
+/** Box between two places on the ground, y0 to y1 above it, th thick to the left of the way. */
+export const piece = (k, mat, a, b, y0, y1, th, c) => { const L = on(k, a, b, Math.min(groundHeight(...a), groundHeight(...b))); k.box(mat, 0, y0, 0, L, y1 - y0, th, c); return L; };
+/** Clump of golden cane palms: stems of every height, so that leaves stand from the wall to the tip. */
+export function clump(P, e, n, H, wide = 1) { const y = groundHeight(e, n); for (let i = 0, m = 11; i < m; i++) { const a = i * 2.4 + rr(0, 1), t = i / m, q = (0.2 + 1.25 * Math.sqrt(t)) * wide, h = H * (0.6 - 0.5 * t) * rr(0.85, 1.1), lean = 0.05 + 0.15 * t; P.palms.add('cane', e + Math.cos(a) * q, y, n - Math.sin(a) * q, h, { lean: [Math.cos(a) * h * lean, -Math.sin(a) * h * lean], L: Math.min(2, 0.9 + H * rr(0.14, 0.22)), N: 9, plain: true }); } }
+/** Bunches of flowers in the crown of a tree: rows of [east, height over the ground, north, radius]. */
+export function flowers(k, e, n, rows, m, s, colors) { for (const [de, h, dn, r] of rows) for (let i = 0; i < m; i++) { const a = rr(0, 6.28), q = r * Math.sqrt(rr(0.1, 1)); k.frame(e + de + Math.cos(a) * q, groundHeight(e, n) + h + rr(-r, r) * 0.8, n + dn + Math.sin(a) * q, rr(0, 3)); for (let j = 0; j < 3; j++) k.box('paint', rr(-s, s), rr(-s, s), rr(-s, s), s * rr(0.7, 1.4), s * rr(0.5, 1), s * rr(0.7, 1.4), pick(colors)); } }

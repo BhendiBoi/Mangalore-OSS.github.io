@@ -37,6 +37,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'L C Pai Road: from Pinto\'s Lane back to Jail Road', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [32, 566], [18, 415]) },
   { name: 'L C Pai Road: from the bend past Kodialguttu Road', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [34, 563], [102, 698]) },
   { name: 'L C Pai Road: from the white gate house back to the bend', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [100, 698], [32, 566]) },
+  { name: 'L C Pai Road: from the white gate house over the stream', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [102, 698], [54, 811]) },
+  { name: 'L C Pai Road: from the high flats back to the white gate house', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [54, 814], [100, 698]) },
   { name: 'Maidan Road: from the clock tower to the junction and out to Hamilton Circle', one: true, by: ['auto', 'car', 'bus'], at: along('sbloop', [-606, -1191], [-893.6, -1530]) },
   { name: 'Maidan Road: down from Hampankatta', one: true, by: ['auto', 'car', 'bus'], at: along('hdown', [-507, -1151], [-561, -1326]) },
   { name: 'Maidan Road: Hamilton Circle and out to the south', one: true, by: ['auto', 'car'], at: along('sbdown', [-792, -1606], [-854, -1632]) },
