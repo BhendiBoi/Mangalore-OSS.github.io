@@ -1,0 +1,418 @@
+[
+  {
+    "id": "subhashitanagar-1",
+    "kind": "no-footpath",
+    "what": "West side, 2,858 to 2,905 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7992541,
+    "lat": 12.9929453,
+    "to": [
+      74.799164,
+      12.9933625
+    ],
+    "length_m": 47.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PHGPhAiA9NL9qlexyAopvg&heading=259&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-2",
+    "kind": "no-footpath",
+    "what": "West side, 2,905 to 2,960 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.799164,
+    "lat": 12.9933625,
+    "to": [
+      74.7990602,
+      12.9938481
+    ],
+    "length_m": 54.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h0iiYrdcZSdnem6TPR01kQ&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-3",
+    "kind": "no-footpath",
+    "what": "West side, 2,960 to 3,020 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7990602,
+    "lat": 12.9938481,
+    "to": [
+      74.7990024,
+      12.9941131
+    ],
+    "length_m": 30.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HOpMncOn5RM16r1TQeYDHA&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-4",
+    "kind": "no-footpath",
+    "what": "West side, 2,960 to 3,020 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7990024,
+    "lat": 12.9941131,
+    "to": [
+      74.7989439,
+      12.9943776
+    ],
+    "length_m": 29.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HOpMncOn5RM16r1TQeYDHA&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-5",
+    "kind": "no-footpath",
+    "what": "West side, 3,020 to 3,107 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7989439,
+    "lat": 12.9943776,
+    "to": [
+      74.7988578,
+      12.9947612
+    ],
+    "length_m": 43.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_oii-Om5Agk5noxhRcK_wg&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-6",
+    "kind": "no-footpath",
+    "what": "West side, 3,020 to 3,107 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7988578,
+    "lat": 12.9947612,
+    "to": [
+      74.7987708,
+      12.9951447
+    ],
+    "length_m": 43.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_oii-Om5Agk5noxhRcK_wg&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-7",
+    "kind": "no-footpath",
+    "what": "West side, 3,107 to 3,180 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7987708,
+    "lat": 12.9951447,
+    "to": [
+      74.7986974,
+      12.9954667
+    ],
+    "length_m": 36.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0HnoKNAAqa27LoijhVRhnw&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-8",
+    "kind": "no-footpath",
+    "what": "West side, 3,107 to 3,180 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7986974,
+    "lat": 12.9954667,
+    "to": [
+      74.7986241,
+      12.995789
+    ],
+    "length_m": 36.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0HnoKNAAqa27LoijhVRhnw&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-9",
+    "kind": "no-footpath",
+    "what": "West side, 3,205 to 3,300 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road below the trees",
+    "lon": 74.7985743,
+    "lat": 12.9960101,
+    "to": [
+      74.7984811,
+      12.9964303
+    ],
+    "length_m": 47.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6HKxntQKY0dtF9-mNF3fTA&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-10",
+    "kind": "no-footpath",
+    "what": "West side, 3,205 to 3,300 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road below the trees",
+    "lon": 74.7984811,
+    "lat": 12.9964303,
+    "to": [
+      74.7983905,
+      12.9968512
+    ],
+    "length_m": 47.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6HKxntQKY0dtF9-mNF3fTA&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-11",
+    "kind": "no-footpath",
+    "what": "West side, 3,300 to 3,358 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7983905,
+    "lat": 12.9968512,
+    "to": [
+      74.7982768,
+      12.9973593
+    ],
+    "length_m": 57.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dptWpDLcmdVZVV1_WdPumA&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-12",
+    "kind": "no-footpath",
+    "what": "East side, 2,858 to 2,984 m north of Honnakatte junction, part 1 of 3: no footpath, people walk on the service road",
+    "lon": 74.7995746,
+    "lat": 12.9930136,
+    "to": [
+      74.7994946,
+      12.9933833
+    ],
+    "length_m": 41.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aSFeghghD5bD_h7bKfLxWg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-13",
+    "kind": "no-footpath",
+    "what": "East side, 2,858 to 2,984 m north of Honnakatte junction, part 2 of 3: no footpath, people walk on the service road",
+    "lon": 74.7994946,
+    "lat": 12.9933833,
+    "to": [
+      74.7994154,
+      12.9937555
+    ],
+    "length_m": 42.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aSFeghghD5bD_h7bKfLxWg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-14",
+    "kind": "no-footpath",
+    "what": "East side, 2,858 to 2,984 m north of Honnakatte junction, part 3 of 3: no footpath, people walk on the service road",
+    "lon": 74.7994154,
+    "lat": 12.9937555,
+    "to": [
+      74.7993347,
+      12.9941277
+    ],
+    "length_m": 42.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aSFeghghD5bD_h7bKfLxWg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-15",
+    "kind": "no-footpath",
+    "what": "East side, 3,015 to 3,143 m north of Honnakatte junction, part 1 of 3: no footpath, people walk on the service road",
+    "lon": 74.7992742,
+    "lat": 12.9944021,
+    "to": [
+      74.7991897,
+      12.9947793
+    ],
+    "length_m": 42.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5QCvjnMH7kELd5cUL1Zdeg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-16",
+    "kind": "no-footpath",
+    "what": "East side, 3,015 to 3,143 m north of Honnakatte junction, part 2 of 3: no footpath, people walk on the service road",
+    "lon": 74.7991897,
+    "lat": 12.9947793,
+    "to": [
+      74.7991043,
+      12.9951561
+    ],
+    "length_m": 42.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5QCvjnMH7kELd5cUL1Zdeg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-17",
+    "kind": "no-footpath",
+    "what": "East side, 3,015 to 3,143 m north of Honnakatte junction, part 3 of 3: no footpath, people walk on the service road",
+    "lon": 74.7991043,
+    "lat": 12.9951561,
+    "to": [
+      74.7990185,
+      12.9955326
+    ],
+    "length_m": 42.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5QCvjnMH7kELd5cUL1Zdeg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-18",
+    "kind": "no-footpath",
+    "what": "East side, 3,143 to 3,243 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the dusty edge of the opening",
+    "lon": 74.7990185,
+    "lat": 12.9955326,
+    "to": [
+      74.7989185,
+      12.9959733
+    ],
+    "length_m": 49.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fjPnEcITalEAf6TN1btoZw&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-19",
+    "kind": "no-footpath",
+    "what": "East side, 3,143 to 3,243 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the dusty edge of the opening",
+    "lon": 74.7989185,
+    "lat": 12.9959733,
+    "to": [
+      74.7988202,
+      12.996414
+    ],
+    "length_m": 49.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fjPnEcITalEAf6TN1btoZw&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-20",
+    "kind": "no-footpath",
+    "what": "East side, 3,243 to 3,284 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7988202,
+    "lat": 12.996414,
+    "to": [
+      74.7987418,
+      12.9967758
+    ],
+    "length_m": 40.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=28yir8lO3E82jBFgdhOFig&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-21",
+    "kind": "no-footpath",
+    "what": "East side, 3,336 to 3,358 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7986415,
+    "lat": 12.9972378,
+    "to": [
+      74.7985959,
+      12.9974336
+    ],
+    "length_m": 22.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=x4FPUQTp-A_-_3JpBy560A&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-22",
+    "kind": "broken-surface",
+    "what": "Opening between the southbound carriageway and the service road before the road to Subhashitanagar: asphalt and concrete broken, loose stones",
+    "lon": 74.7989232,
+    "lat": 12.9956691,
+    "to": [
+      74.7988593,
+      12.9959512
+    ],
+    "length_m": 32.0,
+    "width_m": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fjPnEcITalEAf6TN1btoZw&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-23",
+    "kind": "broken-surface",
+    "what": "Edge of the southbound carriageway south of the hotel with round balconies: broken asphalt, loose stones",
+    "lon": 74.7987982,
+    "lat": 12.9962155,
+    "to": [
+      74.7987572,
+      12.9964007
+    ],
+    "length_m": 21.0,
+    "width_m": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cBmVjeB7DbJ6_1Exx7sZzA&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

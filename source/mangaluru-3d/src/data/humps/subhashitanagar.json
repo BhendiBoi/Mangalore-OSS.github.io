@@ -1,0 +1,48 @@
+[
+  {
+    "id": "subhashitanagar-h1",
+    "kind": "rumble-strips",
+    "road": "NH 66",
+    "what": "Northbound carriageway before the opening of the divider: three white strips, worn",
+    "lon": 74.7987153,
+    "lat": 12.9957032,
+    "to": [
+      74.798789,
+      12.9957194
+    ],
+    "along_m": 2.6,
+    "material": "not-seen",
+    "paint": "worn",
+    "warning_sign": "not-seen",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3M6xJAAyKf3qv3ngeMxckQ&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "subhashitanagar-h2",
+    "kind": "speed-table",
+    "road": "Service road east of the carriageway",
+    "what": "Service road north of the petrol station: a hump, dark and yellow",
+    "lon": 74.7985781,
+    "lat": 12.9972757,
+    "to": [
+      74.7986266,
+      12.9972864
+    ],
+    "along_m": 1.6,
+    "height_cm": 8,
+    "material": "not-seen",
+    "paint": "worn",
+    "warning_sign": "not-seen",
+    "note": "height_cm is estimated.",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=x4FPUQTp-A_-_3JpBy560A&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

@@ -13,5 +13,6 @@ import clocktower from './clocktower.json' with { type: 'json' };
 import campus from './campus.json' with { type: 'json' };
 import hosabettu from './hosabettu.json' with { type: 'json' };
 import surathkal from './surathkal.json' with { type: 'json' };
+import subhashitanagar from './subhashitanagar.json' with { type: 'json' };
 /** All records; e, n: this side of the road in metres, to: the other side. */
-export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });
+export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal, subhashitanagar].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });
