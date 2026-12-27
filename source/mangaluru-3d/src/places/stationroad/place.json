@@ -1,0 +1,326 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "stationroad",
+  "place": {
+    "id": "stationroad",
+    "name": "Railway Station Road",
+    "about": "Railway Station Road near State Bank, 159 m from the end of the finished piece downhill towards Mangaluru Central, both sides: a long shop building with galleries, the gate of a college, a transformer station, a banyan, stalls on wheels under rain trees and a white railway building in the north; old laterite walls, a red and a pink house and three blocks of flats behind a red wall in the south.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-25"
+    },
+    "views": [
+      {
+        "id": "stationroad",
+        "name": "Railway Station Road, going down to the station",
+        "lon": 74.8407821,
+        "lat": 12.8642962,
+        "heading_deg": 110
+      },
+      {
+        "id": "stationroad-mid",
+        "name": "Railway Station Road, stalls under the trees",
+        "lon": 74.8415643,
+        "lat": 12.8639931,
+        "heading_deg": 290
+      },
+      {
+        "id": "stationroad-end",
+        "name": "Railway Station Road, looking back up",
+        "lon": 74.8419971,
+        "lat": 12.8638306,
+        "heading_deg": 290
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-station-007",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 7 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=m7wiWwm8n3bgh9jm_9dxaQ&viewpoint=12.8643221,74.8406927&heading=100&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          100,
+          20,
+          200
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-017",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 17 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k3ccO_N_9VudzaSYoetRGQ&viewpoint=12.8642942,74.8407821&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200,
+          110
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-027",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 27 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_gFFKOq71rPdW1zK5rxaWA&viewpoint=12.8642677,74.8408724&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-043",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 43 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WEmQZyf0G1yMFuvR-GpTHg&viewpoint=12.8642196,74.841008&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200,
+          290,
+          110
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-057",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 57 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gvK8oKuz_72v1IHUH_JVyQ&viewpoint=12.8641751,74.8411263&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-077",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 77 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kdID0zI9hhmh-qm5BPbhJQ&viewpoint=12.864112,74.8413039&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200,
+          110
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-098",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 98 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zAlAo3867L-6Fm67E9i8Vw&viewpoint=12.8640444,74.8414817&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-108",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 108 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k-EIwN2OhZm-ye8LWCXFEA&viewpoint=12.8640094,74.841571&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200,
+          290
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-128",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 128 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rjhF9aFeeEHltMeR6zQ0pg&viewpoint=12.863939,74.841739&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200,
+          110
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-148",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 148 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cBR8KvwhbLvtns6v_mf7qw&viewpoint=12.8638676,74.8419109&heading=20&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          20,
+          200
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-station-159",
+        "type": "street-view",
+        "title": "Street View, Railway Station Road, 159 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gf2hvoUaGgyozrsEJpjc5g&viewpoint=12.8638306,74.8419971&heading=100&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-25",
+        "headings_deg": [
+          100,
+          290
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-station",
+        "type": "map",
+        "title": "OpenStreetMap way 27191052, Railway Station Road",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/27191052",
+        "date_looked": "2026-12-25",
+        "licence": "ODbL 1.0. Used for the name and as a check of the line."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture shows this road at night or in the rain. Backs and depths of the buildings, most tree species, what lies behind the walls and how deep the ground lies north of the low wall at the east end are open. The banner texts, a poster wall and the marks on the public toilet are not copied."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406316,12.8643401],[74.8406843,12.8643237]]},"properties":{"layer":"roads","code_id":"stationroad-1","name":"Railway Station Road","kind":"road","surface":"concrete","width_left_m":5.4,"width_right_m":5.4,"line_heights_m": [3, 2.78],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","osm-station"],"draw":{"slab":true,"verge":4},"note":"As wide as the finished piece before it and the piece after it: 10.9 m between the kerbs 14 m further west, 10.8 m 17 m along this street. Heights: Street View gives 44 m at the west end and 40 m at the east end, whole metres only, less 41 that is 3 m and -1 m. Until 26 December 2026 the whole street lay 1.6 m higher, because the finished piece before it ended too high; the shape of the slope is as it was. The line lies as Street View has it: until 26 December 2026 the whole street was turned by 2.2 degrees, because the finished piece ended about 5 m too far south; that piece was measured again and corrected, and the turn taken out."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406843,12.8643237],[74.8407811,12.8642937],[74.8409564,12.8642371]]},"properties":{"layer":"roads","code_id":"stationroad-2","name":"Railway Station Road","kind":"road","surface":"concrete","width_left_m":5.4,"width_right_m":5.4,"line_heights_m": [2.78, 2.36, 1.62],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","sv-station-027","osm-station"],"draw":{"slab":true,"verge":4},"note":"From kerb to kerb; cars and scooters stand along the north kerb, so about 8 m are left for driving. Heights: Street View gives 44 m at the west end and 40 m at the east end, whole metres only, less 41 that is 3 m and -1 m. Until 26 December 2026 the whole street lay 1.6 m higher, because the finished piece before it ended too high; the shape of the slope is as it was. The line lies as Street View has it: until 26 December 2026 the whole street was turned by 2.2 degrees, because the finished piece ended about 5 m too far south; that piece was measured again and corrected, and the turn taken out."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8409564,12.8642371],[74.8410072,12.8642156],[74.841128,12.8641712],[74.8412051,12.8641412]]},"properties":{"layer":"roads","code_id":"stationroad-3","name":"Railway Station Road","kind":"road","surface":"concrete","width_left_m":4.1,"width_right_m":4.1,"line_heights_m": [1.62, 1.4, 0.94, 0.71],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-station-043","sv-station-057","osm-station"],"draw":{"slab":true,"verge":4},"note":"No kerb on the north side: concrete with a broken edge, then bare earth. Heights: Street View gives 44 m at the west end and 40 m at the east end, whole metres only, less 41 that is 3 m and -1 m. Until 26 December 2026 the whole street lay 1.6 m higher, because the finished piece before it ended too high; the shape of the slope is as it was. The line lies as Street View has it: until 26 December 2026 the whole street was turned by 2.2 degrees, because the finished piece ended about 5 m too far south; that piece was measured again and corrected, and the turn taken out."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8412051,12.8641412],[74.8412993,12.8641045],[74.8414792,12.8640346],[74.8415648,12.8640011],[74.8417011,12.863946]]},"properties":{"layer":"roads","code_id":"stationroad-4","name":"Railway Station Road","kind":"road","surface":"concrete","width_left_m":4,"width_right_m":4,"line_heights_m": [0.71, 0.42, -0.08, -0.27, -0.59],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108","osm-station"],"draw":{"slab":true,"verge":4},"note":"No kerb on the north side: the concrete ends in bare earth. Heights: Street View gives 44 m at the west end and 40 m at the east end, whole metres only, less 41 that is 3 m and -1 m. Until 26 December 2026 the whole street lay 1.6 m higher, because the finished piece before it ended too high; the shape of the slope is as it was. The line lies as Street View has it: until 26 December 2026 the whole street was turned by 2.2 degrees, because the finished piece ended about 5 m too far south; that piece was measured again and corrected, and the turn taken out."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417011,12.863946],[74.8418278,12.8638913],[74.8419038,12.8638587],[74.8419932,12.8638204]]},"properties":{"layer":"roads","code_id":"stationroad-5","name":"Railway Station Road","kind":"road","surface":"concrete","width_left_m":4.5,"width_right_m":4.5,"line_heights_m": [-0.59, -0.88, -1.03, -1.2],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-station-128","sv-station-148","sv-station-159","osm-station"],"draw":{"slab":true,"verge":4},"note":"Bushes reach the north edge up to about 139 m, then a kerb before a low wall. Heights: Street View gives 44 m at the west end and 40 m at the east end, whole metres only, less 41 that is 3 m and -1 m. Until 26 December 2026 the whole street lay 1.6 m higher, because the finished piece before it ended too high; the shape of the slope is as it was. The line lies as Street View has it: until 26 December 2026 the whole street was turned by 2.2 degrees, because the finished piece ended about 5 m too far south; that piece was measured again and corrected, and the turn taken out."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406563,12.8643986],[74.8407064,12.8643827]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-1","side":"left","width_m":2.8,"material":"paver","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017"],"note":"Bands of grey and red tiles."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407078,12.8643813],[74.8409771,12.8642954]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-2","side":"left","width_m":2.8,"material":"paver","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","sv-station-027"],"note":"Bands of grey and red tiles behind a black and yellow kerb, up to the steps of the shops."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406099,12.8642795],[74.8406599,12.8642637]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-1","side":"right","width_m":3,"material":"slab","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017"],"note":"Slabs of grey stone."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406622,12.8642643],[74.8409316,12.8641785]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-2","side":"right","width_m":3,"material":"slab","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","sv-station-027"],"note":"Slabs of grey stone behind an old kerb, uneven."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8410454,12.8641416],[74.841184,12.8640921]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-3","side":"right","width_m":3.6,"material":"slab","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043","sv-station-077"],"note":"Slabs of grey stone, uneven, up to the red wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.841187,12.8640896],[74.8416805,12.8638982]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-4","side":"right","width_m":3.3,"material":"slab","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"note":"Slabs of grey stone, uneven, up to the red wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416844,12.863898],[74.8419736,12.8637743]]},"properties":{"layer":"footpaths","kind":"footpath","road":"stationroad-5","side":"right","width_m":2.2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-station-128","sv-station-148","sv-station-159"],"note":"Behind a high black and yellow kerb; grass between it and the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.840759,12.8643559]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":201,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-007"],"note":"Thin steel post at the north edge of the road, one short arm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409455,12.8642975]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":201,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-043"],"note":"Thin steel post at the north edge of the road, one short arm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412303,12.8641804]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":201,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043","sv-station-057"],"note":"Thin steel post at the north edge of the road, one short arm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414288,12.8641052]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":201,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-108"],"note":"Thin steel post at the north edge of the road, one short arm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415475,12.8640605]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":201,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-108","sv-station-077"],"note":"Thin steel post at the north edge of the road, one short arm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409911,12.8642909]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-043","sv-station-017"],"note":"Leans a little; coils of cable hang at its foot."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841027,12.864307]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-043","sv-station-017"],"note":"Tall post with a steel frame full of switches and insulators."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411349,12.8642647]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"note":"One of several steel posts of a transformer station."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411473,12.8642563]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"note":"Lattice post beside the other one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417953,12.8638331]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Creepers climb along its wires across the road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8406367,12.8642393]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.3,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-043"],"note":"Mast tree with long hanging leaves behind the wall; the form has no word for this kind, so its shape is drawn in build.js."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8406713,12.8642246]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.3,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-043"],"note":"Mast tree with long hanging leaves behind the wall; the form has no word for this kind, so its shape is drawn in build.js."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407536,12.8642028]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.3,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-043"],"note":"Mast tree with long hanging leaves behind the wall; the form has no word for this kind, so its shape is drawn in build.js."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407848,12.8641917]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.3,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-043"],"note":"Mast tree with long hanging leaves behind the wall; the form has no word for this kind, so its shape is drawn in build.js."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407052,12.8642102]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-007"],"note":"Thin stems with large leaves behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407765,12.8640794]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-017","sv-station-027"],"note":"Coconut palm behind the pink house."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409495,12.8641057]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":15,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043","sv-station-017"],"note":"Tall coconut palm beside the red house."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409193,12.8640204]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043"],"note":"Coconut palm along the lane."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410753,12.8640917]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.5,"height_m":15,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"note":"Very large and dark, thick limbs that reach over the road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411432,12.8640585]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-077"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412049,12.8640395]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412808,12.8640141]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098"],"note":"Dense dark crown."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413244,12.8639918]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.95,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098"],"note":"Dense dark crown."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413947,12.8639747]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.65,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-098","sv-station-077"],"note":"Thin stem, large leaves in layers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414216,12.8639626]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-098","sv-station-077"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414788,12.8639424]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-098","sv-station-108"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415636,12.8639045]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.45,"height_m":14.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-108","sv-station-128"],"note":"Very large, limbs over the whole road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841646,12.8638552]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416784,12.8638269]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417561,12.8638592]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.5,"height_m":7,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Thin stem at the edge of the walk, light crown."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418349,12.8637324]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.95,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-128"],"note":"Dark round crown behind the shed."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417965,12.863773]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-159"],"note":"Covered by a creeper."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411789,12.864289]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.95,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"note":"Behind the wall, over the transformer station."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411337,12.8643757]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043"],"note":"Beside the drive of the college."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410406,12.8643619]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043"],"note":"Behind the transformer frame."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412775,12.8642079]},"properties":{"layer":"trees","kind":"banyan","drawn_size":1.25,"height_m":15,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-057","sv-station-043"],"note":"Banyan; its roots hang down to the ground and have broken the wall, its crown covers the whole road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414085,12.8641769]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.25,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"note":"Like a rain tree: fine leaves, heavy limbs over the road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414589,12.8641597]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.15,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"note":"Like a rain tree: fine leaves, limbs over the road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415583,12.8641361]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.95,"height_m":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-098","sv-station-108"],"note":"Several thin stems, feathery leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416285,12.8641013]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.95,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-108","sv-station-098"],"note":"Covered by a creeper."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416868,12.8640738]},"properties":{"layer":"trees","kind":"fine","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-108","sv-station-128"],"note":"Feathery leaves with dark pods."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417618,12.8640129]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.7,"height_m":6.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Like leucaena, dense down to the ground."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418068,12.8639893]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.55,"height_m":5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-128"],"note":"Large leaves cut like a hand."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418949,12.8640508]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.3,"height_m":15,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-159","sv-station-128"],"note":"Tall dark tree."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419217,12.8639906]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148"],"note":"Palm with dead leaves hanging down."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419983,12.864106]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419659,12.8639011]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.4,"height_m":6,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-159"],"note":"Thin crooked stem before the white house."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8406049,12.8642643],[74.8407434,12.864222],[74.8408982,12.8641739]]},"properties":{"layer":"walls","kind":"wall","height_m":2.6,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","sv-station-027"],"draw":{"color":"#c4a08c"},"note":"Old wall of dark laterite blocks between posts of concrete; east of 21 m iron spikes stand on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8408991,12.8641736],[74.840928,12.8641643]]},"properties":{"layer":"walls","kind":"wall","height_m":2.2,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-043","sv-station-017"],"draw":{"color":"#c9d0d6","cap":"#7f776b"},"note":"Painted white and light blue, with remains of posters."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8409289,12.864164],[74.8409696,12.8641496]]},"properties":{"layer":"walls","kind":"wall","height_m":1.7,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-043"],"draw":{"color":"#8a3a34","cap":"#5f5148"},"note":"Red blocks with a black railing on top."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8410406,12.8641241],[74.8411793,12.864075],[74.8412748,12.8640416],[74.841455,12.8639725],[74.8416762,12.8638819]]},"properties":{"layer":"walls","kind":"wall","height_m":1.95,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-077","sv-station-098","sv-station-108"],"draw":{"color":"#8f4038","cap":"#6a5648"},"note":"Dark red panels between yellowish posts, a black railing with spikes on top."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416826,12.8638781],[74.8418064,12.8638237]]},"properties":{"layer":"walls","kind":"wall","height_m":1.35,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-128","sv-station-159"],"draw":{"color":"#a9a79c","cap":"#6d6a5e"},"note":"Old white wall, black and green with moss."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418063,12.8638208],[74.841965,12.8637498]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-159","sv-station-128"],"draw":{"color":"#8d9091","cap":"#77797a"},"note":"Grey wall behind a strip of grass."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8411022,12.8642772],[74.8411123,12.8642829],[74.8412456,12.8642327]]},"properties":{"layer":"walls","kind":"wall","height_m":2.1,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"draw":{"color":"#bd8570","cap":"#5d5a44"},"note":"Dark red-brown wall with moss, ferns grow on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8413299,12.8641854],[74.8415115,12.8641174],[74.841692,12.864049]]},"properties":{"layer":"walls","kind":"wall","height_m":2.05,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"draw":{"color":"#b89a88","cap":"#7d7466"},"note":"Old wall of dark laterite blocks between posts of concrete, broken in places."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417833,12.864005],[74.8418734,12.8639578]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-128"],"draw":{"color":"#a5a499","cap":"#6d6a5e"},"note":"Low mossy wall behind the bushes, sheet roofs behind it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418711,12.8639263],[74.8420107,12.8638671]]},"properties":{"layer":"walls","kind":"wall","height_m":0.95,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-128","sv-station-159"],"draw":{"color":"#a3a196","cap":"#8b897d"},"note":"Low wall along the road; behind it the ground lies deeper."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409714,12.8642705],[74.8412191,12.8641772],[74.8412411,12.8642334],[74.841112,12.8642821],[74.8410972,12.8642694],[74.8409867,12.8643099],[74.8409714,12.8642705]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","seen":"yes","sources":["sv-station-043","sv-station-057"],"note":"Bare red earth beside the road with a large heap of rubbish; concrete only before the gate."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8412198,12.8641765],[74.8413123,12.8641378],[74.841492,12.8640676],[74.8416625,12.8639986],[74.8417163,12.8639848],[74.8417347,12.8640322],[74.8415112,12.8641165],[74.8413304,12.8641843],[74.8412419,12.8642331],[74.8412198,12.8641765]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"note":"Bare red earth, loose slabs of an old walk, rubbish; stalls on wheels stand on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8410536,12.8642866],[74.8410941,12.8642715],[74.8411937,12.8644789],[74.8411507,12.8644951],[74.8410536,12.8642866]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-station-043"],"note":"Drive of a college behind an open iron gate."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409301,12.8641646],[74.8410375,12.8641262],[74.8410499,12.8641579],[74.8409423,12.8641959],[74.8409301,12.8641646]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","seen":"yes","sources":["sv-station-043","sv-station-057"],"note":"Bare earth and broken stone slabs before a gate: here the footpath is interrupted."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409607,12.8641114],[74.8410038,12.8640954],[74.8410248,12.8641291],[74.8409783,12.8641465],[74.8409607,12.8641114]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-station-043"],"note":"Lane between houses behind a black iron gate, closed when the picture was taken."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417205,12.863988],[74.8418427,12.8639293],[74.8418727,12.863956],[74.8417827,12.8640033],[74.8417363,12.8640285],[74.8417205,12.863988]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","seen":"yes","sources":["sv-station-128","sv-station-159"],"note":"Dense bushes down to the edge of the road, rubbish below them."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409216,12.8638165],[74.841556,12.8635737],[74.8416755,12.8638801],[74.8410407,12.8641221],[74.8409216,12.8638165]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-station-057","sv-station-077","sv-station-098","sv-station-108"],"note":"Yard of the flats with trees; seen over the wall only."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8406892,12.8644122],[74.8409997,12.8643129],[74.8410379,12.8644108],[74.8407275,12.8645101],[74.8406892,12.8644122]]]},"properties":{"layer":"buildings","code_id":"rsshops","name":"Long cream building with shops, galleries before the upper floors and mossy slab edges","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":4,"height_m":13,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-007","sv-station-017","sv-station-027","sv-station-043"],"draw":{"model":true},"note":"The west part has two floors, the east part from about 24 m on a third one with a band of glass. Three steps up to the shops."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411835,12.8643134],[74.8413048,12.8642703],[74.8413492,12.8643843],[74.8412279,12.8644274],[74.8411835,12.8643134]]]},"properties":{"layer":"buildings","code_id":"rshall","name":"Hall with a flat curved roof on pillars, behind the wall","kind":"building","storeys":1,"ground_floor_height_m":6,"floor_height_m":3,"height_m":7.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"draw":{"model":true},"note":"Seen between trees; what it is used for is not known."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8412004,12.8642103],[74.8412195,12.8642035],[74.8412248,12.864217],[74.8412057,12.8642238],[74.8412004,12.8642103]]]},"properties":{"layer":"buildings","code_id":"rstoilet","name":"Public toilet, a steel box with a water tank on top","kind":"building","storeys":1,"ground_floor_height_m":2.7,"floor_height_m":2.7,"height_m":3.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-043"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413115,12.8642497],[74.8415,12.864179],[74.8415375,12.8642752],[74.841349,12.8643459],[74.8413115,12.8642497]]]},"properties":{"layer":"buildings","code_id":"rsgreen","name":"Light green building of two floors behind the wall","kind":"building","storeys":2,"ground_floor_height_m":3.8,"floor_height_m":3.6,"height_m":8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098","sv-station-108"],"draw":{"model":true},"note":"Its west end is hidden by the banyan."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8419384,12.8639523],[74.8420373,12.8639099],[74.8420709,12.8639961],[74.841972,12.8640384],[74.8419384,12.8639523]]]},"properties":{"layer":"buildings","code_id":"rshealth","name":"White railway building with a tiled roof, lower than the road","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":5.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-159"],"draw":{"model":true},"note":"Its floor lies below the road, how deep could not be seen."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408866,12.8641493],[74.8407833,12.8641828],[74.8407563,12.8641136],[74.8408597,12.86408],[74.8408866,12.8641493]]]},"properties":{"layer":"buildings","code_id":"rspink","name":"Low pink house with a flat roof behind the wall","kind":"building","storeys":1,"ground_floor_height_m":3.6,"floor_height_m":3,"height_m":5.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-027","sv-station-017","sv-station-043"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.840951,12.8641322],[74.8408929,12.8641528],[74.8408475,12.8640362],[74.8409056,12.8640156],[74.840951,12.8641322]]]},"properties":{"layer":"buildings","code_id":"rsred","name":"House of dark red blocks with a sheet roof and a balcony","kind":"building","storeys":2,"ground_floor_height_m":4,"floor_height_m":3.4,"height_m":9,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-027","sv-station-043","sv-station-017"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411809,12.8639779],[74.8410467,12.8640259],[74.8410122,12.8639372],[74.8411463,12.8638892],[74.8411809,12.8639779]]]},"properties":{"layer":"buildings","code_id":"rsflats1","name":"Peach-coloured block of flats of three floors with red stair bays","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.3,"height_m":12.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-057","sv-station-077","sv-station-043"],"draw":{"model":true},"note":"Seen over the wall and between trees; the ground floor is hidden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413317,12.863922],[74.8412025,12.8639702],[74.841168,12.8638815],[74.8412972,12.8638334],[74.8413317,12.863922]]]},"properties":{"layer":"buildings","code_id":"rsflats2","name":"Peach-coloured block of flats of three floors with red stair bays","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.3,"height_m":12.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-077","sv-station-098"],"draw":{"model":true},"note":"Seen over the wall and between trees; the ground floor is hidden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8415386,12.863858],[74.8413846,12.8639184],[74.8413478,12.8638239],[74.8415017,12.8637634],[74.8415386,12.863858]]]},"properties":{"layer":"buildings","code_id":"rsflats3","name":"Peach-coloured block of flats of three floors with red stair bays","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.3,"height_m":12.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-098","sv-station-108"],"draw":{"model":true},"note":"Seen over the wall and between trees; the ground floor is hidden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8419648,12.8636986],[74.8418794,12.8637352],[74.8418491,12.8636575],[74.8419345,12.8636209],[74.8419648,12.8636986]]]},"properties":{"layer":"buildings","code_id":"rsshed","name":"Shed of yellowish bricks with a tarpaulin on its roof","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-station-148","sv-station-128"],"draw":{"model":true}}}
+  ]
+}

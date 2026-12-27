@@ -1,6 +1,7 @@
 // The ground and wall textures, worked out on the computer's other cores while the page builds the streets. Every texture exists at once, still empty;
 // its picture is filled in when the sums arrive. Nothing may be drawn before `ready`. Without workers the same sums run here, one texture at a time.
 import { surfaces, SIZES as FULL, setPart } from './surfaces.js';
+import { readTextures } from './ready/textures.js';
 import { LEAN, settle } from './lean.js';
 import { canvas, hollow } from './textures.js';
 
@@ -13,18 +14,29 @@ const fill = (T, name, q) => { const [N, , M = N] = SIZES[name]; for (const k of
 /** One texture, now. */
 export const mixOne = (name) => { const T = blank(name); fill(T, name, surfaces[name]()); return T; };
 /** All of them. Returns { S: name -> {map, normalMap, roughnessMap, metres}, ready: a promise, count() -> how many are done }. */
-export function mixAll(names = Object.keys(SIZES)) {
+export function mixAll(names = Object.keys(SIZES), prepared = null) {
   const S = {}, left = new Set(names), order = names.slice().sort((a, b) => SIZES[b][0] - SIZES[a][0]); for (const n of names) S[n] = blank(n);
   const take = (n, q) => { if (left.delete(n)) fill(S[n], n, q); }, pause = () => new Promise((r) => setTimeout(r, 0));
   const ready = (async () => {
+    // While the large surfaces are mixed, take the three smaller sheets
+    // out of the worker queue if their exact pixels have arrived.
+    const decoded = prepared?.then(bytes => {
+      if (!bytes) return;
+      for (const [n, q] of Object.entries(readTextures(bytes))) {
+        if (!left.has(n)) continue;
+        const [w, , h] = SIZES[n];
+        if (KINDS.every(k => q[k]?.length === w * h * 4)) take(n, q);
+      }
+    }).catch(() => {});
     try {
       const many = Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 2) - 2)), queue = order.slice();
       await Promise.all(Array.from({ length: many }, () => new Promise((ok, no) => {
         const w = new Worker(new URL('./surfaces.worker.js', import.meta.url), { type: 'module' }), late = setTimeout(() => stop(no, new Error('a texture worker did not answer')), 20000);
-        const stop = (f, v) => { clearTimeout(late); w.terminate(); f(v); }, next = () => { const n = queue.shift(); if (n) w.postMessage({ name: n, part: LEAN.mix }); else stop(ok); };
+        const stop = (f, v) => { clearTimeout(late); w.terminate(); f(v); }, next = () => { while (queue.length && !left.has(queue[0])) queue.shift(); const n = queue.shift(); if (n) w.postMessage({ name: n, part: LEAN.mix }); else stop(ok); };
         w.onmessage = ({ data: q }) => { take(q.name, q); clearTimeout(late); next(); }; w.onerror = (e) => stop(no, e); next();
       })));
     } catch (e) { console.info('Textures are mixed on the page itself:', e?.message || 'no workers here'); }
+    if (decoded && left.size) await decoded;
     for (const n of [...left]) { take(n, surfaces[n]()); await pause(); }
     for (const n of names) settle(...KINDS.map((k) => S[n][k]));
   })();

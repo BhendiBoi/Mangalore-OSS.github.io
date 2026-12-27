@@ -12,6 +12,8 @@ export const AIR = { night: { value: 0 }, day: { value: 1 }, dim: { value: 0 }, 
   hazeD: { value: new THREE.Vector3(0, 1, 0) }, hazeC: { value: new THREE.Vector3() },
   // stir = moves the dot pattern of soft shadows from picture to picture
   stir: { value: 0 } };
+/** Only for the film (?film): snow = how deep all that faces the sky lies under snow (not inside the City Centre mall), coat = its colour and how far it climbs up the walls, neon = all is a grid of light, leaf = another colour for the leaves and how much of it. */
+export const LOOKS = typeof location !== 'undefined' && new URLSearchParams(location.search).has('film') ? { snow: { value: 0 }, coat: { value: new THREE.Vector4(0.86, 0.91, 0.98, 0) }, neon: { value: 0 }, leaf: { value: new THREE.Vector4(1, 1, 1, 0) } } : null; if (LOOKS) globalThis.__looks = LOOKS;
 /** The map of street light (src/lampmap.js): map = light and ground height in one half, where the light comes from in the other, box = its corner and 1 / size, on = how far the lamps are up. */
 export const LAMPLIGHT = { map: { value: null }, box: { value: new THREE.Vector4(0, 0, 1, 1) }, on: { value: 0 } };
 // layer: [start second, seconds per metre from the junction, seconds per metre of height]
@@ -94,6 +96,14 @@ THREE.Material.prototype.onBeforeCompile = function (sh) {
       ${u.foliage ? 'float ls=.15;' : 'float ls=max(dot(wn,ld),0.)+.3*(1.-length(ld))+.05;'} ${u.indoor === 'back' ? 'if(!gl_FrontFacing) ls*=.16;' : u.indoor ? 'ls*=.16;' : ''} reflectedLight.directDiffuse+=le.rgb*uLmOn*ls*(1.-.93*smoothstep(6.,12.,up))*BRDF_Lambert(material.diffuseContribution); } }`); }
   if (u.litglass) sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
     if(uNight>.02){ vec3 gn=transformDirectionByInverseViewMatrix(nonPerturbedNormal,viewMatrix); float ga=floor(atan(gn.z,gn.x)/.2618+.5)*.2618; vec2 gp=vec2(dot(vRW.xz,vec2(-sin(ga),cos(ga))),dot(vRW.xz,vec2(cos(ga),sin(ga)))); /* rooms are counted along the wall, so a lit one ends at an upright line */ vec3 c0=vec3(floor(gp.x/2.3),floor(vRW.y/3.1),floor(gp.y/9.)); float hs=rvH(c0+3.7), on=vRW.y<4.3?1.:step(.62,hs)*(.35+.65*rvH(c0+1.3))*(.55+.45*fract(vRW.y/3.1)); totalEmissiveRadiance+=uNight*on*mix(vec3(1.,.66,.34),vec3(.72,.88,1.),step(.6,rvH(c0+9.1)))*(vRW.y<4.3?.95:.5)*(.7+.3*rvN(vRW*1.7)); }`);
+  if (LOOKS) { sh.uniforms.uSnow = LOOKS.snow; sh.uniforms.uLeaf = LOOKS.leaf; sh.uniforms.uCoat = LOOKS.coat; sh.uniforms.uNeon = LOOKS.neon; sh.fragmentShader = 'uniform float uSnow,uNeon; uniform vec4 uLeaf,uCoat;\n' + sh.fragmentShader.replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>
+    ${u.foliage ? 'if(uLeaf.a>0.){ float ll=dot(diffuseColor.rgb,vec3(.3,.6,.1)); diffuseColor.rgb=mix(diffuseColor.rgb,uLeaf.rgb*clamp(.35+ll*3.2,0.,1.15),uLeaf.a); }' : ''}
+    if(uSnow>0.){ vec3 sN=normalize(cross(dFdx(vRW),dFdy(vRW))); vec2 sl=vRW.xz-vec2(-293.4,448.4), sd=vec2(-.1951,-.9808); float su=dot(vec2(sl.x,-sl.y),vec2(.9808,-.1951)), sx=dot(vec2(sl.x,-sl.y),sd);
+      float sk=${u.foliage ? '.35+.65*smoothstep(.3,.7,rvN(vRW*1.3))' : 'smoothstep(.22,.62,sN.y+.22*(rvN(vRW*2.1)-.5))+.32*smoothstep(.62,.85,rvN(vRW*vec3(.9,2.2,.9)))*step(-.3,sN.y)'};
+      if(su>6.6&&su<112.&&sx>4.&&sx<62.&&vRW.y<cameraPosition.y+40.&&vRW.y<34.) sk=0.; if(uCoat.a>0.&&(su<=6.6||su>=112.||sx<=4.||sx>=62.||vRW.y>=34.)){ float cl=rvN(vRW*vec3(.55,.16,.55))*.62+rvN(vRW*vec3(2.1,1.1,2.1))*.38; sk=max(sk*smoothstep(.3,.5,cl+.12),uCoat.a*smoothstep(.44,.5,cl)); }
+      sk=clamp(sk,0.,1.)*uSnow; diffuseColor.rgb=mix(diffuseColor.rgb,uCoat.rgb*(uCoat.a>0.?.35+1.1*rvN(vRW*7.)*rvN(vRW*2.3+4.)+.5*rvN(vRW*19.):.92+.08*rvN(vRW*9.)),sk); roughnessFactor=mix(roughnessFactor,.86,sk); }`); }
+  if (LOOKS && sh.fragmentShader.includes('uNeon')) sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', `if(uNeon>0.){ vec3 nN=abs(normalize(cross(dFdx(vRW),dFdy(vRW)))), gq=vRW/1.6, gw=fwidth(gq)*1.1+.012, gl=(1.-smoothstep(vec3(0.),gw,abs(fract(gq-.5)-.5)))*step(nN,vec3(.8))/(1.+gw*9.); float gg=min(max(gl.x,max(gl.y,gl.z)),1.); vec3 gc=mix(vec3(1.,.12,.75),vec3(.08,.85,1.),smoothstep(0.,17.,vRW.y-cameraPosition.y+3.)); outgoingLight=mix(outgoingLight,dot(outgoingLight,vec3(.3,.6,.1))*vec3(.10,.05,.22)+gc*gg*1.5,uNeon); }
+      #include <opaque_fragment>`);
   if (u.patch) u.patch(sh);
 };
 THREE.Material.prototype.customProgramCacheKey = function () {

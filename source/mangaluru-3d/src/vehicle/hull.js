@@ -150,7 +150,14 @@ export function wheel(atlas, r, w, style = 'alloy', rimR = r * 0.66) {
 
 /** The triangles of a shell that touch painted glass. */
 export function glassOnly(g, atlas) { const c = document.createElement('canvas'), k = 4 * LEAN.paint; c.width = Math.ceil(atlas.w / k); c.height = Math.ceil(atlas.h / k); const x = c.getContext('2d', { willReadFrequently: true }); x.imageSmoothingEnabled = false; x.drawImage(atlas.c, 0, 0, c.width, c.height); const D = x.getImageData(0, 0, c.width, c.height).data, U = g.attributes.uv, P = g.attributes.position, N = g.attributes.normal, keep = [], hit = (u, v) => { const a = D[(Math.min(c.height - 1, Math.floor((1 - v) * c.height)) * c.width + Math.min(c.width - 1, Math.floor(u * c.width))) * 4 + 3]; return a > 40 && a < 200; };
-  for (let i = 0; i < U.count; i += 3) { let ok = false; for (const [a, b, q] of [[1, 0, 0], [0, 1, 0], [0, 0, 1], [0.33, 0.33, 0.34], [0.5, 0.5, 0], [0, 0.5, 0.5], [0.5, 0, 0.5]]) if (hit(U.getX(i) * a + U.getX(i + 1) * b + U.getX(i + 2) * q, U.getY(i) * a + U.getY(i + 1) * b + U.getY(i + 2) * q)) { ok = true; break; } if (ok) keep.push(i, i + 1, i + 2); }
+  // The same seven samples, without allocating an array per face.
+  for (let i = 0; i < U.count; i += 3) {
+    const x = U.getX(i), y = U.getY(i), u = U.getX(i + 1), v = U.getY(i + 1), a = U.getX(i + 2), b = U.getY(i + 2);
+    if (hit(x, y) || hit(u, v) || hit(a, b) ||
+        hit(x * 0.33 + u * 0.33 + a * 0.34, y * 0.33 + v * 0.33 + b * 0.34) ||
+        hit((x + u) * 0.5, (y + v) * 0.5) || hit((u + a) * 0.5, (v + b) * 0.5) ||
+        hit((x + a) * 0.5, (y + b) * 0.5)) keep.push(i, i + 1, i + 2);
+  }
   const o = new THREE.BufferGeometry(); for (const [n, A, s] of [['position', P, 3], ['normal', N, 3], ['uv', U, 2]]) { const a = new Float32Array(keep.length * s); keep.forEach((j, i) => { for (let q = 0; q < s; q++) a[i * s + q] = A.array[j * s + q]; }); o.setAttribute(n, new THREE.BufferAttribute(a, s)); } return o; }
 
 // ---- Materials

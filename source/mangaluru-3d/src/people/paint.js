@@ -64,12 +64,18 @@ const CLOTH = {
 
 const cache = {};
 /** The shared sheet. size = its width: 2048 for desktops, 1024 for phones. */
-export function sheet(size = 2048) {
-  if (cache[size]) return cache[size]; const S = size / SHEET[0], W = size, Hh = Math.round(SHEET[1] * S), n = W * Hh, C = new Uint8ClampedArray(n * 4).fill(255), M = new Uint8ClampedArray(n * 4), E = new Float32Array(n), Z = new Float32Array(n); for (let i = 0; i < M.length; i += 4) { M[i + 1] = 200; M[i + 3] = 255; }
+export function sheetPixels(size) {
+  const S = size / SHEET[0], W = size, Hh = Math.round(SHEET[1] * S), n = W * Hh, C = new Uint8ClampedArray(n * 4).fill(255), M = new Uint8ClampedArray(n * 4), E = new Float32Array(n), Z = new Float32Array(n); for (let i = 0; i < M.length; i += 4) { M[i + 1] = 200; M[i + 3] = 255; }
   const put = (name, fn, depth) => { const [x, y, w, h] = PIXELS[name].map((v) => Math.round(v * S)); for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const o = fn((i + 0.5) / w, 1 - (j + 0.5) / h), q = (y + j) * W + x + i, k = q * 4, z = weave(i, j) * (o.o === 1 ? 0 : 1); C[k] = 255 * (o.r + z); C[k + 1] = 255 * (o.g + z); C[k + 2] = 255 * (o.b + z); M[k] = 255 * o.m; M[k + 1] = 255 * o.k; M[k + 2] = 255 * o.o; E[q] = o.h; Z[q] = depth; } };
   for (const [name, fn] of Object.entries(CLOTH)) put(name, fn, name === 'hair' || name === 'plait' ? 0.42 : name === 'skin' ? 0.5 : 0.85);
   // folds to normals, inside each drawing only
   const N = new Uint8ClampedArray(n * 4); for (let q = 0; q < n; q++) { const i = q % W, d = Z[q] * S, l = i ? q - 1 : q, r = i < W - 1 ? q + 1 : q, u = q >= W ? q - W : q, b = q < n - W ? q + W : q, f = (p) => (Z[p] === Z[q] ? E[p] : E[q]), dx = (f(l) - f(r)) * d, dy = (f(b) - f(u)) * d, len = Math.hypot(dx, dy, 1), k = q * 4; N[k] = 127.5 + 127.5 * dx / len; N[k + 1] = 127.5 + 127.5 * dy / len; N[k + 2] = 127.5 + 127.5 / len; N[k + 3] = 255; }
+  return { W, Hh, C, M, N };
+}
+
+export function sheet(size = 2048, pixels) {
+  if (cache[size]) return cache[size];
+  const { W, Hh, C, M, N } = pixels || sheetPixels(size);
   const tex = (D, srgb) => { const c = document.createElement('canvas'); c.width = W; c.height = Hh; c.getContext('2d').putImageData(new ImageData(D, W, Hh), 0, 0); const t = new THREE.CanvasTexture(c); t.anisotropy = 4; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; };
   return (cache[size] = { map: tex(C, true), mask: tex(M), normal: tex(N), size });
 }

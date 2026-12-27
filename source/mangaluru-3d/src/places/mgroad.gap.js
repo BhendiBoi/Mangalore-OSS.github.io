@@ -1,5 +1,6 @@
 // Lalbagh Road from the corner shops to where Bejai Kavoor Road begins (place `lalbaghbejai`), 105 m: divider, lamps, the shop block and the back of the mall on the west side, the walled yard and the office on the east side. Records that mgroad.mall.js takes in; how the fronts are drawn stands in mgroad.gap.build.js.
 // Read from three positions of Street View, May 2025, looked at on 26 December 2026; places worked out from the angles in these pictures, good to about 2 m, sizes to about 1 m: all `estimated`. Boards are trade words only, no real name.
+import { beside } from './goeson.js';
 export const PICTURES = ['12.8864075,74.8414969', '12.8866936,74.8415843', '12.8868738,74.8415978'].map((at) => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${at}`);
 const r1 = (v) => +v.toFixed(1);
 /** Middle of the road, on the divider. */
@@ -40,6 +41,6 @@ const turn = (i) => 278 + (i * 5 % 7 - 3) * 3;
 export const standing = [...[8, 9.2, 10.5, 11.6, 13, 14.2, 15.3, 17.4, 18.6, 20, 21.2, 23].map((s, i) => [i % 3 ? 'scooter' : 'bike', ...at(s + (i % 2) * 0.2, -11.6), turn(i)]), ...[53, 54.2, 55.4, 56.6, 58, 66, 67.2, 68.4].map((s, i) => [i % 3 === 1 ? 'bike' : 'scooter', ...at(s, -11.4), turn(i)]),
   ['auto', ...at(48.6, -9.2), 8], ['eauto', ...at(44, -9.3), 6], ['suv', ...at(3, -10.6), 24, { color: '#e4e4e1' }], ...[9.4, 10.8, 12.3, 13.8, 15.4].map((s, i) => [i % 2 ? 'scooter' : 'bike', ...at(s, 11.4), 98 + (i * 5 % 5 - 2) * 4]), ['ape', ...at(27, 13.4), 190], ['suv', ...at(51.6, 11), 188, { color: '#4b4e50' }], ['hatch', ...at(58.6, 10.8), 187, { color: '#c9cccd' }], ['truck', ...at(68, 10.9), 188]];
 export const clear = [[-445, 1180, 46], [-410, 1160, 24], [-402, 1212, 30], [-412, 1238, 24], [-362, 1166, 24], [-344, 1220, 34], [-366, 1244, 22]];
-/** The roads that go on from here, in order, for the ways of the traffic; and the map's line for some 170 m beyond the barricades, so that nobody comes or goes in plain sight. */
-export const ON = ['pvs-lalbagh-2', ...[1, 2, 3, 4, 5, 6].map((i) => `lalbaghbejai-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `bejaikavoor-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `bejaijunction-${i}`), ...[1, 2, 3].map((i) => `bejaikapikad-${i}`), ...[1, 2, 3].map((i) => `kapikadroad-${i}`)];
-export const BEYOND = { out: [[-379.8, 1985], [-371.6, 2040], [-358, 2122]], back: [[-350.4, 2121], [-364, 2038], [-372, 1984]] };
+/** The roads that go on from here, in order, for the ways of the traffic; and the placeholder beyond the barricades (goeson.js) as far as round its bend, 480 m on, so that nobody comes or goes in plain sight. */
+export const ON = ['pvs-lalbagh-2', ...[1, 2, 3, 4, 5, 6].map((i) => `lalbaghbejai-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `bejaikavoor-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `bejaijunction-${i}`), ...[1, 2, 3].map((i) => `bejaikapikad-${i}`), ...[1, 2, 3].map((i) => `kapikadroad-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `kapikadnorth-${i}`)];
+export const BEYOND = { out: beside('kapikadnorth', 3.9), back: beside('kapikadnorth', -4, true) };

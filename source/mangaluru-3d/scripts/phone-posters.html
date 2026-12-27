@@ -1,0 +1,39 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Phone street pictures</title>
+<canvas></canvas>
+<script type="module">
+import { renderer } from '../src/phone-city/draw.js';
+import { driver } from '../src/phone-city/drive.js';
+import { unpack } from '../src/phone-city/unpack.js';
+const canvas=document.querySelector('canvas'), view=renderer(canvas);
+window.picture=async(base,spot,keys)=>{
+  let play;
+  try{
+    for(const key of keys){
+      const response=await fetch(base+key+'.pcz',{cache:'no-store'});
+      if(!response.ok)throw Error(key);
+      const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
+      const piece=unpack(await new Response(stream).arrayBuffer());
+      if(key==='day')play=driver(piece);
+      if(key==='route'||key==='extensions')play.extend(piece);
+      piece.bitmaps=await Promise.all(piece.data.images.map(ref=>createImageBitmap(new Blob([piece.get(ref)],{type:'image/webp'}))));
+      for(const _ of view.upload(key,piece))void _;
+    }
+    play.place(spot);play.named=true;play.looking=true;
+    view.reset();view.draw(play,0);
+    const c=document.createElement('canvas');
+    c.width=canvas.width;c.height=canvas.height;
+    const ctx=c.getContext('2d');
+    ctx.fillStyle='#787167';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(canvas,0,0);
+    for(let q=.86;q>.25;q-=.06){
+      const encoded=c.toDataURL('image/webp',q).split(',')[1];
+      if(encoded.length<=60000)return encoded;
+    }
+    throw Error('Picture too large');
+  }finally{
+    for(const key of view.list().reverse())view.drop(key);
+    await view.present();
+  }
+};
+</script>

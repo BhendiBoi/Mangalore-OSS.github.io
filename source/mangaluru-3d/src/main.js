@@ -1,3 +1,6 @@
+import { request } from './ready/start.js';
+import { acceptVehicles } from './ready/vehicles.js';
+import { restoreTraffic } from './ready/traffic.js';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -18,17 +21,19 @@ import { eastCol, eastTile, nearEast, eastSoon } from './places/balmatta.open.js
 let storeys = null, improved = null, campus = null, places = null, openPlaces = null, bakeLight = null, bakeStreet = null; const even = without((e, n) => groundHeight(e, n) + (improved ? improved.lift(e, n) : 0) + (campus ? campus.lift(e, n) : 0)), coarse = easy(even), height = (e, n) => even(e, n) + rise(e, n), soft = Object.assign((e, n) => coarse(e, n) + rise(e, n), { forget: () => coarse.forget() }); /* humps come last, on whatever ground lies here: a campus with its own ground has them too, and the half metre steps of `easy` do not blur them */
 import { PLACES, LAMPS_ALL, BUILDINGS } from './places/index.js';
 import { TILES, TILE, groundTile, tileSteps } from './route/ground.js';
-import { squares, buildRoute, addModels, hang, CELL } from './route/build.js';
+import { squares, buildRoute, addModels, hang, CELL, SHUT } from './route/build.js';
 import { first as firstPicture, Shapes } from './skeleton.js';
 import { groundSteps } from './ground.js';
 import { wallSteps } from './walls.js';
 import { buildingSteps, BOARDS } from './buildings.js';
 import { plantSteps } from './plants.js';
 import { streetSteps } from './street.js';
-import { buildFar } from './far.js';
+import { readHeights } from './ready/heights.js';
+import { finishStreet, readStreets, readTown } from './ready/streets.js';
+import { buildFar, farSteps } from './far.js';
 import { northLight } from './places/mgroad.light.js';
 import { SOUTH, SIGNALS, ROUND } from './traffic.js';
-import { buildLitter } from './litter.js';
+import { buildLitter, litterSteps } from './litter.js';
 import { makeSky, buildEnv, skyOf } from './env.js';
 import { buildRain } from './rain.js';
 import { PRESETS, KNOBS, load, save, apply, pace } from './quality.js';
@@ -38,6 +43,7 @@ import { buildPlay } from './game/play.js';
 import { joinSteps } from './people/join.js';
 import { Watch } from './watch.js';
 import { Background } from './background.js';
+import { paintCloth } from './ready/cloth.js';
 import { LEAN, settleAll, trim, release, easy } from './lean.js';
 import { Fine } from './fine.js';
 import { Faraway } from './faraway.js';
@@ -53,7 +59,7 @@ import { icon } from './ui/icons.js';
 import { room, beyond, OPEN, CLOSED, wallsFor, southSquare, southTile, nearSouth, southRow, southSoon, mallSquare, mallSoon, westSoon, northSquare, northTile, nearNorth } from './route/fence.js';
 import { roads, road } from './route/roads.js';
 import { TOWN as AROUND } from './data/town.js';
-import { heroAuto, heroCar, heroBus } from './vehicle/cabin.js'; import { INSIDES, LARGE, plain } from './vehicle/insides.js'; import { CAR_INSIDES } from './vehicle/carinsides.js';
+import { heroAuto, heroAutoSteps, heroCar, heroBus } from './vehicle/cabin.js'; import { INSIDES, LARGE, plain } from './vehicle/insides.js'; import { CAR_INSIDES } from './vehicle/carinsides.js';
 import { PARTS } from './places/parts.js';
 import { nearby, ALL } from './nearby.js';
 
@@ -147,7 +153,8 @@ const ui = createUI({ surface: renderer.domElement,
     streetView: (p) => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${(ORIGIN.lat + p.n / 110620).toFixed(6)},${(ORIGIN.lon + p.e / 108530).toFixed(6)}&heading=${p.heading.toFixed(0)}&pitch=5&fov=80` },
   actions: { setWeather: (sky) => air({ sky }), setDrift: (drift) => air({ drift }), setHour: (hour) => air({ hour }), setMode: (k) => (k === 'look' ? free() : change(k)), nextView: () => play3.nextView(), respawn: () => backToRoad(), race: () => { ui.controls.cancel(); if (!race) { wantsRace = true; return; } if (race.on || race.asking) race.stop(); else race.ask(); }, bestTime: (k) => race?.best(k) || '', goPlace: setView, openMap: () => openMap(), setAuto: (on) => play3.auto(on), replay: () => film(0), cinematic: () => shots(), stop: free,
     setImprove: (v) => improve(v), metroView, setData: (k) => data(k), setPreset: (k) => setDetail({ preset: k, ...PRESETS[k], own: true }), setKnob: (k, v) => setDetail({ preset: 'custom', [k]: v, own: true }), setTraffic: (flow) => setDetail({ flow }), setPeople: (on) => setDetail({ people: on }), setSound: (p) => setSound(p), sound: () => sound.prefs } });
-ui.loading(true); const screen1 = loader({ kind: params.has('desk') || LEAN.on || (params.has('race') && !params.has('at') && !params.has('view')) ? 'race' : 'full' });
+const phoneRace = LEAN.on && params.has('race') && !params.has('now') && !params.has('at') && !params.has('view');
+ui.loading(true); const screen1 = loader({ kind: phoneRace ? 'phone' : params.has('desk') || LEAN.on || (params.has('race') && !params.has('at') && !params.has('view')) ? 'race' : 'full' });
 /** What the icons and the map need to know, once a frame. */
 function tell(dt) { const h = mode === 'play' ? play3.me : null; camera.getWorldDirection(tmp); ui.update({ mode: mode === 'play' ? play3.kind : mode, view: mode === 'play' ? play3.look : 'in', hour: env.st.hour, sky: env.st.sky, drift: env.st.drift, e: h ? h.e : camera.position.x, n: h ? h.n : -camera.position.z, heading: Math.atan2(tmp.x, -tmp.z), speed: h?.v || 0, gear: race?.on && h && !h.auto && h.gear !== undefined && play3.kind !== 'walk' ? h.gear + 1 : 0, fps: stats.fps, driving: !!play3?.driving, racing: !!race?.on, fov: camera.fov }, dt); }
 // Cinematic: slow single moves in the light and weather that are set now. [seconds, from, to, look from, look to, lens]; heights are above the ground.
@@ -193,7 +200,53 @@ function loop(ms) { if (LEAN.on && ms / 1000 - last < 0.026) { requestAnimationF
 /** One side of the street for the reflections. It goes through the same filter as the picture on screen: the blur that follows would spread a single broken pixel over all of it, and every vehicle would turn black. */
 let side = null;
 function takeSide(rt, i, cam) { side ||= new THREE.WebGLRenderTarget(256, 256, { type: THREE.HalfFloatType }); renderer.setRenderTarget(side); renderer.clear(); renderer.render(scene, cam); first.q.material.uniforms.tDiffuse.value = side.texture; renderer.setRenderTarget(rt, i, 0); first.q.render(renderer); renderer.setRenderTarget(null); }
-function reflections(e, h, n) { AIR.scrOn.value = 0; const u = clock.uT.value; clock.uT.value = 1e3; fleet.root.visible = false; const rt = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType, generateMipmaps: false }), c = new THREE.CubeCamera(0.3, 400, rt); c.position.set(e, h + height(e, n), -n); c.coordinateSystem = renderer.coordinateSystem; c.updateCoordinateSystem(); c.updateMatrixWorld(true); renderer.toneMapping = THREE.NoToneMapping; for (let i = 0; i < 6; i++) takeSide(rt, i, c.children[i]); renderer.toneMapping = THREE.ACESFilmicToneMapping; const g = new THREE.PMREMGenerator(renderer), r2 = g.fromCubemap(rt.texture, reflT); g.dispose(); rt.dispose(); fleet.root.visible = true; clock.uT.value = u; reflT = r2; seenAt = [e, n]; return r2.texture; }
+function reflections(e, h, n) {
+  const steps = reflectionSteps(e, h, n);
+  for (;;) { const r = steps.next(); if (r.done) return r.value; }
+}
+function* reflectionSteps(e, h, n, warm = null) {
+  AIR.scrOn.value = 0;
+  const u = clock.uT.value;
+  clock.uT.value = 1e3;
+  fleet.root.visible = false;
+  const rt = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType, generateMipmaps: false });
+  const c = new THREE.CubeCamera(0.3, 400, rt);
+  c.position.set(e, h + height(e, n), -n);
+  c.coordinateSystem = renderer.coordinateSystem;
+  c.updateCoordinateSystem();
+  c.updateMatrixWorld(true);
+  renderer.toneMapping = THREE.NoToneMapping;
+  if (warm) {
+    side ||= new THREE.WebGLRenderTarget(256, 256, { type: THREE.HalfFloatType });
+    // Compile for the same half-float target as takeSide. The cabin
+    // stays off the scene until the player enters, as before.
+    const previous = renderer.getRenderTarget();
+    let compiling;
+    try {
+      renderer.setRenderTarget(side);
+      compiling = renderer.compileAsync(scene, c.children[0]);
+    } finally { renderer.setRenderTarget(previous); }
+    yield Promise.all([compiling, warm()]);
+  }
+  for (let i = 0; i < 6; i++) { takeSide(rt, i, c.children[i]); yield; }
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  const g = new THREE.PMREMGenerator(renderer), r2 = g.fromCubemap(rt.texture, reflT);
+  g.dispose(); rt.dispose();
+  fleet.root.visible = true; clock.uT.value = u; reflT = r2; seenAt = [e, n];
+  return r2.texture;
+}
+// A sketch update resizes the drawing buffer. Let pending GL commands
+// finish first instead of blocking the tab inside a synchronous resize.
+async function submitted() {
+  const gl = renderer.getContext(), sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+  if (!sync) return;
+  gl.flush();
+  const end = performance.now() + 6000;
+  try {
+    while (performance.now() < end && gl.clientWaitSync(sync, 0, 0) === gl.TIMEOUT_EXPIRED)
+      await new Promise(resolve => setTimeout(resolve, 12));
+  } finally { gl.deleteSync(sync); }
+}
 /** Paint reflects the street it is in: once you are 70 m from the last picture a new one is taken, one side a frame. Phones keep the first. */
 let seenAt = [0, 0], taking = null;
 function* newReflections(e, n) { const rt = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType, generateMipmaps: false }), c = new THREE.CubeCamera(0.3, 400, rt); c.position.set(e, 1.5 + height(e, n), -n); c.coordinateSystem = renderer.coordinateSystem; c.updateCoordinateSystem(); c.updateMatrixWorld(true); seenAt = [e, n]; for (let i = 0; i < 6; i++) { const on = AIR.scrOn.value, hero = heroMover()[0]?.g, lit = hero?.visible; AIR.scrOn.value = 0; fleet.root.visible = false; if (hero) hero.visible = false; renderer.toneMapping = THREE.NoToneMapping; takeSide(rt, i, c.children[i]); renderer.toneMapping = THREE.ACESFilmicToneMapping; fleet.root.visible = true; if (hero) hero.visible = lit; AIR.scrOn.value = on; yield; } const g = new THREE.PMREMGenerator(renderer), r2 = g.fromCubemap(rt.texture, reflT); g.dispose(); rt.dispose(); reflT = r2; fleet.setEnv(r2.texture); streetGlass(); }
@@ -202,12 +255,23 @@ function streetGlass() { if (!reflT || LEAN.on) return; const give = (m) => { if
 let reflT = null, i0 = 0; const squaresDone = [];
 const heroMover = () => (play3?.me && play3.kind !== 'walk' ? [{ c: play3.me, g: play3.mover.g, mine: true }] : []), allMovers = () => [...fleet.movers.filter((m) => !m.hidden), ...heroMover()];
 const wait = () => new Promise((r) => setTimeout(r, 0));
+// Keep the generator's return value while giving Chrome time to paint.
+async function slices(steps) {
+  let last = performance.now();
+  for (;;) {
+    const r = steps.next();
+    if (r.done) return r.value;
+    if (r.value instanceof Promise) await r.value;
+    if (performance.now() - last > 32) { await wait(); last = performance.now(); }
+  }
+}
 /** The race starts at Bunts Hostel, so there the page opens as soon as that end stands. Everything else is built while you are already there, always what comes next on the way first. Any other opening starts at the Court Road junction and builds that whole end first, except on phones: they cannot hold it all at once, so they always open this way, at the place the address asks for. */
 /** ?desk: a page for working on one place (?view=xavier&desk). Only what stands within DESK metres of it is built, without the crowd and the far traffic, so that it takes much less memory. Full detail otherwise. */
 const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk || LEAN.on || (params.has('race') && !params.has('at') && !params.has('view'))), at = params.has('at') && !beyond(...params.get('at').split('_', 2).map(Number)) ? params.get('at').split('_') : undefined, PART = desk && PARTS.find((p) => p.id === params.get('view'))?.view, FIRST_AT = at ? [+at[0], +at[1]] : PART ? [PART.e, PART.n] : VIEWS[params.get('view')] ? [VIEWS[params.get('view')].e, VIEWS[params.get('view')].n] : params.has('race') ? DRIVE_OFF : [0, 0];
 (async () => {
+  const cloth = LEAN.on && early && paintCloth(2048 * LEAN.part);
   const t0 = performance.now(); /* the first thing to see: plain blocks where the visitor will stand (src/skeleton.js) */ { const V = VIEWS[params.get('view')], K = START_LOOK; sketch = firstPicture({ renderer, el: screen1.el, height: groundHeight, buildings: BUILDINGS, light: LEAN.on, view: at ? { e: +at[0], n: +at[1], h: +at[2] || 0 } : PART || V ? { e: FIRST_AT[0], n: FIRST_AT[1], h: ((PART || V).heading || 0) * Math.PI / 180 } : params.has('race') ? K : { from: SHOT[0][1], to: SHOT[0][2] } }); await new Promise((r) => { requestAnimationFrame(r); setTimeout(r, 120); }); }
-  const mixed = mixAll(), S = mixed.S, say = async (t) => { sketch?.step(Math.min(0.97, screen1.step(t))); (stats.steps ||= []).push([t, Math.round(performance.now() - t0)]); await wait(); await new Promise((r) => { requestAnimationFrame(r); setTimeout(r, 120); }); }; // a tab in the background gets no frames, so do not wait for one for ever
+  const mixed = mixAll(undefined, LEAN.on && early ? request('textures') : null), S = mixed.S, say = async (t) => { const progress = screen1.step(t); sketch?.step(Math.min(0.97, progress)); (stats.steps ||= []).push([t, Math.round(performance.now() - t0)]); await wait(); await new Promise((r) => { requestAnimationFrame(r); setTimeout(r, 120); }); }; // a tab in the background gets no frames, so do not wait for one for ever
   await document.fonts.ready;
   const std = (s, o = {}, u = {}) => { const m = new THREE.MeshStandardMaterial({ vertexColors: true, ...(s ? { map: s.map, normalMap: s.normalMap, roughnessMap: s.roughnessMap, roughness: 1 } : {}), ...o }); m.userData = u; if (s) for (const k of ['map', 'normalMap', 'roughnessMap']) { m[k] = s[k].clone(); m[k].repeat.set(1 / s.metres, s === S.laterite ? 1 / 2 : 1 / s.metres); m[k].needsUpdate = true; } return m; };
   const M = { laterite: std(S.laterite, {}, { macro: 0.85, streak: 0.42 }), rubble: std(S.rubble, {}, { macro: 0.7 }), coursed: std(S.coursed, {}, { macro: 0.6, streak: 0.2 }), algae: std(S.algae, {}, { macro: 0.6, streak: 0.35 }), plaster: std(S.plaster, {}, { macro: 0.34, streak: 0.07 }), conc: std(S.plaster, {}, { macro: 0.8 }), paver: std(S.paver, {}, { macro: 0.6 }), chequer: std(S.chequer, {}, { macro: 0.55 }), flag: std(S.flag, {}, { macro: 0.55 }), cobble: std(S.cobble, {}, { macro: 0.5 }), tile: std(S.tile, {}, { macro: 0.7 }), sheet: std(S.sheet, {}, { macro: 0.7, streak: 0.12 }), bark: std(S.bark, {}, { macro: 0.5 }), wood: std(S.bark, {}, { macro: 0.4 }),
@@ -217,7 +281,35 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   /** The Court Road junction, the part that was made first and by hand. */
   const junction = [['Laying the ground', (G) => groundSteps(G, S)], ['Stacking laterite', (G) => wallSteps(G, M)], ['Raising the buildings', (G) => buildingSteps(G, M)], ['Growing the banyan', function* (G) { yield* plantSteps(G, M); stats.leaves = gatherLeaves(G); }], ['Stringing the wires', (G) => streetSteps(G, M)]];
   if (!early) for (const [t, f] of junction) { await say(t); for (const _ of f(scene)) void _; }
-  for (const [t, f] of [['Filling in the town', () => buildFar(scene)], ['Letting the traffic in', () => { fleet = buildFleet(scene, { height, soft, EDGE, LAMPS: LAMPS_ALL, near: early ? [...FIRST_AT, 110] : null }); settleAll(fleet.root); }], ['Scattering leaves', () => { litter = buildLitter({ scene, height, edges: litterEdges(), trees: SHADE_TREES, movers: allMovers }); }]]) { await say(t); f(); }
+  const patches = {};
+  async function piece(name, decode) {
+    if (!LEAN.on || !early) return;
+    try {
+      const bytes = await request(name);
+      return bytes && decode(bytes);
+    } catch { return null; }
+  }
+  const receive = name => piece(name, readStreets).then(p => Object.assign(patches, p));
+  const heights = await piece('heights', readHeights) || {};
+  const farther = () => Promise.all([receive('streets-road'), piece('heights-road', readHeights).then(h => Object.assign(heights, h))]);
+  let further;
+  if (LEAN.on && early && FIRST_AT[0] < 160) await (further = farther());
+  let prepared = null;
+  if (LEAN.on && early) {
+    acceptVehicles(await request('vehicles'));
+    const bytes = await request('traffic');
+    if (bytes) try { prepared = restoreTraffic(bytes); } catch { /* use the original simulation */ }
+  }
+  for (const [t, f] of [['Filling in the town', async () => { if (LEAN.on && early) await slices(farSteps(scene, await piece('town', readTown), heights.far)); else buildFar(scene); }], ['Letting the traffic in', async () => {
+    const defer = LEAN.on && early;
+    if (cloth) await cloth;
+    fleet = buildFleet(scene, { prepared, defer, height, soft, EDGE, LAMPS: LAMPS_ALL, near: early ? [...FIRST_AT, 110] : null });
+    if (defer) await slices(fleet.later(() => FIRST_AT[0], () => FIRST_AT[1], 110));
+    settleAll(fleet.root);
+  }], ['Scattering leaves', async () => {
+    const o = { scene, height, edges: litterEdges(), trees: SHADE_TREES, movers: allMovers };
+    litter = LEAN.on ? await slices(litterSteps(o)) : buildLitter(o);
+  }]]) { await say(t); await f(); }
   if (!early) { await say('Separating touching surfaces'); const t = performance.now(), a = coplanar(solids(scene)); coplanar(solids(scene)); stats.zfound = a.pairs; stats.zmoved = a.moved; stats.zms = Math.round(performance.now() - t); }
   // ---- the routes: ground tiles and squares of buildings, nearest first
   const begin = [[0, 0], STAND, ...(at ? [[+at[0], +at[1]]] : [])], line = []; let way = null;
@@ -225,8 +317,8 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   const follow = (P) => { way = P; line.length = 0; for (let s = way.nearest(...DRIVE_OFF).s - 40; s < way.nearest(FINISH[0], FINISH[1]).s + 40; s += 30) line.push([...way.at(s).slice(0, 2), s]); }; follow(fleet.T.paths[params.get('route') === 'pvs' && !LEAN.on ? 'thru' : 'climb']);
   /** How far away a place still is. In the race: along the way ahead of you, so what you reach first is built first; what lies behind counts as far. */
   const off = (q) => { if (desk) return Math.hypot(q.e - FIRST_AT[0], q.n - FIRST_AT[1]); if (!early) return Math.min(...begin.map(([e, n]) => Math.hypot(q.e - e, q.n - n))); const me = play3?.me, [e0, n0] = me ? [me.e, me.n] : FIRST_AT, s0 = way.nearest(e0, n0).s; let d = Math.hypot(q.e - e0, q.n - n0); for (const [e, n, s] of line) d = Math.min(d, Math.hypot(q.e - e, q.n - n) + (s < s0 ? 200 : (s - s0) * 0.7)); return d; };
-  const bare = new Set(TILES), tileAt = (t) => ({ e: t.e0 + TILE / 2, n: t.n0 + TILE / 2 }), lay = function* (t) { bare.delete(t); yield* tileSteps(scene, S, t, LEAN.part); trim(scene.children[scene.children.length - 1]); yield null; };
-  { const t = performance.now(), T = TILES.map((q) => [Math.min(...(early ? [FIRST_AT] : [[-40, -40]]).map(([e, n]) => Math.hypot(q.e0 + TILE / 2 - e, q.n0 + TILE / 2 - n))), q]).filter(([d]) => !early || d < 200).sort((a, b) => a[0] - b[0]); let i = 0; for (const [, q] of T) { if (i++ % 8 === 0) await say('Laying the roads'); for (const _ of lay(q)) void _; } stats.tiles = Math.round(performance.now() - t); }
+  const bare = new Set(TILES), tileAt = (t) => ({ e: t.e0 + TILE / 2, n: t.n0 + TILE / 2 }), lay = function* (t) { bare.delete(t); yield* tileSteps(scene, S, t, LEAN.part, heights[t.i + ',' + t.j]); trim(scene.children[scene.children.length - 1]); yield null; };
+  { const t = performance.now(), T = TILES.map((q) => [Math.min(...(early ? [FIRST_AT] : [[-40, -40]]).map(([e, n]) => Math.hypot(q.e0 + TILE / 2 - e, q.n0 + TILE / 2 - n))), q]).filter(([d]) => !early || d < 200).sort((a, b) => a[0] - b[0]); let i = 0; for (const [, q] of T) { if (i++ % 8 === 0) await say('Laying the roads'); if (LEAN.on) await slices(lay(q)); else for (const _ of lay(q)) void _; } stats.tiles = Math.round(performance.now() - t); }
   // Squares near the start are finished before the curtain goes up. The rest, and then the people, follow while you are already looking. ?now builds all of it first.
   const reach = params.has('now') ? 1e9 : early ? 125 : 190; let next = 0, corner = early;
   /** New things in a scene that is already on screen: as many leaves and thin parts as the level of detail allows, walls that stop you, and no drawings kept that the graphics card has. It stays hidden until all of that is done: a shape that is drawn and then rewritten would leave its first copy on the graphics card for good. */
@@ -237,7 +329,10 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   // Phones have the walls of the whole route from a file, so they only ever build what is near; without it (an old browser) every square has to be built once.
   // Computers have them too, and see the squares far off in their light version (src/places/light/street, made by scripts/bake-light.mjs streets). ?all builds every square in full and keeps it, for films and for making things from the whole city.
   const part = !desk && !['all', 'now', 'bake'].some((k) => params.has(k)), walls = (LEAN.on || part) && typeof DecompressionStream === 'function' ? await import('./places/walls.data.js').then((m) => m.default).catch(() => null) : null, NEAR = 200, AWAY = 290;
-  function* cars() { const at = (k) => () => (play3?.me || { e: FIRST_AT[0], n: FIRST_AT[1] })[k]; for (const r of fleet.later(at('e'), at('n'), LEAN.on && walls ? 240 : undefined)) { if (r) settleAll(r); yield null; } stats.cars = Math.round(performance.now() - t0); }
+  let roadModels;
+  function* cars() {
+    if (LEAN.on && !roadModels) roadModels = request('vehicles-road').then(acceptVehicles);
+    const at = (k) => () => (play3?.me || { e: FIRST_AT[0], n: FIRST_AT[1] })[k]; for (const r of fleet.later(at('e'), at('n'), LEAN.on && walls ? 240 : undefined)) { if (r) settleAll(r); yield null; } stats.cars = Math.round(performance.now() - t0); }
   // A phone cannot hold the whole route. There every square is built once, so that its walls are known to people and vehicles, but only the squares around the camera stay. The others come back when you get near.
   const shelf = LEAN.on || walls ? new Set() : null, strings = shelf ? new Set() : null, light = new Map(), nameOf = (q) => `${q.i}_${q.j}`, show = (q, full) => { const L = light.get(nameOf(q)); if (L) L.visible = !full; }, away = (q) => Math.hypot(q.e - camera.position.x, q.n + camera.position.z), here = (q) => (south || !southRow(q.j)) && (mall || !mallSquare(q.i, q.j)) && (east || !eastCol(q.i, q.j)) && (play3 ? away(q) : off(q)) < NEAR;
   // What only the south needs comes when somebody gets near it, and at once where every square is built or the visit starts there.
@@ -248,32 +343,55 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   const shelve = (q) => { fine?.drop(q.root); improved?.left(q.root); const gone = release(q.root); for (let i = BOARDS.length; i--;) if (gone.has(BOARDS[i].m)) BOARDS.splice(i, 1); const i = squaresDone.indexOf(q); if (i >= 0) squaresDone.splice(i, 1); shelf.add(q.square); show(q.square, false); };
   /** The light versions of all squares that are not there in full. One that cannot be fetched is simply not seen until you come near. */
   function* lights(got) { for (const [name, data, X] of got) { let root = null; for (const g of X.build(data, M, `light-${name}`)) { if (g) root = g; yield null; } settleAll(root); root.traverse((m) => { if (m.material?.userData.key === 'lit') { BOARDS.push({ m: m.material, k: 0.62 }); m.renderOrder = 2; } }); light.set(name, root); scene.add(root); improved?.came(root); root.visible = !squaresDone.some((q) => nameOf(q.square) === name); yield null; } }
-  function* refill() { for (const q of buildRoute(scene, M, { off: away, left: shelf, within: here, strings, before: walls ? before : null })) { if (!q) { yield null; continue; } q.root.visible = false; yield* apart(q.root); if (q.square) squaresDone.push(q); yield* settleIn(q.root); if (q.square) show(q.square, true); } }
-  if (shelf) keepNear = () => { for (const q of [...squaresDone]) if (away(q) > AWAY) shelve(q); if (bg.jobs.some((j) => j.name !== 'south' && j.name !== 'mall')) return; for (const q of shelf) if (here(q)) { bg.add('squares', refill()); return; } if (!LEAN.on && floor().length) { bg.add('ground', ground()); return; } if (!walls || !LEAN.on) return; const e = camera.position.x, n = -camera.position.z; if (corner && away({ e: -20, n: -20 }) < NEAR) bg.add('junction', corners()); else if (fleet.waits(e, n, 170)) bg.add('cars', cars()); else if (floor().length) bg.add('ground', ground()); };
+  if (LEAN.on && early) await receive('streets');
+  function* finish(q) {
+    if (LEAN.on && q.square && patches[nameOf(q.square)] && finishStreet(solids(q.root), patches[nameOf(q.square)])) {
+      (stats.preparedStreets ||= []).push(nameOf(q.square));
+      return;
+    }
+    yield* apart(q.root);
+  }
+  function* refill() { for (const q of buildRoute(scene, M, { off: away, left: shelf, within: here, strings, before: walls ? before : null })) { if (!q) { yield null; continue; } q.root.visible = false; yield* finish(q); if (q.square) squaresDone.push(q); yield* settleIn(q.root); if (q.square) show(q.square, true); } }
+  if (shelf) keepNear = () => {
+    if (LEAN.on && !further && camera.position.x < 260) further = farther();
+    for (const q of [...squaresDone]) if (away(q) > AWAY) shelve(q); if (bg.jobs.some((j) => j.name !== 'south' && j.name !== 'mall')) return; for (const q of shelf) if (here(q)) { bg.add('squares', refill()); return; } if (!LEAN.on && floor().length) { bg.add('ground', ground()); return; } if (!walls || !LEAN.on) return; const e = camera.position.x, n = -camera.position.z; if (corner && away({ e: -20, n: -20 }) < NEAR) bg.add('junction', corners()); else if (fleet.waits(e, n, 170)) bg.add('cars', cars()); else if (floor().length) bg.add('ground', ground()); };
   const floor = () => [...bare].filter((t) => away(tileAt(t)) < 330), ground = function* () { for (const t of floor()) yield* lay(t); };
-  function* streets() { const left = new Set(squares()); if (walls) for (const q of left) if (!here(q)) { left.delete(q); shelf.add(q); } if (desk) for (const q of left) if (off(q) > DESK) left.delete(q); for (const q of buildRoute(scene, M, { off, before, strings, left })) { if (!q) { yield null; continue; } q.root.visible = false; if (shelf && play3 && q.square && !here(q)) { yield* play3.grid.fill(q.root); shelve(q); yield q; continue; } if (q.strings) { yield* settleIn(q.root); continue; } yield* apart(q.root); squaresDone.push(q); yield* settleIn(q.root); yield q; if (!desk && fleet.missing && q.off > reach) yield* cars(); } if (desk) return; if (walls && fleet.missing) yield* cars(); if (walls && LEAN.on) return; if (corner) yield* corners(); for (const t of [...bare]) if (!shelf || (wallsFor(tileAt(t).e, tileAt(t).n) && !southTile(tileAt(t).e, tileAt(t).n) && !eastTile(tileAt(t).e, tileAt(t).n) && !northTile(tileAt(t).e, tileAt(t).n))) yield* lay(t); /* ground nobody gets to yet waits until somebody can see it */ }
+  function* streets() { const left = new Set(squares()); if (walls) for (const q of left) if (!here(q)) { left.delete(q); shelf.add(q); } if (desk) for (const q of left) if (off(q) > DESK) left.delete(q); for (const q of buildRoute(scene, M, { off, before, strings, left })) { if (!q) { yield null; continue; } q.root.visible = false; if (shelf && play3 && q.square && !here(q)) { yield* play3.grid.fill(q.root); shelve(q); yield q; continue; } if (q.strings) { yield* settleIn(q.root); continue; } yield* finish(q); squaresDone.push(q); yield* settleIn(q.root); yield q; if (!desk && fleet.missing && q.off > reach) yield* cars(); } if (desk) return; if (walls && fleet.missing) yield* cars(); if (walls && LEAN.on) return; if (corner) yield* corners(); for (const t of [...bare]) if (!shelf || (wallsFor(tileAt(t).e, tileAt(t).n) && !southTile(tileAt(t).e, tileAt(t).n) && !eastTile(tileAt(t).e, tileAt(t).n) && !northTile(tileAt(t).e, tileAt(t).n))) yield* lay(t); /* ground nobody gets to yet waits until somebody can see it */ }
   bg.add('streets', streets(), { each: (q) => { next = q.off; } });
-  { const t = performance.now(); let k = -1; await bg.run(() => next > reach, async () => { if (squaresDone.length !== k) { k = squaresDone.length; if (k % 2 === 0) await say('Building along the road'); } }); stats.route = Math.round(performance.now() - t); stats.first = squaresDone.length; }
+  { const t = performance.now(); let k = -1; await bg.run(() => next > reach, async () => { if (LEAN.on) await wait(); if (squaresDone.length !== k) { k = squaresDone.length; if (k % 2 === 0) await say('Building along the road'); } }); stats.route = Math.round(performance.now() - t); stats.first = squaresDone.length; }
   if (shelf && !LEAN.on) { await say('Drawing the distance'); const { streets: get } = await import('./places/light/streets.js'), mid = (f) => (i, j) => f((i + 0.5) * CELL, (j + 0.5) * CELL), there = new Set(squares().map(nameOf)), late = mid(southSquare), upper = mid(northSquare), stands = (i, j) => there.has(`${i}_${j}`) /* a version of the page can leave streets out */; bg.add('light', lights(await get((i, j) => stands(i, j) && !late(i, j) && !upper(i, j) && !eastCol(i, j)))); { const near = keepNear; let asked = false, above = false, waited = false, waited2 = false, right = false; keepNear = () => { const e = camera.position.x, n = -camera.position.z; if (!coming && southSoon(n)) { getSouth(); if (!waited) { waited = true; bg.add('south', southWait()); } } if (!onWay && mallSoon(e, n)) { getMall(); if (!waited2) { waited2 = true; bg.add('mall', mallWait()); } } if (play3 && !west && westSoon(n)) westWalls(); if (!fetching && eastSoon(e, n)) getEast(); near(); if (!right && nearEast(e, n)) { right = true; get((i, j) => stands(i, j) && !late(i, j) && eastCol(i, j)).then((L) => bg.add('light', lights(L))); } if (!asked && nearSouth(n)) { asked = true; get((i, j) => stands(i, j) && late(i, j)).then((L) => bg.add('light', lights(L))); } if (!above && nearNorth(e, n)) { above = true; get((i, j) => stands(i, j) && upper(i, j)).then((L) => bg.add('light', lights(L))); } }; } bg.add('strings', (function* () { for (const g of hang(scene, M, strings)) { if (g) yield* settleIn(g); else yield null; } })()); }
   crash = buildCrash({ scene, height, fleet, few: Q.base === 'phone', sound, people: () => people });
   if (params.get('placards') !== '0') import('./contributors/placards.js').then((m) => { thanks = m.placards(scene, height); });
-  let told = -99; play3 = buildPlay({ storeys: () => storeys, mound, crash, onBack: backToRoad, onStuck: () => { if (home?.on || home?.pushing) return; /* at the edge the way back says what happens */ const ask = document.getElementById('lift-ask'); if (!race?.on && !(ask && ask.style.display !== 'none') /* a shut lift door says itself what to do */) hint(ui.el.dataset.input === 'touch' ? 'Stuck? The round arrow puts you back on the road' : 'Stuck? Press R to get back on the road'); }, room: (e, n, how) => room(e, n, how, how === 'walk' ? !race?.on || !!race.course.free : null) /* a race keeps to the roads, unless it is a free one */, onFence: () => { home?.held(); const t = clock.uTime.value; if (home?.on) return; if (t - told > 12) { told = t; hint('This road is not built yet. Turn back to stay on the route'); } }, scene, camera, input: ui.controls, height, fleet, now: () => clock.uTime.value, heroes: { auto: heroAuto, car: heroCar, bus: heroBus, ...Object.fromEntries([...LARGE, ...Object.keys(CAR_INSIDES)].map((k) => [k, () => plain(k)])) }, inside: (k) => (CAR_INSIDES[k] ? CAR_INSIDES[k]() : LEAN.on || !LARGE.includes(k) ? null : INSIDES[k]()) /* fetched when somebody first gets in, never on phones */, starts: { walk: { e: STAND[0], n: STAND[1], h: 3.75 }, car: { path: 'climb', at: DRIVE_OFF }, auto: { path: 'climb', at: DRIVE_OFF }, bus: { path: 'west', at: DRIVE_OFF }, ...Object.fromEntries(LARGE.map((k) => [k, { path: k === 'truck' ? 'west' : 'climb', at: DRIVE_OFF }])) }, onHero: (g) => fleet.setEnv(fleet.env), onLeave: free, onNote: hint }); play3.grid.extra = (e, n) => improved?.wall?.(e, n) || 0; // pillars of an imagined line, only while it is switched on
+  let firstAuto;
+  let told = -99; play3 = buildPlay({ storeys: () => storeys, mound, crash, onBack: backToRoad, onStuck: () => { if (home?.on || home?.pushing) return; /* at the edge the way back says what happens */ const ask = document.getElementById('lift-ask'); if (!race?.on && !(ask && ask.style.display !== 'none') /* a shut lift door says itself what to do */) hint(ui.el.dataset.input === 'touch' ? 'Stuck? The round arrow puts you back on the road' : 'Stuck? Press R to get back on the road'); }, room: (e, n, how) => room(e, n, how, how === 'walk' ? !race?.on || !!race.course.free : null) /* a race keeps to the roads, unless it is a free one */, onFence: () => { home?.held(); const t = clock.uTime.value; if (home?.on) return; if (t - told > 12) { told = t; hint(LEAN.on ? 'On phones the open streets end here. On a computer more of them are open' : 'This road is not built yet. Turn back to stay on the route'); } }, scene, camera, input: ui.controls, height, fleet, now: () => clock.uTime.value, heroes: { auto: () => firstAuto || heroAuto(), car: heroCar, bus: heroBus, ...Object.fromEntries([...LARGE, ...Object.keys(CAR_INSIDES)].map((k) => [k, () => plain(k)])) }, inside: (k) => (CAR_INSIDES[k] ? CAR_INSIDES[k]() : LEAN.on || !LARGE.includes(k) ? null : INSIDES[k]()) /* fetched when somebody first gets in, never on phones */, starts: { walk: { e: STAND[0], n: STAND[1], h: 3.75 }, car: { path: 'climb', at: DRIVE_OFF }, auto: { path: 'climb', at: DRIVE_OFF }, bus: { path: 'west', at: DRIVE_OFF }, ...Object.fromEntries(LARGE.map((k) => [k, { path: k === 'truck' ? 'west' : 'climb', at: DRIVE_OFF }])) }, onHero: (g) => fleet.setEnv(fleet.env), onLeave: free, onNote: hint }); play3.grid.extra = (e, n) => improved?.wall?.(e, n) || 0; // pillars of an imagined line, only while it is switched on
   const moreWalls = () => import('./places/walls.more.js').then((m) => play3.grid.load(m.default, scene)).catch(() => {}); // the streets only computers have; a start on the route of the phones does not wait for them
   if (walls) { await play3.grid.load(walls, scene); if (!LEAN.on && wallsFor(...FIRST_AT) !== 1) await moreWalls(); if (!LEAN.on && westSoon(FIRST_AT[1])) await westWalls(); }
   if (!desk) bg.add('people', (function* () { stats.streets = Math.round(performance.now() - t0); const q = yield* joinSteps(scene, { height, fleet, detail: Q.base, grid: play3.grid, player: () => (play3.kind === 'walk' ? play3.me : null) }); q.setAmount(Q.people ? 1 : 0); people = q; fine?.add(scene); })(), { end: () => { stats.whole = Math.round(performance.now() - t0); } });
   if (params.has('now')) { await say('Letting people out'); await bg.run(); }
-  let raceLamps = () => {}; { const el = document.createElement('div'); el.className = 'town-get'; document.body.append(el); town = buildSwap({ scene, play: play3, fleet, height, el, icon, quiet: true, now: () => clock.uTime.value, fetch: (v) => home.fetch(v) }); home = buildWayHome({ play: play3, town, traffic: fleet.T, hint, back: () => play3.respawn() }); } race = buildRace({ onStart: () => town.stop(), route: params.get('route'), onRoute: (C) => { if (C.free) openPlaces?.(); else follow(C.P); }, enter: go, playing: () => mode === 'play', touch: () => ui.el.dataset.input === 'touch', onSignal: (n) => sound.chime(n), onFresh: () => crash.repair(), lamps: (L) => raceLamps(L), scene, play: play3, fleet, height, icon, onEnd: () => { ui.controls.cancel(); fleet.setTraffic(Q.flow); } });
+  let raceLamps = () => {}; { const el = document.createElement('div'); el.className = 'town-get'; document.body.append(el); town = buildSwap({ scene, play: play3, fleet, height, el, icon, quiet: true, now: () => clock.uTime.value, fetch: (v) => home.fetch(v) }); home = buildWayHome({ play: play3, town, traffic: fleet.T, hint, back: () => play3.respawn() }); } race = buildRace({ elsewhere: (id, k) => { if (!params.has('desk')) return false; location.search = `?race=${k}&route=${id}`; return true; } /* a page for one place (?desk) has no streets for a race: open the whole city with it */, onStart: () => town.stop(), route: params.get('route'), onRoute: (C) => { if (C.free) openPlaces?.(); else follow(C.P); }, enter: go, playing: () => mode === 'play', touch: () => ui.el.dataset.input === 'touch', onSignal: (n) => sound.chime(n), onFresh: () => crash.repair(), lamps: (L) => raceLamps(L), scene, play: play3, fleet, height, icon, onEnd: () => { ui.controls.cancel(); fleet.setTraffic(Q.flow); } });
   env = buildEnv({ scene, camera, renderer, sun, sky, height: soft, lamps: LAMPS_ALL, fleet, boards: () => BOARDS, extra: heroMover, cycles: () => improved?.cycles?.lamps || [], inside: () => play3?.view === 'in', blocked: (e, n, ce, cn) => play3.grid.between(e, n, ce, cn), capture: () => { taking = null; fleet.setEnv(reflections(camera.position.x, 1.5, -camera.position.z)); streetGlass(); } }); rain = buildRain({ scene, camera, renderer, height, movers: allMovers, hero: () => heroMover()[0], inside: () => play3?.kind !== 'walk' && play3?.view === 'in', roofs: () => [...fleet.movers.filter((m) => !m.hidden && !m.c.out && !m.c.two).map((m) => m.g), ...fleet.lodded, ...heroMover().map((m) => m.g)],
     halls: () => south?.STAND_ROOFS,
     trains: () => improved?.layer?.metro ? improved.layer.lines[improved.layer.state.metro]?.models : improved?.layer?.trams?.models,
     underground: () => improved?.below?.inside });
-  fine = new Fine(camera).add(scene); if (!LEAN.on && !['all', 'now', 'bake'].some((k) => params.has(k))) faraway = new Faraway(camera, scene); const lampMap = new LampMap({ box: [-590, 420, -680, 210], ground: height, walls: BUILDINGS, cell: Q.base === 'phone' ? 2 : 1 }); for (const _ of lampMap.add(env.heads)) void _;
+  fine = new Fine(camera).add(scene); if (!LEAN.on && !['all', 'now', 'bake'].some((k) => params.has(k))) faraway = new Faraway(camera, scene); const lampMap = new LampMap({ box: [-590, 420, -680, 210], samples: !improved && !campus ? heights.lamps : null, ground: height, walls: BUILDINGS, cell: Q.base === 'phone' ? 2 : 1 }); for (const _ of lampMap.add(env.heads)) void _;
   { let lit = []; raceLamps = (L) => { for (const h of lit) { const i = env.heads.indexOf(h); if (i >= 0) env.heads.splice(i, 1); } env.heads.push(...L); lit = L; for (const h of L) lampMap.done.add(h); /* never for good, even if a place lights its own lamps first */ bg.add('lamplight', lampMap.guests(L)); }; } // lanterns of a race: they burn only as long as it lasts
   bg.add('lamplight', (function* () { yield* lampMap.add(env.heads); })()); if (!LEAN.on) north = northLight({ main: lampMap, heads: () => env.heads, camera, bg, ground: height, walls: BUILDINGS });
   if (!LEAN.on) { const up = north; let life = null; north = () => { up(); if (!south) return; life ||= south.southLife({ scene, camera, bg, height, walls: BUILDINGS, grid: play3.grid, main: lampMap, heads: () => env.heads, traffic: () => fleet?.T, on: () => Q.people !== false && !!Q.people, signals: SOUTH ? { SIGNALS, ROUND, stands: (e, n) => squaresDone.some((q) => q.root.visible && q.square?.i === Math.floor(e / CELL) && q.square.j === Math.floor(n / CELL)) } : null }); life(); }; } // lamplight, signals, sellers and passers-by round Hampankatta, the clock tower and State Bank
   if (!LEAN.on) { const up = north; let lamps = null; north = () => { up(); if (!mall || !fleet?.T) return; (lamps ||= mall.mallSignals({ scene, traffic: fleet.T, ROUND, stands: (e, n) => squaresDone.some((q) => q.root.visible && q.square?.i === Math.floor(e / CELL) && q.square.j === Math.floor(n / CELL)) }))(); }; } // signals at Lalbagh and at the mall
   if (!LEAN.on) { const up = north; let life = null; north = () => { up(); if (east) life ||= east.eastLife({ scene }); }; } // land beyond Collector's Gate Circle
-  resize(); air({ hour: +(params.get('hour') || 15.4), sky: params.has('sky') ? +params.get('sky') : skyOf(+(params.get('rain') || 0)) }, true); setDetail({}); await say('Mixing the last textures'); await mixed.ready; settleAll(scene); env.update(0.016, focus); fleet.setEnv(early ? reflections(FIRST_AT[0], 1.5, FIRST_AT[1]) : reflections(0, 1.5, 0)); streetGlass(); await say('Compiling light'); clock.uT.value = 1e3; await renderer.compileAsync(scene, camera); stats.load = Math.round(performance.now() - t0); if (walls && !LEAN.on && wallsFor(...FIRST_AT) === 1) moreWalls();
+  resize(); air({ hour: +(params.get('hour') || 15.4), sky: params.has('sky') ? +params.get('sky') : skyOf(+(params.get('rain') || 0)) }, true); setDetail({}); await say('Mixing the last textures'); await mixed.ready; settleAll(scene); env.update(0.016, focus); if (phoneRace) await say('Drawing reflections');
+  const warm = phoneRace ? async () => {
+    if (['', 'auto'].includes(params.get('race'))) firstAuto = await slices(heroAutoSteps());
+  } : null;
+  const [e, n] = early ? FIRST_AT : [0, 0];
+  const reflection = LEAN.on && early ? await slices(reflectionSteps(e, 1.5, n, warm)) : reflections(e, 1.5, n);
+  fleet.setEnv(reflection); streetGlass();
+  if (phoneRace) await submitted();
+  await say('Compiling light');
+  clock.uT.value = 1e3;
+  await renderer.compileAsync(scene, camera);
+  if (phoneRace) await submitted();
+  if (!LEAN.on) stats.load = Math.round(performance.now() - t0); if (walls && !LEAN.on && wallsFor(...FIRST_AT) === 1) moreWalls();
   // The big places that come and go: only on computers, and in a race only when it is one without a fixed line. Which: src/places/parts.js, when: src/nearby.js.
   openPlaces = () => { if (LEAN.on || places) return; openPlaces = null;
     for (const p of PARTS) VIEWS[p.id] = p.view; const asked = params.get('view'), base = { ...M, soil: std(S.soil), verge: std(S.verge) }, mats = { ...base }, seen = new Set(), ready = (C) => () => { if (!lifts.includes(C.lift)) lifts[C.OVER ? 'unshift' : 'push'](C.lift); campus = { lift: (e, n) => { for (const l of lifts) { const v = l(e, n); if (v) return v; } return 0; } }; soft.forget(); play3?.grid.forget(); }, lifts = [] /* each place knows the ground it stands on; several are open at once, and one that lies over another (OVER) is asked first */, shone = new Set(), shine = (C, p) => { if (shone.has(p.id)) return; shone.add(p.id); const E = p.on.map((q) => q[0]), N = p.on.map((q) => q[1]), r = p.r + 20; if (C.LAMPS) env.addLamps(C.LAMPS); bg.add('lamplight', (function* () { yield* lampMap.level([Math.min(...E) - r, Math.max(...E) + r, Math.min(...N) - r, Math.max(...N) + r], height); yield* lampMap.add(env.heads); })()); } /* street lamps and lit boards that come with a place light the ground from then on */, count = (root) => { let n = 0; root.traverse((m) => { if (m.isMesh) n += (m.geometry.userData.whole || m.geometry.index?.array || { length: m.geometry.attributes.position.count }).length / 3 * (m.userData.leaves || (m.isInstancedMesh ? m.count : 1)); }); return Math.round(n); };
@@ -286,9 +404,13 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
     bakeStreet = async (name, how) => { const B = await import('./lightbake.js'), q = squares().find((s) => `${s.i}_${s.j}` === name); let out = null; for (const r of buildRoute(scene, M, { left: new Set([q]), strings: new Set() })) { if (!r) continue; if (r.square) { for (const _ of apart(r.root)) void _; out = B.bake(r.root, renderer, { base }, how); } const gone = release(r.root); for (let i = BOARDS.length; i--;) if (gone.has(BOARDS[i].m)) BOARDS.splice(i, 1); } return out; };
     bakeLight = async (id, how) => { const p = PARTS.find((q) => q.id === id), [C, code, B] = await Promise.all([p.join(), p.load(), import('./lightbake.js')]); let out = null; for (const _ of C.buildPart(p, code, scene, { ...base }, { apart, ready: ready(C), settleIn: function* (root) { settleAll(root); out = B.bake(root, renderer, { base }, how); } })) void _; return out; };
   }; if (!params.has('race') || race.course.free) openPlaces?.();
-  ui.loading(false); sketch?.step(1); screen1.done(); if (!LEAN.on && params.get('tram') === 'long' && !race?.on) { ui.setImprove({ tram: 'long' }); const say = setInterval(() => { if (!improved || improved.busy) return; clearInterval(say); ui.hint('Imagined: a tram from State Bank to KSRTC. It is not there today.', 15000); }, 500); } // ?tram=long opens with the imagined line laid, and says so
+  const finishLoading = () => { ui.loading(false); sketch?.step(1); screen1.done(); };
+  if (!LEAN.on) finishLoading();
+  if (!LEAN.on && params.get('tram') === 'long' && !race?.on) { ui.setImprove({ tram: 'long' }); const say = setInterval(() => { if (!improved || improved.busy) return; clearInterval(say); ui.hint('Imagined: a tram from State Bank to KSRTC. It is not there today.', 15000); }, 500); } // ?tram=long opens with the imagined line laid, and says so
   if (!LEAN.on && ['up', 'down'].includes(params.get('metro')) && !race?.on) { const w = params.get('metro'); ui.setImprove({ metro: w }); const say = setInterval(() => { if (!improved?.metro?.lines[w]?.ready || improved.busy) return; clearInterval(say); if (['see', 'stop', 'ride'].includes(params.get('eye'))) ui.setEye(params.get('eye')); ui.hint(w === 'up' ? 'Imagined: a metro on pillars. It is our own idea; nobody plans it.' : 'Imagined: a metro under the street. It is our own idea; nobody plans it.', 15000); }, 500); } // ?metro=up or down, and &eye=see, stop or ride
-  if (part && !params.has('hold')) shapes = new Shapes(scene, BUILDINGS, CELL, { stands: (q) => !!light.get(nameOf(q))?.visible || squaresDone.some((d) => d.square && nameOf(d.square) === nameOf(q) && d.root.visible), far: LEAN.on ? 230 : undefined, tiles: TILES, tile: TILE, bare: (t) => bare.has(t), height: groundHeight });
+  if (phoneRace) await say('Getting ready to drive');
+  if (part && !params.has('hold')) shapes = new Shapes(scene, BUILDINGS.filter((b) => !SHUT.has(b.place)), CELL, { stands: (q) => !!light.get(nameOf(q))?.visible || squaresDone.some((d) => d.square && nameOf(d.square) === nameOf(q) && d.root.visible), far: LEAN.on ? 230 : undefined, tiles: TILES, tile: TILE, bare: (t) => bare.has(t), height: groundHeight, defer: LEAN.on });
+  if (LEAN.on && shapes) await slices(shapes.steps);
   /** Watches everybody on foot within 160 m and every vehicle within 100 m of a place for so many seconds, in the real scene with its walls: await __drive.jumps(60, -80, -20). Nothing is drawn meanwhile. */
   const jumps = async (sec = 30, e = camera.position.x, n = -camera.position.z) => {
     const W = new Watch(), dt = 1 / 30, C = fleet.T; held = true; draw = false; camera.position.set(e, height(e, n) + 14, -n); camera.updateMatrixWorld(); fleet.update(dt, camera); people.update(dt, camera);
@@ -299,5 +421,6 @@ const desk = params.has('desk'), DESK = 120, early = !params.has('now') && (desk
   window.__drive = { wallsFor, /** for scripts/check-home.mjs: time by hand, without pictures, and the edge of the open streets */ tick: (dt, now) => { held = true; draw = false; try { step(dt, now); } finally { draw = true; } }, room, change, get town() { return town; }, get home() { return home; }, ends: () => CLOSED.map(({ R, s, out }) => { const p = R.at(s - out * 14, out > 0 ? -1.8 : 1.8); return { id: R.id, e: p[0], n: p[1], h: p[3] + (out > 0 ? 0 : Math.PI) }; }), /** for checks: the map of the lamplight */ lamps: () => lampMap, fine, faraway, places: () => places?.state(), /** street squares: which stand in full, which show their light version; for scripts/check-squares.mjs */ shapes: () => shapes?.state, squares: () => ({ all: squares().map((q) => ({ id: nameOf(q), e: q.e, n: q.n })), full: squaresDone.map((q) => nameOf(q.square || q)), light: [...light].filter(([, L]) => L.visible).map(([k]) => k), have: light.size }), /** a point in the middle of every big place, for scripts/check-places.mjs */ spots: () => PARTS.map((p) => { const q = p.on, k = Math.floor((q.length - 1) / 2), e = (q[k][0] + q[k + 1][0]) / 2, n = (q[k][1] + q[k + 1][1]) / 2; return { id: p.id, e, n, h: height(e, n) + 2 }; }), bakeLight: (...a) => bakeLight(...a), bakeStreet: (...a) => bakeStreet(...a), crash, data, jumps, get heat() { return heat; }, improve, get improved() { return improved; }, sound, /** Stand where a Street View picture was taken: metres, compass degrees, pitch, upright angle of view. */ sv(e, n, deg, pitch = 12, fov = 90, eye = 2.1) { const a = deg * Math.PI / 180, q = pitch * Math.PI / 180, g = height(e, n) + eye; this.look(e, n, g, e + Math.sin(a) * Math.cos(q) * 20, n + Math.cos(a) * Math.cos(q) * 20, g + Math.sin(q) * 20, fov); }, scene, controls, fleet, bg, get people() { return people; }, play: play3, go, air, env, rain, litter, Q, setDetail, reel: shots, ui, race, clock, THREE, camera, renderer, composer, stats, setView, zcheck: () => coplanar(solids(scene), { fix: false }), look(e, n, h, te, tn, th, fov = 60) { enter('look'); if (T < REVEAL_END + 21) T = REVEAL_END + 21; camera.fov = fov; camera.updateProjectionMatrix(); camera.position.set(e, h, -n); controls.maxPolarAngle = Math.PI; controls.target.set(te, th, -tn); controls.enabled = true; controls.update(); }, shot(t, now = 12) { film(t); playing = false; step(0, now); step(0, now); }, info: () => { renderer.info.autoReset = false; renderer.info.reset(); composer.render(0); const i = { ...renderer.info.render, ...renderer.info.memory }; renderer.info.autoReset = true; return i; } };
   // ?race=auto (or car, bus, walk) goes straight to the start line; ?race asks which one first. &route=pvs takes the way by PVS Circle
   if (['auto', 'car', 'bus', 'walk', 'any'].includes(params.get('race'))) race.start(params.get('race')); else if (params.has('race') || wantsRace) { go('auto'); play3.auto(false); play3.setView('back'); race.ask(); } else if (params.get('view')) setView(params.get('view')); else film(+(params.get('t') || 0)); if (params.has('hold')) playing = false; if (at) { if (at[3] in play3.kinds) { go(at[3]); play3.put(+at[0], +at[1], +at[2]); } else window.__drive.sv(+at[0], +at[1], +at[2] * 57.2958, 0, 70); }
+  if (LEAN.on) { finishLoading(); stats.load = Math.round(performance.now() - t0); }
   requestAnimationFrame((ms) => { last = ms / 1000; loop(ms); });
 })().catch((e) => { screen1.fail('Could not build the scene: ' + e.message); console.error(e); });
