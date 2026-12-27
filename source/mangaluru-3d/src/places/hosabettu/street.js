@@ -3,6 +3,7 @@
 import { place, compass } from './line.js';
 import { EARTH, DUST, GREEN, GREY, DARK, STRIP, BRICK, RED, run, patch, strip, long, paint, pieces, silt } from './marks.js';
 import { upTo } from '../sideroads/line.js';
+import { way as fisheries } from '../fisheries/street.js';
 import { way as cross2nd } from '../cross2nd/street.js';
 import { way as shivagiri } from '../shivagiri/street.js';
 const marks = [
@@ -31,5 +32,5 @@ export function withStreet(p) {
   for (const w of p.walls) { const m = w.map.material; if (m === 'laterite') w.mat = 'plaster'; /* the picture of the blocks turns nearly black in the shade */ w.color = m === 'plaster' ? '#d6d0c2' : m === 'concrete' ? '#8f8576' : m === 'laterite' ? '#a37a62' : w.map.kind === 'wall' ? '#a3a5a1' : w.color; }
   /* The survey of heights ends 800 m from the middle of the city; see ../honnakatte/street.js. The level land goes on here, the same height, and overlaps the pad of the place before. */
   const S = [345, 420, 500, 580, 660, 740, 820, 900, 1010], pads = [{ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h: p.roads[0].pts[0][2] }];
-  return Object.assign(p, { marks: upTo(marks, [shivagiri, cross2nd]), standing, pads, seed: 6601 /* parked vehicles: src/traffic.js */ });
+  return Object.assign(p, { marks: upTo(marks, [shivagiri, cross2nd, fisheries]), standing, pads, seed: 6601 /* parked vehicles: src/traffic.js */ });
 }
