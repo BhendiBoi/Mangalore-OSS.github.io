@@ -42,7 +42,7 @@ data/mangaluru-3d/
     signs-and-hoardings.geojson
     parking.geojson               kerbs where rows of vehicles stand
     stops-and-stands.geojson      bus shelters, autorickshaw stands, police kiosks
-  observations/traffic-counts.csv things that change with time. Empty: nobody has counted traffic yet
+  observations/traffic-counts.csv things that change with time: six roads counted in 2018
   proposals/                      ideas for the future, kept apart from what is there
   creative/                       things made up for play, kept apart from both. Empty today
   corrections.csv                 the simple way in: one row for one correction
@@ -138,7 +138,7 @@ A row that was taken gets the state `applied`. If a row is not wanted, write `de
 
 ## What is missing or weak
 
-- **Traffic:** never counted. The parked vehicles in the app are typical for the place, not records, so they are left out.
+- **Traffic:** only six roads, counted in 2018 for a report of Mangaluru Smart City Limited, as an average day. Nothing newer. The parked vehicles in the app are typical for the place, not records, so they are left out.
 - **Street lights:** the numbers are in `summary.json`. One pole (`mlr-light-0031`) was filled in and may not exist. KRR Road west of Court Road was looked at for lights only in front of the ITI (one found), and the far ends of the roads were not looked at closely. Floodlights and lights on buildings are listed as other kinds.
 - **Dark gaps** in `summary.json` are distances between lights along a road. Nobody has measured how dark it is, or whether every lamp works.
 - **Footpaths:** where none is listed, there may still be one. "No footpath recorded" is not "no footpath".
