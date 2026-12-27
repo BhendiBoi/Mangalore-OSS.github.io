@@ -17,7 +17,18 @@ export class Road {
   }
   /** Nearest point: {s, r, d, over} where over = metres past either end. */
   near(e, n, i0 = 0, i1 = this.line.length - 1) {
-    let best = 1e18, o = null; for (let i = i0; i < i1; i++) { const a = this.line[i], b = this.line[i + 1], dx = b[0] - a[0], dy = b[1] - a[1], L2 = dx * dx + dy * dy || 1e-9, f = ((e - a[0]) * dx + (n - a[1]) * dy) / L2, t = Math.max(0, Math.min(1, f)), px = e - a[0] - dx * t, py = n - a[1] - dy * t, q = px * px + py * py; if (q < best) { best = q; const d = Math.sqrt(q), end = (i === 0 && f < 0) || (i === this.line.length - 2 && f > 1); o = { s: this.cum[i] + t * Math.sqrt(L2), r: d * (px * dy - py * dx >= 0 ? 1 : -1), d, h: a[2] + (b[2] - a[2]) * t, over: end ? Math.abs(f < 0 ? f : f - 1) * Math.sqrt(L2) : 0 }; } } return o;
+    // Keep the first winner on a tie. Construct just one result even on long roads.
+    let best = 1e18, k = -1, fraction, side, length2;
+    for (let i = i0; i < i1; i++) {
+      const a = this.line[i], b = this.line[i + 1], dx = b[0] - a[0], dy = b[1] - a[1];
+      const L2 = dx * dx + dy * dy || 1e-9, f = ((e - a[0]) * dx + (n - a[1]) * dy) / L2;
+      const t = Math.max(0, Math.min(1, f)), px = e - a[0] - dx * t, py = n - a[1] - dy * t, q = px * px + py * py;
+      if (q < best) { best = q; k = i; fraction = f; side = px * dy - py * dx; length2 = L2; }
+    }
+    if (k < 0) return null;
+    const t = Math.max(0, Math.min(1, fraction)), a = this.line[k], b = this.line[k + 1], L = Math.sqrt(length2), d = Math.sqrt(best);
+    const end = (k === 0 && fraction < 0) || (k === this.line.length - 2 && fraction > 1);
+    return { s: this.cum[k] + t * L, r: d * (side >= 0 ? 1 : -1), d, h: a[2] + (b[2] - a[2]) * t, over: end ? Math.abs(fraction < 0 ? fraction : fraction - 1) * L : 0 };
   }
 }
 export const roads = ROADS.map((r) => new Road(r)), road = (id) => roads.find((r) => r.id === id);

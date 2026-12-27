@@ -2,8 +2,9 @@
 // Phones get pictures of half the width and one shape for each vehicle, near and far. Everybody gets shared corners, which look exactly the same.
 import * as THREE from 'three';
 
-const asked = () => { try { const d = new URLSearchParams(location.search).get('detail'); if (d) return d === 'phone'; const s = JSON.parse(localStorage.getItem('m3d-detail')); return s?.own && s.preset === 'phone'; } catch { return false; } };
-/** on: a phone or a tablet, whatever level of detail is chosen, or the light level asked for on a computer. part: width of the pictures. mix: the same for plaster, tar, brick and the like, which repeat every few metres. paint: the same for vehicles, which have the biggest ones. gl: the renderer, once there is one. still: opened for the race, so nothing appears slowly and no surface needs to be ready for it. */
+/** ?detail=phone makes a computer behave like a phone, for trying it out. The lowest level chosen under DETAIL does not: phones have only the old route, and a level of detail must not close streets on a computer (reported 26 December 2026). */
+const asked = () => new URLSearchParams(location.search).get('detail') === 'phone';
+/** on: a phone or a tablet, whatever level of detail is chosen, or a computer with ?detail=phone in the address. part: width of the pictures. mix: the same for plaster, tar, brick and the like, which repeat every few metres. paint: the same for vehicles, which have the biggest ones. gl: the renderer, once there is one. still: opened for the race, so nothing appears slowly and no surface needs to be ready for it. */
 export const LEAN = { on: false, part: 1, mix: 1, paint: 1, gl: null };
 /** on: the level full. There nothing is left out or made plainer that somebody could see (docs/HELPER-RULES.md, "Detail first"); src/quality.js switches it, and whoever saves something by distance asks it. */
 export const RICH = { on: false };
@@ -72,6 +73,12 @@ export function easy(height) {
   return Object.assign(f, { forget() { T.clear(); lk = null; } });
 }
 const slim = new WeakMap();
+/** Prepared vehicles keep flat triangles for assembly and the original index for drawing. */
+export function expanded(g) {
+  const raw = g.toNonIndexed();
+  slim.set(raw, pack(g));
+  return raw;
+}
 /** Both, once for each shape. */
 export function light(g) { if (g.index) return g; let q = slim.get(g); if (!q) { slim.set(g, (q = pack(weld(g)))); slim.set(q, q); } return q; }
 /** On phones, for shapes that stay as they are: directions in 4 bytes, colours in 8, and once the graphics chip has them only the places of the corners are kept here (walls and thin parts still ask for those). Call before the first picture is drawn. */

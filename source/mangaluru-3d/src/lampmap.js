@@ -14,11 +14,11 @@ export function shining(matrix, x, y, z, w, h, part = 1) {
 
 export class LampMap {
   /** box: [e0, e1, n0, n1] in metres; ground(e, n); walls: [{p: [[e, n] ...]}] what stops light. */
-  constructor({ box, ground, walls, cell = 1 }) {
+  constructor({ box, ground, walls, cell = 1, samples = null }) {
     const [e0, e1, n0, n1] = box, W = (this.W = Math.ceil((e1 - e0) / cell)), H = (this.H = Math.ceil((n1 - n0) / cell)); Object.assign(this, { e0, n1, cell, done: new WeakSet() });
     this.E = new Float32Array(W * H * 4); this.D = new Float32Array(W * H * 4); this.solid = new Uint8Array(W * H); this.out = new Uint16Array(W * H * 8); /* upper half: light and ground height; lower half: direction */
     // the ground every 4 m, evened out in between
-    const g = 4, gw = Math.ceil((e1 - e0) / g) + 2, gh = Math.ceil((n1 - n0) / g) + 2, G = new Float32Array(gw * gh); for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) G[j * gw + i] = ground(e0 + i * g, n1 - j * g);
+    const g = 4, gw = Math.ceil((e1 - e0) / g) + 2, gh = Math.ceil((n1 - n0) / g) + 2, G = samples?.length === gw * gh ? samples : new Float32Array(gw * gh); if (G !== samples) for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) G[j * gw + i] = ground(e0 + i * g, n1 - j * g);
     for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) { const x = (i + 0.5) * cell / g, y = (j + 0.5) * cell / g, a = Math.floor(x), b = Math.floor(y), u = x - a, v = y - b, k = b * gw + a; this.E[(j * W + i) * 4 + 3] = (G[k] * (1 - u) + G[k + 1] * u) * (1 - v) + (G[k + gw] * (1 - u) + G[k + gw + 1] * u) * v; }
     for (const { p } of walls) { let a = 1e9, b = -1e9, c = 1e9, d = -1e9; for (const [e, n] of p) { a = Math.min(a, e); b = Math.max(b, e); c = Math.min(c, n); d = Math.max(d, n); } for (let j = Math.max(0, Math.floor((n1 - d) / cell)); j <= Math.min(H - 1, (n1 - c) / cell); j++) for (let i = Math.max(0, Math.floor((a - e0) / cell)); i <= Math.min(W - 1, (b - e0) / cell); i++) { const e = e0 + (i + 0.5) * cell, n = n1 - (j + 0.5) * cell; let In = false; for (let q = 0, r = p.length - 1; q < p.length; r = q++) if ((p[q][1] > n) !== (p[r][1] > n) && e < (p[r][0] - p[q][0]) * (n - p[q][1]) / (p[r][1] - p[q][1]) + p[q][0]) In = !In; if (In) this.solid[j * W + i] = 1; } }
     const t = (this.tex = new THREE.DataTexture(this.out, W, H * 2, THREE.RGBAFormat, THREE.HalfFloatType)); t.minFilter = t.magFilter = THREE.LinearFilter;

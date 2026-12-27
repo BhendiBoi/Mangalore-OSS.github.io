@@ -19,7 +19,8 @@ export function nearby(parts, o) {
     // a full version only goes when its light one is there to take over; if that could not be fetched, the full one stays
     const free = (s) => !s.p.light || s.light;
     if (d) for (const s of S) if (s.full && far(s) > s.p.r + GAP && !inner(s).length) { if (free(s)) { take(s); return; } if (!s.nolight) { start(s, 'light', o.lighten); return; } }
-    let want = S.filter((s) => !s.full && !s.nofull && (s.wanted || (at && far(s) < s.p.r))).sort((a, b) => far(a) - far(b))[0];
+    const first = (s) => (s.p.inside && of(s.p.inside).full ? 1 : 0);
+    let want = S.filter((s) => !s.full && !s.nofull && (s.wanted || (at && far(s) < s.p.r))).sort((a, b) => first(b) - first(a) || far(a) - far(b))[0]; // nearest first, but the inside of a house that stands comes before its neighbours: somebody is looking in at the door
     if (want) { const { inside, after } = want.p; if (inside && !of(inside).full) want = of(inside); else if (after && !of(after).full && !of(after).light) { want = of(after); if (want.p.light && !want.nolight) { start(want, 'light', o.lighten); return; } } if (want.nofull) want = null; }
     if (want) { const past = (s) => !asked(s) && (far(s) > far(want) + 5 || far(s) >= s.p.r), out = S.filter((s) => s.full && free(s) && past(s) && !inner(s).length && s.p.id !== want.p.inside).sort((a, b) => far(b) - far(a)); while (total() + (want.tris || 4e5) > (o.most?.() ?? MOST) && out.length) take(out.shift()); if (total() + (want.tris || 0) <= (o.most?.() ?? MOST) || !S.some((s) => s.full && !asked(s) && !past(s))) /* the nearest one always comes */ { start(want, 'full', o.build); return; } }
     const next = S.filter((s) => s.p.light && !s.light && !s.nolight).sort((a, b) => far(a) - far(b))[0]; if (next) start(next, 'light', o.lighten);

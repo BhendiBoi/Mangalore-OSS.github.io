@@ -9,6 +9,7 @@ import { NORTH } from '../data/north.js';
 import { SHIFT } from '../data/town.js';
 import { BUILDINGS, PLACES } from './index.js';
 import { townSoon } from '../far.town.js';
+import { buildGoesOn } from './goeson.far.js';
 
 const E0 = -1200, N0 = 240, W = 1440, OLD = 800, ST = 20;
 // side streets off the plain map, [width, e, n ...]
@@ -35,5 +36,6 @@ export function buildNorth(root, cards) {
     for (const k in T) if (T[k].length) cards(root, k, T[k], k === 'palm' ? 0.95 : 1.02).name = 'fartrees'; }
   // the hazy band of treetops all the way round goes along once somebody is far up MG Road, so that nobody walks through it
   const ring = root.getObjectByName('skyline'); if (ring) { ring.frustumCulled = false; ring.onBeforeRender = (_, __, cam) => { const n = Math.max(0, -cam.matrixWorld.elements[14] - 250); ring.matrixWorld.elements[12] = -0.36 * n; ring.matrixWorld.elements[14] = -n; }; }
+  buildGoesOn(root, cards); // the roads that go on past the barricades at Kapikad and on Railway Station Road
   townSoon(root); // the town behind all streets, fetched once the page stands
 }

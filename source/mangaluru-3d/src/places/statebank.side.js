@@ -3,7 +3,7 @@
 // Light on purpose: a house has about 170 triangles, a tree about 600. Every piece hangs on the nearest house of State Bank and comes and goes with its square of the map.
 import { rr, setSeed, getSeed } from '../textures.js';
 import { groundHeight } from '../terrain.js';
-import { SIDE, alongside } from '../route/roads.js';
+import { SIDE as SIDES, alongside } from '../route/roads.js';
 import { edges, lamp } from '../route/props.js';
 import { barrier } from '../route/barrier.js';
 import { on } from '../route/parts.js';
@@ -11,6 +11,7 @@ import { lit } from './mgroad.kit.js';
 import { house, yardwall, yardHouses, yardTrees } from './statebank.maidan.yards.js';
 import { BUILDINGS, PLACES } from './index.js';
 
+const SIDE = SIDES.filter((R) => R.id.startsWith('sbs-')); // the other placeholders: goeson.js
 const WALLS = ['#d8cbab', '#cdbf9f', '#e0d9c8', '#c6a78a', '#b8beb4', '#d8c498', '#c4b5a5', '#d3d0c5', '#a9b2b3', '#ddcfb2'], TILE = ['#9a5840', '#8c4f40', '#a4614a', '#7f4a3c'], SHUT = ['#7f8a8c', '#5f7f8f', '#8f8a7c', '#4f7a68', '#8a5a48', '#6d7f96'];
 const BOX = [-1120, -400, -1860, -960], near = (p) => p[0] > BOX[0] && p[0] < BOX[1] && p[1] > BOX[2] && p[1] < BOX[3], len = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]), mid = (p) => [0, 1].map((i) => p.reduce((s, v) => s + v[i], 0) / p.length);
 const inside = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };

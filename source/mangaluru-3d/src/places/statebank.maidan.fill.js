@@ -32,5 +32,5 @@ export const FILL = (by) => [
   // the short arm going east from the junction, both sides
   ...row('sbmfj', 7781, [[-600, -1678.6], [-572.5, -1685.8], [-520, -1695]], { deep: 10 }), ...row('sbmfk', 7801, [[-520, -1718], [-575, -1708.5], [-598.6, -1702.6]]),
   // behind the gardens on the east side of Maidan Road
-  ...row('sbmfl', 7821, [-1292, -1330, -1370, -1418].map((n) => by(n, -44)), HOME), ...row('sbmfm', 7841, [by(-1566, -46), by(-1604, -46)], HOME), ...row('sbmfn', 7861, [[-481, -1295], [-505, -1284.6]], { shops: 0.5 }),
+  ...row('sbmfl', 7821, [-1292, -1330, -1370, -1418].map((n) => by(n, -44)), HOME), ...row('sbmfm', 7841, [by(-1566, -46), by(-1604, -46)], HOME), // the row sbmfn stood where the blue-grey house sbmblueg was seen on 26 December 2026
 ];

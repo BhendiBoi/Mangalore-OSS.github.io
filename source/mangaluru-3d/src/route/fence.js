@@ -15,8 +15,8 @@ const ALL = eastOf([
   // Jail Road to its bend by the institute
   { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4', past: 11 }, { id: 'jail-5', to: 11, shut: ['to'] },
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern', to: 299, shut: ['to'] }, { id: 'pvs-lalbagh' },
-  // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built. For computers
-  { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', shut: ['to'], side: 6 },
+  // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built, the same evening on to the north end of Kapikad. For computers
+  { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', side: 6 }, ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kapikadnorth-${i}`, side: 6, ...(i === 6 ? { shut: ['to'] } : {}) })),
   { id: 'orn-1' }, { id: 'orn-2' }, { id: 'orn-3' }, { id: 'orn-4' }, { id: 'orn-n', to: 20, shut: ['to'] }, { id: 'orn-w', to: 13, shut: ['to'] }, { id: 'orn-sw', to: 20, shut: ['to'], own: true },
   // up to Light House Hill: Balmatta Road over Jyoti Circle, for computers
   { id: 'jyoti-n1' }, { id: 'jyoti-n2' }, { id: 'jyoti-n3' }, { id: 'jyoti-n4' }, { id: 'jyoti-hill3' }, { id: 'jyoti-hill2' }, { id: 'jyoti-hill1' }, { id: 'jyoti-link' }, { id: 'jyoti-sw' }, { id: 'balmattacross-1', side: 6 }, { id: 'balmattacross-2', side: 6 }, { id: 'balmattacross-3', side: 6 }, { id: 'balmattacross-4', side: 6 }, { id: 'balmattacross-5', shut: ['to'], side: 6 }, { id: 'jyoti-e', to: 58, shut: ['to'] }, { id: 'jyoti-bridge', to: 24, shut: ['to'] },
@@ -25,18 +25,18 @@ const ALL = eastOf([
   { id: 'hampan-east', from: 1, shut: ['from'] }, { id: 'hampan-mallya' }, { id: 'hampan-theresa' }, { id: 'hampan-market', to: 52, shut: ['to'] },
   // on to the clock tower, as far as the corner of Gandhi Park, a piece of Bunder Road and of Maidan 1st Cross Road. For computers
   { id: 'ct-bal0' }, { id: 'ct-bal' }, { id: 'ct-bal2' }, { id: 'ct-bal3' }, { id: 'ct-mid' }, { id: 'ct-maidan' }, { id: 'ct-bunder' }, { id: 'ct-cross', to: 34, shut: ['to'] },
-  // State Bank: Maidan Road along the big ground, its junction with Telecom House Road, that road and Hamilton Circle; a piece of each road that leaves it. For computers. What the roads beyond need to be opened: docs/STATEBANK-LOOK-maidan.md
-  { id: 'sb-maidan' }, { id: 'sb-station', from: 10, to: 50, shut: ['to'] }, { id: 'sb-south', to: 276, shut: ['to'] }, { id: 'sb-temple', to: 50, shut: ['to'] },
+  // State Bank: Maidan Road along the big ground, its junction with Telecom House Road, that road and Hamilton Circle; a piece of each road that leaves it, and Railway Station Road over the first 159 m of a contributor. For computers. What the roads beyond need to be opened: docs/STATEBANK-LOOK-maidan.md
+  { id: 'sb-maidan' }, { id: 'sb-station', from: 10 }, ...[1, 2, 3, 4, 5].map((i) => ({ id: `stationroad-${i}`, ...(i === 5 ? { shut: ['to'] } : {}) })), { id: 'sb-south', to: 276, shut: ['to'] }, { id: 'sb-temple', to: 50, shut: ['to'] },
   { id: 'sb-hamilton' }, { id: 'sb-circle-w', from: 8 }, { id: 'sb-southwest', to: 46, shut: ['to'] }, { id: 'sb-cross4' }, { id: 'sb-service' },
   // State Bank: Bunder Road from the clock tower to Rao and Rao Circle; 4th Cross Road and the road of the bus stand lead from it down to Hamilton Circle. The lanes to the market stay shut at their mouths. For computers
   { id: 'sb-bunder' }, { id: 'sb-rao' }, { id: 'sb-west', to: 30, shut: ['to'] }, { id: 'sb-nellikai', to: 32, shut: ['to'] }, { id: 'sb-cross3', to: 34, shut: ['to'] }, { id: 'sb-central', to: 26, shut: ['to'] },
   // From Balmatta Road down Milagres Cross Road to Mother Theresa Road, and along that from the junction to just past this corner. For computers
   { id: 'hampan-milagres', side: 4 }, { id: 'hampan-theresa2', to: 118, shut: ['to'], side: 6 },
   // Surathkal: NH 66 from Honnakatte junction to the north, a street of its own far from the others. No traffic drives there yet, and its walls are not in the files of scripts/bake-walls.mjs: src/main.js reads them from the street itself. For computers
-  ...[{ id: 'honnakatte-1', shut: ['from'] }, { id: 'honnakatte-2', cap: 6 }, { id: 'honnakatte-3' }, { id: 'honnakattenorth-1' }, { id: 'honnakattenorth-2' }, { id: 'hosabettu-1' }, { id: 'hosabettu-2' }, { id: 'hosabettu-3' }, { id: 'hosabettu-4' }, { id: 'hosabettu-5' }, { id: 'hosabettu-6' }, { id: 'hosabettu-7' }].filter((o) => road(o.id)).map((o, i, all) => (i && i === all.length - 1 ? { ...o, shut: ['to'] } : o)), // the last one that is built ends at the barricades
+  ...[{ id: 'honnakatte-1', shut: ['from'] }, { id: 'honnakatte-2', cap: 6 }, ...[['honnakatte', 3, 3], ['honnakattenorth', 1, 2], ['hosabettu', 1, 7], ['regentpark', 1, 6], ['iddya', 1, 6], ['surathkal', 1, 7]].flatMap(([name, a, b]) => Array.from({ length: b - a + 1 }, (_, i) => ({ id: `${name}-${a + i}` })))].filter((o) => road(o.id)).map((o, i, all) => (i && i === all.length - 1 ? { ...o, shut: ['to'] } : o)), // the last one that is built ends at the barricades
 ]);
 /** Phones keep to the one route for now, Bunts Hostel, Court Road, City Centre: KRR Road ends just past the mouth of Court Road, KS Rao Road by Bishop's House. PVS Circle and Inland Ornate are for computers (decided on 2026-12-23, until a phone has shown that it can carry both). */
-const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(honnakatte|hosabettu|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|bm-|ksr-3)/.test(o.id), ONE = LEAN.on ? ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })) : null;
+const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id), ONE = LEAN.on ? ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })) : null;
 export const OPEN = ONE || ALL;
 /** Is this place left out on phones? */
 export const beyond = (e, n) => !!ONE && room(e, n, true) < -25;
@@ -107,7 +107,7 @@ export function nearestStreet(e, n) {
   return best;
 }
 /** Is this far from the city, as in Surathkal? There no traffic drives, and the files made for the city (walls, skyline) do not reach. */
-export const farOut = (e, n) => Math.hypot(e, n) > 1900;
+export const farOut = (e, n) => Math.hypot(e, n) > 5000;
 /** The way back far out: the middle of that side of the open street one is on, looking the way its traffic would go. ok(e, n, h): can one stand there? null in the city, where the lanes of the traffic lead back. */
 export function backFar(e, n, ok) {
   const q = farOut(e, n) && nearestStreet(e, n), r = q && road(q.road); if (!r) return null; const x = r.near(e, n).r > 0 ? r.right / 2 : -r.left / 2;
