@@ -32,7 +32,7 @@ Only one wrong value, one missing lamp, one traffic count? Then you need no 3D: 
 5. Do not change `visualization/mangaluru-3d/` or `visualization/state-bank/`. We build these pages from the code.
 6. One pull request for one street, one dataset, or one change to the game.
 7. No new packages. If you believe one is needed, ask in an issue first.
-8. What you send goes out under the [MIT licence](LICENSE). Send only what is yours to give.
+8. What you send goes out under the [MIT licence](LICENSE). **Sending it in means that you agree;** the box in the pull request is ticked already. Send only what is yours to give, and write which part has other terms, if there is one.
 
 ## Set up
 
@@ -102,7 +102,7 @@ Keep passwords and keys out of that environment: whatever runs in it can then re
 **Any part of Mangaluru is welcome. It does not have to touch a street that is already built.** You do not need to ask for that.
 
 - **It touches one:** join on to it. Road, footpath and height go on without a step.
-- **It stands alone,** for example in Urva or Kottara: write that in the issue and in the pull request. Nobody can walk there from the middle of the city until the streets between are built, and that is all right. Places are written with longitude and latitude, so the pieces fit together later. **Heights** need one common zero: take the altitude that Street View gives for the spot (the number before `a` in the address, such as `42a`), subtract 41, and mark it as estimated.
+- **It stands alone,** for example in Urva or Kottara: write that in the issue and in the pull request. Nobody can walk there from the middle of the city until the streets between are built, and that is all right. Once we have opened it, people get there over the map of the whole city: they tap the street and say Yes to "Go here?". Places are written with longitude and latitude, so the pieces fit together later. **Heights** need one common zero: take the altitude that Street View gives for the spot (the number before `a` in the address, such as `42a`), subtract 41, and mark it as estimated.
 - Build only what your person asked for. Do not fill the gap in between with streets that nobody looked at.
 - Does the shared code not show your place properly because it lies far out? Say so in the pull request. Do not rebuild the shared code for it.
 

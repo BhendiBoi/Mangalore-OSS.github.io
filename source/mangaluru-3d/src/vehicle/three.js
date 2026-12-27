@@ -11,10 +11,15 @@ const LG = { rough: 0.08, metal: 0.4 }, RD = { rough: 0.12 }, BK = { rough: 0.32
 const yplate = (A, x, y, w = 0.3, h = 0.17) => { A.fill(rect(x - w / 2, y - h / 2, w, h, 0.012), '#e8b91a', { rough: 0.4 }); A.fill(rect(x - w / 2 + 0.008, y - h / 2 + 0.008, w - 0.016, h - 0.016, 0.008), '#1a1a18', { line: 0.004 }); A.text('KA 19', x, y + h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700 }); A.text('AB 0000', x, y - h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700, max: w * 0.88 }); };
 const done = {};
 export function autoRickshaw(o = {}) {
+  const steps = autoSteps(o);
+  for (;;) { const r = steps.next(); if (r.done) return r.value; }
+}
+export function* autoSteps(o = {}) {
   const key = 'auto' + Q.k + JSON.stringify(o); if (done[key]) return done[key];
   const L = 2.66, W = 1.3, H = 1.75, body = o.body || '#141517', cloth = o.canopy || '#26272a', r = 0.208;
   const A = new Atlas({ L, W: W + 0.04, H, ppm: 440, swatch: { cloth: [o.seat || '#3b1f1d', 0, 0.7, 0], shirt: ['#9a8557', 0, 0.92, 0], trouser: ['#7d6b45', 0, 0.92, 0] } });
   const S = hull(A, { L, T: [[0.17, 0.72], [0.185, 0.86], [0.215, 0.98], [0.26, 1.06], [0.31, 1.12], [0.42, 1.36], [0.52, 1.57], [0.58, 1.645], [0.75, 1.69], [1.3, 1.705], [1.95, 1.7], [2.25, 1.66], [2.42, 1.53], [2.54, 1.28], [2.61, 1.0], [2.64, 0.8], [2.65, 0.56]], B: [[0.17, 0.64], [0.19, 0.54], [0.26, 0.46], [0.45, 0.39], [0.7, 0.345], [2.45, 0.345], [2.6, 0.4], [2.65, 0.5]], W: [[0.17, 0.44], [0.3, 0.52], [0.5, 0.585], [0.75, 0.63], [2.0, 0.645], [2.45, 0.635], [2.65, 0.6]], env: (y) => (y < 0.98 ? 0.95 + 0.05 * Math.min(1, (y - 0.34) / 0.3) : 1 - 0.085 * ((y - 0.98) / 0.72) ** 1.3), sweep: (z) => (z < 1 ? 0.16 * (1 - z * 0.7) : z > 1.9 ? -0.05 * (z - 1.9) : 0), rt: 0.07, rb: 0.05, crown: 0.03, stations: 130, sides: 26 }), { T, X, sweep } = S.fn, edge = (z) => T(z - sweep(z));
+  yield;
   A.on('side', () => {
     A.fill(rect(0, 0, L, H), body, BK);
     const can = poly([[0.52, 1.52], [0.72, 1.585], [1.86, 1.6], [1.8, 1.02], [2.66, 1.02], [2.66, 1.8], [0.4, 1.8]]); A.fill(can, cloth, FB); const g = A.x.createLinearGradient(0, 1, 0, 1.72); g.addColorStop(0, 'rgba(0,0,0,.35)'); g.addColorStop(0.6, 'rgba(255,255,255,.05)'); g.addColorStop(1, 'rgba(255,255,255,.12)'); A.wash(can, g);
@@ -49,6 +54,7 @@ export function autoRickshaw(o = {}) {
     for (let j = 0; j < 5; j++) for (const s of [-1, 1]) A.fill(rect(s * 0.17 - 0.12, 0.6 + j * 0.055, 0.24, 0.026, 0.01), '#050506', { rough: 0.7 }); for (const s of [-1, 1]) { A.fill(rect(s * 0.52 - 0.055, 0.66, 0.11, 0.2, 0.02), '#a81014', RD); A.fill(rect(s * 0.52 - 0.055, 0.66, 0.11, 0.055, 0.015), '#e67a18', RD); A.fill(rect(s * 0.52 - 0.055, 0.72, 0.11, 0.035), '#e8e8e2', RD); } yplate(A, 0.3, 0.5, 0.3, 0.16); A.fill(rect(-0.62, 0.4, 0.55, 0.03), '#d8232a', RD);
   });
   A.on('top', () => { A.fill(rect(0, -0.7, L, 1.4), cloth, FB); for (const z of [0.95, 1.4, 1.85, 2.2]) A.fill(lines([[z, -0.7], [z, 0.7]]), '#141516', { ...FB, line: 0.02 }); for (let i = 0; i < 30; i++) A.fill(lines([[0.7 + i * 0.055, -0.6 + (i * 37 % 100) / 100], [0.9 + i * 0.05, -0.5 + (i * 61 % 100) / 100]]), '#303134', { ...FB, line: 0.012 }); A.fill(rect(0.1, -0.7, 0.5, 1.4), '#fff', YP); A.fill(rect(0.52, -0.7, 0.3, 1.4), cloth, FB); });
+  yield;
   const p = new Parts(A);
   // running gear: front fork, mudguard, bumper hoops
   p.loft('black', [[0, 0.34, -0.03, 0.06, 0.008], [0, 0.44, 0.06, 0.082, 0.02], [0, 0.468, 0.2, 0.09, 0.022], [0, 0.44, 0.35, 0.086, 0.022], [0, 0.36, 0.44, 0.07, 0.014]], { n: 2.6 }); p.both((s) => { p.tube('black', [[s * 0.07, r, 0.2], [s * 0.075, 0.42, 0.25], [s * 0.05, 0.62, 0.33]], 0.018); p.tube('steel', [[s * 0.2, 0.42, 0.31], [s * 0.36, 0.47, 0.24], [s * 0.41, 0.6, 0.24], [s * 0.38, 0.7, 0.25]], 0.013); });
@@ -60,6 +66,7 @@ export function autoRickshaw(o = {}) {
   // handlebar and instrument pod
   p.tube('black', [[-0.31, 1.0, 0.72], [-0.16, 1.03, 0.62], [0.16, 1.03, 0.62], [0.31, 1.0, 0.72]], 0.016); p.tube('rubber', [[-0.33, 0.997, 0.735], [-0.24, 1.012, 0.675]], 0.022); p.tube('rubber', [[0.33, 0.997, 0.735], [0.24, 1.012, 0.675]], 0.022); p.loft('black', [[0, 0.98, 0.48, 0.06, 0.05], [0, 1.03, 0.56, 0.1, 0.06], [0, 1.03, 0.64, 0.085, 0.045]], { n: 2.6 }); p.tube('black', [[0, 0.98, 0.6], [0, 0.42, 0.4]], 0.03);
   p.box('black', -0.4, 1.19, 1.5, 0.15, 0.19, 0.08); p.box('steel', -0.4, 1.04, 1.5, 0.05, 0.12, 0.05); p.tube('c2', [[-0.12, 1.5, 0.62], [-0.05, 1.4, 0.58], [0.03, 1.39, 0.58], [0.1, 1.5, 0.62]], 0.012); } else p.box('steel', 0, 0.385, 1.2, 1.12, 0.012, 1.2); // fare meter, garland
+  yield;
   p.add(S.clone(), null); const w = wheel(A, r, 0.1, 'steel', 0.125);
   return (done[key] = { type: 'auto', L, W, H, atlas: A, body: p.merge(), glass: glassOnly(S, A), wheel: w, r, wb: [0.2, 2.2], layout: [{ x: 0.0001, z: 0.2, steer: true }, { x: 0.57, z: 2.2 }, { x: -0.57, z: 2.2 }], three: true, fn: S.fn });
 }

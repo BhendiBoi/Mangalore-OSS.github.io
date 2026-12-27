@@ -191,7 +191,7 @@ export { up };
 /** The ways through both junctions. gfo and gfi run between the city and the bus stand, gfn and gfm between the bend and Lalbagh Road, gfs and gft between the bus stand and Lalbagh Road; they go on beyond the barricades, so nobody vanishes in plain sight.
  *  At Lalbagh the way to the right passes between the high mast and the nose of the divider, the way to the left round the island with the cabinet. o: lane and turn of src/traffic.js, length of the road, mgr = the pieces of MG Road from PVS on, out = the way from the city as far as MG Road, home = the way from there back. */
 export function ways({ lane, turn, length, mgr, out, home }) {
-  const F = 'pvs-fern', L = 'pvs-lalbagh', upTo = mgr.slice(0, -2), gE = (a, b) => lane(F, 4.4, false, a, b), gW = (a, b) => lane(F, 4.2, true, a, b), seam = (id) => (id === 'bejaikavoor-1' ? 1 : 3) /* metres left out where two pieces of road meet, so that the lane runs over them in one line; that piece is only 5 m long */, into = [...GAP.BEYOND.back, ...[...GAP.ON].reverse().flatMap((id) => lane(id, 4, true, seam(id), seam(id))), ...lane(L, 3.4, true, 4, 8)], away = [...lane(L, 3.5, false, 7, 4), ...GAP.ON.flatMap((id) => lane(id, 3.9, false, seam(id), seam(id))), ...GAP.BEYOND.out], last = length - 214;
+  const F = 'pvs-fern', L = 'pvs-lalbagh', upTo = mgr.slice(0, -2), gE = (a, b) => lane(F, 4.4, false, a, b), gW = (a, b) => lane(F, 4.2, true, a, b), seam = (id) => (/^(bejaikavoor|kapikadnorth)-1$/.test(id) ? 1 : 3) /* metres left out where two pieces of road meet, so that the lane runs over them in one line; those two pieces are only 5 and 6 m long */, into = [...GAP.BEYOND.back, ...[...GAP.ON].reverse().flatMap((id) => lane(id, 4, true, seam(id), seam(id))), ...lane(L, 3.4, true, 4, 8)], away = [...lane(L, 3.5, false, 7, 4), ...GAP.ON.flatMap((id) => lane(id, 3.9, false, seam(id), seam(id))), ...GAP.BEYOND.out], last = length - 214;
   return {
     gfo: [...out, ...upTo.flatMap((id, i) => lane(id, 3.6, false, i ? 0 : 10, i === upTo.length - 1 ? 10 : 0)), [-666.6, 1056.4], [-663.8, 1062.6], [-659, 1067], [-651.6, 1069.4], ...gE(18, 12)],
     gfi: [...gW(12, 24), [-646.2, 1057.6], [-651, 1052.6], [-654.2, 1045.6], ...[...upTo].reverse().flatMap((id, i) => lane(id, i ? 2.6 : 5.6, true, i ? 0 : 20)), ...home],
@@ -201,7 +201,7 @@ export function ways({ lane, turn, length, mgr, out, home }) {
   };
 }
 /** How many take each of them, in the same measure as ROUTES in src/traffic.js. The pictures show a closed queue towards Lalbagh and about fifteen vehicles at the T-junction, so the short ways between the two junctions carry many. */
-export const SHARES = [['gfo', 6], ['gfi', 6], ['gfn', 11], ['gfm', 16], ['gfs', 6], ['gft', 5]];
+export const SHARES = [['gfo', 6], ['gfi', 6], ['gfn', 13], ['gfm', 19], ['gfs', 7], ['gft', 6]];
 /** Where they wait at red: [stream of PHASES, place, ways]. */
 const WAIT = [['south', [-664.8, 1037], ['west', 'balm', 'kn', 'gfo']], ['north', [-669.6, 1088], ['ks', 'east', 'out', 'gfn']], ['fern', [-637, 1062], ['gfi', 'gfm']], ['west', [-434.6, 1108.4], ['gfo', 'gfn']], ['east', [-394, 1106.6], ['gfi', 'gfs']], ['up', [-409, 1122], ['gfm', 'gft']]];
 /** The same as rows of SIGNALS in src/traffic.js: [way, place, green from, green to]. */

@@ -3,19 +3,155 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>State Bank to Lalbagh, Mangaluru</title>
 <meta name="description" content="Drive, ride or walk through a true-scale 3D copy of central Mangaluru: State Bank, the clock tower, Hampankatta, City Centre, Bunts Hostel, PVS Circle, MG Road and Lalbagh. Work in progress.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Apps such as Facebook and Instagram add their own words to a shared link. They are taken out first, so that the page opens as it was shared. With nothing asked for in the address, the page opens at the start of the race. ?view=krrwest and the like open the city. This stands before the choice for phones, which reads the address. -->
+<script>
+(function sharedLink(){
+    const all = location.search.slice(1).split('&'), kept = all.filter((p) => p && !/^(utm_\w+|fbclid|gclid|igsh|igshid|mibextid|rdt_cid|share_id|ref|ref_source|si)(=|$)/.test(p));
+    if (kept.length < all.length) history.replaceState(null, '', '?' + (kept.join('&') || 'race') + location.hash);
+})();
+</script>
+<script>
+(function phoneEntry(){
+    const q=new URLSearchParams(location.search);
+    const preview=q.has('fast')&&q.get('detail')==='phone';
+    if(!preview&&!matchMedia('(pointer: coarse)').matches)return;
+    // Unrecognised game options belong to the regular page, including slow.
+    const options=['fast','detail','race','route','at','view','place'];
+    for(const key of q.keys())if(!options.includes(key)||q.getAll(key).length>1)return;
+    if(q.has('detail')&&q.get('detail')!=='phone')return;
+    if(['at','view','place','race'].filter(k=>q.has(k)).length>1)return;
+    const race=q.has('race');
+    if(race&&!['','auto'].includes(q.get('race')))return;
+    if(q.has('route')&&(!race||q.get('route')!=='court'))return;
+    if(typeof Worker==='undefined'||typeof OffscreenCanvas==='undefined'||
+       typeof DecompressionStream==='undefined'||typeof WebGL2RenderingContext==='undefined'||
+       typeof AbortSignal==='undefined'||!AbortSignal.timeout)return;
+    // Ask for the picture and opening bytes as the HTML arrives, before
+    // the graphics module, CSS or a WebGL context can delay the request.
+    const path='production'==='development'?'./film-out/phone-city/':'./phone-city/';
+    /* phone views */
+    const views={"entrance":[0,0,3.5779249665883754,"Entrance"],"banyan":[0,0,4.1887902047863905,"Banyan"],"radha":[0,0,0.3490658503988659,"Radha Medicals"],"gate7":[0,0,2.3736477827122884,"Gate 7"],"krr":[29.7,1.1,4.5553093477052,"KRR Road"],"slope":[-20.85,-23.7,4.2062434973063345,"Up the slope"],"iti":[-56.97,-42.2,5.672320068981571,"St Aloysius ITI"],"down":[-20.85,-23.7,1.1519173063162575,"Looking back"],"school":[79.8,3.3,2.897246558310587,"Gate 6 and the primary school"],"opposite":[79.8,3.3,6.03883921190038,"Poster fence opposite Gate 6"],"lane":[59.4,2.2,0.08726646259971647,"Lane beside the round towers"],"bunts":[306,84,1.0471975511965976,"Bunts Hostel circle"],"buntswest":[290.3,76,4.1887902047863905,"KRR Road from the circle"],"krrwest":[124,6,4.363323129985823,"KRR Road by AJ Grand Hotel"],"courttop":[-258.9,-71.4,3.9269908169872414,"Top of Court Road"],"courtdown":[-339.3,-188.1,3.2288591161895095,"Court Road, going down"],"bishops":[-385.8,-257.9,0.5585053606381855,"Bishop's House"],"pucollege":[-337.4,-276.2,0.3490658503988659,"College gate"],"citycentre":[-321,-492,1.1519173063162575,"City Centre, lower entrance"],"ksr":[-328,-310.6,2.792526803190927,"KS Rao Road"],"manorama":[-315.6,-388.6,1.5707963267948966,"Hotel Manorama"]};
+    const roads=[["KRR Road",[-60,-1,-49,-1,-37,-1,-26,-1,-15,-1,-3,-1,8,-1,19,-1,31,-1,42,0,53,1,64,1,76,2,87,3]],["KRR Road",[87,3,98,4,110,5,121,6,133,7,144,8,156,10,167,12,178,14,189,19,199,24,209,29,219,35,229,40,239,46,250,51,260,56,270,62]],["KRR Road",[270,62,280,66,290,71,300,76,310,82,320,87]],["Kadri Road",[320,87,330,93,339,100,348,106,358,113]],["Balmatta Road",[320,87,328,79,334,69,338,58,342,47]],["Court Road",[-2,-6,-9,-15,-19,-22,-29,-27,-40,-32,-50,-37,-60,-43,-70,-48,-81,-54,-91,-59,-101,-64,-112,-69,-123,-73,-134,-77,-145,-79,-157,-80]],["Court Road",[-157,-80,-168,-79,-179,-77,-189,-74,-199,-69]],["Court Road",[-199,-69,-210,-65,-222,-62,-233,-60,-245,-61,-255,-67,-264,-75,-272,-84]],["Lane to the District Courts",[-257,-71,-248,-76,-238,-81]],["Court Road",[-272,-84,-281,-92,-287,-102,-293,-112,-303,-118,-312,-125,-321,-132,-328,-142,-333,-153,-337,-164,-338,-175,-339,-187,-340,-199,-340,-211,-339,-223,-339,-235,-339,-246,-339,-258,-338,-270]],["KS Rao Road",[-446,-232,-436,-238,-425,-244,-415,-250,-405,-255,-394,-259,-383,-263,-371,-266,-360,-268,-349,-272,-339,-279,-332,-288]],["KS Rao Road",[-332,-288,-329,-299,-325,-311,-322,-322,-319,-334,-317,-346,-315,-358,-313,-370,-312,-382,-312,-394,-313,-406,-313,-417,-314,-429,-315,-441,-317,-453,-319,-465,-321,-477,-323,-489,-326,-501,-328,-512,-330,-524,-333,-536,-336,-547,-338,-559,-340,-571,-342,-583,-343,-595,-343,-607,-343,-619,-342,-631]]];
+    /* end phone views */
+    const named=q.get('view')??q.get('place')??'default';
+    let nearRoad=true;
+    let id=named==='default'||Object.hasOwn(views,named)?named:null;
+    let label=views[id]?.[3]||'Entrance';
+    if(q.has('at')){
+      const [e,n,h]=q.get('at').split('_').map(Number);
+      let nearest=Infinity,angle=Infinity;
+      id=null;
+      for(const [key,[x,y,a]] of Object.entries(views)){
+        const d=Math.hypot(x-e,y-n),turn=Math.abs(Math.atan2(Math.sin(h-a),Math.cos(h-a)));
+        if(d<nearest||d===nearest&&turn<angle){nearest=d;angle=turn;id=key;}
+      }
+      // A shared corner can have several cameras. Break a tie by heading.
+      if(!(nearest<=40&&angle<=Math.PI/12))id=null;
+      let best=Infinity;
+      label='Mangaluru';
+      for(const [name,line] of roads)for(let i=2;i<line.length;i+=2){
+        const x=line[i-2],y=line[i-1],dx=line[i]-x,dy=line[i+1]-y;
+        const t=Math.max(0,Math.min(1,((e-x)*dx+(n-y)*dy)/(dx*dx+dy*dy||1)));
+        const d=(e-x-t*dx)**2+(n-y-t*dy)**2;
+        if(d<best){best=d;label=name;}
+      }
+      // Allow the verges and rounding in the simplified road lines.
+      nearRoad=best<=50*50;
+    }
+    /* end phone selection */
+    if((q.has('view')||q.has('place'))&&!Object.hasOwn(views,named))return;
+    if(q.has('at')){
+      const parts=q.get('at').split('_');
+      if(!nearRoad||parts.length<3||parts.length>4||
+         parts.slice(0,3).some(s=>!s.trim()||!Number.isFinite(Number(s))))return;
+      if(parts.length===4&&!['look','auto','car','bus','truck','ace','ape','bike','scooter','walk'].includes(parts[3]))return;
+    }
+    document.documentElement.classList.add('city');
+    const poster=race||id?new Image():null;
+    if(poster){
+      poster.fetchPriority='high';
+      poster.src=path+(race?'bunts.webp':'view-'+id+'.webp');
+    }
+    const initial=race?['drive','surfaces','2_0','1_0','far-0_0','far-1_-1','race']:[];
+    const manifest=fetch(path+(race?'bunts.json':'city.json'),{cache:'no-cache',priority:race?'auto':'low'}).then(r=>r.json());
+    manifest.catch(()=>{}); // start.js displays the regular-drive link on failure
+    const pending=new Map();
+    for(const key of initial){
+      const response=manifest.then(files=>fetch(path+key+'.pcz',{
+        integrity:crypto.subtle?'':files[key][1],signal:AbortSignal.timeout(12000)
+      }));
+      response.catch(()=>{}); // start.js handles a failed square once it loads
+      pending.set(key,response);
+    }
+    window.cityOpening={path,initial,manifest,pending,poster,race,label};
+})();
+</script>
+<template id="city-fonts"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Malayalam:wght@700&family=Poppins:wght@400;500;600;700;800;900&display=swap">
-<style>:root{--veil:#16120e}*{box-sizing:border-box}html,body{background:var(--veil);height:100%;margin:0;overflow:hidden}#view{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#fade{background:var(--veil);opacity:0;pointer-events:none;position:fixed;inset:0}</style>
-  <script type="module" crossorigin src="./assets/index-BuCxnFWB.js"></script>
+</template>
+<script>if(!document.documentElement.classList.contains('city'))document.head.append(document.querySelector('#city-fonts').content)</script>
+<style>:root{--veil:#16120e}*{box-sizing:border-box}html,body{background:var(--veil);height:100%;margin:0;overflow:hidden}#view{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#fade{background:var(--veil);opacity:0;pointer-events:none;position:fixed;inset:0}.city{--font:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--fs-md:14.5px;--fs-lg:17px;--sp-2:8px;--sp-4:16px;--sp-6:24px;--r-md:10px;--r-round:999px;--bg:#141414;--ink:#ecebe8;--accent:#ff7a50;--panel:#1c1c1c;--line:#6c6b67;--veil:var(--bg);color:var(--ink);font:500 var(--fs-md)/1.5 var(--font)}.city .u-load,.city [hidden]{display:none!important}.city #view{background:linear-gradient(#8da4ba,#d4d8de 41%,#a69783 48%,#787167)}.city #load button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:none;border-radius:var(--r-md);font:600 var(--fs-lg) var(--font);color:var(--bg);background:var(--accent);border:0}.city #load button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.city #load{background:var(--bg);isolation:isolate;z-index:10;align-items:end;height:100dvh;display:grid;position:fixed;inset:0}.city #load img,.city #load:after{content:"";object-fit:cover;z-index:-1;width:100%;height:100%;position:absolute;inset:0 0 auto}.city #load:after{background:linear-gradient(#0000 25%,#14141440 43%,#141414b8 64%,#14141470)}.city #load section{width:min(100%,440px);padding:var(--sp-6);padding-bottom:max(6vh,env(safe-area-inset-bottom));justify-self:center}.city #load header{justify-content:space-between;align-items:center;gap:var(--sp-2);flex-wrap:wrap;display:flex}.city #load a{color:var(--ink);padding:var(--sp-2) 0;text-decoration:none}.city #load a:hover{color:var(--accent)}.city #load a:focus-visible,.city .regular-drive:focus-visible{outline-offset:3px;outline:2px solid}.city h1{letter-spacing:-.04em;margin:0;font-size:clamp(28px,8vw,40px)}.city .meter{font-variant-numeric:tabular-nums;padding-bottom:var(--sp-2);margin:var(--sp-2) 0 var(--sp-6);background:linear-gradient(to right,var(--accent) var(--progress,0%),var(--line) 0) bottom/100% 3px no-repeat;justify-content:space-between;display:flex}.city #load button{width:100%;height:52px}.city #load output{text-align:center;width:100%;text-shadow:0 1px 9px var(--bg);font:700 clamp(76px,17vw,150px)/1 system-ui;position:absolute;top:27%}.city .u{transition:none}.city .u-pad button,.city .u-pad button:active{appearance:none;-webkit-tap-highlight-color:transparent;background:0 0}.city .regular-drive{color:var(--u-ink);padding:var(--sp-4);text-decoration:none;display:block}.city .regular-drive:hover{color:var(--u-on)}@media (hover:hover){.city #load button:hover{color:#51290f}}</style>
+  <script type="module" crossorigin src="./assets/index-D8IVjRyA.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/start-_5keN1LV.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-  <link rel="stylesheet" crossorigin href="./assets/ui-eU5q8V4d.css">
+  <link rel="stylesheet" crossorigin href="./assets/ui-8fvr_y2z.css">
 </head>
 <body>
 <canvas id="view" aria-label="3D scene of Mangaluru, from State Bank to Lalbagh"></canvas>
 <div id="fade"></div>
+<template id="city-start">
+  <div id="load">
+    <img alt="" decoding="sync" fetchpriority="high" elementtiming="bunts">
+    <output hidden></output>
+    <section>
+      <header><h1>Bunts Hostel</h1><a href="?race&slow">Other vehicles</a></header>
+      <div class="meter"><span role="status">Loading the street</span>
+        <span class="pct" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</span>
+      </div>
+      <button type="button">Race by auto</button>
+    </section>
+  </div>
+</template>
+<script>
+if(document.documentElement.classList.contains('city')){
+  document.body.append(document.querySelector('#city-start').content);
+  const screen=document.querySelector('#load'), button=screen.querySelector('button');
+  const picture=screen.querySelector('img');
+  picture.onerror=()=>picture.remove();
+  if(window.cityOpening.poster)picture.src=window.cityOpening.poster.src;
+  else picture.remove();
+  const race=window.cityOpening.race;
+  if(!race){
+    screen.querySelector('h1').textContent=window.cityOpening.label;
+    button.textContent='Start';
+    const link=screen.querySelector('a');
+    link.href=matchMedia('(pointer: coarse)').matches?'?race':'?race&fast&detail=phone';link.textContent='Race';
+  }
+  button.onclick=()=>{
+    if(screen.requested)return;
+    // Chrome only allows fullscreen during a real gesture. Loading and
+    // driving work just as well when the browser declines the request.
+    if(document.fullscreenEnabled&&!document.fullscreenElement)
+      document.documentElement.requestFullscreen({navigationUI:'hide'}).catch(()=>{});
+    screen.requested=true;
+    if(screen.enter)return screen.enter();
+    if(!race){button.textContent='Starting…';return;}
+    // Keep the last number on screen until the street is ready. Carry
+    // the unfinished part of the current beat into the rendered scene.
+    const count=screen.querySelector('output');
+    button.hidden=true;
+    count.hidden=false;
+    function beat(n){
+      count.textContent=n;
+      const duration=n===3?1600:1000, end=performance.now()+duration;
+      screen.left=()=>n-1+Math.max(0,end-performance.now())/1000;
+      if(n>1)screen.timer=setTimeout(()=>beat(n-1),duration);
+    }
+    beat(3);
+  };
+}
+</script>
 <div class="u-load"><h1>State Bank to Lalbagh, Mangaluru</h1><div class="u-pct" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><span>0.0% loaded</span></div><p role="status">Starting</p></div>
-<script>/* until the page's own files are here: creeps towards 6 percent; src/ui/loader.js goes on from there */(function(){var s=document.querySelector('.u-pct span'),t0=performance.now(),v=0,T=setInterval(function(){v=6*(1-Math.exp((t0-performance.now())/7000));s.textContent=v.toFixed(1)+'% loaded'},90);window.__load=function(){clearInterval(T);return Math.floor(v*10)/10}})()</script>
-<!-- With nothing asked for in the address, the page opens at the start of the race. ?view=krrwest and the like open the city. -->
-<script>if (!location.search) history.replaceState(null, '', '?race');</script>
+<script>/* until the page's own files are here: creeps towards 6 percent; src/ui/loader.js goes on from there */(function(){if(document.documentElement.classList.contains('city'))return;var s=document.querySelector('.u-pct span'),t0=performance.now(),v=0,T=setInterval(function(){v=6*(1-Math.exp((t0-performance.now())/7000));s.textContent=v.toFixed(1)+'% loaded'},90);window.__load=function(){clearInterval(T);return Math.floor(v*10)/10}})()</script>
 </body>
 </html>

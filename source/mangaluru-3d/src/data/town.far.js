@@ -6,14 +6,14 @@ import CITY from './city.json' with { type: 'json' };
 import AROUND from './around.json' with { type: 'json' };
 import { TOWN, SHIFT } from './town.js';
 import { BUILDINGS, PLACES } from '../places/index.js';
-import { around, roads, road } from '../route/roads.js';
+import { around, roads, road, SIDE } from '../route/roads.js';
 import { covered } from '../route/ground.js';
 import { terrainHeight as withHumps, without } from '../terrain.js';
 import { HOUSES as SOUTH, OWN } from '../places/hampan.far.js';
 import { ROWS, DOMES } from '../places/hampan.belt.js';
 
 /** The area asked for: [e from, e to, n from, n to]. Up to where one can see from its edge (REACH) the town is only filled in. */
-export const AREA = [-1300, 1650, -2100, 1400], REACH = [-1800, 1700, -2660, 2080];
+export const AREA = [-1300, 1650, -2100, 1400], REACH = [-1800, 1700, -2660, 2800]; // north of Kapikad only filled in: the outlines of the map end at n 1484
 /** Metres by which the streets of city.json lie off our own measured lines (best fit over 960 points of our roads, 24 December 2026; the file itself is only good to 5 m). */
 const OFF = [3, 3];
 /** The grounds of St Aloysius, the courts and the hill: drawn by places that come and go (src/places/parts.js) and by the rough town, both with their own outlines. */
@@ -28,7 +28,7 @@ export const STREETS = CITY.roads.flatMap((L, g) => L.map((r) => ({ g, half: [6,
 // ---- the shore: the western edge of the wards. Beyond it the old port and the river
 export const WATER = -16; // estimated, like the fall of the land towards it: our heights end 800 m from the first junction
 const SHORE = (() => { const W = CITY.wards.map(open), a = [], n0 = -3000, st = 40; /* from the middle of the old town westwards, over gaps of less than 60 m between two wards: beyond the river the city goes on */
-  for (let n = n0; n <= 2400; n += st) { const L = []; for (const w of W) { const X = []; for (let i = 0; i < w.length; i++) { const p = w[i], q = w[(i + 1) % w.length]; if ((p[1] > n) !== (q[1] > n)) X.push(p[0] + (q[0] - p[0]) * (n - p[1]) / (q[1] - p[1])); } X.sort((x, y) => x - y); for (let i = 0; i + 1 < X.length; i += 2) L.push([X[i], X[i + 1]]); } L.sort((x, y) => y[1] - x[1]); let m = -1000; for (const [x, y] of L) if (y > m - 60 && x < m) m = x; a.push(m < -1000 ? m : a.at(-1) ?? -1400); }
+  for (let n = n0; n <= 3000; n += st) { const L = []; for (const w of W) { const X = []; for (let i = 0; i < w.length; i++) { const p = w[i], q = w[(i + 1) % w.length]; if ((p[1] > n) !== (q[1] > n)) X.push(p[0] + (q[0] - p[0]) * (n - p[1]) / (q[1] - p[1])); } X.sort((x, y) => x - y); for (let i = 0; i + 1 < X.length; i += 2) L.push([X[i], X[i + 1]]); } L.sort((x, y) => y[1] - x[1]); let m = -1000; for (const [x, y] of L) if (y > m - 60 && x < m) m = x; a.push(m < -1000 ? m : a.at(-1) ?? -1400); }
   return (n) => { const x = Math.max(0, Math.min(a.length - 1.001, (n - n0) / st)), i = Math.floor(x); return a[i] + (a[i + 1] - a[i]) * (x - i); }; })();
 /** Metres from the shore, inland above 0. */
 export const inland = (e, n) => e - SHORE(n);
@@ -62,7 +62,7 @@ const pairs = (p, x = 0, y = 0) => { const o = []; for (let i = 0; i < p.length;
 export function* taken() {
   const T = new Taken(); yield null; for (const b of BUILDINGS) T.fill(b.p, HOUSE); yield null; for (const b of [...AROUND.buildings, ...TOWN.buildings]) T.fill(pairs(b.p, ...SHIFT), HOUSE); for (const [, , ...p] of SOUTH) T.fill(pairs(p), HOUSE); for (const [p] of OWN) T.fill(pairs(p), HOUSE); yield null;
   for (const [a, b, c, d] of [HILL]) T.fill([[a, c], [b, c], [b, d], [a, d]], KEEP); for (const o of TOWN.open) T.fill(pairs(o.p, ...SHIFT), KEEP);
-  for (const R of roads) { const P = [], w = Math.max(R.left, R.right); for (let s = 0; s < R.length; s += 4) P.push(R.at(s, 0).slice(0, 2)); P.push(R.at(R.length, 0).slice(0, 2)); T.line(P, w + 3, ROAD); T.line(P, w + 13, VERGE); yield null; }
+  for (const R of [...roads, ...SIDE.filter((q) => q.goesOn)]) { const P = [], w = Math.max(R.left, R.right); for (let s = 0; s < R.length; s += 4) P.push(R.at(s, 0).slice(0, 2)); P.push(R.at(R.length, 0).slice(0, 2)); T.line(P, w + 3, ROAD); T.line(P, w + 13, VERGE); yield null; }
   for (const [i, r] of STREETS.entries()) { T.line(r.p, r.half + 1, STREET); if (i % 80 === 0) yield null; }
   for (const p of PLACES) { for (const a of [...(p.areas || []), ...(p.pads || [])]) T.fill(a.p, KEEP); for (const w of [...(p.walls || []), ...(p.rails || [])]) if (w.pts) T.line(w.pts, 1.5, KEEP); for (const t of p.trees || []) T.disc(t.e, t.n, 3, TREE); for (const [e, n, r] of p.clear || []) T.disc(e, n, r, VERGE);
     for (const [id, side, s0, s1, x0, x1] of p.woods || []) { const R = road(id), k = side === 'L' ? -1 : 1, w = side === 'L' ? R.left : R.right, a = [], b = []; for (let s = s0; s <= s1; s += 4) { a.push(R.at(s, k * (w + x0)).slice(0, 2)); b.unshift(R.at(s, k * (w + x1)).slice(0, 2)); } if (a.length > 1) T.fill([...a, ...b], TREE); } yield null; }

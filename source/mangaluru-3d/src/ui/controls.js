@@ -9,13 +9,14 @@
 //       brake,       true while a finger rests on the brake (thumb stick way of driving)
 //       look: { dx, dy },   radians to add to yaw and pitch this frame (dy up). Includes the turning while walking
 //       zoom }       wheel distance this frame, in the browser's own deltaY pixels
-//   controls.press('go' | 'stop' | 'gas' | 'slow' | 'brake', down)   what the on-screen buttons call. gas and slow are held: let go and the speed reached is kept;
+//   controls.press('go' | 'stop' | 'gas' | 'slow' | 'brake' | 'left' | 'right', down)   what the on-screen buttons call. gas and slow are held: let go and the speed reached is kept;
 //                            slow goes on into going backwards after standing still for a moment
 //   controls.cancel()        forget every finger and stop moving. Called by itself on blur, hidden page and mode change
 //   controls.setScheme('tap' | 'stick')
 //
 // How touch works, and why. The whole picture is the control, so thumbs can rest anywhere, upright or sideways:
 //   a short tap              go that way at a steady speed; tap ahead again to go faster; tap to a side while moving to turn a little
+//   the arrows at the left   steer, or turn on foot, while held. They stand there so that nobody has to guess; the next line does the same without them
 //   hold still on a side     turn, or steer. Further out is stronger, and the finger can slide to change it
 //   move straight away       look around. Another finger can do this while the first one steers
 //   the Stop button          always in the same corner while moving. Nothing else stops you by surprise
@@ -27,11 +28,11 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), damp = (k, dt) => 1 - Ma
 export const grab = (el, ev) => { try { el.setPointerCapture(ev.pointerId); } catch { /* lifted already */ } };
 
 export function createControls({ dom, layer, scheme = 'tap', onChange, onTouch, onNote, veto }) {
-  const F = { x: 0, y: 0, run: false, stop: false, brake: false, look: { dx: 0, dy: 0 }, zoom: 0 }, P = new Map(); let K = null, kind = null, speed = 0, fov = 68, gear = 0, cruise = 0, pedal = 0, rest = 0, halt = 0, back = false, brake = false, steer = 0, pulse = null, turn = 0, dx = 0, dy = 0, wheel = 0, stuck = 0, sig = '';
+  const F = { x: 0, y: 0, run: false, stop: false, brake: false, look: { dx: 0, dy: 0 }, zoom: 0 }, P = new Map(); let K = null, kind = null, speed = 0, fov = 68, gear = 0, cruise = 0, pedal = 0, rest = 0, halt = 0, back = false, brake = false, steer = 0, arrow = 0, pulse = null, turn = 0, dx = 0, dy = 0, wheel = 0, stuck = 0, sig = '';
   const cue = { l: layer.querySelector('.u-cue.l'), r: layer.querySelector('.u-cue.r') }, stickEl = layer.querySelector('.u-stick'), knob = stickEl.firstElementChild, tapEl = layer.querySelector('.u-tapdot');
   const go = (g) => { gear = g; cruise = g === 2 ? K.fast : g ? K.easy : 0; }, keep = () => { if (pedal && K) { const v = K.wheels ? Math.abs(speed) : cruise, was = back; pedal = 0; back = false; if (!was && (K.wheels ? speed > 1 : v > 0.4)) { gear = 1; cruise = clamp(v, K.wheels ? 1.6 : 0.8, K.top); } else { gear = 0; halt = K.wheels && v > 0.1 ? 2 : 0; } } }, nx = (px) => (px / innerWidth - 0.5) * 2, role = (r) => [...P.values()].find((p) => p.role === r), moving = () => !!gear || pedal > 0 || Math.abs(speed) > 0.35 || back;
   const tell = () => { const s = [kind, scheme, gear, moving(), halt > 0, back, Math.abs(speed) < 0.5].join(); if (s !== sig) { sig = s; onChange?.(api.state); } };
-  function drop() { for (const p of P.values()) clearTimeout(p.timer); P.clear(); steer = 0; pulse = null; turn = 0; dx = dy = wheel = 0; pedal = 0; back = brake = false; stickEl.classList.remove('on'); }
+  function drop() { for (const p of P.values()) clearTimeout(p.timer); P.clear(); steer = arrow = 0; pulse = null; turn = 0; dx = dy = wheel = 0; pedal = 0; back = brake = false; stickEl.classList.remove('on'); }
   function tap(px) {
     if (!K?.go || scheme !== 'tap') return; const s = nx(px), side = Math.abs(s) > 0.3; halt = 0; stuck = 0; if (K.wheels) { if (side) pulse = { x: Math.sign(s) * 0.7, t: gear ? 0.45 : 0.3 }; if (!gear) go(1); else if (!side && cruise < K.fast) go(2); }
     else { const half = Math.atan(Math.tan(fov * Math.PI / 360) * innerWidth / innerHeight); if (gear ? side : Math.abs(s) > 0.12) turn += clamp(Math.atan(Math.tan(half) * s) * (innerWidth < innerHeight ? 1.7 : 1.1), -0.9, 0.9); if (!gear) go(1); else if (!side && cruise < K.fast) go(2); } tell();
@@ -57,10 +58,10 @@ export function createControls({ dom, layer, scheme = 'tap', onChange, onTouch, 
     get state() { return { kind, scheme, gear, pedal, cruise, moving: moving(), halting: halt > 0, back, canGo: !!K?.go, wheels: !!K?.wheels, still: Math.abs(speed) < 0.5 }; }, get scheme() { return scheme; },
     setScheme(s) { drop(); gear = 0; scheme = s; tell(); },
     set(s) { if (s.kind !== undefined && s.kind !== kind) { api.cancel(); kind = s.kind; K = KINDS[kind] || null; } if (s.speed !== undefined) speed = s.speed; if (s.fov) fov = s.fov; },
-    press(b, down = true) { if (!K) return; if (b === 'go' && down) { halt = 0; stuck = 0; if (!gear) go(1); } if (b === 'gas' || b === 'slow') { if (down) { halt = 0; stuck = 0; rest = 0; pedal = b === 'gas' ? 1 : -1; } else keep(); } if (b === 'stop' && down) { gear = 0; pedal = 0; pulse = null; turn = 0; halt = K.wheels ? 5 : 0; } if (b === 'brake') brake = down; tell(); },
+    press(b, down = true) { if (!K) return; if (b === 'go' && down) { halt = 0; stuck = 0; if (!gear) go(1); } if (b === 'gas' || b === 'slow') { if (down) { halt = 0; stuck = 0; rest = 0; pedal = b === 'gas' ? 1 : -1; } else keep(); } if (b === 'stop' && down) { gear = 0; pedal = 0; pulse = null; turn = 0; halt = K.wheels ? 5 : 0; } if (b === 'left' || b === 'right') { const a = b === 'left' ? -1 : 1; if (down) { arrow = a; pulse = null; } else if (arrow === a) arrow = 0; } if (b === 'brake') brake = down; tell(); },
     cancel() { drop(); gear = 0; halt = 0; tell(); },
     read(dt) {
-      const s = role('steer'), j = role('stick'); let want = 0; if (s) { const v = nx(s.x); want = Math.sign(v) * (Math.abs(v) < 0.08 ? 0 : clamp(0.3 + (Math.abs(v) - SIDE) / 0.5 * 0.7, 0.2, 1)); } else if (pulse) { want = pulse.x; if ((pulse.t -= dt) <= 0) pulse = null; }
+      const s = role('steer'), j = role('stick'); let want = 0; if (arrow) want = arrow * 0.85; else if (s) { const v = nx(s.x); want = Math.sign(v) * (Math.abs(v) < 0.08 ? 0 : clamp(0.3 + (Math.abs(v) - SIDE) / 0.5 * 0.7, 0.2, 1)); } else if (pulse) { want = pulse.x; if ((pulse.t -= dt) <= 0) pulse = null; }
       steer += (want - steer) * damp(want ? 9 : 14, dt); if (Math.abs(steer) < 0.004) steer = 0; F.x = F.y = 0; F.run = F.stop = false; F.brake = brake; F.look.dx = dx; F.look.dy = dy; F.zoom = wheel; dx = dy = wheel = 0;
       if (K?.go) {
         if (K.wheels) { F.x = steer; if (halt > 0) { F.stop = true; halt -= dt; if (Math.abs(speed) < 0.12) halt = 0; } else if (pedal > 0) F.y = 1; else if (pedal < 0) { if (speed > 0.3 && !back) F.y = -0.75; else if ((rest += dt) > 0.35) { back = true; F.y = -0.8; } else F.stop = true; } else if (gear) { const v = cruise * (1 - 0.42 * Math.abs(steer)); F.y = speed > v + 2.5 ? -0.35 : clamp((v - speed) * 0.7, 0, 1); if (Math.abs(speed) < 0.2) { stuck += dt; if (stuck > 4) { gear = 0; stuck = 0; onNote?.('Something is in the way. Go back a little, or turn.'); } } else stuck = 0; } }
@@ -69,7 +70,7 @@ export function createControls({ dom, layer, scheme = 'tap', onChange, onTouch, 
       }
       cue.l.style.opacity = Math.max(0, -steer) * 0.9; cue.r.style.opacity = Math.max(0, steer) * 0.9; tell(); return F;
     },
-    help() { if (!K) return ''; if (!K.go) return 'Drag to look around'; if (scheme === 'stick') return K.wheels ? 'Left thumb drives, right thumb looks' : 'Left thumb walks, right thumb looks'; return K.wheels ? 'Tap the road to go. Hold a side to steer. Drag to look.' : 'Tap the road to walk. Hold a side to turn. Drag to look.'; },
+    help() { if (!K) return ''; if (!K.go) return 'Drag to look around'; if (scheme === 'stick') return K.wheels ? 'Left thumb drives, right thumb looks' : 'Left thumb walks, right thumb looks'; return K.wheels ? 'Tap the road to go. The arrows steer. Drag to look.' : 'Tap the road to walk. The arrows turn you. Drag to look.'; },
   };
   return api;
 }

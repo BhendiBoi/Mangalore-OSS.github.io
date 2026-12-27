@@ -10,6 +10,7 @@ import { terrainHeight as withHumps, without } from './terrain.js';
 import { covered } from './route/ground.js';
 import { LEAN } from './lean.js';
 import { around } from './route/roads.js';
+import { farOut, nearestStreet } from './route/fence.js';
 import { buildNorth } from './places/mgroad.far.js';
 import { buildSouth } from './places/hampan.far.js';
 import { BUILDINGS, PLACES, REPLACES } from './places/index.js';
@@ -86,17 +87,16 @@ function cardTrees(scene, kind, list, ratio) {
   const I = new THREE.InstancedMesh(g, m, list.length), M = new THREE.Matrix4(), c = new THREE.Color(); list.forEach((t, i) => { M.makeScale(t.s, t.s, t.s).setPosition(t.e, t.h, -t.n); I.setMatrixAt(i, M); I.setColorAt(i, c.setRGB(t.c * rr(0.85, 1.1), t.c, t.c * rr(0.75, 1))); }); I.frustumCulled = false; scene.add(place(I, 'far', { cast: false, receive: false })); return I;
 }
 
-export function buildFar(scene) {
-  setSeed(303); const root = new THREE.Group(); root.name = 'far'; root.userData.kept = KEPT; scene.add(root);
-  // ---- ground: 10 m squares, left out where the detailed ground lies
-  { const st = 10, e0 = -SPAN, W = 160, pos = [], uv = [], idx = []; for (let j = 0; j <= W; j++) for (let i = 0; i <= W; i++) { const e = e0 + i * st, n = -SPAN + j * st; pos.push(e, terrainHeight(e, n), -n); uv.push(i / W, j / W); }
-    for (let j = 0; j < W; j++) for (let i = 0; i < W; i++) { if (covered(e0 + (i + 0.5) * st, -SPAN + (j + 0.5) * st)) continue; const a = j * (W + 1) + i, b = a + 1, c = a + W + 1; idx.push(a, b, c, b, c + 1, c); }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); const m = new THREE.MeshStandardMaterial({ map: groundMap(), roughness: 0.96, side: THREE.DoubleSide }); m.userData = { macro: 0.7 }; root.add(place(new THREE.Mesh(g, m), 'far', { cast: false })); }
-  // ---- buildings
-  { const near = [], far = []; for (const b of DATA.buildings) { if (b.north && LEAN.on) continue; const N = b.p.length / 2; let e = 0, n = 0; for (let i = 0; i < b.p.length; i += 2) { e += b.p[i] / N; n += b.p[i + 1] / N; }
+export function farBlocks() {
+  const chosen = [];
+  for (const [i, b] of DATA.buildings.entries()) { if (b.north && LEAN.on) continue; const N = b.p.length / 2; let e = 0, n = 0; for (let i = 0; i < b.p.length; i += 2) { e += b.p[i] / N; n += b.p[i + 1] / N; }
     if (REPLACES.some(([x, y]) => Math.hypot(x - e, y - n) < 7)) continue; // modelled by hand
     const o = { ...b, p: b.p.map((v, i) => v + SHIFT[i % 2]) }; e += SHIFT[0]; n += SHIFT[1]; if (BUILDINGS.some((q) => inPoly(q.p, e, n) || o.p.some((_, i) => i % 2 === 0 && inPoly(q.p, o.p[i], o.p[i + 1])))) continue; let clash = false; for (let i = 0; i < o.p.length && !clash; i += 2) { const q = around(o.p[i], o.p[i + 1])[0]; clash = q && q.gap < 1; } if (clash) continue;
-    const g = around(e, n)[0], d = g ? Math.max(0, g.gap) : 999; block(o, d < 60, d < 60 ? near : far); } const m = facades(); for (const [l, cast] of [[near, true], [far, false]]) root.add(place(new THREE.Mesh(mergeGeometries(l), m), 'far', { cast, receive: cast })); }
+    const g = around(e, n)[0], d = g ? Math.max(0, g.gap) : 999; chosen.push(d < 60 ? i + 1 : -i - 1);
+  }
+  return chosen;
+}
+export function farTrees() {
   setSeed(304); // so that one more building does not move every guessed tree
   // ---- trees: thick on the college hill, scattered between houses, none on roads or roofs
   const cell = new Set(), key = (e, n) => `${Math.round(e / 5)},${Math.round(n / 5)}`, mark = (e, n, r) => { for (let a = -r; a <= r; a += 4) for (let b = -r; b <= r; b += 4) cell.add(key(e + a, n + b)); };
@@ -105,12 +105,45 @@ export function buildFar(scene) {
   const T = { broad: [], fine: [], banyan: [], palm: [] }; for (let t = 0; t < 60000 && T.broad.length + T.fine.length + T.banyan.length + T.palm.length < 5200; t++) { const a = rr(0, 6.283), d = 60 + Math.pow(rnd(), 0.72) * 730, e = Math.cos(a) * d, n = Math.sin(a) * d; if ((e > -152 && e < 112 && n > -98 && n < 74) || CLEAR.some((c) => Math.hypot(c[0] - e, c[1] - n) < c[2]) || YARDS.some((p) => inPoly(p, e, n)) || !open(e, n, 4) || Math.abs(e) > 790 || Math.abs(n) > 790) continue; const hill = e > -260 && e < 130 && n < -60 && n > -330; if (!hill && rnd() < 0.45) continue; if (cell.has(key(e, n))) continue; mark(e, n, hill ? 2 : 4); const palm = rnd() < 0.3, k = palm ? 'palm' : pick(['broad', 'fine', 'banyan']), s = palm ? rr(12, 19) : rr(9, 17); T[k].push({ e, n, h: farHeight(e, n) - 0.4, s, c: rr(0.7, 1.15) }); }
   // a guessed tree never grows through a building whose front was looked up; taken out afterwards, so that all the others stay where they are
   { const B = DATA.buildings.filter((b) => b.rail || b.deck || b.crown).map((b) => { const P = []; for (let i = 0; i < b.p.length; i += 2) P.push([b.p[i] + SHIFT[0], b.p[i + 1] + SHIFT[1]]); return P; }), close = (t) => B.some((P) => inPoly(P, t.e, t.n) || P.some((p, i) => { const q = P[(i + 1) % P.length], u = q[0] - p[0], v = q[1] - p[1], z = Math.max(0, Math.min(1, ((t.e - p[0]) * u + (t.n - p[1]) * v) / (u * u + v * v || 1))); return Math.hypot(p[0] + u * z - t.e, p[1] + v * z - t.n) < 7; })); for (const k in T) T[k] = T[k].filter((t) => !close(t)); }
-  /* and none where a place added later was looked through tree by tree */ { const C = PLACES.flatMap((p) => p.cleared || []); for (const k in T) T[k] = T[k].filter((t) => !C.some((c) => Math.hypot(c[0] - t.e, c[1] - t.n) < c[2])); }
+  /* and none where a place added later was looked through tree by tree; phones do not build it and keep theirs */ { const C = LEAN.on ? [] : PLACES.flatMap((p) => p.cleared || []); for (const k in T) T[k] = T[k].filter((t) => !C.some((c) => Math.hypot(c[0] - t.e, c[1] - t.n) < c[2])); }
+  return T;
+}
+export function buildFar(scene) {
+  const steps = farSteps(scene);
+  let r;
+  do { r = steps.next(); } while (!r.done);
+  return r.value;
+}
+export function* farSteps(scene, prepared, heights) {
+  setSeed(303); const root = new THREE.Group(); root.name = 'far'; root.userData.kept = KEPT; scene.add(root);
+  // ---- ground: 10 m squares, left out where the detailed ground lies
+  { const st = 10, e0 = -SPAN, W = 160, pos = [], uv = [], idx = []; for (let j = 0; j <= W; j++) for (let i = 0; i <= W; i++) { const e = e0 + i * st, n = -SPAN + j * st; pos.push(e, heights?.length === (W + 1) ** 2 ? heights[j * (W + 1) + i] : terrainHeight(e, n), -n); uv.push(i / W, j / W); }
+    for (let j = 0; j < W; j++) for (let i = 0; i < W; i++) { if (covered(e0 + (i + 0.5) * st, -SPAN + (j + 0.5) * st)) continue; const a = j * (W + 1) + i, b = a + 1, c = a + W + 1; idx.push(a, b, c, b, c + 1, c); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); const m = new THREE.MeshStandardMaterial({ map: groundMap(), roughness: 0.96, side: THREE.DoubleSide }); m.userData = { macro: 0.7 }; root.add(place(new THREE.Mesh(g, m), 'far', { cast: false })); }
+  yield;
+  // ---- buildings
+  { const near = [], far = [];
+    let i = 0;
+    for (const code of prepared?.blocks || farBlocks()) {
+      const b = DATA.buildings[Math.abs(code) - 1];
+      block({ ...b, p: b.p.map((v, j) => v + SHIFT[j % 2]) }, code > 0, code > 0 ? near : far);
+      if (++i % 80 === 0) yield;
+    }
+    const m = facades(); for (const [l, cast] of [[near, true], [far, false]]) root.add(place(new THREE.Mesh(mergeGeometries(l), m), 'far', { cast, receive: cast })); }
+  yield;
+  const T = prepared?.trees || farTrees();
+  if (prepared) setSeed(prepared.seed);
+  yield;
   for (const k in T) { const I = cardTrees(root, k, T[k], k === 'palm' ? 0.95 : 1.02); I.name = 'fartrees'; }
   // ---- skyline: a soft band of treetops and towers all the way round
   { const N = 4096, H = 256, c = canvas(N, H), x = c.getContext('2d'); x.clearRect(0, 0, N, H); for (const [y, col, n, r] of [[128, '#93a09a', 900, 16], [160, '#74866f', 1300, 18], [190, '#566a4c', 1500, 20]]) { x.fillStyle = col; x.fillRect(0, y + 14, N, H); if (n < 1400) for (let i = 0; i < 90; i++) { const w = rr(10, 34), h = rr(14, 74); x.globalAlpha = 0.8; x.fillStyle = pick(['#a9aca8', '#b7b3a8', '#9da5a6']); x.fillRect(rnd() * N, y + 20 - h, w, h + 20); x.globalAlpha = 1; } x.fillStyle = col; for (let i = 0; i < n; i++) { x.beginPath(); x.arc(rnd() * N, y + rr(0, 22), rr(4, r), 0, 7); x.fill(); } } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping;
     const g = new THREE.CylinderGeometry(840, 840, 74, 96, 1, true); g.translate(0, 26, 0); { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const d = Math.hypot(p.getX(i) + 338, p.getZ(i) - 610); p.setY(i, p.getY(i) * Math.min(1, Math.max(0.12, d / 840))); } } /* lower where the finish line comes near it: open sky there in Street View */ const m = new THREE.MeshLambertMaterial({ map: t, side: THREE.BackSide, alphaTest: 0.3, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.35 }); m.userData = { key: 'ring', patch(sh) { sh.uniforms.uDay = AIR.day; sh.fragmentShader = 'uniform float uDay;\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance*=uDay;'); } }; const M = place(new THREE.Mesh(g, m), 'far', { cast: false, receive: false }); M.name = 'skyline'; root.add(M); }
   if (!LEAN.on) buildNorth(root, cardTrees); // the land along MG Road to Lalbagh
   if (!LEAN.on) buildSouth(root, cardTrees, (list) => { const near = [], far = [], m = facades(); for (const b of list) block(b, b.near, b.near ? near : far); for (const [l, cast] of [[near, true], [far, false]]) if (l.length) root.add(place(new THREE.Mesh(mergeGeometries(l), m), 'far', { cast, receive: cast })); }); // the land round Hampankatta
+  // Far out, as in Surathkal, the band stands round the viewer, with its foot below the ground there, and plain land lies between it and the street, which would end in the air. The places nearer to the city move the band by themselves (mgroad.far.js, hampan.far.js, balmatta.far.js)
+  if (!LEAN.on) { const ring = root.getObjectByName('skyline'), before = ring.onBeforeRender, out = (c) => farOut(c[12], -c[14]); let was = null, y = 0; const foot = (e, n) => { if (!was || Math.hypot(e - was[0], n - was[1]) > 5) { const q = nearestStreet(e, n); was = [e, n]; y = terrainHeight(q.e, q.n); } return y; };
+    ring.frustumCulled = false; ring.onBeforeRender = (a, b, cam) => { before?.(a, b, cam); const c = cam.matrixWorld.elements, m = ring.matrixWorld.elements; if (out(c)) { m[12] = c[12]; m[14] = c[14]; m[13] = foot(c[12], -c[14]) - 6.4; } else m[13] = 0; };
+    const g = new THREE.CircleGeometry(838, 64); g.rotateX(-Math.PI / 2); const m = new THREE.MeshStandardMaterial({ color: '#8d7f52', roughness: 0.96 }); m.userData = { macro: 0.7 }; const land = place(new THREE.Mesh(g, m), 'far', { cast: false }); land.name = 'far-land'; land.frustumCulled = false;
+    land.onBeforeRender = (a, b, cam) => { const c = cam.matrixWorld.elements, w = land.matrixWorld.elements, on = out(c); w[0] = w[5] = w[10] = on ? 1 : 0; w[12] = c[12]; w[14] = c[14]; w[13] = on ? foot(c[12], -c[14]) - 0.5 : -500; }; root.add(land); }
   void clock; return root;
 }

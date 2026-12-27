@@ -1,0 +1,48 @@
+[
+  {
+    "id": "surathkal-h1",
+    "kind": "rumble-strips",
+    "road": "NH 66",
+    "what": "Southbound carriageway at the foot of the ramp: three white strips across both lanes",
+    "lon": 74.8015658,
+    "lat": 12.9862942,
+    "to": [
+      74.8016387,
+      12.9863169
+    ],
+    "along_m": 2.4,
+    "material": "not-seen",
+    "paint": "clear",
+    "warning_sign": "not-seen",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3Oxs0NfDbjbIQI9sOOvjgA&heading=75&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkal-h2",
+    "kind": "speed-table",
+    "road": "Service road beside the ramp of the flyover",
+    "what": "Service road at the lane beside the tiled shops: a low table of concrete in stripes",
+    "lon": 74.8016702,
+    "lat": 12.986342,
+    "to": [
+      74.8017106,
+      12.9863546
+    ],
+    "along_m": 3.4,
+    "height_cm": 8,
+    "material": "not-seen",
+    "paint": "worn",
+    "warning_sign": "not-seen",
+    "note": "height_cm is estimated.",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3Oxs0NfDbjbIQI9sOOvjgA&heading=75&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

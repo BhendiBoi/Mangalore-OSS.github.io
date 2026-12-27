@@ -1,0 +1,40 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Baking the Bunts Hostel start</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Malayalam:wght@700&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<script type="module">
+import { driver } from '../src/phone-city/drive.js';
+import { renderer } from '../src/phone-city/draw.js';
+import { read } from '../src/phone-city/format.js';
+import { bake } from './phone-city-scene.js';
+import { request } from '../src/ready/start.js';
+await Promise.allSettled([...document.fonts].map(face=>face.load()));
+const route=new URLSearchParams(location.search).has('route');
+const scene=new Map();
+let pieces;
+window.prepare=city=>{pieces=bake(request,route,bytes=>scene.set('preview',read(bytes.buffer)),city);};
+window.poster=async()=>{
+  const canvas=document.createElement('canvas'), view=renderer(canvas);
+  for(const [key,piece] of scene){
+    piece.bitmaps=await Promise.all(piece.data.images.map(ref=>createImageBitmap(new Blob([piece.get(ref)],{type:'image/webp'}))));
+    for(const _ of view.upload(key,piece))void _;
+  }
+  view.draw(driver(scene.get('drive')),0);
+  const c=document.createElement('canvas');
+  c.width=canvas.width; c.height=canvas.height;
+  const ctx=c.getContext('2d'), sky=ctx.createLinearGradient(0,0,0,c.height);
+  for(const [p,color] of [[0,'#8da4ba'],[.41,'#d4d8de'],[.48,'#a69783'],[1,'#787167']])sky.addColorStop(p,color);
+  ctx.fillStyle=sky;ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(canvas,0,0);
+  return c.toDataURL('image/webp',.84).split(',')[1];
+};
+window.nextPiece=async()=>{
+  const {value,done}=await pieces.next();
+  if(done)return null;
+  const [name,bytes]=value;
+  if(!route)scene.set(name,read(bytes.buffer));
+  let raw='';
+  for(let i=0;i<bytes.length;i+=32768)raw+=String.fromCharCode(...bytes.subarray(i,i+32768));
+  window.pieceBytes=btoa(raw);
+  return [name,window.pieceBytes.length];
+};
+</script>

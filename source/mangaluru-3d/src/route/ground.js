@@ -85,9 +85,9 @@ function pictures(T, sharp) {
 }
 
 /** One tile. sharp = size of its pictures (1 full, .5 for a phone). */
-export function* tileSteps(scene, S, T, sharp = 1) {
+export function* tileSteps(scene, S, T, sharp = 1, heights = null) {
   if (!scattered) scatter(); const W = TILE + 1, m = 5, B = W + m * 2, pos = new Float32Array(B * B * 3); let k = 0;
-  for (let j = 0; j < B; j++) for (let i = 0; i < B; i++) { const e = T.e0 - m + i, n = T.n0 + TILE + m - j; pos[k++] = e; pos[k++] = terrainHeight(e, n); pos[k++] = -n; }
+  for (let j = 0; j < B; j++) for (let i = 0; i < B; i++) { const e = T.e0 - m + i, n = T.n0 + TILE + m - j; pos[k++] = e; pos[k++] = heights?.length === B * B ? heights[j * B + i] : terrainHeight(e, n); pos[k++] = -n; }
   // Where the distant ground (10 m squares) begins, follow its straight edges so no gap opens.
   const at = (i, j) => ((j + m) * B + i + m) * 3 + 1, side = (free, ix) => { if (!free) return; for (let a = 0; a < TILE; a += 10) { const p = pos[ix(a)], q = pos[ix(a + 10)]; for (let u = 1; u < 10; u++) pos[ix(a + u)] = p + (q - p) * u / 10; } };
   const out = (di, dj) => !tiles.has(key(T.i + di, T.j + dj)); side(out(-1, 0), (a) => at(0, a)); side(out(1, 0), (a) => at(TILE, a)); side(out(0, 1), (a) => at(a, 0)); side(out(0, -1), (a) => at(a, TILE));

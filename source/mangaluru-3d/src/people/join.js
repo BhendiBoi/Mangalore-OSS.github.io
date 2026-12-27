@@ -177,3 +177,19 @@ export function* joinSteps(scene, { height, fleet, night = 0.5, detail = 'balanc
     get on() { return on; }, get amount() { return amount; }, crowd, lines, spots, crossings: over, look: G.look, stats: Object.assign(crowd.stats, { build: { walls: Math.round(t1 - t0), lines: Math.round(t2 - t1), bodies: Math.round(performance.now() - t2) }, walkers: walks.reduce((s, w) => s + w.count, 0), standing: spots.length }),
   }; return api;
 }
+
+// A small, precomputed selection for the phone. Use the same pavement
+// search, excluding crosswalks, bus queues and the rest of the city.
+export function footpaths(ids,height,fleet,grid){
+  const G=ground(height,fleet,grid), lines=[];
+  for(const id of ids){
+    const R=road(id);
+    for(const side of [-1,1]){
+      const walk=sideLines(R,0,R.length,side,G);
+      let result;
+      do { result=walk.next(); } while(!result.done);
+      lines.push(...result.value);
+    }
+  }
+  return {G,lines};
+}

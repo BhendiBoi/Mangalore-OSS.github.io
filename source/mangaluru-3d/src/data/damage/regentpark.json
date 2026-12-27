@@ -1,0 +1,362 @@
+[
+  {
+    "id": "regentpark-1",
+    "kind": "no-footpath",
+    "what": "West side, 858 to 913 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8036154,
+    "lat": 12.975555,
+    "to": [
+      74.8035368,
+      12.9760528
+    ],
+    "length_m": 55.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cbAyQuwchYUszCjOsDXq-A&heading=259&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-2",
+    "kind": "no-footpath",
+    "what": "West side, 913 to 968 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8035368,
+    "lat": 12.9760528,
+    "to": [
+      74.8034711,
+      12.9765467
+    ],
+    "length_m": 55.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NS3mvNKhaJKdyxL2TwVHxg&heading=350&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-3",
+    "kind": "no-footpath",
+    "what": "West side, 968 to 1019 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8034711,
+    "lat": 12.9765467,
+    "to": [
+      74.8034131,
+      12.9770045
+    ],
+    "length_m": 51.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NS3mvNKhaJKdyxL2TwVHxg&heading=350&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-4",
+    "kind": "no-footpath",
+    "what": "West side, 1026 to 1081 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8034052,
+    "lat": 12.9770674,
+    "to": [
+      74.803342,
+      12.9775597
+    ],
+    "length_m": 54.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CFeAD5px7vu60g0Tnc3UCQ&heading=352&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-5",
+    "kind": "no-footpath",
+    "what": "West side, 1089 to 1111 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8033323,
+    "lat": 12.9776314,
+    "to": [
+      74.8033051,
+      12.977828
+    ],
+    "length_m": 22.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=44xtBJv-mM4vi6f3hl_YlA&heading=352&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-6",
+    "kind": "no-footpath",
+    "what": "West side, 1119 to 1174 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8032948,
+    "lat": 12.977899,
+    "to": [
+      74.8032174,
+      12.9783874
+    ],
+    "length_m": 54.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=44xtBJv-mM4vi6f3hl_YlA&heading=352&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-7",
+    "kind": "no-footpath",
+    "what": "West side, 1174 to 1229 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8032174,
+    "lat": 12.9783874,
+    "to": [
+      74.8031194,
+      12.9788691
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E5DMaLtY5TMM4EhgwGPQNw&heading=344&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-8",
+    "kind": "no-footpath",
+    "what": "West side, 1229 to 1266 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8031194,
+    "lat": 12.9788691,
+    "to": [
+      74.8030342,
+      12.9791866
+    ],
+    "length_m": 36.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E5DMaLtY5TMM4EhgwGPQNw&heading=344&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-9",
+    "kind": "no-footpath",
+    "what": "West side, 1273 to 1300 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8030156,
+    "lat": 12.9792471,
+    "to": [
+      74.8029376,
+      12.9794703
+    ],
+    "length_m": 26.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HzRDfbJ5Py-urBKrk4jMnA&heading=249&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-10",
+    "kind": "no-footpath",
+    "what": "East side, 858 to 900 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8038141,
+    "lat": 12.9755946,
+    "to": [
+      74.8037543,
+      12.9759636
+    ],
+    "length_m": 41.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cbAyQuwchYUszCjOsDXq-A&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-11",
+    "kind": "no-footpath",
+    "what": "East side, 903 to 958 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8037504,
+    "lat": 12.9759905,
+    "to": [
+      74.8036839,
+      12.976482
+    ],
+    "length_m": 54.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S9TKCGoKzt5IgBpou_Ae2Q&heading=79&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-12",
+    "kind": "no-footpath",
+    "what": "East side, 958 to 1012 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8036839,
+    "lat": 12.976482,
+    "to": [
+      74.8036222,
+      12.976966
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PjBMPBC0OWjRJvJEDP62yA&heading=80&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-13",
+    "kind": "no-footpath",
+    "what": "East side, 1012 to 1067 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8036222,
+    "lat": 12.976966,
+    "to": [
+      74.8035596,
+      12.9774599
+    ],
+    "length_m": 55.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HucEojlKCqHkcdpqyP38dw&heading=82&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-14",
+    "kind": "no-footpath",
+    "what": "East side, 1067 to 1094 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8035596,
+    "lat": 12.9774599,
+    "to": [
+      74.8035272,
+      12.9777027
+    ],
+    "length_m": 27.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7b7EcvsBi5wqwhsaZ2YM0A&heading=82&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-15",
+    "kind": "no-footpath",
+    "what": "East side, 1130 to 1158 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8034811,
+    "lat": 12.9780264,
+    "to": [
+      74.8034416,
+      12.9782775
+    ],
+    "length_m": 28.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1KtjE8wKEXt6fqs7gRLgXQ&heading=81&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-16",
+    "kind": "no-footpath",
+    "what": "East side, 1161 to 1209 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8034372,
+    "lat": 12.9783042,
+    "to": [
+      74.8033568,
+      12.9787357
+    ],
+    "length_m": 48.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=58O0_Vxu_WfUdgA4vlWmuQ&heading=168&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-17",
+    "kind": "no-footpath",
+    "what": "East side, 1214 to 1269 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8033473,
+    "lat": 12.97878,
+    "to": [
+      74.8032203,
+      12.9792699
+    ],
+    "length_m": 55.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V_02zMhMzoFJQYzZe7hwXQ&heading=74&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-18",
+    "kind": "no-footpath",
+    "what": "East side, 1269 to 1306 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8032203,
+    "lat": 12.9792699,
+    "to": [
+      74.803106,
+      12.9795935
+    ],
+    "length_m": 37.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QPU7bFCv7zl1DgS9FbuC3w&heading=70&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-19",
+    "kind": "no-footpath",
+    "what": "East side, 1313 to 1358 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8030825,
+    "lat": 12.9796524,
+    "to": [
+      74.8028971,
+      12.9800313
+    ],
+    "length_m": 46.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UXPCuxybP_VCghWQPRcIVw&heading=157&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "regentpark-20",
+    "kind": "no-footpath",
+    "what": "West side, 1,304 to 1,358 m north of Honnakatte junction: a crash barrier in high weeds stands at the edge of the asphalt, people walk on the road",
+    "lon": 74.8029292,
+    "lat": 12.9795059,
+    "to": [
+      74.8027253,
+      12.9799364
+    ],
+    "length_m": 52.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nAQ-yPm_sROPD_GggBQARw&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
