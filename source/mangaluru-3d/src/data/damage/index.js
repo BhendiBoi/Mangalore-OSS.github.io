@@ -30,5 +30,6 @@ import regentpark from './regentpark.json' with { type: 'json' };
 import iddya from './iddya.json' with { type: 'json' };
 import surathkal from './surathkal.json' with { type: 'json' };
 import carstreetcross from './carstreetcross.json' with { type: 'json' };
+import carstreetnorth from './carstreetnorth.json' with { type: 'json' };
 /** All records, with e and n in metres added (and to: the other end, for a stretch). reported: from the list kept by the Mangalore Potholes project. */
-export const DAMAGE = [route, jyoti, hill, mgroad, maidan, market, hampankatta, clocktower, campus, balmatta, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, carstreetcross, reported].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });
+export const DAMAGE = [route, jyoti, hill, mgroad, maidan, market, hampankatta, clocktower, campus, balmatta, balmattacross, milagres, bejaikapikad, kapikadroad, lalbaghbejai, bejaikavoor, bejaijunction, theresa, honnakatte, stationroad, kapikadnorth, honnakattenorth, hosabettu, regentpark, iddya, surathkal, carstreetcross, carstreetnorth, reported].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, ...(d.to && { to: toMetres(...d.to) }) }; });
