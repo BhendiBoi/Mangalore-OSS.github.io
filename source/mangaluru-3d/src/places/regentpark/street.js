@@ -2,6 +2,8 @@
 // Read from the Street View positions of November 2025 whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. The line and the tools are those of ../hosabettu.
 import { place, compass } from '../hosabettu/line.js';
 import { EARTH, DUST, GREEN, GREY, DARK, BRICK, RED, run, patch, strip, long, paint, pieces, silt } from '../hosabettu/marks.js';
+import { upTo } from '../sideroads/line.js';
+import { way as regentroad } from '../regentroad/street.js';
 const SAND = 'rgba(172,134,106,.85)', LINE = 'rgba(158,52,48,.8)';
 const stripes = (s0, s1, t0, t1, n) => Array.from({ length: n }, (_, i) => { const s = s0 + (s1 - s0) * (i + 0.5) / n; return { k: 'paint', pts: run([[s, t0], [s, (t0 + t1) / 2], [s, t1]]), w: 0.32, a: 0.9, c: LINE }; });
 const marks = [
@@ -32,5 +34,5 @@ export function withStreet(p) {
   const rise = (s) => { const [e, n] = place(s, 0); let best = [1e9, 0]; for (let i = 1; i < L.length; i++) { const a = L[i - 1], b = L[i], x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))), d = Math.hypot(a[0] + x * u - e, a[1] + y * u - n); if (d < best[0]) best = [d, a[2] + (b[2] - a[2]) * u]; } return best[1]; };
   const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([1000, 1040, 1080, 1120, 1150, 1180, 1200, 1216], rise(858))];
   for (let s = 1216; s < 1357; s += 14.2) for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [s + 14.3, b], [s + 14.3, a]].map(([u, t]) => place(u, t)), h: rise(s + 7) });
-  return Object.assign(p, { marks, standing, pads, seed: 6602 /* parked vehicles: src/traffic.js */ });
+  return Object.assign(p, { marks: upTo(marks, [regentroad]), standing, pads, seed: 6602 /* parked vehicles: src/traffic.js */ });
 }
