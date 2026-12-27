@@ -19,8 +19,9 @@ import * as surathkal from './surathkal/build.js';
 import * as surathkalnorth from './surathkalnorth/build.js';
 import * as subhashitanagar from './subhashitanagar/build.js';
 import * as thadambail from './thadambail/build.js';
+import * as munchur from './munchur/build.js';
 import * as jailroad from './jailroad/build.js';
 import * as carstreetcross from './carstreetcross/build.js';
 import * as carstreetnorth from './carstreetnorth/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...jailroad, ...carstreetcross, ...carstreetnorth };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...munchur, ...jailroad, ...carstreetcross, ...carstreetnorth };
