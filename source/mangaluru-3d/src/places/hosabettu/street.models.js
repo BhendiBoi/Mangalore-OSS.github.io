@@ -4,25 +4,11 @@ import * as THREE from 'three';
 import { word } from '../../route/parts.js';
 import { bush } from '../../route/shape.js';
 import { crate } from '../../route/goods.js';
-import { ribbon } from '../../route/props.js';
-import { road } from '../../route/roads.js';
 import { groundHeight } from '../../terrain.js';
 import { rr, pick } from '../../surfaces.js';
 import { place } from './line.js';
-import { spot, lie, front, plain, shrub, wild, weeds, thicket, banana, cone, slabs, two, hip, slats, umbrella, areca, board, STONE } from './kit.js';
+import { spot, lie, front, plain, shrub, wild, weeds, thicket, banana, cone, slabs, two, hip, slats, umbrella, areca, board, STONE, divider, shrubs, bank, roots, transformer, heap, stones } from './kit.js';
 
-/** Divider of one road: weathered kerb, earth and grass inside; stones: rough blocks with old yellow and black paint. */
-const divider = (k, P, id, { stones = false, dry = false } = {}) => { const m0 = k.m, R = road(id); ribbon(k, 'conc', R, { a: 0, b: R.length, l: -0.65, r: 0.65, lift: 0.24, step: 0.55, taper: 0.04, colorAt: (i) => (stones && rr(0, 1) < 0.55 ? (i % 2 ? '#a8904e' : '#5d5a54') : pick(['#8f8474', '#857b6c', '#9a8f7f', '#7c7262', '#8d7c66'])) }); k.m = m0; ribbon(k, 'conc', R, { a: 0.02, b: R.length - 0.02, l: -0.5, r: 0.5, lift: 0.26, step: 1.2, wob: 0.02, colorAt: () => pick(dry ? ['#a08f62', '#94835a', '#ab9a6c', '#8a7c52'] : ['#7d8450', '#889055', '#74794b', '#8d8558']) }); k.m = m0; for (let s = 0.2; s < R.length - 0.1; s += rr(0.15, 0.28)) { const [e, n] = R.at(s, rr(-0.45, 0.45)); P.tuft(e, n, rr(0.22, 0.42)); } };
-/** Shrubs on the divider: [s, height]. */
-const shrubs = (k, P, L, kind = 'broad') => { for (const [s, h] of L) { const t = rr(-0.15, 0.15), [e, n] = place(s, t); for (let i = 0; i < 4; i++) spot(k, s, t, () => k.tube('wood', [[0, 0.1, 0], [rr(-0.4, 0.4) * h / 2, h * 0.6, rr(-0.4, 0.4) * h / 2]], 0.025, '#8a7c66', 5, 0.012)); bush(P, e, groundHeight(e, n) + 0.25 + h * 0.18, n, h * 0.42, { h: h * 0.82, kind, N: Math.round(24 + h * 22), size: 0.4, tone: rr(0.85, 1.2) }); } };
-/** Low bank under creepers and weeds between two lines. */
-const bank = (P, s0, s1, t0, t1, n, h = 0.9) => { for (let i = 0; i < n; i++) shrub(P, rr(s0, s1), rr(t0, t1), rr(0.6, 1.1), { h: rr(0.5, 1.2) * h, kind: pick(['vine', 'vine', 'broad']), N: 30, size: 0.42, tone: rr(0.85, 1.25) }); };
-/** Hanging roots of a fig tree round s, t. */
-const roots = (k, s, t, r, H, n) => spot(k, s, t, () => { for (let i = 0; i < n; i++) { const a = rr(0, 6.28), q = r * Math.sqrt(rr(0.05, 1)), x = Math.cos(a) * q, z = Math.sin(a) * q, y = H * rr(0.62, 1), low = rr(0, 1) < 0.45 ? -0.1 : rr(0.8, y * 0.7); k.tube('conc', [[x, y, z], [x + rr(-0.15, 0.15), (y + low) / 2, z + rr(-0.15, 0.15)], [x + rr(-0.2, 0.2), low, z + rr(-0.2, 0.2)]], rr(0.012, 0.045), pick(['#8a6a4a', '#9c7d58', '#74573c', '#a58a66']), 4); } });
-/** Platform with a transformer between two poles. */
-const transformer = (k, s, t, gap = 2.2) => spot(k, s, t, () => { k.tube('metal', [[0, -0.2, -gap], [0, 8, -gap]], 0.1, '#6d5a4a', 7); for (const y of [3.9, 6.2, 7.4]) k.box('metal', -0.05, y, -gap - 0.3, 0.1, 0.12, gap + 0.6, '#6d4b3a'); k.box('metal', -0.5, 3.9, -gap, 1, 0.1, gap, '#5b5148'); k.box('metal', -0.4, 4, -gap / 2 - 0.5, 0.8, 1.15, 1, '#7f8a8c'); for (let i = 0; i < 4; i++) k.box('metal', 0.4, 4.1, -gap / 2 - 0.45 + i * 0.24, 0.1, 0.85, 0.05, '#6f7a7c'); for (const z of [-0.35, 0, 0.35]) k.tube('conc', [[0, 5.15, -gap / 2 + z], [0, 5.45, -gap / 2 + z]], 0.05, '#7a4a38', 6); });
-const heap = (k, s, t, r, h, c) => spot(k, s, t, () => { const g = new THREE.CylinderGeometry(r * 0.14, r, h, 22, 3), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const a = Math.atan2(p.getZ(i), p.getX(i)), w = 1 + 0.14 * Math.sin(a * 3 + s) + 0.06 * Math.sin(a * 7); p.setX(i, p.getX(i) * w); p.setZ(i, p.getZ(i) * w); } g.computeVertexNormals(); g.translate(0, h / 2 - 0.06, 0); k.add('conc', g, c); });
-const stones = (k, s0, s1, t0, t1, n, C, a = 0.15, b = 0.5) => { for (let i = 0; i < n; i++) spot(k, rr(s0, s1), rr(t0, t1), () => k.box('conc', 0, rr(-0.06, 0.12), 0, rr(a, b), rr(0.08, 0.26), rr(a, b), pick(C), [rr(-0.4, 0.4), rr(0, 3), rr(-0.4, 0.4)])); };
 /** Table with fruit or vegetables in the frame of a front. */
 const fruit = (k, x, z, w, C) => { k.box('wood', x, 0.62, z, w, 0.08, 0.8, '#8a6a4a'); k.box('paint', x, 0.05, z + 0.02, w, 0.58, 0.72, '#d9d5c8'); for (let i = 0; i < w * 26; i++) { const g = new THREE.SphereGeometry(rr(0.06, 0.1), 8, 6); g.translate(x + rr(0.08, w - 0.08), 0.76 + rr(0, 0.12), z + rr(0.1, 0.72)); k.add('paint', g, pick(C)); } };
 
