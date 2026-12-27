@@ -30,7 +30,7 @@ export function withStreet(p) {
   /* The survey of heights ends 800 m from the middle of the city; see ../honnakatte/street.js. South of 1,216 m the land goes on level, as at Hosabettu. North of it the road rises by 4 m: beside it the ground takes the height of the road (flatL, flatR), further out it lies in steps of 14 m along the road, behind the houses and trees. */
   const L = p.roads.filter((R) => /^regentpark-\d$/.test(R.id)).flatMap((R) => R.pts);
   const rise = (s) => { const [e, n] = place(s, 0); let best = [1e9, 0]; for (let i = 1; i < L.length; i++) { const a = L[i - 1], b = L[i], x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))), d = Math.hypot(a[0] + x * u - e, a[1] + y * u - n); if (d < best[0]) best = [d, a[2] + (b[2] - a[2]) * u]; } return best[1]; };
-  const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([1000, 1040, 1080, 1120, 1150, 1180, 1200, 1216], rise(858)), flat([1358, 1380, 1400, 1430], rise(1358))];
+  const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([1000, 1040, 1080, 1120, 1150, 1180, 1200, 1216], rise(858))];
   for (let s = 1216; s < 1357; s += 14.2) for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [s + 14.3, b], [s + 14.3, a]].map(([u, t]) => place(u, t)), h: rise(s + 7) });
   return Object.assign(p, { marks, standing, pads });
 }

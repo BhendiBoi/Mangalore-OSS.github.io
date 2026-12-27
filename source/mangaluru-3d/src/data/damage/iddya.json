@@ -1,0 +1,308 @@
+[
+  {
+    "id": "iddya-1",
+    "kind": "no-footpath",
+    "what": "West side, 1428 to 1452 m north of Honnakatte junction: no footpath, people walk on the gravel beside the road",
+    "lon": 74.8023861,
+    "lat": 12.9804704,
+    "to": [
+      74.802271,
+      12.980663
+    ],
+    "length_m": 24.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nmz0vJZTdG-on_ZTnQSBmA&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-2",
+    "kind": "no-footpath",
+    "what": "West side, 1612 to 1662 m north of Honnakatte junction: no footpath, people walk on the concrete and blocks beside the road",
+    "lon": 74.8019067,
+    "lat": 12.9820943,
+    "to": [
+      74.8018999,
+      12.982547
+    ],
+    "length_m": 50.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HMmsugN9yAtKVop8bSiozw&heading=267&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-3",
+    "kind": "no-footpath",
+    "what": "West side, 1662 to 1704 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8018999,
+    "lat": 12.982547,
+    "to": [
+      74.801888,
+      12.9829237
+    ],
+    "length_m": 41.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=p5BGfhewEemRtjzwEGqJqw&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-4",
+    "kind": "no-footpath",
+    "what": "West side, 1704 to 1743 m north of Honnakatte junction: no footpath, people walk on the dusty strip beside the road",
+    "lon": 74.801888,
+    "lat": 12.9829237,
+    "to": [
+      74.8018708,
+      12.9832753
+    ],
+    "length_m": 38.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lKHlZ5Og6JUR7qK--2IMDQ&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-5",
+    "kind": "no-footpath",
+    "what": "West side, 1761 to 1800 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.801863,
+    "lat": 12.9834382,
+    "to": [
+      74.8018507,
+      12.9837927
+    ],
+    "length_m": 39.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=froH84ECTSl-0bvu4FIR1A&heading=269&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-6",
+    "kind": "no-footpath",
+    "what": "West side, 1800 to 1857 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8018507,
+    "lat": 12.9837927,
+    "to": [
+      74.8018357,
+      12.9843061
+    ],
+    "length_m": 56.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zjAmgY8IQVfPRSBTd5uiCw&heading=268&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-7",
+    "kind": "no-footpath",
+    "what": "West side, 1,358 to 1,416 m north of Honnakatte junction: a crash barrier in weeds stands at the edge of the asphalt, people walk on the road",
+    "lon": 74.8027272,
+    "lat": 12.9799365,
+    "to": [
+      74.8024518,
+      12.9803827
+    ],
+    "length_m": 57.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D6m5WzlrTUwWzXHSAXpPOg&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-8",
+    "kind": "no-footpath",
+    "what": "West side, 1505 to 1558 m north of Honnakatte junction: a crash barrier in weeds stands at the edge of the asphalt, people walk on the road",
+    "lon": 74.8020681,
+    "lat": 12.9811168,
+    "to": [
+      74.8019508,
+      12.9815986
+    ],
+    "length_m": 54.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=750OSTFx4ZKGZ2HWlOKLAw&heading=165&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-9",
+    "kind": "no-footpath",
+    "what": "West side, 1558 to 1611 m north of Honnakatte junction: a crash barrier in weeds stands at the edge of the asphalt, people walk on the road",
+    "lon": 74.8019508,
+    "lat": 12.9815986,
+    "to": [
+      74.8019161,
+      12.9820855
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P0xlKP8acCRFh84aQ5zw1A&heading=263&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-10",
+    "kind": "no-footpath",
+    "what": "East side, 1441 to 1500 m north of Honnakatte junction: no footpath, people walk on the red earth of the service road behind the railing",
+    "lon": 74.8025197,
+    "lat": 12.9806853,
+    "to": [
+      74.802289,
+      12.9811474
+    ],
+    "length_m": 56.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7IFs-SEFT3Yh1z28cpsLEA&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-11",
+    "kind": "no-footpath",
+    "what": "East side, 1500 to 1546 m north of Honnakatte junction: no footpath, people walk on the red earth of the service road behind the railing",
+    "lon": 74.802289,
+    "lat": 12.9811474,
+    "to": [
+      74.8021832,
+      12.9815247
+    ],
+    "length_m": 43.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hqGEp7qmt50iglOASCmBwg&heading=72&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-12",
+    "kind": "no-footpath",
+    "what": "East side, 1546 to 1600 m north of Honnakatte junction: no footpath, people walk on the service road behind the railing",
+    "lon": 74.8021832,
+    "lat": 12.9815247,
+    "to": [
+      74.8021362,
+      12.9819937
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RaU8ZsyWMOySoitrdkevmA&heading=80&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-13",
+    "kind": "no-footpath",
+    "what": "East side, 1600 to 1641 m north of Honnakatte junction: no footpath, people walk on the service road behind the railing",
+    "lon": 74.8021362,
+    "lat": 12.9819937,
+    "to": [
+      74.8021294,
+      12.9823603
+    ],
+    "length_m": 40.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5y-eOkmpiaKGNiN8P17i4A&heading=86&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-14",
+    "kind": "no-footpath",
+    "what": "East side, 1677 to 1732 m north of Honnakatte junction: no footpath, people walk on the service road under the trees behind the railing",
+    "lon": 74.8021233,
+    "lat": 12.9826873,
+    "to": [
+      74.8021022,
+      12.9831871
+    ],
+    "length_m": 55.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=idVw8O1QUbs73FLr4wCIlw&heading=89&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-15",
+    "kind": "no-footpath",
+    "what": "East side, 1732 to 1786 m north of Honnakatte junction: no footpath, people walk on the service road behind the railing",
+    "lon": 74.8021022,
+    "lat": 12.9831871,
+    "to": [
+      74.8020809,
+      12.9836725
+    ],
+    "length_m": 53.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nR7J0fqzWBSqYeDN0mD_CA&heading=89&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-16",
+    "kind": "no-footpath",
+    "what": "East side, 1786 to 1857 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road behind the railing",
+    "lon": 74.8020809,
+    "lat": 12.9836725,
+    "to": [
+      74.8020727,
+      12.9839922
+    ],
+    "length_m": 35.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3UhE-FrhT91ddNRc8NiUYA&heading=88&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "iddya-17",
+    "kind": "no-footpath",
+    "what": "East side, 1786 to 1857 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road behind the railing",
+    "lon": 74.8020727,
+    "lat": 12.9839922,
+    "to": [
+      74.8020621,
+      12.9843153
+    ],
+    "length_m": 35.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-26",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3UhE-FrhT91ddNRc8NiUYA&heading=88&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
