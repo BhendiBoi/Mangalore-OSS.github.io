@@ -1,7 +1,7 @@
 // Traffic as plain logic (no drawing), so it can be tested on its own: scripts/check-traffic.mjs.
 // Every vehicle is an oriented box. It follows the vehicle ahead, slows for bends, gives way at the
 // junction, and never moves into a space that another box occupies.
-import { TrafficRules, boxOf, overlap, corners, STEP, ROUND } from './traffic-rules.js';
+import { TrafficRules, boxOf, overlap as touch, corners, STEP, ROUND } from './traffic-rules.js';
 import SETTLED from './data/parked-settled.json' with { type: 'json' };
 import { krrCentre, courtPoint } from './site.js';
 import { road, roads, around } from './route/roads.js';
@@ -30,7 +30,10 @@ const JOINS = { hksr: [], hksrh: gf(['climb', 'ks', 'thru', 'jin']), hksrn: gf([
 const ONWARD = { hdown: 'sbloop', heast: 'sbloop', hksr: 'sbdown' }, WHOLE = Object.keys(ONWARD), FROM = [-534.8, -1243.1], TILL = [-920, -1386.4];
 function onward(k, L) { const S = WEST_SIDE && ONWARD[k] && SB[ONWARD[k]]; if (!S) return L; const same = (A, [e, n]) => A.findIndex((p) => Math.hypot(p[0] - e, p[1] - n) < 1), a = same(L, FROM), b = same(S, FROM), c = same(S, TILL); return a < 0 || b < 0 ? L : [...L.slice(0, a), ...S.slice(b, c < 0 ? S.length : c + 1)]; }
 
-export { boxOf, overlap, corners, ROUND };
+export { boxOf, corners, ROUND };
+/** One on a flyover and one under it (src/route/decks.js) have nothing to do with each other. `up` of a box: how far the road it stands on lies above the ground there; nothing or 0 on the ground. */
+export const apart = (a, b) => Math.abs((a.up || 0) - (b.up || 0)) > 2;
+export const overlap = (a, b) => !apart(a, b) && touch(a, b);
 
 // ---- paths
 /** The same line with a point every half metre. */
@@ -191,7 +194,13 @@ export class Traffic extends TrafficRules {
     const put = []; for (const c of this.cars) { let k = 0; for (; k < 500 && (this.blocked(c, c.box, 0.8, put) || this.inCrossing(c)); k++) { c.s += 2; if (c.s > c.P.L - c.L) c.s = c.L; if (c.lane !== undefined) c.off = this.aim(c, c.s); this.pose(c); } if (k >= 500) { c.out = true; c.wait = 2 + c.id % 9; } else put.push(c); }
   }
   get holdTable() { return HOLD; }
+  /** Vehicles near c, without those above or below it. */
+  about(c) { const L = super.about(c); return L.some((o) => apart(o.box, c.box)) ? L.filter((o) => !apart(o.box, c.box)) : L; }
+  /** A way over a flyover says how high it lies over the ground: P.up(s). None does yet. */
+  pose(c, q) { super.pose(c, q); if (c.P.up) c.box.up = c.P.up(c.s); }
 }
+// The rules themselves (traffic-rules.js) are shared with the phones, which have no flyovers. So here everybody looks only at the guests of the own level: the player and what was left standing, on the flyover or under it.
+for (const k of ['blocked', 'besides', 'ahead', 'clear', 'waits']) { const rule = TrafficRules.prototype[k]; Traffic.prototype[k] = function (c, ...more) { const all = this.guests, own = c.box || {}; if (!all.some((g) => apart(g, own))) return rule.call(this, c, ...more); this.guests = all.filter((g) => !apart(g, own)); try { return rule.call(this, c, ...more); } finally { this.guests = all; } }; }
 
 // ---- a small repeatable dice, so the street is the same every time
 let seed = 1; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }, rr = (a, b) => a + (b - a) * rnd();

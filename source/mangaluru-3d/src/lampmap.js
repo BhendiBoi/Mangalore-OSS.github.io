@@ -13,14 +13,15 @@ export function shining(matrix, x, y, z, w, h, part = 1) {
 }
 
 export class LampMap {
-  /** box: [e0, e1, n0, n1] in metres; ground(e, n); walls: [{p: [[e, n] ...]}] what stops light. */
-  constructor({ box, ground, walls, cell = 1, samples = null }) {
+  /** box: [e0, e1, n0, n1] in metres; ground(e, n); walls: [{p: [[e, n] ...]}] what stops light. roofs: [{p, top}] bridges: there the light falls on the road on top of them, and what lies below is in their shade. */
+  constructor({ box, ground, walls, cell = 1, samples = null, roofs = [] }) {
     const [e0, e1, n0, n1] = box, W = (this.W = Math.ceil((e1 - e0) / cell)), H = (this.H = Math.ceil((n1 - n0) / cell)); Object.assign(this, { e0, n1, cell, done: new WeakSet() });
     this.E = new Float32Array(W * H * 4); this.D = new Float32Array(W * H * 4); this.solid = new Uint8Array(W * H); this.out = new Uint16Array(W * H * 8); /* upper half: light and ground height; lower half: direction */
     // the ground every 4 m, evened out in between
     const g = 4, gw = Math.ceil((e1 - e0) / g) + 2, gh = Math.ceil((n1 - n0) / g) + 2, G = samples?.length === gw * gh ? samples : new Float32Array(gw * gh); if (G !== samples) for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) G[j * gw + i] = ground(e0 + i * g, n1 - j * g);
     for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) { const x = (i + 0.5) * cell / g, y = (j + 0.5) * cell / g, a = Math.floor(x), b = Math.floor(y), u = x - a, v = y - b, k = b * gw + a; this.E[(j * W + i) * 4 + 3] = (G[k] * (1 - u) + G[k + 1] * u) * (1 - v) + (G[k + gw] * (1 - u) + G[k + gw + 1] * u) * v; }
     for (const { p } of walls) { let a = 1e9, b = -1e9, c = 1e9, d = -1e9; for (const [e, n] of p) { a = Math.min(a, e); b = Math.max(b, e); c = Math.min(c, n); d = Math.max(d, n); } for (let j = Math.max(0, Math.floor((n1 - d) / cell)); j <= Math.min(H - 1, (n1 - c) / cell); j++) for (let i = Math.max(0, Math.floor((a - e0) / cell)); i <= Math.min(W - 1, (b - e0) / cell); i++) { const e = e0 + (i + 0.5) * cell, n = n1 - (j + 0.5) * cell; let In = false; for (let q = 0, r = p.length - 1; q < p.length; r = q++) if ((p[q][1] > n) !== (p[r][1] > n) && e < (p[r][0] - p[q][0]) * (n - p[q][1]) / (p[r][1] - p[q][1]) + p[q][0]) In = !In; if (In) this.solid[j * W + i] = 1; } }
+    this.shade = roofs.length ? new Uint8Array(W * H) : null; for (const { p, top } of roofs) { const E = p.map((q) => q[0]), N = p.map((q) => q[1]); for (let j = Math.max(0, Math.floor((n1 - Math.max(...N)) / cell)); j <= Math.min(H - 1, (n1 - Math.min(...N)) / cell); j++) for (let i = Math.max(0, Math.floor((Math.min(...E) - e0) / cell)); i <= Math.min(W - 1, (Math.max(...E) - e0) / cell); i++) { const e = e0 + (i + 0.5) * cell, n = n1 - (j + 0.5) * cell; if (p.every((a, k) => { const b = p[(k + 1) % p.length]; return (b[0] - a[0]) * (n - a[1]) - (b[1] - a[1]) * (e - a[0]) <= 0.01; }) || p.every((a, k) => { const b = p[(k + 1) % p.length]; return (b[0] - a[0]) * (n - a[1]) - (b[1] - a[1]) * (e - a[0]) >= -0.01; })) { this.shade[j * W + i] = 1; this.E[(j * W + i) * 4 + 3] = top; } } }
     const t = (this.tex = new THREE.DataTexture(this.out, W, H * 2, THREE.RGBAFormat, THREE.HalfFloatType)); t.minFilter = t.magFilter = THREE.LinearFilter;
     LAMPLIGHT.map.value = t; LAMPLIGHT.box.value.set(e0, -n1, 1 / (W * cell), 1 / (H * cell));
   }
@@ -68,7 +69,7 @@ export class LampMap {
     const { W, H, D, solid, out } = this, E = this.soften(this.E), F = THREE.DataUtils.toHalfFloat, near = [1, -1, W, -W, W + 1, W - 1, 1 - W, -W - 1]; for (let k = 0; k < W * H; k++) {
       let r = E[k * 4], g = E[k * 4 + 1], b = E[k * 4 + 2], x = D[k * 4], y = D[k * 4 + 1], z = D[k * 4 + 2], w = D[k * 4 + 3];
       if (solid[k]) { let m = 0; for (const q of near) { const o = (k + q) * 4; if (o < 0 || o >= E.length || solid[k + q]) continue; r += E[o]; g += E[o + 1]; b += E[o + 2]; x += D[o]; y += D[o + 1]; z += D[o + 2]; w += D[o + 3]; m++; } if (m) { r /= m; g /= m; b /= m; } }
-      const o = k * 4, d = o + W * H * 4; out[o + 3] = F(E[o + 3]); out[o] = F(r); out[o + 1] = F(g); out[o + 2] = F(b); /* also where it is dark again */ if (w > 1e-4) { out[d] = F(x / w); out[d + 1] = F(y / w); out[d + 2] = F(z / w); } }
+      const o = k * 4, d = o + W * H * 4; out[o + 3] = F(E[o + 3]); out[o] = F(r); out[o + 1] = F(g); out[o + 2] = F(b); /* also where it is dark again */ if (this.shade) out[d + 3] = F(this.shade[k]); if (w > 1e-4) { out[d] = F(x / w); out[d + 1] = F(y / w); out[d + 2] = F(z / w); } }
     this.tex.needsUpdate = true;
   }
 }

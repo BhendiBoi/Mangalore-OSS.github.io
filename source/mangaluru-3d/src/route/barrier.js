@@ -8,7 +8,7 @@ const KIND = [['#d9a91f', 'ಮಂಗಳೂರು', 'ಸಂಚಾರ ಪೊಲೀ
 let trestle = null; export const brown = (f) => { trestle = f; };
 export function barrier(k, S, b) {
   if (trestle && /^hampan/.test(b.road)) { trestle(k, S, b.e, b.n, 180 - b.yaw * 180 / Math.PI, false, b.w / 2); return; }
-  const [c, a, t, bg, fg] = KIND[b.kind], w = b.w; k.frame(b.e, groundHeight(b.e, b.n), b.n, b.yaw); const m0 = k.m; k.m = at(k, -w / 2, 0, 0, 0);
+  const [c, a, t, bg, fg] = KIND[b.kind], w = b.w; k.frame(b.e, b.y ?? groundHeight(b.e, b.n), b.n, b.yaw); const m0 = k.m; k.m = at(k, -w / 2, 0, 0, 0);
   for (const x of [0, w]) { k.tube('metal', [[x, 0.05, 0], [x, 1.3, 0]], 0.026, c, 7); k.tube('metal', [[x, 0.05, -0.3], [x, 0.05, 0.3]], 0.028, c, 7); for (const z of [-0.29, 0.29]) k.box('dark', x - 0.02, 0, z - 0.04, 0.04, 0.06, 0.08, '#1c1c1d'); }
   for (const y of [0.22, 1.3]) k.tube('metal', [[0, y, 0], [w, y, 0]], 0.023, c, 6); for (let x = 0.24; x < w - 0.1; x += 0.3) k.tube('metal', [[x, 0.22, 0], [x, 1.3, 0]], 0.011, c, 5);
   k.box('metal', 0.1, 0.5, -0.02, w - 0.2, 0.62, 0.04, '#a9abaa'); for (const s of [0, Math.PI]) { const m = k.m; k.m = at(k, s ? w : 0, 0, s ? -0.024 : 0.024, s); S.add(k.m, 0.12, 0.52, 0, w - 0.24, 0.58, { word: a, word2: t, art: 'word', bg, fg, fg2: fg, split: 0.56 }); k.m = m; }

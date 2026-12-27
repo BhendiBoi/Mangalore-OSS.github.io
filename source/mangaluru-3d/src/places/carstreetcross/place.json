@@ -1,0 +1,272 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "carstreetcross",
+  "place": {
+    "id": "carstreetcross",
+    "name": "Car Street Cross Road",
+    "about": "Car Street Cross Road in the old town, 152 m north from the end of Central Market Road towards Temple Square, both sides: a block of white panels, a bank of red earth, old tiled houses, a red gabled house with painted figures, a cloth shop of red panels, a building site and a long shop block on the west; a yellow wall, small shops, a fence of red sheets, laterite walls, an old art deco cinema and a hotel on the east.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-26"
+    },
+    "views": [
+      {
+        "id": "carstreetcross",
+        "name": "Car Street Cross Road, from Central Market",
+        "lon": 74.8384276,
+        "lat": 12.8673246,
+        "heading_deg": 7
+      },
+      {
+        "id": "carstreetcross-cinema",
+        "name": "Car Street Cross Road, the old cinema",
+        "lon": 74.8385449,
+        "lat": 12.8683144,
+        "heading_deg": 96
+      },
+      {
+        "id": "carstreetcross-end",
+        "name": "Car Street Cross Road, looking back",
+        "lon": 74.8385365,
+        "lat": 12.8685052,
+        "heading_deg": 185
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-carcross-011",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 11 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oAnJFBuR1Rql7LphehdWZA&viewpoint=12.8673246,74.8384276&heading=0&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          0,
+          98,
+          278
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-031",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 31 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aEeZKgMghbU--ULTgNZJ5g&viewpoint=12.8675035,74.8384498&heading=98&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          98,
+          278
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-050",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 50 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pJ9KgngopYbjDYAp_kwO8g&viewpoint=12.8676786,74.8384735&heading=98&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          98,
+          278
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-060",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 60 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qsA5EkTYPtT_jTAQBD1t-A&viewpoint=12.8677678,74.8384951&heading=0&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          0,
+          98,
+          278
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-080",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 80 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JggifUXMXEac5pY2ZpkbSQ&viewpoint=12.8679489,74.8385078&heading=97&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          97,
+          277
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-100",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 100 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OS7LxqBMKJf5KgXhOVLo9w&viewpoint=12.8681265,74.838537&heading=97&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          97,
+          277
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-121",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 121 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yv0Xq53qW2AbN867VzGawg&viewpoint=12.8683144,74.8385449&heading=0&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          0,
+          96,
+          276
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-carcross-142",
+        "type": "street-view",
+        "title": "Street View, Car Street Cross Road, 142 m along the stretch",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sCo-2R09Risg7ulx_Vlsxg&viewpoint=12.8685052,74.8385365&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-26",
+        "headings_deg": [
+          95,
+          185,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-carcross",
+        "type": "map",
+        "title": "OpenStreetMap way 27189535",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/27189535",
+        "date_looked": "2026-12-26",
+        "licence": "ODbL 1.0. Used for the course of the road."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture shows this road at night or in the rain. Backs and depths of the buildings, tree species, where the lanes go on and what lies behind the walls are open. Names on shops, the gate and the cinema are not copied."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8383587,12.8672368],[74.8383836,12.8673066],[74.8384177,12.8673752]]},"properties":{"layer":"roads","code_id":"carstreetcross-1","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":6,"width_right_m":6,"line_heights_m":[-0.2,-0.26,-0.33],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-carcross-011","osm-carcross"],"draw":{"slab":true,"verge":3},"note":"The finished piece ends about 6 m west of the line of the Street View pictures; the road turns over to it in the first 27 m. Earth and stalls at the east edge. Heights: Street View gives 39 m in the south, 38 m from 60 m on, whole metres only; fitted to the end of sb-block-w at -0.2 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384177,12.8673752],[74.8384525,12.8674711],[74.8384701,12.8676056]]},"properties":{"layer":"roads","code_id":"carstreetcross-2","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":4.3,"width_right_m":4.4,"line_heights_m":[-0.33,-0.41,-0.53],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-carcross-031","sv-carcross-011","osm-carcross"],"draw":{"slab":true,"verge":3},"note":"Between an earth bank and a small shop; worn edges, no kerb. Heights: Street View gives 39 m in the south, 38 m from 60 m on, whole metres only; fitted to the end of sb-block-w at -0.2 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384701,12.8676056],[74.8384794,12.8676773],[74.8385065,12.8678744]]},"properties":{"layer":"roads","code_id":"carstreetcross-3","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":4.6,"width_right_m":4.5,"line_heights_m":[-0.53,-0.59,-0.77],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-carcross-050","sv-carcross-060","osm-carcross"],"draw":{"slab":true,"verge":3},"note":"Old houses stand right at the west edge, a fence of red sheets behind an earth strip on the east. Heights: Street View gives 39 m in the south, 38 m from 60 m on, whole metres only; fitted to the end of sb-block-w at -0.2 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385065,12.8678744],[74.8385164,12.8679461],[74.8385389,12.8681255],[74.8385437,12.8681978]]},"properties":{"layer":"roads","code_id":"carstreetcross-4","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":5.1,"width_right_m":5.1,"line_heights_m":[-0.77,-0.83,-0.99,-1.05],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-carcross-080","sv-carcross-100","osm-carcross"],"draw":{"slab":true,"verge":3},"note":"Low kerb on the west, garden walls on the east. Heights: Street View gives 39 m in the south, 38 m from 60 m on, whole metres only; fitted to the end of sb-block-w at -0.2 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385437,12.8681978],[74.8385452,12.8683161],[74.8385384,12.8684993],[74.8385366,12.8685991]]},"properties":{"layer":"roads","code_id":"carstreetcross-5","name":"Car Street Cross Road","kind":"road","surface":"concrete","width_left_m":6.1,"width_right_m":6.1,"line_heights_m":[-1.05,-1.16,-1.31,-1.4],"basis_line":"estimated","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-carcross-121","sv-carcross-142","osm-carcross"],"draw":{"slab":true,"verge":3},"note":"Wide; cars stand at right angles on the west, scooters on the east. Heights: Street View gives 39 m in the south, 38 m from 60 m on, whole metres only; fitted to the end of sb-block-w at -0.2 m."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384488,12.8678908],[74.8384676,12.8680342]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-4","side":"left","width_m":2.6,"material":"paver","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-080"],"note":"Tiled strip before the shop windows behind a low kerb."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384726,12.8680382],[74.8384891,12.8682011]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-4","side":"left","width_m":1.6,"material":"concrete","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Concrete strip before the fence of the building site."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384787,12.8683063],[74.8384721,12.8685076]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-5","side":"left","width_m":2.2,"material":"concrete","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-carcross-121","sv-carcross-142"],"note":"Strip between the parked cars and the shops."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384721,12.8685076],[74.8384704,12.8686044]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-5","side":"left","width_m":2.2,"material":"concrete","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-142"],"note":"Strip between the parked cars and the shops."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8386075,12.8682491],[74.8386082,12.8683082]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-5","side":"right","width_m":1.5,"material":"concrete","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"Worn, with a kerb of stone blocks; a fruit cart stands on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8386082,12.8683082],[74.838606,12.8683668]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-5","side":"right","width_m":1.5,"material":"concrete","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"Worn, with a kerb of stone blocks."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8386052,12.8684271],[74.8386017,12.8685551]]},"properties":{"layer":"footpaths","kind":"footpath","road":"carstreetcross-5","side":"right","width_m":1.8,"material":"slab","basis_line":"estimated","basis_width":"estimated","seen":"yes","sources":["sv-carcross-142"],"note":"Step before the open front of the hotel."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8384926,12.8672947]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"note":"Before the yellow wall, thick coils of cable on it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8385207,12.8675947]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060","sv-carcross-050"],"note":"The wires run along here; the place of the pole is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8385521,12.867814]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060"],"note":"Stands before the fence of red sheets."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8385775,12.8680478]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080","sv-carcross-100"],"note":"The wires run along here; the place of the pole is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386103,12.8682888]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121","sv-carcross-142"],"note":"Old post with three cross arms before the wall of the cinema."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383849,12.8674158]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":7.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"note":"Thin steel post beside the ruined wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383978,12.8674506]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":7.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"note":"The second steel post."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386216,12.8682117]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"One of the two posts of a transformer."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386277,12.8682365]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"The other post of the transformer."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383716,12.8674493]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"On the earth bank, leans over the road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383464,12.8674981]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.55,"height_m":5.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"On the earth bank."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383887,12.867552]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.75,"height_m":7.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"On the earth bank."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8383673,12.8675866]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"On the earth bank."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8385886,12.8676454]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.75,"height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-050"],"note":"Behind the red sheets."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386265,12.8677226]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060"],"note":"Behind the red sheets."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386001,12.8678763]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080"],"note":"Behind the old wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386195,12.8680243]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.8,"height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080"],"note":"Behind the old wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386207,12.8680697]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.6,"height_m":5.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Garden behind the black wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386415,12.8681218]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":6.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Garden behind the black wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386175,12.8681658]},"properties":{"layer":"trees","kind":"fine","drawn_size":1.15,"height_m":10.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Garden behind the black wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386055,12.8679604]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.3,"height_m":13,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080","sv-carcross-060"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386017,12.8679026]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.35,"height_m":13.5,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080","sv-carcross-060"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386635,12.8678638]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386787,12.8677662]},"properties":{"layer":"trees","kind":"palm","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8387181,12.8681395]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Coconut palm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8386364,12.8680477]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Mast tree, a narrow hanging column; drawn in build.js."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384916,12.8672155],[74.8385,12.8673011],[74.8385126,12.8674052]]},"properties":{"layer":"walls","kind":"wall","height_m":2.4,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"draw":{"color":"#c9b074","cap":"#a8935c"},"note":"Stained yellow wall with blue pilasters."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8383815,12.8674107],[74.8382994,12.8674229]]},"properties":{"layer":"walls","kind":"wall","height_m":2.2,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"draw":{"color":"#a59f92","cap":"#8d877b"},"note":"Remains of an old wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8383796,12.867411],[74.8383907,12.8674387]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011","sv-carcross-031"],"draw":{"color":"#a59f92","cap":"#8d877b"},"note":"Remains of an old wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385021,12.8674102],[74.8386214,12.8673988]]},"properties":{"layer":"walls","kind":"wall","height_m":2,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"draw":{"color":"#d9c98e"},"note":"End of a cream wall at the yard."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385607,12.8678585],[74.8385666,12.8679252],[74.8385746,12.8679935],[74.838579,12.8680348]]},"properties":{"layer":"walls","kind":"wall","height_m":1.9,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080","sv-carcross-060"],"draw":{"color":"#84786c"},"note":"Old dark wall with two doors in it; the coping rises over them."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385786,12.8680385],[74.8385842,12.8680816]]},"properties":{"layer":"walls","kind":"wall","height_m":1.75,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"draw":{"color":"#4d4a43","cap":"#3f3d38"},"note":"Black with moss, ornaments of pierced concrete in it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8385856,12.8680923],[74.8385917,12.8681462],[74.8386006,12.8682071]]},"properties":{"layer":"walls","kind":"wall","height_m":1.75,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"draw":{"color":"#4d4a43","cap":"#3f3d38"},"note":"Black with moss, ornaments of pierced concrete in it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8386103,12.868246],[74.8386153,12.8682982],[74.8386228,12.8683629]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"draw":{"color":"#b98f7c","cap":"#a27a69"},"note":"Pink-brown wall with dark red posts before the cinema."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8384478,12.8682463],[74.8382161,12.8682791]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"draw":{"color":"#ddd3bc"},"note":"Cream wall along the drive behind the gate."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8383189,12.8672445],[74.8383279,12.8673136],[74.838361,12.8673823],[74.8383753,12.867406],[74.8383341,12.8674112],[74.8383125,12.8672453],[74.8383189,12.8672445]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carcross-011"],"note":"Pale paved forecourt, a step above the road; chain posts at its edge."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381076,12.8674479],[74.8383791,12.8674138],[74.8383912,12.8674423],[74.8384149,12.8675031],[74.8384262,12.8676111],[74.8381337,12.8676478],[74.8381076,12.8674479]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"Bank of red earth with dry grass and loose stones."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381338,12.8676487],[74.8384263,12.867612],[74.8384323,12.8676577],[74.8381398,12.8676945],[74.8381338,12.8676487]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-050"],"note":"Way in to a yard; a lorry stands there."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384151,12.867227],[74.83849,12.8672176],[74.8385108,12.8674054],[74.8384779,12.8674096],[74.8384744,12.8673681],[74.8384412,12.8672993],[74.8384151,12.867227]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-011"],"note":"Trodden earth where the sellers stand."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384857,12.8674122],[74.8387946,12.8673734],[74.8388057,12.8674586],[74.8384986,12.8674972],[74.8384857,12.8674122]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-031"],"note":"Yard of red earth where cars stand, a red sheet gate at the road."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838853,12.8678208],[74.8385624,12.8678574],[74.838529,12.8676018],[74.8388122,12.8675079],[74.838853,12.8678208]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-050","sv-carcross-060"],"note":"Empty plot behind the fence."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385126,12.8676039],[74.8385281,12.8676019],[74.8385615,12.8678575],[74.8385582,12.8678679],[74.838549,12.8678691],[74.8385126,12.8676039]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"measured","seen":"yes","sources":["sv-carcross-050","sv-carcross-060"],"note":"Strip of earth and weeds, scooters stand on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8388763,12.8679993],[74.838582,12.8680363],[74.8385625,12.8678583],[74.8388531,12.8678217],[74.8388763,12.8679993]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-080"],"note":"Garden of the old house."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8388947,12.8681401],[74.8387941,12.8681527],[74.8386036,12.8682085],[74.8385813,12.8680382],[74.8388765,12.8680011],[74.8388947,12.8681401]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-carcross-100"],"note":"Overgrown garden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8388252,12.8683903],[74.8386113,12.8684172],[74.8386128,12.8683714],[74.8386247,12.8683635],[74.8386114,12.8682404],[74.8387994,12.868193],[74.8388252,12.8683903]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"Forecourt of the cinema and the drive beside it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381245,12.8682888],[74.8384793,12.868246],[74.8384827,12.8683003],[74.8381318,12.8683444],[74.8381245,12.8682888]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-carcross-121"],"note":"Drive through the gate to the tall blocks."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838313,12.8672489],[74.8383339,12.8674094],[74.8381612,12.8674311],[74.8381402,12.8672706],[74.838313,12.8672489]]]},"properties":{"layer":"buildings","code_id":"cwblock","name":"Commercial block with white panels under a curved dark roof","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.6,"height_m":13,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384298,12.8676599],[74.8384398,12.867737],[74.838342,12.8677493],[74.838332,12.8676721],[74.8384298,12.8676599]]]},"properties":{"layer":"buildings","code_id":"cwyellow","name":"Old yellow house, wide tiled roof on wooden rafters","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.8,"height_m":7.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-050","sv-carcross-060"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384427,12.8677375],[74.8384477,12.8677761],[74.8383472,12.8677887],[74.8383422,12.8677502],[74.8384427,12.8677375]]]},"properties":{"layer":"buildings","code_id":"cwbrown","name":"Old brown house with a great wooden door","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":2.8,"height_m":7.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384488,12.8677769],[74.8384615,12.8678746],[74.8383418,12.8678896],[74.838329,12.8677919],[74.8384488,12.8677769]]]},"properties":{"layer":"buildings","code_id":"cwred","name":"Red gabled house, white figures painted on it","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":2.8,"height_m":8.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-060","sv-carcross-080"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384346,12.8678889],[74.8384535,12.8680342],[74.8383165,12.8680514],[74.8382975,12.8679061],[74.8384346,12.8678889]]]},"properties":{"layer":"buildings","code_id":"cwglass","name":"Cloth shop of red panels and dark blue glass","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":11.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384501,12.8680501],[74.8384712,12.8682124],[74.8383214,12.8682312],[74.8383002,12.8680689],[74.8384501,12.8680501]]]},"properties":{"layer":"buildings","code_id":"cwframe","name":"Concrete frame of a new building behind old metal sheets","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.6,"height_m":12,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100","sv-carcross-142"],"draw":{"model":true},"note":"Unfinished in May 2025: floors, pillars and props, green nets."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8384592,12.8682485],[74.8384663,12.8683023],[74.8384571,12.8683035],[74.8384501,12.8682497],[74.8384592,12.8682485]]]},"properties":{"layer":"buildings","code_id":"cwgate","name":"Cream gate with a pointed gable before the drive","kind":"building","storeys":1,"ground_floor_height_m":4,"floor_height_m":3,"height_m":6.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"draw":{"model":true},"note":"The name on it is not copied."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838455,12.8683083],[74.8384394,12.8686092],[74.8383078,12.8686257],[74.8383243,12.8683247],[74.838455,12.8683083]]]},"properties":{"layer":"buildings","code_id":"cwshops","name":"Long shop block with two galleries and a band of blue glass","kind":"building","storeys":4,"ground_floor_height_m":2.6,"floor_height_m":3,"height_m":12.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121","sv-carcross-142"],"draw":{"model":true},"note":"Goes on beyond the end of this stretch. The lowest shops lie half below the ground."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8381908,12.8683698],[74.8382189,12.868585],[74.8380544,12.8686056],[74.8380263,12.8683904],[74.8381908,12.8683698]]]},"properties":{"layer":"buildings","code_id":"cwtowers","name":"Pink and white blocks of flats behind the shops","kind":"building","storeys":10,"ground_floor_height_m":3.4,"floor_height_m":3.1,"height_m":33,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121","sv-carcross-142"],"draw":{"model":true},"note":"Only the upper floors are seen; more floors may stand above the picture."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385251,12.8673016],[74.8385159,12.8672307],[74.8386347,12.8672158],[74.8386439,12.8672866],[74.8385251,12.8673016]]]},"properties":{"layer":"buildings","code_id":"cewing","name":"Yellow side building of an old hall","kind":"building","storeys":2,"ground_floor_height_m":4,"floor_height_m":3.6,"height_m":9,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"draw":{"model":true},"note":"The hall itself stands in the finished part already."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385375,12.8673966],[74.8385265,12.8673123],[74.8386179,12.8673008],[74.8386289,12.8673851],[74.8385375,12.8673966]]]},"properties":{"layer":"buildings","code_id":"cesheds","name":"Low roofs of tiles and sheets behind the yellow wall","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":2.6,"height_m":4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-011"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.838508,12.8675407],[74.8385026,12.8674994],[74.8385593,12.8674923],[74.8385647,12.8675335],[74.838508,12.8675407]]]},"properties":{"layer":"buildings","code_id":"ceshop","name":"Small shop under a red sheet roof","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":4.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8385182,12.8675904],[74.8385119,12.867542],[74.8385832,12.867533],[74.8385895,12.8675815],[74.8385182,12.8675904]]]},"properties":{"layer":"buildings","code_id":"cestall","name":"Low tiled shops with sheets hung before them","kind":"building","storeys":1,"ground_floor_height_m":2.8,"floor_height_m":2.8,"height_m":4.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031","sv-carcross-011"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8390894,12.86771],[74.8390261,12.8672258],[74.8391724,12.8672075],[74.8392356,12.8676917],[74.8390894,12.86771]]]},"properties":{"layer":"buildings","code_id":"cefar","name":"Long unfinished concrete building far behind the yard","kind":"building","storeys":5,"ground_floor_height_m":3.4,"floor_height_m":3.3,"height_m":17,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-031","sv-carcross-050"],"draw":{"model":true},"note":"Seen over the roofs only; its distance is a guess."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8386701,12.8679851],[74.8386563,12.8678793],[74.8387477,12.8678678],[74.8387615,12.8679736],[74.8386701,12.8679851]]]},"properties":{"layer":"buildings","code_id":"ceold","name":"Old house with a tiled roof behind the laterite wall","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":5.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-080"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8387535,12.8681259],[74.838743,12.8680452],[74.8388343,12.8680337],[74.8388449,12.8681144],[74.8387535,12.8681259]]]},"properties":{"layer":"buildings","code_id":"cegarden","name":"Tiled house in an overgrown garden","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":5.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-100"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8388347,12.8683919],[74.838805,12.868165],[74.8390335,12.8681363],[74.8390631,12.8683631],[74.8388347,12.8683919]]]},"properties":{"layer":"buildings","code_id":"cecinema","name":"Old cinema, a white and purple art deco front","kind":"building","storeys":3,"ground_floor_height_m":4.4,"floor_height_m":4,"height_m":17,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"draw":{"model":true},"note":"About 30 m back from the road, estimated from its size in the picture. The name is not copied."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8387502,12.8685273],[74.8387354,12.8684144],[74.8389365,12.8683891],[74.8389512,12.8685021],[74.8387502,12.8685273]]]},"properties":{"layer":"buildings","code_id":"ceblock","name":"Cream block with large air ducts beside the cinema","kind":"building","storeys":3,"ground_floor_height_m":3.4,"floor_height_m":3.3,"height_m":10.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-121"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8386226,12.8685534],[74.838606,12.8684261],[74.8386763,12.8684172],[74.8386929,12.8685445],[74.8386226,12.8685534]]]},"properties":{"layer":"buildings","code_id":"cehotel","name":"Hotel with brown-red panels and striped awnings","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.4,"height_m":11.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-142"],"draw":{"model":true}}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8386315,12.868586],[74.8386275,12.8685555],[74.838697,12.8685468],[74.8387009,12.8685773],[74.8386315,12.868586]]]},"properties":{"layer":"buildings","code_id":"ceruin","name":"Ruin of an old house","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.6,"height_m":6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-carcross-142","sv-carcross-121"],"draw":{"model":true}}}
+  ]
+}

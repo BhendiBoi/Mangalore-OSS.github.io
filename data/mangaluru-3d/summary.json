@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 424,
-  "lamp_heads": 642,
-  "poles_with_two_heads": 218,
+  "poles": 461,
+  "lamp_heads": 710,
+  "poles_with_two_heads": 249,
   "poles_whose_existence_is_a_guess": 106,
   "other_lights": {
    "floodlight": 89,
@@ -995,17 +995,17 @@
     "last_light_to_road_end_m": null
    },
    "NH 66, northbound beside the flyover": {
-    "poles": 9,
-    "heads": 18,
-    "lights_per_100_m": 3.53,
-    "spacing_median_m": 31.2,
-    "longest_dark_gap_m": 32.9,
+    "poles": 5,
+    "heads": 10,
+    "lights_per_100_m": 0.66,
+    "spacing_median_m": 32.3,
+    "longest_dark_gap_m": 352.8,
     "longest_dark_gap_between": [
-     "mlr-light-0568",
-     "mlr-light-0569"
+     "mlr-light-0571",
+     "mlr-light-0607"
     ],
     "road_start_to_first_light_m": 9.5,
-    "last_light_to_road_end_m": 7.9
+    "last_light_to_road_end_m": 297.7
    },
    "Service road behind the railing, before the college": {
     "poles": 0,
@@ -1096,12 +1096,168 @@
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": null,
     "last_light_to_road_end_m": null
+   },
+   "Service road beside the northern ramp of the flyover": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Old road beside the northbound carriageway": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Market road": {
+    "poles": 1,
+    "heads": 2,
+    "lights_per_100_m": 0.68,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 36.7,
+    "last_light_to_road_end_m": 111.2
+   },
+   "Way under the flyover to the market road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Southern arm of the junction, along the unfinished building": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane west beside the building with glass balconies": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane west beside the food stall": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Passage through the hotel": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane west behind the rain tree": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane west to a school": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive of a hospital": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Old way through two ochre pillars": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive behind the wooden gate": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, Surathkal flyover": {
+    "poles": 34,
+    "heads": 68,
+    "lights_per_100_m": 4.51,
+    "spacing_median_m": 18,
+    "longest_dark_gap_m": 33.6,
+    "longest_dark_gap_between": [
+     "mlr-light-0584",
+     "mlr-light-0583"
+    ],
+    "road_start_to_first_light_m": 13,
+    "last_light_to_road_end_m": 128.7
+   },
+   "Car Street Cross Road": {
+    "poles": 6,
+    "heads": 6,
+    "lights_per_100_m": 2.08,
+    "spacing_median_m": 15.9,
+    "longest_dark_gap_m": 16.9,
+    "longest_dark_gap_between": [
+     "mlr-light-0609",
+     "mlr-light-0610"
+    ],
+    "road_start_to_first_light_m": 223.3,
+    "last_light_to_road_end_m": 1.8
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 21.612,
+  "named_roads_km": 24.609,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -1915,13 +2071,13 @@
     "no_footpath_recorded_m": 34.6
    },
    "NH 66, northbound beside the flyover": {
-    "length_m": 254.9,
-    "width_min_m": 10.2,
-    "width_median_m": 10.2,
+    "length_m": 755.6,
+    "width_min_m": 8.4,
+    "width_median_m": 9.7,
     "width_max_m": 10.2,
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 509.7
+    "no_footpath_recorded_m": 1511.1
    },
    "Service road behind the railing, before the college": {
     "length_m": 141.8,
@@ -1942,13 +2098,13 @@
     "no_footpath_recorded_m": 326.7
    },
    "Service road beside the flyover": {
-    "length_m": 160.8,
+    "length_m": 470.6,
     "width_min_m": 5.6,
     "width_median_m": 5.6,
-    "width_max_m": 5.6,
+    "width_max_m": 6,
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 321.6
+    "no_footpath_recorded_m": 941.2
    },
    "Drive to a row of shops behind the junction": {
     "length_m": 30.8,
@@ -2003,13 +2159,148 @@
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
     "no_footpath_recorded_m": 76
+   },
+   "Service road beside the northern ramp of the flyover": {
+    "length_m": 189.4,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 378.7
+   },
+   "Old road beside the northbound carriageway": {
+    "length_m": 271.3,
+    "width_min_m": 4.2,
+    "width_median_m": 4.2,
+    "width_max_m": 4.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 542.6
+   },
+   "Market road": {
+    "length_m": 147.9,
+    "width_min_m": 10,
+    "width_median_m": 10,
+    "width_max_m": 10,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 295.7
+   },
+   "Way under the flyover to the market road": {
+    "length_m": 67.2,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 134.4
+   },
+   "Southern arm of the junction, along the unfinished building": {
+    "length_m": 71.8,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 5.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 143.5
+   },
+   "Lane west beside the building with glass balconies": {
+    "length_m": 47.6,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 95.2
+   },
+   "Lane west beside the food stall": {
+    "length_m": 49.6,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 99.2
+   },
+   "Passage through the hotel": {
+    "length_m": 36,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 72
+   },
+   "Lane west behind the rain tree": {
+    "length_m": 53.1,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 106.1
+   },
+   "Lane west to a school": {
+    "length_m": 45,
+    "width_min_m": 4,
+    "width_median_m": 4,
+    "width_max_m": 4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 90.1
+   },
+   "Drive of a hospital": {
+    "length_m": 94.3,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 188.5
+   },
+   "Old way through two ochre pillars": {
+    "length_m": 30,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 60
+   },
+   "Drive behind the wooden gate": {
+    "length_m": 41.5,
+    "width_min_m": 3.8,
+    "width_median_m": 3.8,
+    "width_max_m": 3.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 83.1
+   },
+   "NH 66, Surathkal flyover": {
+    "length_m": 753.3,
+    "width_min_m": 10.8,
+    "width_median_m": 10.8,
+    "width_max_m": 10.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1506.5
+   },
+   "Car Street Cross Road": {
+    "length_m": 288.5,
+    "width_min_m": 8.7,
+    "width_median_m": 10.6,
+    "width_max_m": 13.5,
+    "width_measured_share": 0.47,
+    "footpath_recorded_m": 159.7,
+    "no_footpath_recorded_m": 417.2
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
  },
  "footpaths": {
-  "stretches": 242,
-  "recorded_m": 10556.9
+  "stretches": 250,
+  "recorded_m": 10716.6
  },
  "crossings_and_dividers": {
   "zebra_crossings": 41,
@@ -2018,29 +2309,29 @@
   "divider_m": 7717.1
  },
  "other_street_things": {
-  "ground": 390,
-  "advert": 380,
-  "drain": 339,
-  "parking-place": 240,
-  "overhead-wires": 234,
-  "street-furniture": 225,
-  "road-marking": 169,
-  "footpath-width": 155,
+  "ground": 439,
+  "advert": 438,
+  "drain": 342,
+  "parking-place": 280,
+  "overhead-wires": 273,
+  "street-furniture": 232,
+  "road-marking": 184,
+  "footpath-width": 163,
   "access-aid": 24
  },
  "buildings": {
-  "count": 1281,
+  "count": 1374,
   "height_median_m": 9.9,
   "height_max_m": 79,
-  "footprint_m2": 352366
+  "footprint_m2": 372660
  },
  "trees": {
-  "counted_one_by_one": 2864,
+  "counted_one_by_one": 2969,
   "by_kind": {
-   "broad": 1703,
-   "palm": 713,
-   "fine": 208,
-   "rain": 129,
+   "broad": 1774,
+   "palm": 738,
+   "fine": 214,
+   "rain": 132,
    "banyan": 69,
    "mast": 20,
    "banana": 10,
@@ -2053,7 +2344,7 @@
   "wooded_patches": 22
  },
  "poles": {
-  "line-pole": 489,
+  "line-pole": 526,
   "bench": 15,
   "transformer": 14,
   "traffic-signal": 5,
@@ -2062,8 +2353,8 @@
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 515,
-  "length_m": 13720.5
+  "count": 583,
+  "length_m": 15174.2
  },
  "signs_and_hoardings": {
   "hoarding": 143,
@@ -2085,19 +2376,19 @@
   "police-kiosk": 3
  },
  "basis": {
-  "share_measured": 0.157,
-  "share_mapped": 0.008,
-  "share_estimated": 0.835,
+  "share_measured": 0.158,
+  "share_mapped": 0.009,
+  "share_estimated": 0.833,
   "values": {
-   "measured": 2662,
-   "mapped": 133,
-   "estimated": 14142
+   "measured": 2863,
+   "mapped": 166,
+   "estimated": 15060
   },
   "by_layer": {
    "roads": {
-    "measured": 389,
+    "measured": 414,
     "mapped": 4,
-    "estimated": 384
+    "estimated": 466
    },
    "road-widths": {
     "measured": 74,
@@ -2105,9 +2396,9 @@
     "estimated": 0
    },
    "footpaths": {
-    "measured": 93,
+    "measured": 95,
     "mapped": 0,
-    "estimated": 391
+    "estimated": 405
    },
    "crossings-and-dividers": {
     "measured": 113,
@@ -2117,7 +2408,7 @@
    "road-damage": {
     "measured": 3,
     "mapped": 0,
-    "estimated": 218
+    "estimated": 246
    },
    "road-humps": {
     "measured": 3,
@@ -2125,29 +2416,29 @@
     "estimated": 5
    },
    "street-things": {
-    "measured": 230,
+    "measured": 262,
     "mapped": 0,
-    "estimated": 2465
+    "estimated": 2661
    },
    "street-lights": {
-    "measured": 342,
+    "measured": 348,
     "mapped": 0,
-    "estimated": 748
+    "estimated": 816
    },
    "poles": {
-    "measured": 187,
+    "measured": 191,
     "mapped": 0,
-    "estimated": 692
+    "estimated": 762
    },
    "buildings": {
-    "measured": 641,
-    "mapped": 129,
-    "estimated": 3073
+    "measured": 731,
+    "mapped": 162,
+    "estimated": 3229
    },
    "trees": {
-    "measured": 245,
+    "measured": 252,
     "mapped": 0,
-    "estimated": 4924
+    "estimated": 5127
    },
    "woods": {
     "measured": 0,
@@ -2180,9 +2471,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 166,
+    "measured": 201,
     "mapped": 0,
-    "estimated": 851
+    "estimated": 952
    },
    "signs-and-hoardings": {
     "measured": 176,

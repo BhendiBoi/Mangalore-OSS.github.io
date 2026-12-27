@@ -643,6 +643,16 @@
         "url": "https://www.google.com/maps/@12.9884,74.801,190m/data=!3m1!1e3",
         "date_looked": "2026-12-26",
         "licence": "Only positions were read; no picture is kept. The date of the picture is not shown; it is older than the Street View pictures (a building that is being built in them is not there yet)."
+      },
+      {
+        "id": "news-oneway",
+        "type": "news",
+        "title": "Report on new flyovers for NH 66: the existing one at Surathkal is one-way and serves vehicles moving towards Mangaluru",
+        "author": "News Karnataka",
+        "url": "https://newskarnataka.com/karnataka/mangaluru/centre-plans-new-flyovers-on-nh-66-to-ease-mangaluru-traffic/06112025/",
+        "date_of_image": "2025-11-06",
+        "date_looked": "2026-12-27",
+        "licence": "Only the direction of the traffic was noted."
       }
     ],
     "passes": {
@@ -1753,6 +1763,216 @@
         "type": "LineString",
         "coordinates": [
           [
+            74.8007949,
+            12.9886829
+          ],
+          [
+            74.8008219,
+            12.9885915
+          ],
+          [
+            74.8008485,
+            12.988502
+          ],
+          [
+            74.8008758,
+            12.9884121
+          ],
+          [
+            74.8009036,
+            12.988323
+          ],
+          [
+            74.8009318,
+            12.9882339
+          ],
+          [
+            74.8009608,
+            12.9881446
+          ],
+          [
+            74.8009902,
+            12.9880559
+          ],
+          [
+            74.8010202,
+            12.9879669
+          ],
+          [
+            74.8010447,
+            12.987896
+          ],
+          [
+            74.8010693,
+            12.9878246
+          ],
+          [
+            74.8010943,
+            12.9877539
+          ],
+          [
+            74.8011374,
+            12.987633
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "surathkal-flyover1",
+        "name": "NH 66, Surathkal flyover",
+        "kind": "road",
+        "surface": "concrete",
+        "level": 1,
+        "structure": "bridge",
+        "oneway": "yes",
+        "width_left_m": 5.4,
+        "width_right_m": 5.4,
+        "line_heights_m": [
+          0.95,
+          0.96,
+          0.96,
+          0.97,
+          0.97,
+          0.98,
+          0.99,
+          1.01,
+          1.01,
+          0.95,
+          0.91,
+          0.85,
+          0.55
+        ],
+        "clearance_m": 3.82,
+        "basis_line": "estimated",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "basis_clearance": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-w104",
+          "sv-e104",
+          "sv-top",
+          "news-oneway"
+        ],
+        "note": "Southern part of the bridge. It carries the southbound carriageway only: the northern side of the road goes on beside it on the ground. One way, towards Mangaluru. Width between the parapets. Heights: read from the parapet as it looks from both sides in Street View of November 2025, over the ground beside it; about half a metre may be wrong, over the junction about one."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.8011374,
+            12.987633
+          ],
+          [
+            74.8011553,
+            12.9875836
+          ],
+          [
+            74.8011862,
+            12.9874987
+          ],
+          [
+            74.8012173,
+            12.9874136
+          ],
+          [
+            74.8012486,
+            12.9873287
+          ],
+          [
+            74.80128,
+            12.9872437
+          ],
+          [
+            74.8013122,
+            12.9871567
+          ],
+          [
+            74.8013444,
+            12.9870695
+          ],
+          [
+            74.8013765,
+            12.9869823
+          ],
+          [
+            74.8014085,
+            12.9868949
+          ],
+          [
+            74.8014385,
+            12.9868127
+          ],
+          [
+            74.8014682,
+            12.9867299
+          ],
+          [
+            74.8014978,
+            12.986647
+          ],
+          [
+            74.8015217,
+            12.9865786
+          ],
+          [
+            74.8015456,
+            12.9865102
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "roads",
+        "code_id": "surathkal-flyover2",
+        "name": "NH 66, Surathkal flyover",
+        "kind": "road",
+        "surface": "concrete",
+        "level": 1,
+        "structure": "ramp",
+        "oneway": "yes",
+        "width_left_m": 5.4,
+        "width_right_m": 5.4,
+        "line_heights_m": [
+          0.55,
+          0.44,
+          0.03,
+          -0.33,
+          -0.7,
+          -1.05,
+          -1.43,
+          -1.84,
+          -2.22,
+          -2.6,
+          -2.97,
+          -3.35,
+          -3.73,
+          -3.88,
+          -4.08
+        ],
+        "basis_line": "estimated",
+        "basis_width": "estimated",
+        "basis_heights": "estimated",
+        "draw": {},
+        "seen": "yes",
+        "sources": [
+          "sv-w100",
+          "sv-e100",
+          "sv-top",
+          "news-oneway"
+        ],
+        "note": "The southern ramp between its two walls. It meets the road on the ground at the opening before the ramp. It carries the southbound carriageway only: the northern side of the road goes on beside it on the ground. One way, towards Mangaluru. Width between the parapets. Heights: read from the parapet as it looks from both sides in Street View of November 2025, over the ground beside it; about half a metre may be wrong, over the junction about one."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             74.8019384,
             12.9843193
           ],
@@ -2238,7 +2458,8 @@
       "properties": {
         "layer": "street-lights",
         "kind": "street-light",
-        "height_m": 15.6,
+        "on": "surathkal-flyover2",
+        "height_m": 9.8,
         "heads": 2,
         "arm_deg": 70,
         "basis_position": "estimated",
@@ -2247,7 +2468,7 @@
         "sources": [
           "sv-top"
         ],
-        "note": "It stands on the western parapet of the flyover; the height is over the ground below. One arm over each side. Placed at the even distance between its neighbours."
+        "note": "It stands on the western parapet of the flyover; the height is over the road of the flyover. One arm over each side. Placed at the even distance between its neighbours."
       }
     },
     {
@@ -2262,7 +2483,8 @@
       "properties": {
         "layer": "street-lights",
         "kind": "street-light",
-        "height_m": 15.6,
+        "on": "surathkal-flyover1",
+        "height_m": 9.8,
         "heads": 2,
         "arm_deg": 71,
         "basis_position": "estimated",
@@ -2271,7 +2493,7 @@
         "sources": [
           "sv-w104"
         ],
-        "note": "It stands on the western parapet of the flyover; the height is over the ground below. One arm over each side."
+        "note": "It stands on the western parapet of the flyover; the height is over the road of the flyover. One arm over each side."
       }
     },
     {
@@ -2286,7 +2508,8 @@
       "properties": {
         "layer": "street-lights",
         "kind": "street-light",
-        "height_m": 15.6,
+        "on": "surathkal-flyover1",
+        "height_m": 9.8,
         "heads": 2,
         "arm_deg": 72,
         "basis_position": "estimated",
@@ -2295,7 +2518,7 @@
         "sources": [
           "sv-w105"
         ],
-        "note": "It stands on the western parapet of the flyover; the height is over the ground below. One arm over each side. Placed at the even distance between its neighbours."
+        "note": "It stands on the western parapet of the flyover; the height is over the road of the flyover. One arm over each side. Placed at the even distance between its neighbours."
       }
     },
     {
@@ -2310,7 +2533,8 @@
       "properties": {
         "layer": "street-lights",
         "kind": "street-light",
-        "height_m": 15.6,
+        "on": "surathkal-flyover1",
+        "height_m": 9.8,
         "heads": 2,
         "arm_deg": 73,
         "basis_position": "estimated",
@@ -2319,7 +2543,7 @@
         "sources": [
           "sv-w105"
         ],
-        "note": "It stands on the western parapet of the flyover; the height is over the ground below. One arm over each side."
+        "note": "It stands on the western parapet of the flyover; the height is over the road of the flyover. One arm over each side."
       }
     },
     {
@@ -2334,7 +2558,8 @@
       "properties": {
         "layer": "street-lights",
         "kind": "street-light",
-        "height_m": 15.6,
+        "on": "surathkal-flyover1",
+        "height_m": 9.8,
         "heads": 2,
         "arm_deg": 74,
         "basis_position": "estimated",
@@ -2343,7 +2568,7 @@
         "sources": [
           "sv-w105"
         ],
-        "note": "It stands on the western parapet of the flyover; the height is over the ground below. One arm over each side."
+        "note": "It stands on the western parapet of the flyover; the height is over the road of the flyover. One arm over each side."
       }
     },
     {
@@ -10396,13 +10621,13 @@
         "code_id": "skmall",
         "name": "Unfinished building of concrete",
         "kind": "building",
-        "storeys": 3,
-        "ground_floor_height_m": 3.9,
-        "floor_height_m": 3.1,
-        "height_m": 13,
+        "storeys": 2,
+        "ground_floor_height_m": 4.4,
+        "floor_height_m": 4.2,
+        "height_m": 9.4,
         "basis_front": "measured",
         "basis_depth": "estimated",
-        "basis_height": "measured",
+        "basis_height": "estimated",
         "draw": {
           "model": true
         },

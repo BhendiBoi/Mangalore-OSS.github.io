@@ -60,6 +60,7 @@ Begin with a copy of `templates/place/`. It is a small invented street that show
 
 - The line runs where the traffic parts, or along the divider. Left and right are seen in the direction in which you drew it.
 - `line_heights_m` has one number for every point of the line.
+- A flyover, a bridge or a ramp is a road with a `level`, a `structure` and, for a bridge, a `clearance_m`: [FLYOVERS.md](FLYOVERS.md).
 - Start a new piece where the width or the surface changes.
 
 ### Things beside the road

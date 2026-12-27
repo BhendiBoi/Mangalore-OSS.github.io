@@ -3,10 +3,10 @@
 import DATA from './streets.json' with { type: 'json' };
 import { Road } from '../route/road.js';
 
-const make = (o) => new Road({ id: o.id, name: o.name, pts: o.p.map(([e, n]) => [e, n, 0]), left: o.w[0], right: o.w[1], mid: o.m || 0 });
+const make = (o) => new Road({ id: o.id, name: o.name, pts: o.p.map(([e, n]) => [e, n, 0]), left: o.w[0], right: o.w[1], mid: o.m || 0, level: o.l || 0, bridge: !!o.b, oneway: !!o.o });
 export const STREETS = DATA.roads.map((o) => ({ ...o, R: make(o) })), WAYS = DATA.ways.map((o) => ({ ...o, R: make(o) }));
 /** Names for the map, the lonely ones first: where names meet, the first one is written. */
-export const AREAS = DATA.areas;
+export const AREAS = DATA.areas, /** and for the flyovers, seen from close by */ OVER = DATA.over;
 
 /** What one may do on a piece of street, and the one line that says so.
  *  open: walk and drive. foot: walk. look: built, but closed: only to look at. away: open on a computer, not on this phone. none: not built. */
@@ -26,13 +26,16 @@ export function pieces(phone = false) {
 /** The point of a piece nearest to e, n: { q, s, e, n, h, d }. */
 export function nearest(q, e, n) { const s = Math.max(q.a, Math.min(q.b, q.R.near(e, n).s)), [E, N, , h] = q.R.at(s); return { q, s, e: E, n: N, h, d: Math.hypot(E - e, N - n) }; }
 
+/** Where a bridge goes over a street, or a street under a bridge, and both can be entered: the other one of the two, as nearest() gives it, or null. P: pieces(). */
+export function other(a, P) { if (a.q.state !== 'open' || !a.q.R || (a.q.R.level && !a.q.R.bridge)) return null; let b = null; for (const q of P) { if (q.state !== 'open' || q.way || !!q.R.level === !!a.q.R.level || (q.R.level && !q.R.bridge)) continue; const c = nearest(q, a.e, a.n); if (c.d < 16 && (!b || c.d < b.d)) b = c; } return b; }
+
 /** Places to stand at, the best one first: on the road, on the left side, looking along it the way that is closest to `turn`. kind: 'walk' or a vehicle. Who only looks stands in the same place as who walks. */
 export function* stands({ q, s }, kind = 'walk', turn = 0) {
-  const { R } = q, how = q.state === 'look' ? 'look' : q.state === 'foot' ? 'walk' : kind, h0 = R.at(s)[3], dir = Math.cos(h0 - turn) >= 0 ? 1 : -1, W = dir > 0 ? R.left : R.right, m = R.mid / 2;
+  const { R } = q, how = q.state === 'look' ? 'look' : q.state === 'foot' ? 'walk' : kind, h0 = R.at(s)[3], dir = R.oneway || Math.cos(h0 - turn) >= 0 ? 1 : -1, W = dir > 0 ? R.left : R.right, m = R.mid / 2;
   const across = how === 'walk' || how === 'look' ? [Math.max(W / 2, W - 1), (W + m) / 2, m + 0.8] : [(W + m) / 2, m + (W - m) * 0.4, m + (W - m) * 0.6, m + (W - m) * 0.3];
-  for (let d = 0; d <= 90; d += 3) for (const g of d ? [d * dir, -d * dir] : [0]) { const t = s + g; if (t < q.a || t > q.b) continue; for (const x of across) { const [e, n, , h] = R.at(t, -x * dir); yield { e: +e.toFixed(2), n: +n.toFixed(2), h: +Math.atan2(Math.sin(h + (dir < 0 ? Math.PI : 0)), Math.cos(h + (dir < 0 ? Math.PI : 0))).toFixed(3), kind: how }; } }
+  for (let d = 0; d <= 90; d += 3) for (const g of d ? [d * dir, -d * dir] : [0]) { const t = s + g; if (t < q.a || t > q.b) continue; for (const x of across) { const [e, n, , h] = R.at(t, -x * dir); yield { e: +e.toFixed(2), n: +n.toFixed(2), h: +Math.atan2(Math.sin(h + (dir < 0 ? Math.PI : 0)), Math.cos(h + (dir < 0 ? Math.PI : 0))).toFixed(3), kind: how, ...(R.level && { level: R.level }) }; } }
 }
 /** Over the street a little way behind that place: from here the picture comes down. up and back in metres. */
 export function above({ q, s }, h, back = 40) { const dir = Math.cos(q.R.at(s)[3] - h) >= 0 ? 1 : -1, t = s - back * dir, c = Math.max(0, Math.min(q.R.length, t)), [e, n] = q.R.at(c), more = Math.abs(t - c); return { e: e - Math.sin(h) * more, n: n - Math.cos(h) * more }; }
-/** What the address says about a place, as `?at=` takes it. */
-export const address = (p) => [p.e.toFixed(1), p.n.toFixed(1), p.h.toFixed(2), p.kind].join('_');
+/** What the address says about a place, as `?at=` takes it. A fifth part says that it is on a flyover; without one it is the ground. */
+export const address = (p) => [p.e.toFixed(1), p.n.toFixed(1), p.h.toFixed(2), p.kind, ...(p.level ? [p.level] : [])].join('_');

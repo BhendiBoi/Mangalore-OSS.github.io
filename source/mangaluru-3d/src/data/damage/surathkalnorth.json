@@ -1,0 +1,380 @@
+[
+  {
+    "id": "surathkalnorth-1",
+    "kind": "no-footpath",
+    "what": "West side, 2358 to 2368 m north of Honnakatte junction: no footpath, people walk on the paved yards beside the road",
+    "lon": 74.8006459,
+    "lat": 12.9886371,
+    "to": [
+      74.8006183,
+      12.9887233
+    ],
+    "length_m": 10.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EWhhcjjnTsAUXL0RQoydgg&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-2",
+    "kind": "no-footpath",
+    "what": "West side, 2371 to 2409 m north of Honnakatte junction: no footpath, people walk on the paved yards before the shops beside the road",
+    "lon": 74.8006101,
+    "lat": 12.9887492,
+    "to": [
+      74.8005004,
+      12.9890707
+    ],
+    "length_m": 37.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZAwFst4kumm5fzXTP6NENg&heading=250&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-3",
+    "kind": "no-footpath",
+    "what": "West side, 2413 to 2440 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.8004878,
+    "lat": 12.9891047,
+    "to": [
+      74.8004007,
+      12.9893315
+    ],
+    "length_m": 26.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rWgt08VoKqgg_4U1f_VkKA&heading=250&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-4",
+    "kind": "no-footpath",
+    "what": "West side, 2440 to 2516 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the paving before the shops beside the road",
+    "lon": 74.8004007,
+    "lat": 12.9893315,
+    "to": [
+      74.8002695,
+      12.9896468
+    ],
+    "length_m": 37.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7l4BA-GoUJtjNz4QVCdmzg&heading=249&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-5",
+    "kind": "no-footpath",
+    "what": "West side, 2440 to 2516 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the paving before the shops beside the road",
+    "lon": 74.8002695,
+    "lat": 12.9896468,
+    "to": [
+      74.8001334,
+      12.9899637
+    ],
+    "length_m": 38.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7l4BA-GoUJtjNz4QVCdmzg&heading=249&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-6",
+    "kind": "no-footpath",
+    "what": "West side, 2520 to 2586 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the open square beside the road",
+    "lon": 74.8001192,
+    "lat": 12.9899971,
+    "to": [
+      74.8000038,
+      12.9902751
+    ],
+    "length_m": 33.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uMpAal7IRFiO_znWw3u3xw&heading=250&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-7",
+    "kind": "no-footpath",
+    "what": "West side, 2520 to 2586 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the open square beside the road",
+    "lon": 74.8000038,
+    "lat": 12.9902751,
+    "to": [
+      74.7998948,
+      12.9905566
+    ],
+    "length_m": 33.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uMpAal7IRFiO_znWw3u3xw&heading=250&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-8",
+    "kind": "no-footpath",
+    "what": "West side, 2586 to 2604 m north of Honnakatte junction: no footpath, people walk on the earth beside the road",
+    "lon": 74.7998948,
+    "lat": 12.9905566,
+    "to": [
+      74.7998391,
+      12.9907117
+    ],
+    "length_m": 18.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yF5OF2lDqhjgZyIkmG_Odg&heading=252&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-9",
+    "kind": "no-footpath",
+    "what": "West side, 2604 to 2668 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7997972,
+    "lat": 12.9906977,
+    "to": [
+      74.799705,
+      12.990978
+    ],
+    "length_m": 32.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HX8E2M6tnflpAXJqF3BZRw&heading=254&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-10",
+    "kind": "no-footpath",
+    "what": "West side, 2604 to 2668 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.799705,
+    "lat": 12.990978,
+    "to": [
+      74.7996231,
+      12.9912611
+    ],
+    "length_m": 32.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HX8E2M6tnflpAXJqF3BZRw&heading=254&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-11",
+    "kind": "no-footpath",
+    "what": "West side, 2668 to 2744 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road and its earth shoulder",
+    "lon": 74.7996231,
+    "lat": 12.9912611,
+    "to": [
+      74.7995391,
+      12.9915992
+    ],
+    "length_m": 38.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cp_0j3ocONSIPGU-7rQpsA&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-12",
+    "kind": "no-footpath",
+    "what": "West side, 2668 to 2744 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road and its earth shoulder",
+    "lon": 74.7995391,
+    "lat": 12.9915992,
+    "to": [
+      74.7994664,
+      12.9919388
+    ],
+    "length_m": 38.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cp_0j3ocONSIPGU-7rQpsA&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-13",
+    "kind": "no-footpath",
+    "what": "West side, 2776 to 2858 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road and its earth shoulder",
+    "lon": 74.7994114,
+    "lat": 12.992225,
+    "to": [
+      74.7993431,
+      12.9925887
+    ],
+    "length_m": 40.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U-c2Akv43II_4RBzki2LlA&heading=259&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-14",
+    "kind": "no-footpath",
+    "what": "West side, 2776 to 2858 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road and its earth shoulder",
+    "lon": 74.7993431,
+    "lat": 12.9925887,
+    "to": [
+      74.7992685,
+      12.9929484
+    ],
+    "length_m": 40.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U-c2Akv43II_4RBzki2LlA&heading=259&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-15",
+    "kind": "no-footpath",
+    "what": "East side, 2358 to 2398 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.8009044,
+    "lat": 12.9887166,
+    "to": [
+      74.8007891,
+      12.9890651
+    ],
+    "length_m": 40.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y06Uv6vNsmGIWPui9k73TA&heading=70&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-16",
+    "kind": "no-footpath",
+    "what": "East side, 2482 to 2520 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.8005047,
+    "lat": 12.9897834,
+    "to": [
+      74.8003692,
+      12.9900994
+    ],
+    "length_m": 37.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r_o_scA7yDpAGfqJEc9XaQ&heading=69&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-17",
+    "kind": "no-footpath",
+    "what": "East side, 2520 to 2554 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.8003692,
+    "lat": 12.9900994,
+    "to": [
+      74.8002525,
+      12.990381
+    ],
+    "length_m": 33.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BVcszYnO6OHw342GbYraQg&heading=70&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-18",
+    "kind": "no-footpath",
+    "what": "East side, 2670 to 2756 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.7999235,
+    "lat": 12.9913563,
+    "to": [
+      74.7998323,
+      12.9917289
+    ],
+    "length_m": 42.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OUw-ZN5H28wdHK-P_B62Sg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-19",
+    "kind": "no-footpath",
+    "what": "East side, 2670 to 2756 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7998323,
+    "lat": 12.9917289,
+    "to": [
+      74.7997549,
+      12.9921043
+    ],
+    "length_m": 42.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OUw-ZN5H28wdHK-P_B62Sg&heading=77&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-20",
+    "kind": "no-footpath",
+    "what": "East side, 2756 to 2804 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7997549,
+    "lat": 12.9921043,
+    "to": [
+      74.7996748,
+      12.9925299
+    ],
+    "length_m": 47.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OdCDQ7qU2ScJZn6wrg80jQ&heading=79&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "surathkalnorth-21",
+    "kind": "no-footpath",
+    "what": "East side, 2836 to 2858 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7996188,
+    "lat": 12.9928168,
+    "to": [
+      74.7995764,
+      12.9930139
+    ],
+    "length_m": 22.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eVmnJv5rxrzF3Qvlec_jPg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
