@@ -76,10 +76,14 @@ The model alone does not get work in. For a 3D place, also send:
 
 1. Every value says where it comes from, when it was looked at, and whether it is measured or estimated. Never fill a gap with a guess that looks like a fact.
 2. Invented things stay in the game. They never go into `data/mangaluru-3d/layers/`.
-3. No names, faces, phone numbers or number plates of private people. No insides of schools, offices or homes unless they agreed.
+3. No names, faces, phone numbers or number plates of private people. We map buildings from outside. The inside only of shared public places, such as a mall, or where the owner agreed.
 4. No copied photos, videos or map pictures, only links to them. Do not let an agent collect data from Google Maps or Street View in bulk.
 5. One pull request for one street, one dataset or one change to the game.
 6. What you send goes out under the same MIT licence: sending it in means that you agree. Send only what is yours to give, and say so if a part has other terms.
+
+### Asking the city for data
+
+You may name Mangalore OSS when you write to a public office. You need no approval from us: write in your own name, as a contributor. The best first step is an RTI application, because the answer is official. The [RTI tracker](data/rti-tracker/README.md) has texts ready to copy and shows what was asked and what came back. [What we map, and how to ask](AGENTS.md#what-we-map-and-how-to-ask-the-city-for-data).
 
 ### How to send a pull request
 
@@ -145,6 +149,13 @@ Searchable public-safe extract of Mangaluru Smart City tender, project, work-ord
 - View: [`visualization/smart-city-tenders/`](visualization/smart-city-tenders/)
 - Data: [`data/smart-city-tenders/`](data/smart-city-tenders/)
 - Scope: selected public-record corpus around Mangaluru Smart City and related public works.
+
+### RTI tracker
+
+What we asked public offices under the Right to Information Act, when the answer is due, and what came back. People file the requests themselves.
+
+- Data: [`data/rti-tracker/`](data/rti-tracker/) · check: [`scripts/rti-tracker/`](scripts/rti-tracker/)
+- Scope: one request so far, ready but not filed.
 
 ### Place-name meanings
 
