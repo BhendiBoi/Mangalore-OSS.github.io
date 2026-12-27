@@ -15,6 +15,8 @@ const PATHS = makePaths(), along = (k, a, b) => { const P = PATHS[k], s0 = P.nea
 /** From the road on the ground before the ramp up over the flyover, in its middle. */
 const over = () => { const D = DECKS.all[0], R = road('surathkal-4'), o = [30, 37, 44, 51, 58].map((s) => R.at(s, 5.6).slice(0, 2)); for (let s = D.length - 3; s > 16; s -= 7) o.push(D.road.at(s, 0).slice(0, 2)); return o; };
 const highway = (side) => { const R = OPEN.map((o) => road(o.id)).filter((q) => q.name === 'NH 66' || (side < 0 && q.name.startsWith('NH 66, northbound'))), o = []; for (const q of R) for (let s = q === R[0] ? 14 : 4; s < q.length - (q === R.at(-1) ? 14 : 3); s += 7) o.push(q.at(s, side * (side < 0 ? q.left : q.right) / 2).slice(0, 2)); return o; };
+/** Round Temple Square: up its west side, along the north, down the east side, over the open ground at its south end and up again, then into Car Street as far as the barricades. */
+const square = () => { const line = (id, a, b, x = 0) => { const R = road(id), o = []; for (let s = a; s < Math.min(R.length, R.length + b); s += 6) o.push(R.at(s, x).slice(0, 2)); return o; }; return [...line('carstreetnorth-3', 20, -2), ...line('carstreetnorth-4', 3, 0), ...line('templesquare-1', 2, -2), ...line('templesquare-2', 3, -3), [-728.4, -636.5], ...line('templesquare-3', 6, -2), [-731.6, -680], [-739, -682.4], [-747, -681], [-750.6, -674], ...line('templesquare-1', 16, -6), ...line('templesquare-4', 5, -9)]; };
 // A bus turns into College Road as a bus must: out to the far side of the hill road first, then between the car at the west kerb (-47.2, -452.2) and the rickshaw across from it (-41.9, -452.6). There are 2.9 m between them, and a bus is 2.5 m wide.
 // The line for cars passes the middle of that parked car at 1.6 m; a bus on it had to drive through the car. [there, back]
 const REST = [[-35.4, -441], [-29.6, -433.4], [-18.8, -417.5], [-9, -406], [2, -404], [16, -406.5], [33, -410.5], [46, -417.5], [52.4, -426.6], [56.7, -435], [59.8, -441], [62.6, -446.6], [68.6, -458], [84, -474], [110, -470.5]], BUS = [[[-20, -467], [-28, -466], [-40, -470.5], [-47, -464], [-44.9, -452.6], [-40.3, -446.7], ...REST], [...[...REST].reverse(), [-43.4, -451], [-48.4, -457.6], [-48, -461.6], [-38, -465.4], [-20, -466]]];
@@ -31,6 +33,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Hampankatta: in from the lower Balmatta Road and into Mother Theresa Road', one: true, by: ['auto', 'car', 'bus'], at: [...along('heast', [-98, -727], [-215, -795]), ...along('htheresa', [-222, -802], [-206, -894])] },
   { name: 'Jail Road: from PVS Circle up MG Road and to the bend', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-331, 40], [-104, 250]) },
   { name: 'Jail Road: from the bend down to PVS Circle', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [-104, 245], [-327, 40]) },
+  { name: 'Jail Road: from the bend on to the junction before Pio Mall', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-120, 249], [12, 404]) },
+  { name: 'Jail Road: from the junction before Pio Mall back to the bend', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [16, 404], [-120, 244]) },
   { name: 'Maidan Road: from the clock tower to the junction and out to Hamilton Circle', one: true, by: ['auto', 'car', 'bus'], at: along('sbloop', [-606, -1191], [-893.6, -1530]) },
   { name: 'Maidan Road: down from Hampankatta', one: true, by: ['auto', 'car', 'bus'], at: along('hdown', [-507, -1151], [-561, -1326]) },
   { name: 'Maidan Road: Hamilton Circle and out to the south', one: true, by: ['auto', 'car'], at: along('sbdown', [-792, -1606], [-854, -1632]) },
@@ -39,6 +43,7 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Bejai: from the mall over Lalbagh Road and Bejai Kavoor Road to Kapikad', one: true, by: ['auto', 'car', 'bus'], at: along('gfs', [-404, 1138], [-381, 1944]) },
   { name: 'Bejai: from Kapikad down to the mall', one: true, by: ['auto', 'car', 'bus'], at: along('gft', [-374, 1944], [-396, 1140]) },
   // no traffic runs there: the middle of each carriageway, from barricade to barricade
+  { name: 'Temple Square: up Car Street Cross Road, round the great tree and out into Car Street', one: true, by: ['auto', 'car'], at: square() },
   { name: 'NH 66 at Surathkal, to the north', one: true, by: ['auto', 'car', 'bus'], at: highway(-1) },
   { name: 'NH 66 at Surathkal, back to the south', one: true, by: ['auto', 'car', 'bus'], at: highway(1).reverse() },
   { name: 'NH 66 at Surathkal: up the flyover, over it to its northern end and down again', by: ['auto', 'car', 'bus'], at: over() },

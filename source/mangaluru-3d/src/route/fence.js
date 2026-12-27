@@ -1,7 +1,7 @@
 // Which part of the city is finished and open to walk and drive in. One route, Bunts Hostel, KRR Road, Court Road, Bishop's House, City Centre, and the way round it: KRR Road on to PVS Circle and KS Rao Road past Inland Ornate. From City Centre it goes on to Hampankatta Junction and over Light House Hill back to Jyoti Circle.
-// Pure numbers. To open more, add a road here or move its end. from / to = metres along the road; shut = this end is closed by police barricades; own = the ground behind them belongs to the closed street alone, although it lies within the verge of another road; past = the next piece is closed so soon that this one would reach round its barricades: open no more than this many metres past its own end; cap = the same at both ends, for one that begins just behind a closed end.
+// Pure numbers. To open more, add a road here or move its end. from / to = metres along the road; shut = this end is closed by police barricades; own = the ground behind them belongs to the closed street alone, although it lies within the verge of another road; past = the next piece is closed so soon that this one would reach round its barricades: open no more than this many metres past its own end; cap = the same at both ends, for one that begins just behind a closed end; dice = this end took the place of another one further back: [where its own dice for the barricades begin, how often the old barricades had thrown], so that those of all other streets stand where they stood.
 import { road } from './roads.js';
-import { LAMPS_ALL } from '../places/index.js';
+import { LAMPS_ALL, BUILDINGS } from '../places/index.js';
 import { LEAN } from '../lean.js';
 import { eastOf } from '../places/balmatta.open.js';
 
@@ -12,8 +12,8 @@ const ALL = eastOf([
   { id: 'pvs-krr-1' }, { id: 'pvs-krr-2' }, { id: 'pvs-krr-3' }, { id: 'pvs-krr-4' }, { id: 'pvs-mg' }, { id: 'pvs-ksr' },
   // MG Road towards Lalbagh, open as far as its houses stand
   { id: 'pvs-mg-2' }, { id: 'pvs-mg-3' }, { id: 'pvs-mg-4' }, { id: 'pvs-mg-5' }, { id: 'pvs-mg-6' }, { id: 'pvs-mg-7' }, { id: 'pvs-mg-8' }, { id: 'pvs-mg-9' }, { id: 'pvs-mg-10' }, { id: 'pvs-mg-11' }, { id: 'pvs-mg-12' }, { id: 'pvs-mg-13' }, { id: 'pvs-mg-14', to: 34, shut: ['to'] },
-  // Jail Road to its bend by the institute
-  { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4', past: 11 }, { id: 'jail-5', to: 11, shut: ['to'] },
+  // Jail Road to its bend by the institute and on to the junction before Pio Mall
+  { id: 'pvs-jail' }, { id: 'jail-0' }, { id: 'jail-1' }, { id: 'jail-2' }, { id: 'jail-3' }, { id: 'jail-4' }, { id: 'jail-5' }, ...[1, 2, 3, 4, 5].map((i) => ({ id: `jailroadeast-${i}`, side: 6, ...(i === 5 ? { shut: ['to'], dice: [4000, 93] } : {}) })),
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern', to: 299, shut: ['to'] }, { id: 'pvs-lalbagh' },
   // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built, the same evening on to the north end of Kapikad. For computers
   { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', side: 6 }, ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kapikadnorth-${i}`, side: 6, ...(i === 6 ? { shut: ['to'] } : {}) })),
@@ -30,8 +30,8 @@ const ALL = eastOf([
   { id: 'sb-hamilton' }, { id: 'sb-circle-w', from: 8 }, { id: 'sb-southwest', to: 46, shut: ['to'] }, { id: 'sb-cross4' }, { id: 'sb-service' },
   // State Bank: Bunder Road from the clock tower to Rao and Rao Circle; 4th Cross Road and the road of the bus stand lead from it down to Hamilton Circle. The lanes to the market stay shut at their mouths. For computers
   { id: 'sb-bunder' }, { id: 'sb-rao' }, { id: 'sb-west', to: 30, shut: ['to'] }, { id: 'sb-nellikai', to: 32, shut: ['to'] }, { id: 'sb-cross3', to: 34, shut: ['to'] }, { id: 'sb-central', to: 26, shut: ['to'] },
-  // Car Street Cross Road in the old town, from Central Market to Temple Square: a street of its own until the lanes of the market are opened, so one gets there over the map. No traffic. For computers
-  ...[['carstreetcross', 5], ['carstreetnorth', 4]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}`, side: 6, ...(name === 'carstreetcross' && !i ? { shut: ['from'] } : name === 'carstreetnorth' && i === k - 1 ? { shut: ['to'] } : {}) }))),
+  // Car Street Cross Road in the old town, from Central Market to Temple Square, and round the square as far as the mouth of Car Street: a street of its own until the lanes of the market are opened, so one gets there over the map. No traffic. For computers
+  ...[['carstreetcross', 5], ['carstreetnorth', 4]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}`, side: 6, ...(name === 'carstreetcross' && !i ? { shut: ['from'] } : {}) }))), ...[1, 2, 3, 4].map((i) => ({ id: `templesquare-${i}`, side: i % 2 ? 8 : 6 /* the roads west and east of the great tree: so far that the open square between them is one piece */, ...(i === 4 ? { shut: ['to'], dice: [5000, 28] } : {}) })),
   // From Balmatta Road down Milagres Cross Road to Mother Theresa Road, and along that from the junction to just past this corner. For computers
   { id: 'hampan-milagres', side: 4 }, { id: 'hampan-theresa2', to: 118, shut: ['to'], side: 6 },
   // Surathkal: NH 66 from Honnakatte junction to the north, a street of its own far from the others. No traffic drives there yet, and its walls are not in the files of scripts/bake-walls.mjs: src/main.js reads them from the street itself. For computers
@@ -40,13 +40,13 @@ const ALL = eastOf([
   ...[{ id: 'surathkalnorth-flyover1', shut: ['from'] }, { id: 'surathkalnorth-flyover2' }, { id: 'surathkal-flyover1' }, { id: 'surathkal-flyover2' }].filter((o) => road(o.id)).map((o) => ({ ...o, side: 0 })),
 ]);
 /** Phones keep to the one route for now, Bunts Hostel, Court Road, City Centre: KRR Road ends just past the mouth of Court Road, KS Rao Road by Bishop's House. PVS Circle and Inland Ornate are for computers (decided on 2026-12-23, until a phone has shown that it can carry both). */
-const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(carstreet|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
+const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(carstreet|templesquare|honnakatte|hosabettu|regentpark|iddya|surathkal|pvs|lalbaghbejai|bejai|kapikad|jail|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
 /** What is open on phones, whatever this page runs on: the map of the whole city says so (scripts/bake-mapgo.mjs). */
 export const ON_PHONES = ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })); const ONE = LEAN.on ? ON_PHONES : null;
 export const OPEN = ONE || ALL;
 /** Is this place left out on phones? */
 export const beyond = (e, n) => !!ONE && room(e, n, true) < -25;
-const R = OPEN.map((o) => { const r = road(o.id), a = o.from ?? 0, b = o.to ?? r.length, x = r.line.map((p) => p[0]), y = r.line.map((p) => p[1]); return { r, a, b, sa: !!o.shut?.includes('from'), sb: !!o.shut?.includes('to'), past: o.past, cap: o.cap ?? 1e9, most: o.side ?? 99, level: r.level || 0, w: Math.max(r.left, r.right), box: [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] }; });
+const R = OPEN.map((o) => { const r = road(o.id), a = o.from ?? 0, b = o.to ?? r.length, x = r.line.map((p) => p[0]), y = r.line.map((p) => p[1]); return { r, a, b, sa: !!o.shut?.includes('from'), sb: !!o.shut?.includes('to'), dice: o.dice, past: o.past, cap: o.cap ?? 1e9, most: o.side ?? 99, level: r.level || 0, w: Math.max(r.left, r.right), box: [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] }; });
 /** Closed streets marked `own` above: how far their ground reaches to each side. */
 const OWN = R.filter((_, i) => OPEN[i].own).map((q) => ({ ...q, half: q.w + 1.4 }));
 /** At least this far is a point from the middle of a road whose line lies inside this box. */
@@ -120,15 +120,17 @@ export function backFar(e, n, ok, level = 0) {
   for (let d = 0; d < 60; d += 4) for (const g of d ? [-d, d] : [0]) { const s = q.s + g; if (s < 3 || s > r.length - 3) continue; const p = r.at(s, x), h = p[3] + (x > 0 ? Math.PI : 0); const y = level ? p[2] : undefined; if (room(p[0], p[1], 'bus', null, level) > 1 && ok(p[0], p[1], h, y)) return { e: p[0], n: p[1], h, ...(level && { y }) }; } return null;
 }
 /** Where each closed end lies: {R, s, out}, R.level for one on a flyover; out = 1 if the closed side is further along the road, -1 if it is back towards its start. */
-export const CLOSED = R.flatMap(({ r, a, b, sa, sb }) => [...(sa ? [{ R: r, s: a, out: -1 }] : []), ...(sb ? [{ R: r, s: b, out: 1 }] : [])]);
+export const CLOSED = R.flatMap(({ r, a, b, sa, sb, dice }) => [...(sa ? [{ R: r, s: a, out: -1, dice }] : []), ...(sb ? [{ R: r, s: b, out: 1, dice }] : [])]);
 /** Where a way for feet goes through a closed end: metres to the right of the middle of the road, or null. There the barricades leave a gap for one person, too narrow for anything on three or four wheels. */
 const footGap = (r, s) => { for (const { pts } of WALKS) for (let i = 1; i < pts.length; i++) { const [a, b] = pts[i - 1], x = pts[i][0] - a, y = pts[i][1] - b, L = Math.hypot(x, y); for (let q = 0; q < L; q += 0.5) { const o = r.near(a + x * q / L, b + y * q / L); if (Math.abs(o.s - s) < 0.4 && o.d < (o.r > 0 ? r.right : r.left)) return o.r; } } return null; };
+/** Does this place lie in a house? Asked only for ends with a dice of their own: at the older ones everything stays where it stands. */
+const housed = (e, n) => BUILDINGS.some(({ p }) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; });
 /** Barricades across the closed ends, a little uneven, leaving the lanes of the passing traffic free. paths = the lines vehicles follow. */
 export function barriers(paths, busy = (e, n) => LAMPS_ALL.some((l) => Math.hypot(l.e - e, l.n - n) < 0.7)) {
   const P = Object.values(paths).flatMap((p) => p.p), out = []; let k = 0; const j = (a, b) => { k += 1; const f = Math.sin(k * 78.233) * 43758.5453; return a + (b - a) * (f - Math.floor(f)); };
-  for (const { R: r, s, out: o } of CLOSED) { const up = !!r.level, x0 = -r.left - (up ? 0 : 1.4), x1 = r.right + (up ? 0 : 1.4); /* on a flyover they stand between the parapets */ const near = P.filter(([e, n]) => { const c = r.at(s); return Math.hypot(e - c[0], n - c[1]) < 30; }); let gap = footGap(r, s);
+  for (const { R: r, s, out: o, dice } of CLOSED) { const kept = k; if (dice) k = dice[0]; const up = !!r.level, x0 = -r.left - (up ? 0 : 1.4), x1 = r.right + (up ? 0 : 1.4); /* on a flyover they stand between the parapets */ const near = P.filter(([e, n]) => { const c = r.at(s); return Math.hypot(e - c[0], n - c[1]) < 30; }); let gap = footGap(r, s);
     for (let x = x0; x < x1; x += 0.35) { const w = j(1.45, 1.75), at = s + j(-0.55, 0.55), c = r.at(Math.max(0, Math.min(r.length, at)), x + w / 2), yaw = c[3] + (o > 0 ? 0 : Math.PI) + j(-0.16, 0.16); // it faces the open side
       const u = [Math.cos(yaw), -Math.sin(yaw)], ends = [-w / 2, -w / 4, 0, w / 4, w / 2].map((t) => [c[0] + u[0] * t, c[1] + u[1] * t]);
-      if (ends.some(([e, n]) => near.some((q) => Math.hypot(q[0] - e, q[1] - n) < 2.15) || (!up && busy(e, n)))) continue; if (up && x + w > x1) break; out.push({ road: r.id, e: c[0], n: c[1], yaw, w, kind: out.length % 3, ...(up && { y: r.at(s)[2] }) }); const on = j(0.1, 0.7); x += w + on; if (gap !== null && x > gap - 0.6) { x += 0.9 - on; gap = null; } } }
+      if (ends.some(([e, n]) => near.some((q) => Math.hypot(q[0] - e, q[1] - n) < 2.15) || (!up && busy(e, n)) || (dice && housed(e, n)))) continue; if (up && x + w > x1) break; out.push({ road: r.id, e: c[0], n: c[1], yaw, w, kind: out.length % 3, ...(up && { y: r.at(s)[2] }) }); const on = j(0.1, 0.7); x += w + on; if (gap !== null && x > gap - 0.6) { x += 0.9 - on; gap = null; } } if (dice) k = kept + dice[1]; }
   return out;
 }

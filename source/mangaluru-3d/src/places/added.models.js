@@ -20,5 +20,7 @@ import * as surathkalnorth from './surathkalnorth/build.js';
 import * as jailroad from './jailroad/build.js';
 import * as carstreetcross from './carstreetcross/build.js';
 import * as carstreetnorth from './carstreetnorth/build.js';
+import * as jailroadeast from './jailroadeast/build.js';
+import * as templesquare from './templesquare/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...jailroad, ...carstreetcross, ...carstreetnorth };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare };

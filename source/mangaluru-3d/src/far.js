@@ -20,11 +20,13 @@ const KEPT = new Set();
 const terrainHeight = without(withHumps); // squares of 10 m: a hump would become a hill
 const SPAN = 800; export const farHeight = terrainHeight;
 const inPoly = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };
-/** Is this spot free of roads and modelled buildings, with some room around it? */
-const APRONS = PLACES.flatMap((p) => (p.areas || []).map((a) => a.p)), edge = (p, e, n) => { let d = 1e9; for (let i = 0; i < p.length; i++) { const a = p[i], b = p[(i + 1) % p.length], x = b[0] - a[0], y = b[1] - a[1], t = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))); d = Math.min(d, Math.hypot(a[0] + x * t - e, a[1] + y * t - n)); } return d; };
+/** Places marked `late` came when the guessed trees and blocks had long been strewn: they only take away what stands in them, so nothing moves anywhere else. Phones do not build them and keep what was there. */
+const LATE = new Set(PLACES.filter((p) => p.late).map((p) => p.id)), roadAt = (e, n, late) => around(e, n).find((q) => late || !LATE.has(q.R.place));
+/** Is this spot free of roads and modelled buildings, with some room around it? late: counting the places marked so too. */
+const APRONS = PLACES.flatMap((p) => (p.areas || []).map((a) => ({ p: a.p, late: LATE.has(p.id) }))), edge = (p, e, n) => { let d = 1e9; for (let i = 0; i < p.length; i++) { const a = p[i], b = p[(i + 1) % p.length], x = b[0] - a[0], y = b[1] - a[1], t = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))); d = Math.min(d, Math.hypot(a[0] + x * t - e, a[1] + y * t - n)); } return d; };
 const CLEAR = PLACES.flatMap((p) => p.clear || []); // [e, n, r]: ground surveyed tree by tree, so no guessed trees here
 const YARDS = DATA.open.map(({ p }) => { const P = []; for (let i = 0; i < p.length; i += 2) P.push([p[i] + SHIFT[0], p[i + 1] + SHIFT[1]]); return P; }); // open ground: no guessed trees on it
-const open = (e, n, m) => { const q = around(e, n)[0]; return !(q && q.gap < m + 1.5) && !APRONS.some((p) => inPoly(p, e, n)) && !BUILDINGS.some((b) => Math.hypot(b.p[0][0] - e, b.p[0][1] - n) < 120 && (inPoly(b.p, e, n) || edge(b.p, e, n) < m)); };
+const open = (e, n, m, late) => { const q = roadAt(e, n, late); return !(q && q.gap < m + 1.5) && !APRONS.some((a) => (late || !a.late) && inPoly(a.p, e, n)) && !BUILDINGS.some((b) => (late || !LATE.has(b.place)) && Math.hypot(b.p[0][0] - e, b.p[0][1] - n) < 120 && (inPoly(b.p, e, n) || edge(b.p, e, n) < m)); };
 
 function groundMap() { // one painted picture of the town: soil, green, roads
   const N = 2048 * LEAN.part, c = canvas(N), x = c.getContext('2d'), k = N / (SPAN * 2), X = (e) => (e + SPAN) * k, Y = (n) => (SPAN - n) * k; x.fillStyle = '#5d6340'; x.fillRect(0, 0, N, N);
@@ -91,8 +93,8 @@ export function farBlocks() {
   const chosen = [];
   for (const [i, b] of DATA.buildings.entries()) { if (b.north && LEAN.on) continue; const N = b.p.length / 2; let e = 0, n = 0; for (let i = 0; i < b.p.length; i += 2) { e += b.p[i] / N; n += b.p[i + 1] / N; }
     if (REPLACES.some(([x, y]) => Math.hypot(x - e, y - n) < 7)) continue; // modelled by hand
-    const o = { ...b, p: b.p.map((v, i) => v + SHIFT[i % 2]) }; e += SHIFT[0]; n += SHIFT[1]; if (BUILDINGS.some((q) => inPoly(q.p, e, n) || o.p.some((_, i) => i % 2 === 0 && inPoly(q.p, o.p[i], o.p[i + 1])))) continue; let clash = false; for (let i = 0; i < o.p.length && !clash; i += 2) { const q = around(o.p[i], o.p[i + 1])[0]; clash = q && q.gap < 1; } if (clash) continue;
-    const g = around(e, n)[0], d = g ? Math.max(0, g.gap) : 999; chosen.push(d < 60 ? i + 1 : -i - 1);
+    const o = { ...b, p: b.p.map((v, i) => v + SHIFT[i % 2]) }; e += SHIFT[0]; n += SHIFT[1]; if (BUILDINGS.some((q) => (!LEAN.on || !LATE.has(q.place)) && (inPoly(q.p, e, n) || o.p.some((_, i) => i % 2 === 0 && inPoly(q.p, o.p[i], o.p[i + 1]))))) continue; let clash = false; for (let i = 0; i < o.p.length && !clash; i += 2) { const q = roadAt(o.p[i], o.p[i + 1], !LEAN.on); clash = q && q.gap < 1; } if (clash) continue;
+    const g = roadAt(e, n, !LEAN.on), d = g ? Math.max(0, g.gap) : 999; chosen.push(d < 60 ? i + 1 : -i - 1);
   }
   return chosen;
 }
@@ -105,6 +107,7 @@ export function farTrees() {
   const T = { broad: [], fine: [], banyan: [], palm: [] }; for (let t = 0; t < 60000 && T.broad.length + T.fine.length + T.banyan.length + T.palm.length < 5200; t++) { const a = rr(0, 6.283), d = 60 + Math.pow(rnd(), 0.72) * 730, e = Math.cos(a) * d, n = Math.sin(a) * d; if ((e > -152 && e < 112 && n > -98 && n < 74) || CLEAR.some((c) => Math.hypot(c[0] - e, c[1] - n) < c[2]) || YARDS.some((p) => inPoly(p, e, n)) || !open(e, n, 4) || Math.abs(e) > 790 || Math.abs(n) > 790) continue; const hill = e > -260 && e < 130 && n < -60 && n > -330; if (!hill && rnd() < 0.45) continue; if (cell.has(key(e, n))) continue; mark(e, n, hill ? 2 : 4); const palm = rnd() < 0.3, k = palm ? 'palm' : pick(['broad', 'fine', 'banyan']), s = palm ? rr(12, 19) : rr(9, 17); T[k].push({ e, n, h: farHeight(e, n) - 0.4, s, c: rr(0.7, 1.15) }); }
   // a guessed tree never grows through a building whose front was looked up; taken out afterwards, so that all the others stay where they are
   { const B = DATA.buildings.filter((b) => b.rail || b.deck || b.crown).map((b) => { const P = []; for (let i = 0; i < b.p.length; i += 2) P.push([b.p[i] + SHIFT[0], b.p[i + 1] + SHIFT[1]]); return P; }), close = (t) => B.some((P) => inPoly(P, t.e, t.n) || P.some((p, i) => { const q = P[(i + 1) % P.length], u = q[0] - p[0], v = q[1] - p[1], z = Math.max(0, Math.min(1, ((t.e - p[0]) * u + (t.n - p[1]) * v) / (u * u + v * v || 1))); return Math.hypot(p[0] + u * z - t.e, p[1] + v * z - t.n) < 7; })); for (const k in T) T[k] = T[k].filter((t) => !close(t)); }
+  if (LATE.size && !LEAN.on) for (const k in T) T[k] = T[k].filter((t) => open(t.e, t.n, 4, true));
   /* and none where a place added later was looked through tree by tree; phones do not build it and keep theirs */ { const C = LEAN.on ? [] : PLACES.flatMap((p) => p.cleared || []); for (const k in T) T[k] = T[k].filter((t) => !C.some((c) => Math.hypot(c[0] - t.e, c[1] - t.n) < c[2])); }
   return T;
 }

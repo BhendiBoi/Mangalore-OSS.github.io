@@ -1,0 +1,4 @@
+[
+  {"id":"jailroadeast-1","kind":"no-footpath","what":"East side along the shaded yard: no footpath, trodden earth beside the road","lon":74.8444456,"lat":12.87826,"to":[74.8445302,12.878353],"length_m":14,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=uuJ-ZdhBJGFBE4et23_ClA&heading=135&pitch=0&fov=90","basis_position":"estimated"},
+  {"id":"jailroadeast-2","kind":"no-footpath","what":"East side at the junction with the small roundabout: no footpath, wide open concrete","lon":74.8451577,"lat":12.8792371,"to":[74.8452511,12.8796706],"length_m":49,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-27","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=GjMKAKaqA8RDi0-_NbXp1A&heading=90&pitch=0&fov=90","basis_position":"estimated"}
+]
