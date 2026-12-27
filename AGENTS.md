@@ -32,7 +32,7 @@ Only one wrong value, one missing lamp, one traffic count? Then you need no 3D: 
 5. Do not change `visualization/mangaluru-3d/` or `visualization/state-bank/`. We build these pages from the code.
 6. One pull request for one street, one dataset, or one change to the game.
 7. No new packages. If you believe one is needed, ask in an issue first.
-8. What you send goes out under the [MIT licence](LICENSE). Send only what is yours to give.
+8. What you send goes out under the [MIT licence](LICENSE). **Sending it in means that you agree;** the box in the pull request is ticked already. Send only what is yours to give, and write which part has other terms, if there is one.
 
 ## Set up
 
