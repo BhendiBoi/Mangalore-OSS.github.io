@@ -1,0 +1,392 @@
+[
+  {
+    "id": "thadambail-1",
+    "kind": "no-footpath",
+    "what": "West side, 3,358 to 3,420 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7982768,
+    "lat": 12.9973593,
+    "to": [
+      74.7982138,
+      12.9976326
+    ],
+    "length_m": 31.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N7Zq1ugEaj5K-UnQDNoftA&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-2",
+    "kind": "no-footpath",
+    "what": "West side, 3,358 to 3,420 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7982138,
+    "lat": 12.9976326,
+    "to": [
+      74.7981459,
+      12.9978991
+    ],
+    "length_m": 30.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N7Zq1ugEaj5K-UnQDNoftA&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-3",
+    "kind": "no-footpath",
+    "what": "West side, 3,420 to 3,510 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7981459,
+    "lat": 12.9978991,
+    "to": [
+      74.7980271,
+      12.9982711
+    ],
+    "length_m": 43.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aUugpRXEPXMAySwD6ZggVg&heading=249&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-4",
+    "kind": "no-footpath",
+    "what": "West side, 3,420 to 3,510 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7980271,
+    "lat": 12.9982711,
+    "to": [
+      74.7978611,
+      12.9986246
+    ],
+    "length_m": 43.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aUugpRXEPXMAySwD6ZggVg&heading=249&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-5",
+    "kind": "no-footpath",
+    "what": "West side, 3,536 to 3,600 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7977427,
+    "lat": 12.9988076,
+    "to": [
+      74.7975716,
+      12.9990231
+    ],
+    "length_m": 30.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iR5ZcQu2GBbNj0YT3d6SjA&heading=229&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-6",
+    "kind": "no-footpath",
+    "what": "West side, 3,536 to 3,600 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7975716,
+    "lat": 12.9990231,
+    "to": [
+      74.7973778,
+      12.999227
+    ],
+    "length_m": 30.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iR5ZcQu2GBbNj0YT3d6SjA&heading=229&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-7",
+    "kind": "no-footpath",
+    "what": "West side, 3,614 to 3,642 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.797288,
+    "lat": 12.9993151,
+    "to": [
+      74.7971048,
+      12.9994917
+    ],
+    "length_m": 27.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kv0T0mDKfe229vi4yFbhkw&heading=224&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-8",
+    "kind": "no-footpath",
+    "what": "West side, 3,677 to 3,695 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7968749,
+    "lat": 12.9997054,
+    "to": [
+      74.7967535,
+      12.9998109
+    ],
+    "length_m": 17.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sZbG93ip6S2kfK2XHXCrjw&heading=221&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-9",
+    "kind": "no-footpath",
+    "what": "West side, 3,745 to 3,806 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the old road",
+    "lon": 74.7964018,
+    "lat": 13.0001183,
+    "to": [
+      74.7961987,
+      13.0003343
+    ],
+    "length_m": 32.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tLBQea9KSpBUJvpwjoWO5Q&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-10",
+    "kind": "no-footpath",
+    "what": "West side, 3,745 to 3,806 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the old road",
+    "lon": 74.7961987,
+    "lat": 13.0003343,
+    "to": [
+      74.7960221,
+      13.0005743
+    ],
+    "length_m": 32.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tLBQea9KSpBUJvpwjoWO5Q&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-11",
+    "kind": "no-footpath",
+    "what": "West side, 3,845 to 3,858 m north of Honnakatte junction: no footpath, people walk on the old road",
+    "lon": 74.7958452,
+    "lat": 13.0008994,
+    "to": [
+      74.7957945,
+      13.0010107
+    ],
+    "length_m": 13.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QYSs7sNdHvXdluDFVOR_5w&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-12",
+    "kind": "no-footpath",
+    "what": "East side, 3,358 to 3,470 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.7985941,
+    "lat": 12.9974332,
+    "to": [
+      74.7984755,
+      12.9979284
+    ],
+    "length_m": 56.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_0ByszG9yYLwN-VnPP8CYQ&heading=74&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-13",
+    "kind": "no-footpath",
+    "what": "East side, 3,358 to 3,470 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7984755,
+    "lat": 12.9979284,
+    "to": [
+      74.7983131,
+      12.9984314
+    ],
+    "length_m": 58.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_0ByszG9yYLwN-VnPP8CYQ&heading=74&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-14",
+    "kind": "no-footpath",
+    "what": "East side, 3,470 to 3,558 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.7983131,
+    "lat": 12.9984314,
+    "to": [
+      74.7981253,
+      12.9988156
+    ],
+    "length_m": 47.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s72aWzunjspNOAVQqLVo_w&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-15",
+    "kind": "no-footpath",
+    "what": "East side, 3,470 to 3,558 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7981253,
+    "lat": 12.9988156,
+    "to": [
+      74.7978833,
+      12.999157
+    ],
+    "length_m": 46.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s72aWzunjspNOAVQqLVo_w&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-16",
+    "kind": "no-footpath",
+    "what": "East side, 3,595 to 3,656 m north of Honnakatte junction, part 1 of 2: no footpath, people walk on the service road",
+    "lon": 74.7976421,
+    "lat": 12.99942,
+    "to": [
+      74.7974413,
+      12.9996162
+    ],
+    "length_m": 30.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n743nwrFm810mie9h7vyGQ&heading=44&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-17",
+    "kind": "no-footpath",
+    "what": "East side, 3,595 to 3,656 m north of Honnakatte junction, part 2 of 2: no footpath, people walk on the service road",
+    "lon": 74.7974413,
+    "lat": 12.9996162,
+    "to": [
+      74.7972376,
+      12.9998111
+    ],
+    "length_m": 30.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n743nwrFm810mie9h7vyGQ&heading=44&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-18",
+    "kind": "no-footpath",
+    "what": "East side, 3,690 to 3,710 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7970012,
+    "lat": 13.000024,
+    "to": [
+      74.796861,
+      13.0001421
+    ],
+    "length_m": 20.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fOv135EtVjp15wI4H5QwAQ&heading=41&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-19",
+    "kind": "no-footpath",
+    "what": "East side, 3,727 to 3,782 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.7967454,
+    "lat": 13.0002408,
+    "to": [
+      74.7964162,
+      13.0005799
+    ],
+    "length_m": 51.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2H7BtzJkEbNZSI7dR51RYw&heading=48&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-20",
+    "kind": "no-footpath",
+    "what": "East side, 3,800 to 3,858 m north of Honnakatte junction: no footpath, people walk on the service road",
+    "lon": 74.796326,
+    "lat": 13.0007026,
+    "to": [
+      74.7960942,
+      13.001137
+    ],
+    "length_m": 54.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1pIhEsWYzftiNYTEDKUwGQ&heading=55&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-21",
+    "kind": "broken-surface",
+    "what": "Edge of the southbound carriageway at the opening of the rail before the flats: asphalt broken off, loose stones",
+    "lon": 74.7977882,
+    "lat": 12.9991588,
+    "length_m": 4,
+    "width_m": 1.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uta6fopvW9U3ZsQmHdjGfA&heading=49&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thadambail-22",
+    "kind": "broken-surface",
+    "what": "Edge of the northbound carriageway at the opening beside the temple gate: rubble and earth",
+    "lon": 74.7977294,
+    "lat": 12.9989243,
+    "length_m": 4,
+    "width_m": 1.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aKUATxFx-K6IN9JiOZfZog&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

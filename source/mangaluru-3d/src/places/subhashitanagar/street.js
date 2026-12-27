@@ -34,7 +34,7 @@ export function withStreet(p) {
   /* The survey of heights ends 800 m from the middle of the city; see ../honnakatte/street.js. Beside the road the ground takes its height (flatL, flatR), further out it lies in steps along the road, behind the houses and trees. */
   const L = p.roads.filter((R) => /^subhashitanagar-\d$/.test(R.id)).flatMap((R) => R.pts);
   const rise = (s) => { const [e, n] = place(s, s < 2881 ? -5.6 : 0); let best = [1e9, 0]; for (let i = 1; i < L.length; i++) { const a = L[i - 1], b = L[i], x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((e - a[0]) * x + (n - a[1]) * y) / (x * x + y * y || 1))), d = Math.hypot(a[0] + x * u - e, a[1] + y * u - n); if (d < best[0]) best = [d, a[2] + (b[2] - a[2]) * u]; } return best[1]; };
-  const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([3358, 3380, 3400, 3430, 3600, 3800, 4000, 4300], rise(3358))]; /* as far as one can see from the barricades */
+  const pads = [];
   for (let s = 2858; s < 3357.9;) { const q = Math.min(3358, s + 25); for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [q + 0.1, b], [q + 0.1, a]].map(([u, t]) => place(u, t)), h: rise((s + q) / 2) }); s = q; }
   return Object.assign(p, { marks, standing, pads, seed: 6606 /* parked vehicles: src/traffic.js */ });
 }
