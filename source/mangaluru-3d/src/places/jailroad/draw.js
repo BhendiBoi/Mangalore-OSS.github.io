@@ -20,9 +20,9 @@ const STANDING = [
   ['suv', -219.3, 236.4, 270, { color: '#eceded' }], ['suv', -213.7, 236.8, 90, { color: '#eceded' }], ['suv', -206.6, 237.2, 270, { color: '#2c2f33' }], ['scooter', -168.6, 239.35, 268, { i: 2 }],
   ['scooter', -153.6, 250, 66, { i: 3 }], ['bike', -151.5, 250.2, 48, { i: 4 }], ['hatch', -144.7, 250.42, 88, { color: '#1f2a3e' }], ['suv', -140.1, 250.68, 268, { color: '#eceded' }], ['van', -131.8, 251, 88, { color: '#7d8287' }],
 ];
-/** Pots with plants along the houses: [e, n, size, kind]. Read from J, K, L and M, each from one position: ESTIMATED, and like the vehicles only for the picture. A few more stood in the road at the kerb; they are left out, because traffic would drive through them. */
+/** Pots with plants along the houses: [e, n, size, kind]. Read from J, K, L and M, each from one position: ESTIMATED, and like the vehicles only for the picture. A few more stood in the road at the kerb; they are left out, because traffic would drive through them. So are two at -118.4 and -119.2: with the street lamp there they closed the footpath; the first of the row stands 0.3 m further east for the same reason. */
 const POTS = [
-  [-117.6, 239.3, 1, 'banana'], [-118.3, 238.95, 1, 'flower'], [-119.2, 238.9, 1, 'broad'], [-120, 239.2, 0.8, 'broad'], [-121.4, 239.1, 0.9, 'broad'], [-122.2, 239.2, 0.8, 'flower'], [-123.1, 239.1, 1, 'broad'], [-123.9, 239, 0.8, 'broad'], [-124.8, 239, 1.1, 'flower'], [-125.6, 238.8, 0.9, 'broad'],
+  [-117.3, 239.2, 0.8, 'banana'], [-120, 239.2, 0.8, 'broad'], [-121.4, 239.1, 0.9, 'broad'], [-122.2, 239.2, 0.8, 'flower'], [-123.1, 239.1, 1, 'broad'], [-123.9, 239, 0.8, 'broad'], [-124.8, 239, 1.1, 'flower'], [-125.6, 238.8, 0.9, 'broad'],
   [-131.6, 238.6, 1, 'flower'], [-132.4, 238.4, 0.7, 'broad'], [-133.4, 238.6, 1.5, 'fine'], [-134.6, 238.4, 0.8, 'broad'], [-135.7, 238.6, 0.9, 'flower'], [-136.8, 238.8, 0.9, 'broad'], [-137.7, 238.9, 0.8, 'broad'], [-138.9, 239, 1, 'broad'], [-140.4, 239, 0.8, 'flower'],
 ];
 /** Shrubs, by the strip they fill: from e to e, the line of the wall there, how deep, how many to a metre. The garden east of the bungalow is overgrown up to 3 m (A, C, D, E); the green beside the last two gates hangs over the footpath (N, O). Which kinds and how each stands is made up. */
