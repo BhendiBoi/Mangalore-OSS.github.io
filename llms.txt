@@ -28,7 +28,6 @@ If you were asked to help build or add something, read AGENTS.md first and to th
 - [Place-name meanings](https://mangalore-oss.github.io/visualization/place-name-meanings/): ([data](https://mangalore-oss.github.io/data/place-name-meanings/README.md))
 - [School bells and traffic](https://mangalore-oss.github.io/visualization/school-bell-timing/): can a school bell clear the road? ([data](https://mangalore-oss.github.io/data/school-bell-timing/README.md))
 - [Smart City tenders](https://mangalore-oss.github.io/visualization/smart-city-tenders/): tender records ([data](https://mangalore-oss.github.io/data/smart-city-tenders/README.md))
-- [RTI tracker](https://mangalore-oss.github.io/data/rti-tracker/README.md): what was asked under the Right to Information Act and what came back
 - [Mangalore in the news](https://mangalore-oss.github.io/visualization/mangalore-in-the-news/)
 
 ## Optional

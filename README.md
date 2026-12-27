@@ -83,7 +83,7 @@ The model alone does not get work in. For a 3D place, also send:
 
 ### Asking the city for data
 
-You may name Mangalore OSS when you write to a public office. You need no approval from us: write in your own name, as a contributor. The best first step is an RTI application, because the answer is official. The [RTI tracker](data/rti-tracker/README.md) has texts ready to copy and shows what was asked and what came back. [What we map, and how to ask](AGENTS.md#what-we-map-and-how-to-ask-the-city-for-data).
+You may name Mangalore OSS when you write to a public office. You need no approval from us: write in your own name, as a contributor. The best first step is an RTI application, because the answer is official. [What we map, and how to ask](AGENTS.md#what-we-map-and-how-to-ask-the-city-for-data).
 
 ### How to send a pull request
 
@@ -149,13 +149,6 @@ Searchable public-safe extract of Mangaluru Smart City tender, project, work-ord
 - View: [`visualization/smart-city-tenders/`](visualization/smart-city-tenders/)
 - Data: [`data/smart-city-tenders/`](data/smart-city-tenders/)
 - Scope: selected public-record corpus around Mangaluru Smart City and related public works.
-
-### RTI tracker
-
-What we asked public offices under the Right to Information Act, when the answer is due, and what came back. People file the requests themselves.
-
-- Data: [`data/rti-tracker/`](data/rti-tracker/) · check: [`scripts/rti-tracker/`](scripts/rti-tracker/)
-- Scope: one request so far, ready but not filed.
 
 ### Place-name meanings
 

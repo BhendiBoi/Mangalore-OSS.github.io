@@ -49,7 +49,6 @@ Only one wrong value, one missing lamp, one traffic count? Then you need no 3D: 
 
 **The best first step is an RTI application** (Right to Information Act, 2005). The answer is official and settles many questions at once: which data exists, who holds it, in which format, and what the contract says.
 
-- Look in the [RTI tracker](data/rti-tracker/README.md) first: what was asked already, texts ready to copy, and when answers are due. Note yours there too.
 - Any citizen of India can file one, in their own name. No reason has to be given.
 - The fee in Karnataka is about ₹10. The office normally has 30 days to answer. It may refuse some things, such as trade secrets of a company.
 - In Karnataka a request keeps to **one subject and normally 150 words**. If there are more subjects, the officer may answer only the first.
