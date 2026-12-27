@@ -1,0 +1,119 @@
+[
+  {
+    "id": "beachroad-s1",
+    "kind": "parking-place",
+    "road": "NITK Beach Road",
+    "what": "Left side on the place of red earth: cars, some with a sign of a driving school on the roof",
+    "lon": 74.793289,
+    "lat": 13.004754,
+    "to": [
+      74.7930426,
+      13.00465
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-s2",
+    "kind": "overhead-wires",
+    "road": "NITK Beach Road",
+    "what": "Right side, to the pole with the lamp",
+    "lon": 74.7937393,
+    "lat": 13.0051026,
+    "to": [
+      74.7929765,
+      13.0049118
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qtCfXQssYl8JWRafdLrsPg&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-s3",
+    "kind": "overhead-wires",
+    "road": "NITK Beach Road",
+    "what": "Right side, further on to the beach",
+    "lon": 74.7929765,
+    "lat": 13.0049118,
+    "to": [
+      74.7924518,
+      13.0047555
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-s4",
+    "kind": "advert",
+    "road": "NITK Beach Road",
+    "what": "Both sides: boards on posts",
+    "lon": 74.7927499,
+    "lat": 13.0047516,
+    "where": "own-frame",
+    "about": "notices",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=a_21mqOUVBLTjO_efWWrFg&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-s5",
+    "kind": "ground",
+    "road": "NITK Beach Road",
+    "what": "Both sides beside the road: red earth, part 1 from NH 66",
+    "lon": 74.7936249,
+    "lat": 13.0050063,
+    "to": [
+      74.793215,
+      13.0048961
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-s6",
+    "kind": "ground",
+    "road": "NITK Beach Road",
+    "what": "Both sides beside the road: red earth, part 2 from NH 66",
+    "lon": 74.793215,
+    "lat": 13.0048961,
+    "to": [
+      74.7928092,
+      13.0047805
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

@@ -1738,55 +1738,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            74.7938281,
-            13.0051267
-          ],
-          [
-            74.7937095,
-            13.0050891
-          ],
-          [
-            74.7935306,
-            13.0050371
-          ],
-          [
-            74.7933216,
-            13.004963
-          ]
-        ]
-      },
-      "properties": {
-        "layer": "roads",
-        "code_id": "nitkhostels-beach",
-        "name": "Road to the beach",
-        "kind": "lane",
-        "surface": "worn",
-        "width_left_m": 2.8,
-        "width_right_m": 2.8,
-        "line_heights_m": [
-          -6.64,
-          -6.66,
-          -6.7,
-          -6.72
-        ],
-        "basis_line": "measured",
-        "basis_width": "measured",
-        "basis_heights": "estimated",
-        "draw": {},
-        "seen": "yes",
-        "sources": [
-          "sv-w176",
-          "aerial-1"
-        ],
-        "note": "Red earth lies on it. What lies further along it was not seen; its course there is from the aerial picture."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             74.7931224,
             13.0065974
           ],
@@ -2454,29 +2405,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.7937488,
-          13.0050715
-        ]
-      },
-      "properties": {
-        "layer": "poles",
-        "kind": "line-pole",
-        "material": "steel",
-        "height_m": 7.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w176"
-        ],
-        "note": "Two thin poles"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           74.7932398,
           13.0057554
         ]
@@ -2992,28 +2920,6 @@
           "sv-e188"
         ],
         "note": "Dark"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.7936748,
-          13.0050347
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "fine",
-        "drawn_size": 1.43,
-        "height_m": 13,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w176"
-        ]
       }
     },
     {

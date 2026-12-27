@@ -1,0 +1,110 @@
+[
+  {
+    "id": "beachroad-1",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, left side as one leaves NH 66, 22 to 74 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7938542,
+    "lat": 13.005077,
+    "to": [
+      74.7933943,
+      13.0049421
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qtCfXQssYl8JWRafdLrsPg&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-2",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, left side as one leaves NH 66, 74 to 126 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7933943,
+    "lat": 13.0049421,
+    "to": [
+      74.7929321,
+      13.0048191
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qtCfXQssYl8JWRafdLrsPg&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-3",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, left side as one leaves NH 66, 126 to 178 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7929321,
+    "lat": 13.0048191,
+    "to": [
+      74.7924714,
+      13.0046876
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qtCfXQssYl8JWRafdLrsPg&heading=200&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-4",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, right side as one leaves NH 66, 22 to 74 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7938398,
+    "lat": 13.0051209,
+    "to": [
+      74.7933811,
+      13.0049863
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-5",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, right side as one leaves NH 66, 74 to 126 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7933811,
+    "lat": 13.0049863,
+    "to": [
+      74.7929184,
+      13.0048632
+    ],
+    "length_m": 52.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "beachroad-6",
+    "kind": "no-footpath",
+    "what": "NITK Beach Road, right side as one leaves NH 66, 126 to 178 m from it: no footpath, people walk on the edge of the road",
+    "lon": 74.7929184,
+    "lat": 13.0048632,
+    "to": [
+      74.7924586,
+      13.004732
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MgiCfWIXE7jfuoNiAqJ2Fw&heading=310&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
