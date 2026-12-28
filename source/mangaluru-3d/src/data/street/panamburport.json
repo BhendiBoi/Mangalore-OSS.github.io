@@ -1,0 +1,330 @@
+[
+  {
+    "id": "panamburport-s1",
+    "kind": "parking-place",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, under the conveyor bridge: lorries",
+    "lon": 74.8191587,
+    "lat": 12.9369347,
+    "to": [
+      74.8194191,
+      12.9368072
+    ],
+    "vehicles": "mixed",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g2hwRSloP8qV2u2vSwyFUA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s2",
+    "kind": "parking-place",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, before the wall of the works: loaded lorries",
+    "lon": 74.8195956,
+    "lat": 12.9364944,
+    "to": [
+      74.8200984,
+      12.9360899
+    ],
+    "vehicles": "mixed",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 10,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ppsim556ltPbbePdGpKFfA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s3",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, through the green land, part 1 from the north",
+    "lon": 74.8170393,
+    "lat": 12.9390567,
+    "to": [
+      74.8175439,
+      12.9386034
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IL0OQ3_GMbQZ8NA7pOQUeQ&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s4",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, through the green land, part 2 from the north",
+    "lon": 74.8175439,
+    "lat": 12.9386034,
+    "to": [
+      74.818045,
+      12.9381469
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IL0OQ3_GMbQZ8NA7pOQUeQ&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s5",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, through the green land, part 3 from the north",
+    "lon": 74.818045,
+    "lat": 12.9381469,
+    "to": [
+      74.8185426,
+      12.9376871
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IL0OQ3_GMbQZ8NA7pOQUeQ&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s6",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, through the green land, part 4 from the north",
+    "lon": 74.8185426,
+    "lat": 12.9376871,
+    "to": [
+      74.8190382,
+      12.9372233
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IL0OQ3_GMbQZ8NA7pOQUeQ&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s7",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, through the green land, part 5 from the north",
+    "lon": 74.8190382,
+    "lat": 12.9372233,
+    "to": [
+      74.81953,
+      12.9367626
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IL0OQ3_GMbQZ8NA7pOQUeQ&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s8",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, along the wall of the works, part 1 from the north",
+    "lon": 74.81953,
+    "lat": 12.9367626,
+    "to": [
+      74.8199581,
+      12.9363505
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ppsim556ltPbbePdGpKFfA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s9",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side, along the wall of the works, part 2 from the north",
+    "lon": 74.8199581,
+    "lat": 12.9363505,
+    "to": [
+      74.8203845,
+      12.9359312
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ppsim556ltPbbePdGpKFfA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s10",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side, high voltage behind the wall, part 1 from the north",
+    "lon": 74.8170934,
+    "lat": 12.938329,
+    "to": [
+      74.8175809,
+      12.9378725
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gSbV0w0oAtM58oUWUOTZPg&heading=224&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s11",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side, high voltage behind the wall, part 2 from the north",
+    "lon": 74.8175809,
+    "lat": 12.9378725,
+    "to": [
+      74.8180652,
+      12.9374121
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gSbV0w0oAtM58oUWUOTZPg&heading=224&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s12",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side, high voltage behind the wall, part 3 from the north",
+    "lon": 74.8180652,
+    "lat": 12.9374121,
+    "to": [
+      74.8185464,
+      12.9369501
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gSbV0w0oAtM58oUWUOTZPg&heading=224&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s13",
+    "kind": "advert",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side: a blue picture on a high board beside the gate",
+    "lon": 74.8183134,
+    "lat": 12.93723,
+    "where": "own-frame",
+    "about": "the works behind the wall",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=24B0pkIhgXMz6FOo3-ekAA&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s14",
+    "kind": "advert",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side: low boards beside the service road",
+    "lon": 74.8184107,
+    "lat": 12.937186,
+    "where": "own-frame",
+    "about": "notices",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gkgPMecZbbP-w4jIr04EQw&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s15",
+    "kind": "ground",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side beside the road, at the railway track, part 1 from the north",
+    "lon": 74.8189058,
+    "lat": 12.9371078,
+    "to": [
+      74.8192141,
+      12.9368036
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g2hwRSloP8qV2u2vSwyFUA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s16",
+    "kind": "ground",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "East side beside the road, at the railway track, part 2 from the north",
+    "lon": 74.8192141,
+    "lat": 12.9368036,
+    "to": [
+      74.8195239,
+      12.9365006
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g2hwRSloP8qV2u2vSwyFUA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburport-s17",
+    "kind": "ground",
+    "road": "NH 66, Panambur, conveyor bridge",
+    "what": "West side at the railway track: slabs and cracks",
+    "lon": 74.8190087,
+    "lat": 12.9366855,
+    "to": [
+      74.819322,
+      12.9363789
+    ],
+    "surface": "concrete",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUlVQ7f8HgGQxqf0oFCjcw&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
