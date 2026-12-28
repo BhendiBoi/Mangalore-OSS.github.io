@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fourthmile-x1",
+    "kind": "zebra-crossing",
+    "road": "NH 66, 4th Mile Bridge",
+    "what": "NH 66, 6906 m south of Honnakatte junction: white bars",
+    "lon": 74.8349652,
+    "lat": 12.9140931,
+    "to": [
+      74.8348074,
+      12.9140427
+    ],
+    "width_m": 3.4,
+    "bars": 16,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1h2J5Yr3t-2DGxuyS9-YlQ&heading=72&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  },
+  {
+    "id": "fourthmile-x2",
+    "kind": "zebra-crossing",
+    "road": "NH 66, 4th Mile Bridge",
+    "what": "NH 66, 6928 m south of Honnakatte junction: white bars",
+    "lon": 74.8350252,
+    "lat": 12.9139131,
+    "to": [
+      74.8348677,
+      12.9138618
+    ],
+    "width_m": 3.4,
+    "bars": 16,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1h2J5Yr3t-2DGxuyS9-YlQ&heading=72&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]
