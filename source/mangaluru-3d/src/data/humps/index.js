@@ -8,5 +8,6 @@ import hosabettu from './hosabettu.json' with { type: 'json' };
 import surathkal from './surathkal.json' with { type: 'json' };
 import subhashitanagar from './subhashitanagar.json' with { type: 'json' };
 import lcpairoad from './lcpairoad.json' with { type: 'json' };
+import honnakattesouth from './honnakattesouth.json' with { type: 'json' };
 /** All records; e, n: one end of the hump in metres, to: the other end, across the road. */
-export const HUMPS = [campus, bejaikapikad, bejaijunction, hosabettu, surathkal, subhashitanagar, lcpairoad].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });
+export const HUMPS = [campus, bejaikapikad, bejaijunction, hosabettu, surathkal, subhashitanagar, lcpairoad, honnakattesouth].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });

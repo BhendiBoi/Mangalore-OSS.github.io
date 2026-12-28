@@ -1,0 +1,350 @@
+[
+  {
+    "id": "panamburyard-s1",
+    "kind": "parking-place",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side, yard for lorries along the wall",
+    "lon": 74.8229101,
+    "lat": 12.9320671,
+    "to": [
+      74.8233528,
+      12.9314663
+    ],
+    "vehicles": "mixed",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 10,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=19hMUaqX1Ezhyld32_H3Mw&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s2",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 1 from the north",
+    "lon": 74.8232862,
+    "lat": 12.9323874,
+    "to": [
+      74.8237731,
+      12.9318025
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s3",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 2 from the north",
+    "lon": 74.8237731,
+    "lat": 12.9318025,
+    "to": [
+      74.8242585,
+      12.9312179
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s4",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 3 from the north",
+    "lon": 74.8242585,
+    "lat": 12.9312179,
+    "to": [
+      74.8247395,
+      12.9306271
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s5",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 4 from the north",
+    "lon": 74.8247395,
+    "lat": 12.9306271,
+    "to": [
+      74.8252137,
+      12.9300112
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s6",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 5 from the north",
+    "lon": 74.8252137,
+    "lat": 12.9300112,
+    "to": [
+      74.8256409,
+      12.929357
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s7",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side, through the bushes along the wall, part 6 from the north",
+    "lon": 74.8256409,
+    "lat": 12.929357,
+    "to": [
+      74.8260083,
+      12.9286706
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s8",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side, along the wall of the port, part 1 from the north",
+    "lon": 74.8228202,
+    "lat": 12.9320181,
+    "to": [
+      74.82315,
+      12.9315852
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yYHkzyGYpNYL0I6LV38z0g&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s9",
+    "kind": "overhead-wires",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side, along the wall of the port, part 2 from the north",
+    "lon": 74.82315,
+    "lat": 12.9315852,
+    "to": [
+      74.8234807,
+      12.9311498
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yYHkzyGYpNYL0I6LV38z0g&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s10",
+    "kind": "advert",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side: big board in the grass with a picture of a lorry",
+    "lon": 74.8241169,
+    "lat": 12.9306329,
+    "where": "own-frame",
+    "about": "the port",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fosxcno5JTmLkZTQoKfA6Q&heading=232&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s11",
+    "kind": "advert",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side: boards with colours of shipping lines on the boxes",
+    "lon": 74.8229698,
+    "lat": 12.9314443,
+    "where": "own-frame",
+    "about": "ships",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yYHkzyGYpNYL0I6LV38z0g&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s12",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side beside the road: earth, part 1 from the north",
+    "lon": 74.8231528,
+    "lat": 12.9322817,
+    "to": [
+      74.8236426,
+      12.9316812
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s13",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side beside the road: earth, part 2 from the north",
+    "lon": 74.8236426,
+    "lat": 12.9316812,
+    "to": [
+      74.8241313,
+      12.9310804
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s14",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side beside the road: earth, part 3 from the north",
+    "lon": 74.8241313,
+    "lat": 12.9310804,
+    "to": [
+      74.8246145,
+      12.9304738
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s15",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "East side beside the road: earth, part 4 from the north",
+    "lon": 74.8246145,
+    "lat": 12.9304738,
+    "to": [
+      74.8250813,
+      12.9298497
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O3rLF0RpE1eU_hrnqRxpAA&heading=52&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s16",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side beside the road: earth with tracks of wheels, part 1 from the north",
+    "lon": 74.8235601,
+    "lat": 12.9314434,
+    "to": [
+      74.8240115,
+      12.930888
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gPgRu09GAXtDkHl9vHE7-w&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s17",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side beside the road: earth with tracks of wheels, part 2 from the north",
+    "lon": 74.8240115,
+    "lat": 12.930888,
+    "to": [
+      74.8244567,
+      12.930328
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gPgRu09GAXtDkHl9vHE7-w&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panamburyard-s18",
+    "kind": "ground",
+    "road": "NH 66, Panambur, yard of the boxes",
+    "what": "West side beside the road: earth with tracks of wheels, part 3 from the north",
+    "lon": 74.8244567,
+    "lat": 12.930328,
+    "to": [
+      74.8248824,
+      12.9297603
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gPgRu09GAXtDkHl9vHE7-w&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

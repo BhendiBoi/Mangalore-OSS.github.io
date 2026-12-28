@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 635,
-  "lamp_heads": 1004,
-  "poles_with_two_heads": 369,
+  "poles": 920,
+  "lamp_heads": 1464,
+  "poles_with_two_heads": 544,
   "poles_whose_existence_is_a_guess": 106,
   "other_lights": {
    "floodlight": 89,
@@ -602,17 +602,17 @@
     "last_light_to_road_end_m": null
    },
    "NH 66": {
-    "poles": 174,
-    "heads": 348,
-    "lights_per_100_m": 3.25,
-    "spacing_median_m": 23.8,
+    "poles": 368,
+    "heads": 715,
+    "lights_per_100_m": 2.87,
+    "spacing_median_m": 30.4,
     "longest_dark_gap_m": 817.2,
     "longest_dark_gap_between": [
-     "mlr-light-0567",
-     "mlr-light-0628"
+     "mlr-light-0628",
+     "mlr-light-0567"
     ],
-    "road_start_to_first_light_m": 19,
-    "last_light_to_road_end_m": 22
+    "road_start_to_first_light_m": 22,
+    "last_light_to_road_end_m": 529.7
    },
    "Vidya Nagar Road": {
     "poles": 2,
@@ -1917,12 +1917,1039 @@
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": 4.2,
     "last_light_to_road_end_m": 7.6
+   },
+   "Drive south of the tile hall": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane north of the flats": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane south of the flats": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the white tower": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane at the grey block": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the bus shelter": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Path to the houses": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane at the rain tree": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the hall": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane at the blue shops": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane north of the school gate": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Track south of the marble yards": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane under the gate of the temple": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane to Gokula Nagara": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the hardware shop": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the society": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane between the closed shops and the family restaurant": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive to the yard of a dealer in lorries": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane under the arch of the temple": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the ditch": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane between the old shops and the thicket": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive to the gate of the market yard": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Earth road past the market sheds": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way along the old sheds": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "New road to the west": {
+    "poles": 2,
+    "heads": 4,
+    "lights_per_100_m": 3.84,
+    "spacing_median_m": 26.4,
+    "longest_dark_gap_m": 26.4,
+    "longest_dark_gap_between": [
+     "mlr-light-0834",
+     "mlr-light-0835"
+    ],
+    "road_start_to_first_light_m": 9.6,
+    "last_light_to_road_end_m": 16
+   },
+   "Main road of the industrial area": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road beside NH 66": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way into a yard": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Path beside the shop": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road on the eastern side": {
+    "poles": 5,
+    "heads": 5,
+    "lights_per_100_m": 0.21,
+    "spacing_median_m": 50.8,
+    "longest_dark_gap_m": 254.4,
+    "longest_dark_gap_between": [
+     "mlr-light-0871",
+     "mlr-light-0872"
+    ],
+    "road_start_to_first_light_m": 77.3,
+    "last_light_to_road_end_m": 1938.9
+   },
+   "Service road on the western side": {
+    "poles": 27,
+    "heads": 27,
+    "lights_per_100_m": 1.47,
+    "spacing_median_m": 33.6,
+    "longest_dark_gap_m": 416.9,
+    "longest_dark_gap_between": [
+     "mlr-light-0878",
+     "mlr-light-0897"
+    ],
+    "road_start_to_first_light_m": 66.5,
+    "last_light_to_road_end_m": 36.7
+   },
+   "Road to a power plant": {
+    "poles": 3,
+    "heads": 3,
+    "lights_per_100_m": 7.12,
+    "spacing_median_m": 9,
+    "longest_dark_gap_m": 16.3,
+    "longest_dark_gap_between": [
+     "mlr-light-0869",
+     "mlr-light-0870"
+    ],
+    "road_start_to_first_light_m": 9.2,
+    "last_light_to_road_end_m": 15
+   },
+   "Road No. 3": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Earth road beside the gas station": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive between two petrol stations": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive beside the petrol station": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive of a depot": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road south of the junction, western side": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road into the port town": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road to the port": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road between the petrol station and the sheds": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road beside the hospital": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way into a yard for lorries": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way to the ground of the port": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive of the hospital": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road on the eastern side, southern part": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road south of Beach Road, western side": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 0.71,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 45.3,
+    "last_light_to_road_end_m": 95.8
+   },
+   "Panambur Beach Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Side road beside the trees": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Drive of the white office": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Second drive of the office": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way into the petrol station": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane between two white walls": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way to the round tanks": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Service road under the trees, western side": {
+    "poles": 10,
+    "heads": 10,
+    "lights_per_100_m": 2.82,
+    "spacing_median_m": 34.1,
+    "longest_dark_gap_m": 51.8,
+    "longest_dark_gap_between": [
+     "mlr-light-0971",
+     "mlr-light-0972"
+    ],
+    "road_start_to_first_light_m": 5.4,
+    "last_light_to_road_end_m": 27.7
+   },
+   "Strip beside the road for lorries, eastern side": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road to the gate of the fertiliser works": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road along the wall of the port": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way through the new wall": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 2.46,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 0.8,
+    "last_light_to_road_end_m": 39.8
+   },
+   "Way to a gate of grey steel": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way to a gate with brown pillars": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Wide road to the gate of the fertiliser works": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way to the red gate": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road to the main gate of the port": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Second way from the gate back to NH 66": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Yard road for lorries along the wall": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, carriageway towards the south": {
+    "poles": 8,
+    "heads": 8,
+    "lights_per_100_m": 0.69,
+    "spacing_median_m": 27.2,
+    "longest_dark_gap_m": 211.5,
+    "longest_dark_gap_between": [
+     "mlr-light-0990",
+     "mlr-light-0997"
+    ],
+    "road_start_to_first_light_m": 184.9,
+    "last_light_to_road_end_m": 600.8
+   },
+   "Way from NH 66 into the yard for lorries": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road for lorries to the port and the beach": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Tannir Bavi Beach Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way through the gate of a yard": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane down to the houses at the river": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road beside the flyover": {
+    "poles": 15,
+    "heads": 15,
+    "lights_per_100_m": 2.74,
+    "spacing_median_m": 30.5,
+    "longest_dark_gap_m": 88.7,
+    "longest_dark_gap_between": [
+     "mlr-light-1012",
+     "mlr-light-1013"
+    ],
+    "road_start_to_first_light_m": 10.1,
+    "last_light_to_road_end_m": 24.1
+   },
+   "Kulur to Kavoor Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the high house": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 2.4,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 0.9,
+    "last_light_to_road_end_m": 40.7
+   },
+   "Lane between shops": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane to houses under coconut palms": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 2.04,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 0.7,
+    "last_light_to_road_end_m": 48.4
+   },
+   "Road beside NH 66": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Yenepoya College Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane between the open land and a thicket": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way through a red gate": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way through a gate of sheets to a yard full of cars": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road beside the foot of Kottara flyover": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Mahesh College Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane along the canal": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Lane beside the telephone exchange": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way to a high house with blue glass": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way over the ditch into the yard of a showroom": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, carriageway towards the north": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Road beside Kottara flyover": {
+    "poles": 10,
+    "heads": 10,
+    "lights_per_100_m": 2.33,
+    "spacing_median_m": 36.1,
+    "longest_dark_gap_m": 73.5,
+    "longest_dark_gap_between": [
+     "mlr-light-1070",
+     "mlr-light-1072"
+    ],
+    "road_start_to_first_light_m": 36,
+    "last_light_to_road_end_m": 27.8
+   },
+   "JB Lobo Road": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Kulur Ferry Road": {
+    "poles": 1,
+    "heads": 1,
+    "lights_per_100_m": 0.92,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 6.7,
+    "last_light_to_road_end_m": 101.7
+   },
+   "Way through the gate of a yard for steel": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Way under the flyover": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, bridge over the railway, towards the south": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, bridge over the railway, towards the north": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, old bridge over the river, towards the south": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, second bridge over the river, towards the north": {
+    "poles": 6,
+    "heads": 6,
+    "lights_per_100_m": 3.34,
+    "spacing_median_m": 30,
+    "longest_dark_gap_m": 30.2,
+    "longest_dark_gap_between": [
+     "mlr-light-1000",
+     "mlr-light-0999"
+    ],
+    "road_start_to_first_light_m": 14.1,
+    "last_light_to_road_end_m": 17.9
+   },
+   "NH 66, Kulur flyover, towards the south": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "NH 66, Kottara flyover, towards the north": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 54.158,
+  "named_roads_km": 80.966,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -2385,13 +3412,13 @@
     "no_footpath_recorded_m": 27.2
    },
    "NH 66": {
-    "length_m": 5356.3,
-    "width_min_m": 18.8,
-    "width_median_m": 20.1,
+    "length_m": 12803.3,
+    "width_min_m": 9.2,
+    "width_median_m": 18.8,
     "width_max_m": 28.2,
-    "width_measured_share": 0,
+    "width_measured_share": 0.52,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 10712.6
+    "no_footpath_recorded_m": 25606.7
    },
    "Vidya Nagar Road": {
     "length_m": 297.1,
@@ -2403,13 +3430,13 @@
     "no_footpath_recorded_m": 594.1
    },
    "Lane east of NH 66": {
-    "length_m": 26.9,
-    "width_min_m": 4.6,
-    "width_median_m": 4.6,
+    "length_m": 223,
+    "width_min_m": 2.8,
+    "width_median_m": 2.8,
     "width_max_m": 4.6,
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 53.9
+    "no_footpath_recorded_m": 445.9
    },
    "Lane west of NH 66 beside the marble yard": {
     "length_m": 24.5,
@@ -3544,6 +4571,906 @@
     "width_measured_share": 1.02,
     "footpath_recorded_m": 0,
     "no_footpath_recorded_m": 23.6
+   },
+   "Drive south of the tile hall": {
+    "length_m": 52.6,
+    "width_min_m": 3.8,
+    "width_median_m": 3.8,
+    "width_max_m": 3.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 105.2
+   },
+   "Lane north of the flats": {
+    "length_m": 47.1,
+    "width_min_m": 3.2,
+    "width_median_m": 3.2,
+    "width_max_m": 3.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 94.1
+   },
+   "Lane south of the flats": {
+    "length_m": 39,
+    "width_min_m": 2.6,
+    "width_median_m": 2.6,
+    "width_max_m": 2.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 78
+   },
+   "Lane beside the white tower": {
+    "length_m": 41,
+    "width_min_m": 2.6,
+    "width_median_m": 2.6,
+    "width_max_m": 2.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 82
+   },
+   "Lane at the grey block": {
+    "length_m": 37,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 74.1
+   },
+   "Lane beside the bus shelter": {
+    "length_m": 604.4,
+    "width_min_m": 3.2,
+    "width_median_m": 3.2,
+    "width_max_m": 4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1208.8
+   },
+   "Path to the houses": {
+    "length_m": 39,
+    "width_min_m": 1.8,
+    "width_median_m": 1.8,
+    "width_max_m": 1.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 78
+   },
+   "Lane at the rain tree": {
+    "length_m": 51,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 102
+   },
+   "Lane beside the hall": {
+    "length_m": 54.6,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 109.3
+   },
+   "Lane at the blue shops": {
+    "length_m": 40.8,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 81.6
+   },
+   "Lane north of the school gate": {
+    "length_m": 41.4,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 82.8
+   },
+   "Track south of the marble yards": {
+    "length_m": 40.6,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 81.2
+   },
+   "Lane under the gate of the temple": {
+    "length_m": 52.2,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.3
+   },
+   "Lane to Gokula Nagara": {
+    "length_m": 52.1,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.3
+   },
+   "Lane beside the hardware shop": {
+    "length_m": 48.1,
+    "width_min_m": 3.2,
+    "width_median_m": 3.2,
+    "width_max_m": 3.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 96.1
+   },
+   "Lane beside the society": {
+    "length_m": 52.2,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.3
+   },
+   "Lane between the closed shops and the family restaurant": {
+    "length_m": 52.1,
+    "width_min_m": 2.8,
+    "width_median_m": 2.8,
+    "width_max_m": 2.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.1
+   },
+   "Drive to the yard of a dealer in lorries": {
+    "length_m": 32,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 64.1
+   },
+   "Lane under the arch of the temple": {
+    "length_m": 52.5,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 105.1
+   },
+   "Lane beside the ditch": {
+    "length_m": 52,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.1
+   },
+   "Lane between the old shops and the thicket": {
+    "length_m": 52,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.1
+   },
+   "Drive to the gate of the market yard": {
+    "length_m": 25.8,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 51.6
+   },
+   "Earth road past the market sheds": {
+    "length_m": 166.5,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 333
+   },
+   "Way along the old sheds": {
+    "length_m": 29.4,
+    "width_min_m": 4.4,
+    "width_median_m": 4.4,
+    "width_max_m": 4.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 58.7
+   },
+   "New road to the west": {
+    "length_m": 52,
+    "width_min_m": 15.6,
+    "width_median_m": 15.6,
+    "width_max_m": 15.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.1
+   },
+   "Main road of the industrial area": {
+    "length_m": 246,
+    "width_min_m": 9.2,
+    "width_median_m": 9.2,
+    "width_max_m": 9.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 492.1
+   },
+   "Service road beside NH 66": {
+    "length_m": 113,
+    "width_min_m": 10.8,
+    "width_median_m": 10.8,
+    "width_max_m": 10.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 226
+   },
+   "Way into a yard": {
+    "length_m": 35.1,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 70.3
+   },
+   "Path beside the shop": {
+    "length_m": 50.1,
+    "width_min_m": 3,
+    "width_median_m": 3,
+    "width_max_m": 3,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 100.2
+   },
+   "Service road on the eastern side": {
+    "length_m": 2383.2,
+    "width_min_m": 4.8,
+    "width_median_m": 6,
+    "width_max_m": 7.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 4766.4
+   },
+   "Service road on the western side": {
+    "length_m": 1841.5,
+    "width_min_m": 6.8,
+    "width_median_m": 7.2,
+    "width_max_m": 7.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 3683
+   },
+   "Road to a power plant": {
+    "length_m": 42.1,
+    "width_min_m": 10,
+    "width_median_m": 10,
+    "width_max_m": 10,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 84.2
+   },
+   "Road No. 3": {
+    "length_m": 53.6,
+    "width_min_m": 7.2,
+    "width_median_m": 7.2,
+    "width_max_m": 7.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 107.2
+   },
+   "Earth road beside the gas station": {
+    "length_m": 42,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 84.1
+   },
+   "Drive between two petrol stations": {
+    "length_m": 51.7,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 103.4
+   },
+   "Drive beside the petrol station": {
+    "length_m": 51.1,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 102.2
+   },
+   "Drive of a depot": {
+    "length_m": 50,
+    "width_min_m": 8,
+    "width_median_m": 8,
+    "width_max_m": 8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 100
+   },
+   "Service road south of the junction, western side": {
+    "length_m": 107.3,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 214.6
+   },
+   "Road into the port town": {
+    "length_m": 54.4,
+    "width_min_m": 11.2,
+    "width_median_m": 11.2,
+    "width_max_m": 11.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 108.8
+   },
+   "Road to the port": {
+    "length_m": 52.2,
+    "width_min_m": 9.6,
+    "width_median_m": 9.6,
+    "width_max_m": 9.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.5
+   },
+   "Road between the petrol station and the sheds": {
+    "length_m": 51.7,
+    "width_min_m": 7.6,
+    "width_median_m": 7.6,
+    "width_max_m": 7.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 103.5
+   },
+   "Road beside the hospital": {
+    "length_m": 51.9,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 103.8
+   },
+   "Way into a yard for lorries": {
+    "length_m": 3567.7,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 7135.5
+   },
+   "Way to the ground of the port": {
+    "length_m": 21.7,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 43.4
+   },
+   "Drive of the hospital": {
+    "length_m": 40.5,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 81.1
+   },
+   "Service road on the eastern side, southern part": {
+    "length_m": 100,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 200.1
+   },
+   "Service road south of Beach Road, western side": {
+    "length_m": 141.1,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 282.1
+   },
+   "Panambur Beach Road": {
+    "length_m": 53.7,
+    "width_min_m": 10,
+    "width_median_m": 10,
+    "width_max_m": 10,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 107.4
+   },
+   "Side road beside the trees": {
+    "length_m": 58,
+    "width_min_m": 7.2,
+    "width_median_m": 7.2,
+    "width_max_m": 7.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 116
+   },
+   "Drive of the white office": {
+    "length_m": 26.7,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 53.4
+   },
+   "Second drive of the office": {
+    "length_m": 41.6,
+    "width_min_m": 6.4,
+    "width_median_m": 6.4,
+    "width_max_m": 6.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 83.2
+   },
+   "Way into the petrol station": {
+    "length_m": 45.1,
+    "width_min_m": 8.4,
+    "width_median_m": 8.4,
+    "width_max_m": 8.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 90.2
+   },
+   "Lane between two white walls": {
+    "length_m": 41.4,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 5.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 82.9
+   },
+   "Way to the round tanks": {
+    "length_m": 42,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 84
+   },
+   "Service road under the trees, western side": {
+    "length_m": 354.1,
+    "width_min_m": 7.2,
+    "width_median_m": 7.2,
+    "width_max_m": 7.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 708.1
+   },
+   "Strip beside the road for lorries, eastern side": {
+    "length_m": 236,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 471.9
+   },
+   "Road to the gate of the fertiliser works": {
+    "length_m": 52.1,
+    "width_min_m": 14,
+    "width_median_m": 14,
+    "width_max_m": 14,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 104.2
+   },
+   "Road along the wall of the port": {
+    "length_m": 410.1,
+    "width_min_m": 7.2,
+    "width_median_m": 7.2,
+    "width_max_m": 8.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 820.2
+   },
+   "Way through the new wall": {
+    "length_m": 40.6,
+    "width_min_m": 4.4,
+    "width_median_m": 4.4,
+    "width_max_m": 4.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 81.2
+   },
+   "Way to a gate of grey steel": {
+    "length_m": 6.6,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 13.2
+   },
+   "Way to a gate with brown pillars": {
+    "length_m": 17.7,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 5.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 35.4
+   },
+   "Wide road to the gate of the fertiliser works": {
+    "length_m": 28.8,
+    "width_min_m": 18,
+    "width_median_m": 18,
+    "width_max_m": 18,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 57.6
+   },
+   "Way to the red gate": {
+    "length_m": 25,
+    "width_min_m": 8.8,
+    "width_median_m": 8.8,
+    "width_max_m": 8.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 50
+   },
+   "Road to the main gate of the port": {
+    "length_m": 57.3,
+    "width_min_m": 12.8,
+    "width_median_m": 12.8,
+    "width_max_m": 12.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 114.6
+   },
+   "Second way from the gate back to NH 66": {
+    "length_m": 101,
+    "width_min_m": 12,
+    "width_median_m": 12,
+    "width_max_m": 12,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 202.1
+   },
+   "Yard road for lorries along the wall": {
+    "length_m": 636.9,
+    "width_min_m": 7.6,
+    "width_median_m": 7.6,
+    "width_max_m": 10,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1273.8
+   },
+   "NH 66, carriageway towards the south": {
+    "length_m": 1160.5,
+    "width_min_m": 9.2,
+    "width_median_m": 9.4,
+    "width_max_m": 15.6,
+    "width_measured_share": 0.41,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 2321
+   },
+   "Way from NH 66 into the yard for lorries": {
+    "length_m": 27.3,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 54.6
+   },
+   "Road for lorries to the port and the beach": {
+    "length_m": 149.7,
+    "width_min_m": 9.6,
+    "width_median_m": 9.6,
+    "width_max_m": 9.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 299.4
+   },
+   "Tannir Bavi Beach Road": {
+    "length_m": 112.2,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 6.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 224.3
+   },
+   "Way through the gate of a yard": {
+    "length_m": 16.1,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 32.3
+   },
+   "Lane down to the houses at the river": {
+    "length_m": 31.1,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 62.1
+   },
+   "Road beside the flyover": {
+    "length_m": 547,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 6,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1094.1
+   },
+   "Kulur to Kavoor Road": {
+    "length_m": 71.9,
+    "width_min_m": 10.8,
+    "width_median_m": 10.8,
+    "width_max_m": 10.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 143.8
+   },
+   "Lane beside the high house": {
+    "length_m": 41.6,
+    "width_min_m": 4.4,
+    "width_median_m": 4.4,
+    "width_max_m": 4.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 83.3
+   },
+   "Lane between shops": {
+    "length_m": 49,
+    "width_min_m": 4,
+    "width_median_m": 4,
+    "width_max_m": 4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 98.1
+   },
+   "Lane to houses under coconut palms": {
+    "length_m": 49.1,
+    "width_min_m": 4.4,
+    "width_median_m": 4.4,
+    "width_max_m": 4.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 98.2
+   },
+   "Road beside NH 66": {
+    "length_m": 373.3,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 5.6,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 746.6
+   },
+   "Yenepoya College Road": {
+    "length_m": 60,
+    "width_min_m": 5.6,
+    "width_median_m": 5.6,
+    "width_max_m": 5.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 120
+   },
+   "Lane between the open land and a thicket": {
+    "length_m": 53.7,
+    "width_min_m": 4.4,
+    "width_median_m": 4.4,
+    "width_max_m": 4.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 107.4
+   },
+   "Way through a red gate": {
+    "length_m": 40.8,
+    "width_min_m": 3.6,
+    "width_median_m": 3.6,
+    "width_max_m": 3.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 81.6
+   },
+   "Way through a gate of sheets to a yard full of cars": {
+    "length_m": 50.2,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 100.5
+   },
+   "Road beside the foot of Kottara flyover": {
+    "length_m": 77,
+    "width_min_m": 6.2,
+    "width_median_m": 6.2,
+    "width_max_m": 6.2,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 154
+   },
+   "Mahesh College Road": {
+    "length_m": 775.6,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 7.6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1551.3
+   },
+   "Lane along the canal": {
+    "length_m": 53.2,
+    "width_min_m": 4.8,
+    "width_median_m": 4.8,
+    "width_max_m": 4.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 106.3
+   },
+   "Lane beside the telephone exchange": {
+    "length_m": 53.7,
+    "width_min_m": 6,
+    "width_median_m": 6,
+    "width_max_m": 6,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 107.3
+   },
+   "Way to a high house with blue glass": {
+    "length_m": 33.3,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 66.6
+   },
+   "Way over the ditch into the yard of a showroom": {
+    "length_m": 18,
+    "width_min_m": 7.2,
+    "width_median_m": 7.2,
+    "width_max_m": 7.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 36
+   },
+   "NH 66, carriageway towards the north": {
+    "length_m": 14,
+    "width_min_m": 11.6,
+    "width_median_m": 11.6,
+    "width_max_m": 11.6,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 28
+   },
+   "Road beside Kottara flyover": {
+    "length_m": 428.3,
+    "width_min_m": 6.8,
+    "width_median_m": 6.8,
+    "width_max_m": 8.4,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 856.7
+   },
+   "JB Lobo Road": {
+    "length_m": 47.8,
+    "width_min_m": 5.8,
+    "width_median_m": 5.8,
+    "width_max_m": 5.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 95.5
+   },
+   "Kulur Ferry Road": {
+    "length_m": 108.3,
+    "width_min_m": 8.4,
+    "width_median_m": 8.4,
+    "width_max_m": 8.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 216.7
+   },
+   "Way through the gate of a yard for steel": {
+    "length_m": 46.4,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 92.8
+   },
+   "Way under the flyover": {
+    "length_m": 19,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 38
+   },
+   "NH 66, bridge over the railway, towards the south": {
+    "length_m": 70.1,
+    "width_min_m": 9,
+    "width_median_m": 9,
+    "width_max_m": 9,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 140.3
+   },
+   "NH 66, bridge over the railway, towards the north": {
+    "length_m": 69.8,
+    "width_min_m": 9,
+    "width_median_m": 9,
+    "width_max_m": 9,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 139.7
+   },
+   "NH 66, old bridge over the river, towards the south": {
+    "length_m": 175.8,
+    "width_min_m": 8.4,
+    "width_median_m": 8.4,
+    "width_max_m": 8.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 351.6
+   },
+   "NH 66, second bridge over the river, towards the north": {
+    "length_m": 179.8,
+    "width_min_m": 9.2,
+    "width_median_m": 9.2,
+    "width_max_m": 9.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 359.6
+   },
+   "NH 66, Kulur flyover, towards the south": {
+    "length_m": 513.5,
+    "width_min_m": 10.8,
+    "width_median_m": 10.8,
+    "width_max_m": 10.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 1026.9
+   },
+   "NH 66, Kottara flyover, towards the north": {
+    "length_m": 416.4,
+    "width_min_m": 10.8,
+    "width_median_m": 10.8,
+    "width_max_m": 10.8,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 832.8
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
@@ -3553,35 +5480,35 @@
   "recorded_m": 12201.5
  },
  "crossings_and_dividers": {
-  "zebra_crossings": 47,
+  "zebra_crossings": 54,
   "raised_crossings": 5,
-  "speed_humps_and_bumps": 11,
-  "divider_m": 10425.4
+  "speed_humps_and_bumps": 13,
+  "divider_m": 16024.8
  },
  "other_street_things": {
-  "ground": 773,
-  "advert": 699,
-  "overhead-wires": 563,
-  "drain": 485,
-  "parking-place": 415,
-  "street-furniture": 264,
-  "road-marking": 261,
+  "ground": 876,
+  "advert": 813,
+  "overhead-wires": 730,
+  "parking-place": 499,
+  "drain": 488,
+  "road-marking": 289,
+  "street-furniture": 270,
   "footpath-width": 238,
   "access-aid": 32
  },
  "buildings": {
-  "count": 1775,
-  "height_median_m": 8.8,
+  "count": 2170,
+  "height_median_m": 8.2,
   "height_max_m": 79,
-  "footprint_m2": 453215
+  "footprint_m2": 563412
  },
  "trees": {
-  "counted_one_by_one": 5444,
+  "counted_one_by_one": 10247,
   "by_kind": {
-   "broad": 3224,
-   "palm": 1451,
-   "fine": 503,
-   "rain": 155,
+   "broad": 5928,
+   "palm": 2157,
+   "rain": 1227,
+   "fine": 824,
    "banyan": 69,
    "mast": 20,
    "banana": 10,
@@ -3594,7 +5521,7 @@
   "wooded_patches": 22
  },
  "poles": {
-  "line-pole": 859,
+  "line-pole": 1175,
   "transformer": 18,
   "bench": 15,
   "traffic-signal": 5,
@@ -3603,8 +5530,8 @@
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 929,
-  "length_m": 24862.3
+  "count": 1216,
+  "length_m": 36894.9
  },
  "signs_and_hoardings": {
   "hoarding": 144,
@@ -3626,19 +5553,19 @@
   "police-kiosk": 3
  },
  "basis": {
-  "share_measured": 0.157,
-  "share_mapped": 0.01,
-  "share_estimated": 0.833,
+  "share_measured": 0.128,
+  "share_mapped": 0.014,
+  "share_estimated": 0.859,
   "values": {
-   "measured": 4438,
-   "mapped": 296,
-   "estimated": 23586
+   "measured": 5401,
+   "mapped": 572,
+   "estimated": 36359
   },
   "by_layer": {
    "roads": {
-    "measured": 584,
-    "mapped": 6,
-    "estimated": 768
+    "measured": 822,
+    "mapped": 9,
+    "estimated": 1136
    },
    "road-widths": {
     "measured": 74,
@@ -3651,44 +5578,44 @@
     "estimated": 432
    },
    "crossings-and-dividers": {
-    "measured": 143,
+    "measured": 196,
     "mapped": 0,
-    "estimated": 57
+    "estimated": 64
    },
    "road-damage": {
-    "measured": 27,
+    "measured": 28,
     "mapped": 0,
-    "estimated": 441
+    "estimated": 701
    },
    "road-humps": {
-    "measured": 4,
+    "measured": 6,
     "mapped": 0,
     "estimated": 7
    },
    "street-things": {
-    "measured": 673,
+    "measured": 679,
     "mapped": 0,
-    "estimated": 3783
+    "estimated": 4290
    },
    "street-lights": {
-    "measured": 386,
+    "measured": 596,
     "mapped": 0,
-    "estimated": 1126
+    "estimated": 1486
    },
    "poles": {
-    "measured": 304,
+    "measured": 335,
     "mapped": 0,
-    "estimated": 1323
+    "estimated": 1924
    },
    "buildings": {
-    "measured": 1110,
-    "mapped": 290,
-    "estimated": 3925
+    "measured": 1366,
+    "mapped": 563,
+    "estimated": 4581
    },
    "trees": {
-    "measured": 430,
+    "measured": 452,
     "mapped": 0,
-    "estimated": 9899
+    "estimated": 19483
    },
    "woods": {
     "measured": 0,
@@ -3721,9 +5648,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 363,
+    "measured": 507,
     "mapped": 0,
-    "estimated": 1482
+    "estimated": 1912
    },
    "signs-and-hoardings": {
     "measured": 176,

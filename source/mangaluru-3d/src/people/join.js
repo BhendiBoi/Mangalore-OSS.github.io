@@ -20,14 +20,18 @@ const inPoly = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i
 /** Planted traffic islands with a kerb round them: nobody walks through the flowers. */
 const ISLES = PLACES.flatMap((p) => p.islands || []);
 /** Where a pair of feet can stand. Everything that never moves is worked out once per 20 cm. */
-function ground(height, fleet, grid) {
+/** The same answers, but a spot asked about a moment ago is not worked out again: the search for a pavement comes back to each up to seven times. */
+export function recent(f, N = 65536) { const E = new Float64Array(N).fill(NaN), W = new Float64Array(N), H = new Float64Array(N); return (e, n) => { const k = (Math.imul(Math.round(e * 100), 73856093) ^ Math.imul(Math.round(n * 100), 19349663)) & (N - 1); if (E[k] === e && W[k] === n) return H[k]; const h = f(e, n); E[k] = e; W[k] = n; H[k] = h; return h; }; }
+function ground(asked, fleet, grid) {
+  const height = recent(asked);
   const near = new Map(), key = (i, j) => i * 8192 + j, add = (e, n, r, o) => { for (let i = Math.floor((e - r) / 4); i <= Math.floor((e + r) / 4); i++) for (let j = Math.floor((n - r) / 4); j <= Math.floor((n + r) / 4); j++) { const k = key(i, j); (near.get(k) || near.set(k, []).get(k)).push(o); } }, seen = new Map();
   for (const P of Object.values(fleet.T.paths)) { P.p.forEach(([e, n], i) => { if (i % 2) return; const h = P.heading(i * 0.5), k = reach(P, i * 0.5, 0.4); add(e, n, Math.max(k.l, k.r) + 0.5, { e, n, lane: true, c: Math.sin(h), s: Math.cos(h), l: k.l, r: k.r }); }); } for (const b of fleet.T.still) add(b.e, b.n, Math.hypot(b.l, b.w) + 0.4, b);
   const homes = BUILDINGS.map((b) => ({ p: b.p, b: [Math.min(...b.p.map((v) => v[0])), Math.max(...b.p.map((v) => v[0])), Math.min(...b.p.map((v) => v[1])), Math.max(...b.p.map((v) => v[1]))] }));
+  const homesAt = new Map(); /* by squares of 20 m: the city has thousands of houses and this is asked a million times */ for (const h of homes) for (let i = Math.floor(h.b[0] / 20); i <= Math.floor(h.b[1] / 20); i++) for (let j = Math.floor(h.b[2] / 20); j <= Math.floor(h.b[3] / 20); j++) { const k = key(i, j); (homesAt.get(k) || homesAt.set(k, []).get(k)).push(h); }
   /** 0 free, 1 on a lane, 2 solid */
   const look = (e, n) => { const k = Math.round(e * 5) * 65536 + Math.round(n * 5); let v = seen.get(k); if (v !== undefined) return v; v = 0; for (const [a, b] of [[0, 0], [0.26, 0], [-0.26, 0], [0, 0.26], [0, -0.26]]) if (grid.at(e + a, n + b)) { v = 2; break; }
     if (!v) for (const q of ISLES) if (inPoly(q, e, n)) { v = 2; break; }
-    if (!v) for (const h of homes) if (e > h.b[0] && e < h.b[1] && n > h.b[2] && n < h.b[3] && inPoly(h.p, e, n)) { v = 2; break; }
+    if (!v) for (const h of homesAt.get(key(Math.floor(e / 20), Math.floor(n / 20))) || []) if (e > h.b[0] && e < h.b[1] && n > h.b[2] && n < h.b[3] && inPoly(h.p, e, n)) { v = 2; break; }
     if (!v) for (const o of near.get(key(Math.floor(e / 4), Math.floor(n / 4))) || []) { if (o.lane) { if (!v) { const x = e - o.e, y = n - o.n, a = x * o.s - y * o.c; if (Math.abs(x * o.c + y * o.s) < 0.9 && a > -o.l && a < o.r) v = 1; } } else { const x = e - o.e, y = n - o.n; if (Math.abs(x * o.c + y * o.s) < o.l + 0.3 && Math.abs(x * o.s - y * o.c) < o.w + 0.3) { v = 2; break; } } } if (!v) { const h = height(e, n); for (const [a, b] of [[0.27, 0], [-0.27, 0], [0, 0.27], [0, -0.27]]) if (Math.abs(height(e + a, n + b) - h) > 0.45) { v = 2; break; } } /* at the foot or on the edge of a wall */ seen.set(k, v); return v; };
   const line = (a, b, ok = (v) => v === 0) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), m = Math.max(1, Math.ceil(L / 0.25)); let h = height(a[0], a[1]); for (let i = 0; i <= m; i++) { const e = a[0] + (b[0] - a[0]) * i / m, n = a[1] + (b[1] - a[1]) * i / m; if (!ok(look(e, n))) return false; const g = height(e, n); if (Math.abs(g - h) > 0.3) return false; h = g; } return true; };
   /** One short step between two free places. */

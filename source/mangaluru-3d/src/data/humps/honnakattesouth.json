@@ -1,0 +1,42 @@
+[
+ {
+  "id": "honnakattesouth-h1",
+  "kind": "rumble-strips",
+  "road": "NH 66",
+  "what": "Southbound carriageway before Kulai: three white strips across the lanes",
+  "lon": 74.8062031,
+  "lat": 12.9651213,
+  "to": [74.8062688, 12.9651299],
+  "along_m": 1.9,
+  "material": "not-seen",
+  "paint": "worn",
+  "warning_sign": "none",
+  "state": "seen",
+  "found_by": "street-view",
+  "seen_on": "2025-11",
+  "looked": "2026-12-27",
+  "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u1tiaqGAT1UB3cdPYUk0Iw&heading=171&pitch=0&fov=90",
+  "basis_position": "measured",
+  "note": "Whether the paint is thick enough to be felt could not be seen."
+ },
+ {
+  "id": "honnakattesouth-h2",
+  "kind": "rumble-strips",
+  "road": "NH 66",
+  "what": "Northbound carriageway before the Kulai stop: three white strips across both lanes",
+  "lon": 74.8063096,
+  "lat": 12.9642213,
+  "to": [74.8062458, 12.9642121],
+  "along_m": 2.2,
+  "material": "not-seen",
+  "paint": "clear",
+  "warning_sign": "none",
+  "state": "seen",
+  "found_by": "street-view",
+  "seen_on": "2025-11",
+  "looked": "2026-12-27",
+  "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31rcwQlMXDNBoX3yPCbr8w&heading=346&pitch=0&fov=90",
+  "basis_position": "measured",
+  "note": "Whether the paint is thick enough to be felt could not be seen."
+ }
+]

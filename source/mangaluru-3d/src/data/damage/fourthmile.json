@@ -1,0 +1,290 @@
+[
+  {
+    "id": "fourthmile-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6500 to 6553 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8336151,
+    "lat": 12.9175313,
+    "to": [
+      74.8338842,
+      12.91712
+    ],
+    "length_m": 54.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6553 to 6607 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8338842,
+    "lat": 12.91712,
+    "to": [
+      74.8341149,
+      12.9166818
+    ],
+    "length_m": 54.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6607 to 6660 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8341149,
+    "lat": 12.9166818,
+    "to": [
+      74.8343049,
+      12.9162294
+    ],
+    "length_m": 54.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6660 to 6713 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8343049,
+    "lat": 12.9162294,
+    "to": [
+      74.8344615,
+      12.9157657
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6713 to 6767 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8344615,
+    "lat": 12.9157657,
+    "to": [
+      74.8346058,
+      12.9153062
+    ],
+    "length_m": 53.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6767 to 6820 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8346058,
+    "lat": 12.9153062,
+    "to": [
+      74.834756,
+      12.9148483
+    ],
+    "length_m": 53.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6820 to 6873 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.834756,
+    "lat": 12.9148483,
+    "to": [
+      74.8349083,
+      12.9143901
+    ],
+    "length_m": 53.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6873 to 6927 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8349083,
+    "lat": 12.9143901,
+    "to": [
+      74.8350595,
+      12.9139323
+    ],
+    "length_m": 53.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6927 to 6980 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8350595,
+    "lat": 12.9139323,
+    "to": [
+      74.8352139,
+      12.9134737
+    ],
+    "length_m": 53.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RoXEqi9LVy3Fei4mzcQoQg&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6500 to 6557 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8334281,
+    "lat": 12.9174121,
+    "to": [
+      74.8337077,
+      12.9169819
+    ],
+    "length_m": 56.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6557 to 6614 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8337077,
+    "lat": 12.9169819,
+    "to": [
+      74.8339394,
+      12.9165302
+    ],
+    "length_m": 55.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6614 to 6671 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8339394,
+    "lat": 12.9165302,
+    "to": [
+      74.8341318,
+      12.916057
+    ],
+    "length_m": 56.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6671 to 6729 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8341318,
+    "lat": 12.916057,
+    "to": [
+      74.8342889,
+      12.9155702
+    ],
+    "length_m": 56.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6729 to 6786 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8342889,
+    "lat": 12.9155702,
+    "to": [
+      74.8344464,
+      12.9150759
+    ],
+    "length_m": 57.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6786 to 6843 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8344464,
+    "lat": 12.9150759,
+    "to": [
+      74.8346092,
+      12.9145842
+    ],
+    "length_m": 57.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "fourthmile-16",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6843 to 6900 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8346092,
+    "lat": 12.9145842,
+    "to": [
+      74.8347713,
+      12.914093
+    ],
+    "length_m": 57.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nCW1KO_ER18EZQLaCJpLRQ&heading=248&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

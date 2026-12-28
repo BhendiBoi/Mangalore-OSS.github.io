@@ -35,8 +35,8 @@ export function withStreet(p) {
   for (const R of p.roads) Object.assign(R, { flatL: 60, flatR: 60, blend: 60 }, R.median && { median: { ...R.median, own: true } }); /* the kerb of this divider is plain: build.js draws it */
   for (const w of p.walls) if (w.map.material === 'plaster') w.color = '#8fa081'; else if (w.map.material === 'concrete') w.color = w.h < 0.8 ? '#857a68' : '#a8a294';
   /* The survey of heights ends 800 m from the middle of the city; what it says further out would put a cliff of 20 m behind the houses. The land here is level as far as one sees from the road. */
-  const pads = [{ p: [[-160, -240], [-160, 240], [320, 240], [320, -240]].map(([s, t]) => place(s, t)), h: p.roads[0].pts[0][2] }];
-  /* What lies before the start belongs to the next stretch: only its near ground, so that the junction does not end in the air. Not recorded. */
-  const areas = [{ p: run([[-16, -9.6], [0.4, -9.6], [0.4, 9.4], [1.6, 9.4], [1, 34], [-3.4, 34], [-2.6, 13], [-16, 11.6]]).reverse(), surface: 'asphalt' }, { p: run([[8, 9], [13.4, 9.2], [10.6, 13.4], [9.6, 18.6], [8.6, 18.4]]).reverse(), surface: 'asphalt' }];
+  const pads = [{ p: [[0, -240], [0, 240], [320, 240], [320, -240]].map(([s, t]) => place(s, t)), h: p.roads[0].pts[0][2] }];
+  /* South of the junction the place honnakattesouth goes on. Here only the asphalt that widens towards the mouth of Vidya Nagar Road. Not recorded. */
+  const areas = [{ p: run([[-16, 8.8], [1.6, 8.8], [1, 34], [-3.4, 34], [-2.6, 13], [-16, 11.6]]).reverse(), surface: 'asphalt' }, { p: run([[8, 9], [13.4, 9.2], [10.6, 13.4], [9.6, 18.6], [8.6, 18.4]]).reverse(), surface: 'asphalt' }];
   return Object.assign(p, { marks: upTo(marks, [vidyanagar]), standing, pads, areas: [...p.areas, ...areas] });
 }

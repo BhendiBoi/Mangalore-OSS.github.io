@@ -1,0 +1,200 @@
+[
+  {
+    "id": "kulurbridge-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 5060 to 5103 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8262267,
+    "lat": 12.9281839,
+    "to": [
+      74.8264088,
+      12.9278551
+    ],
+    "length_m": 41.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ElIv8lsU1ZO5--62BKrERA&heading=44&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 5103 to 5145 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8264088,
+    "lat": 12.9278551,
+    "to": [
+      74.8266064,
+      12.9275418
+    ],
+    "length_m": 40.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ElIv8lsU1ZO5--62BKrERA&heading=44&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 5145 to 5188 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8266064,
+    "lat": 12.9275418,
+    "to": [
+      74.8268247,
+      12.9272809
+    ],
+    "length_m": 37.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ElIv8lsU1ZO5--62BKrERA&heading=44&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-4",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5000 to 5047 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8254021,
+    "lat": 12.9283839,
+    "to": [
+      74.825598,
+      12.9279973
+    ],
+    "length_m": 47.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivRdJ63JA2gO6OarNVoviA&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-5",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5047 to 5094 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.825598,
+    "lat": 12.9279973,
+    "to": [
+      74.8258076,
+      12.9276132
+    ],
+    "length_m": 48.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivRdJ63JA2gO6OarNVoviA&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-6",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5094 to 5141 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8258076,
+    "lat": 12.9276132,
+    "to": [
+      74.8260464,
+      12.927225
+    ],
+    "length_m": 50.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivRdJ63JA2gO6OarNVoviA&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-7",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5141 to 5188 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8260464,
+    "lat": 12.927225,
+    "to": [
+      74.8263526,
+      12.9268496
+    ],
+    "length_m": 53.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivRdJ63JA2gO6OarNVoviA&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 5366 to 5408 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8279734,
+    "lat": 12.9261649,
+    "to": [
+      74.8282717,
+      12.9258862
+    ],
+    "length_m": 44.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=As5pnWJVmArsKzpCYB-IFQ&heading=48&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 5408 to 5450 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8282717,
+    "lat": 12.9258862,
+    "to": [
+      74.8285333,
+      12.9255689
+    ],
+    "length_m": 45.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=As5pnWJVmArsKzpCYB-IFQ&heading=48&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5366 to 5408 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8276382,
+    "lat": 12.9258041,
+    "to": [
+      74.8279045,
+      12.9255567
+    ],
+    "length_m": 39.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X2TDIQOGxgCEjqnv9pBq3Q&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulurbridge-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 5408 to 5450 m south of Honnakatte junction: no footpath, people walk on the edge of the road",
+    "lon": 74.8279045,
+    "lat": 12.9255567,
+    "to": [
+      74.8281324,
+      12.9252796
+    ],
+    "length_m": 39.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X2TDIQOGxgCEjqnv9pBq3Q&heading=228&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

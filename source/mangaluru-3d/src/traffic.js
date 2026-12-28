@@ -198,8 +198,10 @@ export class Traffic extends TrafficRules {
   get holdTable() { return HOLD; }
   /** Vehicles near c, without those above or below it. */
   about(c) { const L = super.about(c); return L.some((o) => apart(o.box, c.box)) ? L.filter((o) => !apart(o.box, c.box)) : L; }
-  /** A way over a flyover says how high it lies over the ground: P.up(s). None does yet. */
+  /** A way over a flyover says how high it lies over the ground: P.up(s), as the highway does (src/highway.js). */
   pose(c, q) { super.pose(c, q); if (c.P.up) c.box.up = c.P.up(c.s); }
+  /** On the highway far out (src/highway.js) only the piece round the viewer is driven on. */
+  roam(c, dt, jump) { if (c.P.window) c.P.window.roam(c, dt, jump); else super.roam(c, dt, jump); }
 }
 // The rules themselves (traffic-rules.js) are shared with the phones, which have no flyovers. So here everybody looks only at the guests of the own level: the player and what was left standing, on the flyover or under it.
 for (const k of ['blocked', 'besides', 'ahead', 'clear', 'waits']) { const rule = TrafficRules.prototype[k]; Traffic.prototype[k] = function (c, ...more) { const all = this.guests, own = c.box || {}; if (!all.some((g) => apart(g, own))) return rule.call(this, c, ...more); this.guests = all.filter((g) => !apart(g, own)); try { return rule.call(this, c, ...more); } finally { this.guests = all; } }; }

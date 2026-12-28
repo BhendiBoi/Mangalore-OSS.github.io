@@ -13,6 +13,7 @@ import { obstacles } from './ready/traffic.js';
 import { curtains, curtainMats } from './vehicle/curtain.js';
 import { Herds } from './vehicle/herd.js';
 import { lesser } from './vehicle/lesser.js';
+import { Highway } from './highway.js';
 import { Traffic, FLEET, crowdFleet, busy, parking, AROUND, MOST } from './traffic.js';
 
 const FAR = LEAN.on ? 0.42 : 0.34, FULL = LEAN.on ? FAR : 1, NEAR_AT = 24, TINY_AT = LEAN.on ? 28 : 65, SLIM = LEAN.on ? 0.14 : 0.09, SEEN = LEAN.on ? 150 : 260, SEEN_MOVING = LEAN.on ? 230 : 420, TICK = LEAN.on ? 1 / 30 : 1 / 60, // phones: beyond TINY_AT metres a light model loses every bit narrower than SLIM metres
@@ -73,7 +74,7 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
     const o = movingDress(c.kind, seen), key = c.kind + JSON.stringify(o); let K = kinds.get(key); if (!K) kinds.set(key, (K = { kind: c.kind, o, idle: [], n: 0, all: 0 })); K.all++;
     const P = new THREE.Object3D(), body = new THREE.Object3D(); P.add(body); P.userData = { body }; return { c, K, g: P, far: P, E: { m: P.matrix, cast: false }, own: null, pitch: 0, lean: 0, d: 0, hidden: true };
   });
-  let env3 = null; const shine = () => { if (env3) for (const q of mats) if (!q.envMap) q.envMap = env3; }; // what is built later reflects the street too
+  const highway = LEAN.on ? null : new Highway(T); let env3 = null; const shine = () => { if (env3) for (const q of mats) if (!q.envMap) q.envMap = env3; }; // what is built later reflects the street too
   const dressed = (I) => { I.material.userData.layer = 'traffic'; mats.add(I.material); };
   /** One herd, moving or parked. light: { solid, glass }, near: the same in full for those close by. */
   function herdOf({ light, near = null, nearAt = 0, crew = null, mats: { body: B, glass: G }, max, U, seen, two = false, tint = false }) {
@@ -116,7 +117,7 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   function pose(m, dt) {
     const { c, g } = m; let e = c.e, n = c.n; if (c.glide) { e += Math.cos(c.h) * c.glide; n -= Math.sin(c.h) * c.glide; c.glide *= Math.exp(-dt * 2.4); if (Math.abs(c.glide) < 0.02) c.glide = 0; } if (m.hidden) return; if (!m.K) g.visible = !c.out; if (c.out) return;
     if (m.K && !m.own && m.d > (LEAN.on ? 45 : 90) && (frame + c.id) % 4) { g.position.x = e; g.position.z = -n; g.rotation.y = -c.h; return; } // far off: the lie of the ground now and then, the place every time
-    seat(g, e, n, c.h, c.hero ? c.ground || height : soft, c.two);
+    seat(g, e, n, c.h, c.hero ? c.ground || height : c.P?.floor ? (x, y) => c.P.floor(x, y, soft) : soft, c.two);
     const k = 1 - Math.exp(-dt * 5), a = Math.max(-4, Math.min(2.5, c.a || 0)); m.pitch += (a * (c.two ? 0.006 : 0.0085) - m.pitch) * k; g.userData.body.rotation.x = m.pitch;
     if (c.two) { m.lean += (-Math.atan(c.v * c.v * Math.tan(c.steer) / c.wb / 9.8) - m.lean) * k; g.rotation.z = m.lean; } else { const roll = c.v * c.v * Math.tan(c.steer) / c.wb * 0.012; m.lean += (roll - m.lean) * k; g.userData.body.rotation.z = m.lean; }
     if (m.K && !m.own) return; for (const w of g.userData.wheels) { w.spin.rotation.x = -c.roll / w.r; if (w.front) w.steer.rotation.y = -c.steer; }
@@ -124,7 +125,7 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   /** Metres within which vehicles really drive: past what the street lets you see, and as far as they are drawn from up high or through a long lens. */
   const reach = (camera) => (whole ? Infinity : LEAN.on ? 240 : Math.min(SEEN_MOVING + 10, 300 * Math.max(1, Math.min(1.5, 45 / (camera.fov || 45))) + Math.max(0, camera.position.y - soft(cam.x, -cam.z) - 15) * 3));
   function moving(dt, camera) {
-    frame++; camera.getWorldPosition(cam); T.eye = { e: cam.x, n: -cam.z }; T.reach = reach(camera); const on = new Set(T.cars); const wet = AIR.screen.value > 0.03; for (const K of kinds.values()) if (K.herd) K.herd.h.items.length = 0;
+    frame++; camera.getWorldPosition(cam); T.eye = { e: cam.x, n: -cam.z }; T.reach = highway?.on ? Math.max(SEEN_MOVING - 5, reach(camera)) : reach(camera); const on = new Set(T.cars); const wet = AIR.screen.value > 0.03; for (const K of kinds.values()) if (K.herd) K.herd.h.items.length = 0;
     for (const m of movers) {
       const { c } = m; m.hidden = !m.K.ready || !on.has(c); m.d = Math.hypot(c.e - cam.x, c.n + cam.z); const show = !m.hidden && !c.out && m.d < SEEN_MOVING; if (m.own && (!show || m.d > CLOSE + 5)) light(m); else if (!m.own && show && m.d < CLOSE) full(m); if (!show) continue;
       pose(m, dt); m.g.updateMatrix(); m.E.m = m.g.matrix; m.E.cast = !!m.own; m.K.herd.h.items.push(m.E); if (m.own?.userData.hood) m.own.userData.hood.visible = wet;
@@ -142,7 +143,7 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   return {
     /** The vehicles that `near` left out. e() and n(): where the player is. Yields the root after each finished kind, null in between. */ later: (e, n, r) => build(e, n, r), get missing() { return todo.length; }, /** Is one of those left out within r metres? */ waits: (e, n, r) => todo.some((q) => q.d(e, n) < r),
     T, movers, root, mats, flocks, herds: herds3, boxes, lodded, /** Sort the parked vehicles again: some were taken away (p.away) or came back. */ look() { lx = 1e9; },
-    update(dt, camera) { left = Math.min(0.12, left + dt); while (left >= TICK) { T.step(TICK); left -= TICK; } if ((since += dt) > 0.6) { since = 0; count(); } moving(dt, camera); sortNear(camera); if (cabins.length) { const k = Math.max(0, AIR.dim.value - 0.25) / 0.75; for (const u of cabins) u.value = k; } },
+    update(dt, camera) { left = Math.min(0.12, left + dt); while (left >= TICK) { T.step(TICK); left -= TICK; } if ((since += dt) > 0.6) { since = 0; count(); } highway?.update(dt); moving(dt, camera); sortNear(camera); if (cabins.length) { const k = Math.max(0, AIR.dim.value - 0.25) / 0.75; for (const u of cabins) u.value = k; } },
     want, /** How busy: 'auto' follows the time of day, or 'light', 'normal', 'heavy', 'jam'. */ setTraffic(level) { want.level = level; count(); }, setHour(h) { const jump = Math.abs(h - want.hour) > 1.5; want.hour = h; if (jump) count(); },
     /** Share of the vehicles a slower device draws, 0 to 1. */ setAmount(k) { if (k === want.share) return; want.share = k; count(true); },
     /** Everybody drives, however far off: for the map of where traffic slows down. */ setWhole(on) { if (whole === on) return; whole = on; count(); },

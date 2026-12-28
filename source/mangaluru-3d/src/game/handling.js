@@ -28,7 +28,7 @@ export const pull = (S, g, v) => { const top = S.gears[g], x = Math.max(0.3, v /
 export const drag = (S, v, slope) => S.kg * G * (0.015 * Math.sign(v) + slope / Math.hypot(1, slope)) + 0.6 * S.area * v * Math.abs(v);
 
 /** me: {e, n, h, v, steer, roll}; adds gear, revs, shifting, gas, turn, slope. i: {x, y, stop}, x right, y gas.
- *  w: height(e, n); hit(from, to, dir): would it touch something; box(e, n, h); steep(e0, n0, e1, n1); most(e, n, de, dn): fastest allowed there; guide(e, n): the way the road goes, or null. */
+ *  w: height(e, n); hit(from, to, dir): would it touch something; box(e, n, h); steep(e0, n0, e1, n1); most(e, n, de, dn): fastest allowed there; guide(e, n): the way the road goes, or null; climb(): how much of a climb counts here, 0 to 1. */
 export function drive(me, i, dt, S, w) {
   const n = Math.max(1, Math.ceil(dt / 0.018)), v0 = me.v; let knock = 0; for (let k = 0; k < n; k++) knock = Math.max(knock, step(me, i, dt / n, S, w)); me.a = dt > 0 ? clamp((me.v - v0) / dt, -9, 6) : 0; /* a frame in which no time passed */ return knock;
 }
@@ -38,14 +38,14 @@ function step(me, i, dt, S, w) {
   // ---- gas, gears, brakes
   let v = me.v; const go = i.y > 0 && v > -0.3, reverse = i.y < 0 && v < 0.3 && !i.stop, brake = i.stop ? 1 : i.y < 0 && v >= 0.3 ? -i.y : i.y > 0 && v <= -0.3 ? 1 : 0;
   me.gas += clamp((go && !brake ? i.y : 0) - me.gas, -6 * dt, 2.6 * dt); if (me.shifting > 0) me.shifting -= dt;
-  const back = drag(S, Math.max(v, 0.1), me.slope), g = me.gear, up = S.gears[g + 1] && pull(S, g + 1, v) - back;
+  const climb = me.slope > 0 && w.climb ? me.slope * w.climb() : me.slope, back = drag(S, Math.max(v, 0.1), climb), g = me.gear, up = S.gears[g + 1] && pull(S, g + 1, v) - back;
   if (S.kick && g && me.shifting <= 0 && me.gas > 0.85 && v < S.gears[g - 1] * 0.74 && pull(S, g - 1, v) > pull(S, g, v) * 1.2) { me.gear--; me.shifting = S.shift * 0.75; } // full gas in a race: down a gear for more pull
   else if (me.shifting <= 0 && v > 0) { if (up && v > S.gears[g] * 0.9 && (up > 0.12 * S.kg || v > S.gears[g] * 1.03)) { me.gear++; me.shifting = S.shift; } else if (g && v < S.gears[g] * (me.gas > 0.5 && pull(S, g, v) < back ? 0.6 : 0.4) && v < S.gears[g - 1] * 0.86) { me.gear--; me.shifting = S.shift * 0.75; } } if (v < 0.4) me.gear = 0;
   me.revs = clamp(Math.abs(v) / S.gears[me.gear], me.shifting > 0 ? 0.35 : 0.12, 1); if (S.smooth) me.revs = Math.abs(v) < 0.4 && me.gas < 0.1 ? 0.12 : clamp(0.38 + 0.34 * me.gas + 0.28 * Math.abs(v) / S.max, 0.12, 1); me.brake = brake;
   let a = 0; const held = !go && !reverse && Math.abs(v) < 0.25; // a foot on the brake: it never rolls back down the hill by itself
   if (held) v = 0; else {
     const push = me.shifting > 0 ? 0 : Math.min(pull(S, me.gear, v) * me.gas, S.grip * S.kg); if (go) a = (push * Math.max(0, 1 - Math.max(0, v / S.max - 0.93) / 0.07)) / S.kg; else if (reverse) a = v > -2.6 ? -1.7 * -i.y : 0; else if (!brake) a = -Math.sign(v) * (0.5 + 0.035 * Math.abs(v)); // engine braking
-    if (!reverse) a -= drag(S, v, me.slope) / S.kg; if (brake) a -= Math.sign(v) * S.brake * brake;
+    if (!reverse) a -= drag(S, v, climb) / S.kg; if (brake) a -= Math.sign(v) * S.brake * brake;
     let q = v + a * dt; if ((brake || !go) && !reverse && Math.sign(q) !== Math.sign(v)) q = 0; if (go && v >= 0 && q < 0) q = 0; v = q;
   }
   if (v) { const d = Math.sign(v), c = w.most ? w.most(me.e, me.n, f[0] * d, f[1] * d) : 1e9; if (Math.abs(v) > c) v = d * c; }

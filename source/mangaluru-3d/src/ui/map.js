@@ -48,6 +48,13 @@ export function createMap(o) {
     // north rides round the edge
     if (!big) { const r = Math.min(W, H) / 2 - 11, a = rot - Math.PI / 2; x.font = '600 11px Poppins, system-ui, sans-serif'; x.lineWidth = 3.5; x.strokeStyle = C.dark; const nx = W / 2 + Math.cos(a) * r, ny = H / 2 + Math.sin(a) * r + 0.5; x.strokeText('N', nx, ny); x.fillStyle = C.ink; x.fillText('N', nx, ny); } else movePins();
   }
+  /** The same streets on another canvas, for the screen in a car: always turned the way one drives, in the dark colours of such a screen. k = pixels for a metre, y = how far down one stands (0 to 1). */
+  function paint(g, w, h, { k, y, at }) {
+    if (!shapes) return; const a = -at.h, c = Math.cos(a) * k, s = Math.sin(a) * k; g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = 'hsla(212, 34%, 11%, 1)'; g.fillRect(0, 0, w, h); g.setTransform(c, s, -s, c, w / 2, h * y); g.translate(-at.e, at.n); g.lineJoin = g.lineCap = 'round';
+    g.fillStyle = 'hsla(150, 22%, 18%, 1)'; g.fill(shapes.green); g.fillStyle = 'hsla(205, 48%, 27%, 1)'; g.fill(shapes.water); g.fillStyle = 'hsla(212, 22%, 19%, 1)'; g.fill(shapes.town); g.fill(shapes.built); g.strokeStyle = 'hsla(210, 16%, 34%, 1)'; for (const [m, P] of shapes.side) { g.lineWidth = Math.max(m * 0.8, 3); g.stroke(P); } for (const [m, P] of shapes.main) { g.lineWidth = Math.max(m, 5); g.stroke(P); }
+    g.strokeStyle = 'hsla(204, 78%, 58%, 1)'; for (const [m, P] of shapes.route) { g.lineWidth = Math.max(m, 6); g.stroke(P); }
+    const r = h * 0.055; g.setTransform(1, 0, 0, 1, w / 2, h * y); g.beginPath(); g.moveTo(0, -r * 1.3); g.lineTo(r, r); g.quadraticCurveTo(0, r * 0.4, -r, r); g.closePath(); g.lineWidth = r * 0.5; g.strokeStyle = 'hsla(212, 34%, 11%, 1)'; g.stroke(); g.fillStyle = 'hsla(36, 95%, 58%, 1)'; g.fill();
+  }
   // ---- places: pins closer than a finger's width share one
   function makePins() {
     pinScale = view.k; const rest = [...places]; pins = []; const old = host.contains(document.activeElement) ? document.activeElement.dataset?.first : null; while (rest.length) { const p = rest.shift(), g = [p]; for (let i = rest.length - 1; i >= 0; i--) if (Math.hypot(rest[i].e - p.e, rest[i].n - p.n) * view.k < 42) g.unshift(...rest.splice(i, 1)); g.sort((a, b) => places.indexOf(a) - places.indexOf(b)); pins.push({ g, e: g.reduce((s, q) => s + q.e, 0) / g.length, n: g.reduce((s, q) => s + q.n, 0) / g.length }); }
@@ -75,5 +82,5 @@ export function createMap(o) {
     if (!on || !W) return; const a = (big ? bigTurn && view.follow : turning) ? -me.h : 0; rot = force || still.matches ? a : rot + wrap(a - rot) * damp(8, dt || 0.016); reach += (want - reach) * damp(1.6, dt || 0); due -= dt; if (due > 0 && !force) return; const key = `${me.e.toFixed(1)},${me.n.toFixed(1)},${me.h.toFixed(2)},${rot.toFixed(2)},${reach.toFixed(1)},${W},${big ? [view.e, view.n, view.k, view.follow] : ''}`; if (key === last && !force) return; last = key; due = 1 / 30; draw();
   }
   colours(); setData(o.data || {}); label(); size();
-  return { el: host, get big() { return big; }, setBig, flip, setData, tick, locate(e, n, h) { me = { e, n, h }; }, setReach(r) { want = r; }, busy(p) { host.style.setProperty('--p', p); host.classList.toggle('busy', p < 1); }, visible(v) { on = v; }, restyle() { colours(); last = ''; } };
+  return { el: host, get big() { return big; }, setBig, flip, setData, paint, tick, locate(e, n, h) { me = { e, n, h }; }, setReach(r) { want = r; }, busy(p) { host.style.setProperty('--p', p); host.classList.toggle('busy', p < 1); }, visible(v) { on = v; }, restyle() { colours(); last = ''; } };
 }

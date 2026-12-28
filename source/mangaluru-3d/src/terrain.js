@@ -16,6 +16,8 @@ const inPoly = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i
 const pads = PADS.map((q) => ({ ...q, b: [Math.min(...q.p.map((v) => v[0])), Math.max(...q.p.map((v) => v[0])), Math.min(...q.p.map((v) => v[1])), Math.max(...q.p.map((v) => v[1]))] }));
 
 /** A yard that falls away from its gate: from [e, n] in the compass direction `deg` it sinks by `drop` metres over `run`, stays there for `keep` and comes back over `back`; full over `wide` to each side, gone `edge` further out. */
+/** The pads near a point, in their old order, kept in 40 m cells: this is asked for every wheel, foot and corner of the ground, and there are many hundred pads. */
+const padCells = new Map(), NONE = [], padsAt = (e, n) => padCells.get(Math.floor(e / 40) * 4096 + Math.floor(n / 40)) || NONE; for (const q of pads) for (let x = Math.floor(q.b[0] / 40); x <= Math.floor(q.b[1] / 40); x++) for (let y = Math.floor(q.b[2] / 40); y <= Math.floor(q.b[3] / 40); y++) { const k = x * 4096 + y; (padCells.get(k) || padCells.set(k, []).get(k)).push(q); }
 const dips = DIPS.map((q) => ({ ...q, x: Math.sin(q.deg * Math.PI / 180), y: Math.cos(q.deg * Math.PI / 180), r: q.run + q.keep + q.back + q.wide + q.edge }));
 const sunk = (e, n) => { let d = 0; for (const q of dips) { const u = e - q.at[0], v = n - q.at[1]; if (Math.abs(u) > q.r || Math.abs(v) > q.r) continue; const s = u * q.x + v * q.y, t = Math.abs(u * q.y - v * q.x); if (s > 0) d += q.drop * Math.min(1, s / q.run) * (1 - ss(q.run + q.keep, q.run + q.keep + q.back, s)) * (1 - ss(q.wide, q.wide + q.edge, t)); } return d; };
 
@@ -32,7 +34,7 @@ function level(e, n, slab, raw) {
 function open(e, n, slab) {
   const ce = Math.max(SITE.e0, Math.min(SITE.e1, e)), cn = Math.max(SITE.n0, Math.min(SITE.n1, n)), d = Math.hypot(e - ce, n - cn);
   if (d < 0.01) return slab ? siteHeight(e, n) : siteMesh(e, n);
-  for (const q of pads) if (e >= q.b[0] && e <= q.b[1] && n >= q.b[2] && n <= q.b[3] && inPoly(q.p, e, n)) { const r = roadGround(e, n, slab); return r.near?.R.holds ? q.h + (r.h - q.h) * r.w : q.h; } // a side road that holds its ground lies through the pads of another place
+  for (const q of padsAt(e, n)) if (e >= q.b[0] && e <= q.b[1] && n >= q.b[2] && n <= q.b[3] && inPoly(q.p, e, n)) { const r = roadGround(e, n, slab); return r.near?.R.holds ? q.h + (r.h - q.h) * r.w : q.h; } // a side road that holds its ground lies through the pads of another place
   const k = ss(0, 60, d), base = (k < 1 ? siteMesh(ce, cn) * (1 - k) : 0) + survey(e, n) * k, r = roadGround(e, n, slab), w = r.w * ss(0, 5, d + (r.near && r.near.gap < 2 ? 5 : 0)); return base * (1 - w) + r.h * w - sunk(e, n);
 }
 

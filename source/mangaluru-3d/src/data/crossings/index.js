@@ -22,5 +22,9 @@ import subhashitanagar from './subhashitanagar.json' with { type: 'json' };
 import subhashitaroad from './subhashitaroad.json' with { type: 'json' };
 import marketroad from './marketroad.json' with { type: 'json' };
 import campusroad from './campusroad.json' with { type: 'json' };
+import honnakattesouth from './honnakattesouth.json' with { type: 'json' };
+import panambur from './panambur.json' with { type: 'json' };
+import fourthmile from './fourthmile.json' with { type: 'json' };
+import kottara from './kottara.json' with { type: 'json' };
 /** All records; e, n: this side of the road in metres, to: the other side. */
-export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal, jailroadeast, subhashitanagar, subhashitaroad, marketroad, campusroad, lcpairoad, lcpairoadnorth, lcpaipark, lcpaibejai].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });
+export const CROSSINGS = [route, jyoti, hill, mgroad, maidan, stand, hampankatta, clocktower, campus, balmatta, hosabettu, surathkal, jailroadeast, subhashitanagar, subhashitaroad, marketroad, campusroad, lcpairoad, lcpairoadnorth, lcpaipark, lcpaibejai, honnakattesouth, panambur, fourthmile, kottara].flat().map((d) => { const [e, n] = toMetres(d.lon, d.lat); return { ...d, e, n, to: toMetres(...d.to) }; });

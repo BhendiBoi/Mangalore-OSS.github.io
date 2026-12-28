@@ -5,7 +5,7 @@ import { build, preview } from 'vite';
 export const root = fileURLToPath(new URL('..', import.meta.url)), sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export async function hidden({ input, ready = '!!window.__drive?.stats?.load' } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'm3d-')), door = 9400 + process.pid % 500; let c, web; // the door depends on the process, so that two of these can run side by side
-  const end = async () => { c?.kill(); await web?.close?.(); await sleep(400); rmSync(dir, { recursive: true, force: true }); };
+  const end = async () => { c?.kill('SIGKILL'); await web?.close?.(); await sleep(400); rmSync(dir, { recursive: true, force: true }); };
   try {
     await build({ root, ...(input && { configLoader: 'native' }), logLevel: 'error', build: { ...(input && { rollupOptions: { input } }), outDir: dir + '/out', emptyOutDir: true, ...(process.env.NAMES ? { minify: false } : {}) } }) /* NAMES=1 keeps the names of functions, for measuring */; web = await preview({ root, ...(input && { configLoader: 'native' }), logLevel: 'error', build: { outDir: dir + '/out' }, preview: { port: 5393, strictPort: false } });
     c = spawn(process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--no-first-run', ...(process.env.FLAGS || '--use-angle=metal').split(' '), '--window-size=1280,800', `--user-data-dir=${dir}/p`, `--remote-debugging-port=${door}`, 'about:blank'], { stdio: 'ignore' });

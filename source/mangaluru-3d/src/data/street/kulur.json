@@ -1,0 +1,449 @@
+[
+  {
+    "id": "kulur-s1",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur",
+    "what": "Under the flyover: autorickshaws in a row on the paved place",
+    "lon": 74.8291674,
+    "lat": 12.924278,
+    "to": [
+      74.8296211,
+      12.9236949
+    ],
+    "vehicles": "autorickshaws",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 14,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s2",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur",
+    "what": "East side: before the shops of the cream building",
+    "lon": 74.8289197,
+    "lat": 12.9248204,
+    "to": [
+      74.8291152,
+      12.9245278
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DXSQHyLnTWUzp8adwCtXQ&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s3",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur",
+    "what": "West side: before the office with five floors",
+    "lon": 74.8302536,
+    "lat": 12.9226728,
+    "to": [
+      74.8303787,
+      12.9225305
+    ],
+    "vehicles": "mixed",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9YV2n0xwtcgFeBhq7ldOig&heading=230&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s4",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur",
+    "what": "West side: before the showroom",
+    "lon": 74.8306434,
+    "lat": 12.9221115,
+    "to": [
+      74.8306926,
+      12.9220058
+    ],
+    "vehicles": "bikes",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aO58k0iZT3KXIm1CpPUZbQ&heading=242&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s5",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, along the shops, part 1 from the north",
+    "lon": 74.8286381,
+    "lat": 12.9253514,
+    "to": [
+      74.8289364,
+      12.9248375
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DXSQHyLnTWUzp8adwCtXQ&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s6",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, along the shops, part 2 from the north",
+    "lon": 74.8289364,
+    "lat": 12.9248375,
+    "to": [
+      74.8292457,
+      12.9243583
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DXSQHyLnTWUzp8adwCtXQ&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s7",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, along the shops, part 3 from the north",
+    "lon": 74.8292457,
+    "lat": 12.9243583,
+    "to": [
+      74.8295812,
+      12.9238912
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DXSQHyLnTWUzp8adwCtXQ&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s8",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, beyond Kavoor Road, part 1 from the north",
+    "lon": 74.829992,
+    "lat": 12.9234348,
+    "to": [
+      74.8304083,
+      12.9230082
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VN1pOgAXHtxdigUbDAEeTA&heading=50&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s9",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, beyond Kavoor Road, part 2 from the north",
+    "lon": 74.8304083,
+    "lat": 12.9230082,
+    "to": [
+      74.8308066,
+      12.9225209
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VN1pOgAXHtxdigUbDAEeTA&heading=50&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s10",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "East side, beyond Kavoor Road, part 3 from the north",
+    "lon": 74.8308066,
+    "lat": 12.9225209,
+    "to": [
+      74.8310867,
+      12.9219544
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VN1pOgAXHtxdigUbDAEeTA&heading=50&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s11",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, along the shops, part 1 from the north",
+    "lon": 74.8285998,
+    "lat": 12.9247026,
+    "to": [
+      74.8289345,
+      12.9242097
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NEhiRh2qIxNl7OtiR21pRg&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s12",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, along the shops, part 2 from the north",
+    "lon": 74.8289345,
+    "lat": 12.9242097,
+    "to": [
+      74.8292943,
+      12.9237341
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NEhiRh2qIxNl7OtiR21pRg&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s13",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, along the shops, part 3 from the north",
+    "lon": 74.8292943,
+    "lat": 12.9237341,
+    "to": [
+      74.8296856,
+      12.9232805
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NEhiRh2qIxNl7OtiR21pRg&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s14",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, beyond the lane, part 1 from the north",
+    "lon": 74.8296856,
+    "lat": 12.9232805,
+    "to": [
+      74.8301977,
+      12.922762
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O1m22nhXhxQIeJF50kP00A&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s15",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, beyond the lane, part 2 from the north",
+    "lon": 74.8301977,
+    "lat": 12.922762,
+    "to": [
+      74.8306175,
+      12.9222173
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O1m22nhXhxQIeJF50kP00A&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s16",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur",
+    "what": "West side, beyond the lane, part 3 from the north",
+    "lon": 74.8306175,
+    "lat": 12.9222173,
+    "to": [
+      74.8309102,
+      12.9215697
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O1m22nhXhxQIeJF50kP00A&heading=225&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s17",
+    "kind": "advert",
+    "road": "NH 66, Kulur",
+    "what": "East side: high hoarding with a picture of cars",
+    "lon": 74.8297302,
+    "lat": 12.9238546,
+    "where": "own-frame",
+    "about": "cars",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s18",
+    "kind": "advert",
+    "road": "NH 66, Kulur",
+    "what": "West side: violet board on the front of old shops",
+    "lon": 74.8288932,
+    "lat": 12.9242109,
+    "where": "own-frame",
+    "about": "a drink",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NEhiRh2qIxNl7OtiR21pRg&heading=235&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s19",
+    "kind": "advert",
+    "road": "NH 66, Kulur",
+    "what": "West side: high hoardings behind the small shops",
+    "lon": 74.8296418,
+    "lat": 12.9232961,
+    "where": "own-frame",
+    "about": "furniture and a sale",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C4nHpf-aIkDVqptNCZqA9w&heading=229&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s20",
+    "kind": "ground",
+    "road": "NH 66, Kulur",
+    "what": "East side beside the road, before the shops: earth, part 1 from the north",
+    "lon": 74.8289182,
+    "lat": 12.9248194,
+    "to": [
+      74.8292981,
+      12.9242692
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s21",
+    "kind": "ground",
+    "road": "NH 66, Kulur",
+    "what": "East side beside the road, before the shops: earth, part 2 from the north",
+    "lon": 74.8292981,
+    "lat": 12.9242692,
+    "to": [
+      74.8297108,
+      12.9237447
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s22",
+    "kind": "ground",
+    "road": "NH 66, Kulur",
+    "what": "Place under the flyover: red blocks, part 1 from the north",
+    "lon": 74.829119,
+    "lat": 12.9242887,
+    "to": [
+      74.8293828,
+      12.9239333
+    ],
+    "surface": "pavers",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulur-s23",
+    "kind": "ground",
+    "road": "NH 66, Kulur",
+    "what": "Place under the flyover: red blocks, part 2 from the north",
+    "lon": 74.8293828,
+    "lat": 12.9239333,
+    "to": [
+      74.8296664,
+      12.9235908
+    ],
+    "surface": "pavers",
+    "condition": "worn",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B6qBniorhfYrSMeBDrVPcQ&heading=53&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
