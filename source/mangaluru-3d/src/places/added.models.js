@@ -37,5 +37,6 @@ import * as marketroad from './marketroad/build.js';
 import * as cross2nd from './cross2nd/build.js';
 import * as fisheries from './fisheries/build.js';
 import * as campusroad from './campusroad/build.js';
+import * as honnakattesouth from './honnakattesouth/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...munchur, ...nitkhostels, ...srinivasnagar, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...beachroad, ...marketroad, ...cross2nd, ...fisheries, ...campusroad , ...lcpairoad, ...lcpairoadnorth, ...lcpaibend, ...lcpaipark, ...lcpaibejai };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...munchur, ...nitkhostels, ...srinivasnagar, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...beachroad, ...marketroad, ...cross2nd, ...fisheries, ...campusroad , ...lcpairoad, ...lcpairoadnorth, ...lcpaibend, ...lcpaipark, ...lcpaibejai, ...honnakattesouth };
