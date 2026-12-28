@@ -1,0 +1,409 @@
+[
+  {
+    "id": "kulursouth-s1",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side: yellow coaches in rows beside the petrol station",
+    "lon": 74.8319472,
+    "lat": 12.9195738,
+    "to": [
+      74.8318118,
+      12.9194794
+    ],
+    "vehicles": "mixed",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SxS9ySQakXMgQCLOsAkzFg&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s2",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side: before the showroom",
+    "lon": 74.8320239,
+    "lat": 12.9201609,
+    "to": [
+      74.8321035,
+      12.9200223
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mwP2WsoM_Ccqt-IH5wSvWg&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s3",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side: a yard full of cars behind a gate of sheets",
+    "lon": 74.8319126,
+    "lat": 12.9204504,
+    "to": [
+      74.8320987,
+      12.9203448
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 30,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MPBgMzx1W-p0Q5EsbxRadg&heading=63&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s4",
+    "kind": "parking-place",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side: before the furniture store",
+    "lon": 74.8321411,
+    "lat": 12.9198974,
+    "to": [
+      74.8323491,
+      12.9195755
+    ],
+    "vehicles": "cars",
+    "where": "lot",
+    "official": "informal",
+    "seen_count": 4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-04",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mwP2WsoM_Ccqt-IH5wSvWg&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s5",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the walls and fences, part 1 from the north",
+    "lon": 74.8311074,
+    "lat": 12.9211371,
+    "to": [
+      74.8313573,
+      12.9205963
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bPZq5Vhcfgq_FMzRGhk6A&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s6",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the walls and fences, part 2 from the north",
+    "lon": 74.8313573,
+    "lat": 12.9205963,
+    "to": [
+      74.8316378,
+      12.9200601
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bPZq5Vhcfgq_FMzRGhk6A&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s7",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the walls and fences, part 3 from the north",
+    "lon": 74.8316378,
+    "lat": 12.9200601,
+    "to": [
+      74.8319463,
+      12.9195413
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bPZq5Vhcfgq_FMzRGhk6A&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s8",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the open land, part 1 from the north",
+    "lon": 74.8323761,
+    "lat": 12.9188921,
+    "to": [
+      74.8327171,
+      12.918403
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s9",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the open land, part 2 from the north",
+    "lon": 74.8327171,
+    "lat": 12.918403,
+    "to": [
+      74.8330524,
+      12.9179139
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s10",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side, along the open land, part 3 from the north",
+    "lon": 74.8330524,
+    "lat": 12.9179139,
+    "to": [
+      74.833379,
+      12.9174132
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s11",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, part 1 from the north",
+    "lon": 74.8315339,
+    "lat": 12.9209593,
+    "to": [
+      74.8318512,
+      12.9203413
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oVg-cBWWzJIkETroVqMayQ&heading=55&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s12",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, part 2 from the north",
+    "lon": 74.8318512,
+    "lat": 12.9203413,
+    "to": [
+      74.8322158,
+      12.9197436
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oVg-cBWWzJIkETroVqMayQ&heading=55&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s13",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, part 3 from the north",
+    "lon": 74.8322158,
+    "lat": 12.9197436,
+    "to": [
+      74.8326267,
+      12.9191723
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oVg-cBWWzJIkETroVqMayQ&heading=55&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s14",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, along the fence with pillars, part 1 from the north",
+    "lon": 74.8327188,
+    "lat": 12.9191688,
+    "to": [
+      74.8330189,
+      12.9186962
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5FcdMJ1jitfb4WdF6W3skg&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s15",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, along the fence with pillars, part 2 from the north",
+    "lon": 74.8330189,
+    "lat": 12.9186962,
+    "to": [
+      74.833317,
+      12.9182216
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5FcdMJ1jitfb4WdF6W3skg&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s16",
+    "kind": "overhead-wires",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side, along the fence with pillars, part 3 from the north",
+    "lon": 74.833317,
+    "lat": 12.9182216,
+    "to": [
+      74.8336027,
+      12.917739
+    ],
+    "wires": "many",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5FcdMJ1jitfb4WdF6W3skg&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s17",
+    "kind": "advert",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side: big yellow board with food",
+    "lon": 74.8333288,
+    "lat": 12.9175105,
+    "where": "own-frame",
+    "about": "an eating house",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Skzr71LImRnEAXqMsPO6Wg&heading=237&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s18",
+    "kind": "advert",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side: board over the wall",
+    "lon": 74.8315352,
+    "lat": 12.9209697,
+    "where": "own-frame",
+    "about": "rings for wells",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s19",
+    "kind": "advert",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side: two white boards beside the great gate",
+    "lon": 74.8331027,
+    "lat": 12.9186026,
+    "where": "own-frame",
+    "about": "land for sale",
+    "languages": "Kannada, English",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OjqqKAWrFQIvHKt3Wq_JHg&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s20",
+    "kind": "ground",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "West side beside the road: earth",
+    "lon": 74.831058,
+    "lat": 12.9212948,
+    "to": [
+      74.8312945,
+      12.9207847
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bPZq5Vhcfgq_FMzRGhk6A&heading=246&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-s21",
+    "kind": "ground",
+    "road": "NH 66, Kulur, south of the flyover",
+    "what": "East side at the end of the road beside the highway: earth with tracks",
+    "lon": 74.832611,
+    "lat": 12.9190517,
+    "to": [
+      74.8329917,
+      12.9184734
+    ],
+    "surface": "earth",
+    "condition": "broken",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-06",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5FcdMJ1jitfb4WdF6W3skg&heading=56&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

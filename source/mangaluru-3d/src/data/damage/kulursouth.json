@@ -1,0 +1,344 @@
+[
+  {
+    "id": "kulursouth-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6000 to 6054 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8313239,
+    "lat": 12.9214116,
+    "to": [
+      74.8315291,
+      12.9209699
+    ],
+    "length_m": 53.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6054 to 6107 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8315291,
+    "lat": 12.9209699,
+    "to": [
+      74.831733,
+      12.9205372
+    ],
+    "length_m": 52.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6107 to 6161 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.831733,
+    "lat": 12.9205372,
+    "to": [
+      74.8319647,
+      12.9201166
+    ],
+    "length_m": 52.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6161 to 6215 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8319647,
+    "lat": 12.9201166,
+    "to": [
+      74.8322107,
+      12.9197064
+    ],
+    "length_m": 52.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6215 to 6269 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8322107,
+    "lat": 12.9197064,
+    "to": [
+      74.8324836,
+      12.9193111
+    ],
+    "length_m": 52.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6269 to 6322 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8324836,
+    "lat": 12.9193111,
+    "to": [
+      74.8327656,
+      12.9189106
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6322 to 6376 m south of Honnakatte junction: no footpath, people walk on the road beside the highway",
+    "lon": 74.8327656,
+    "lat": 12.9189106,
+    "to": [
+      74.8330451,
+      12.918509
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MUjCtKmrja0pr6JsyLa8UQ&heading=66&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6376 to 6417 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8329917,
+    "lat": 12.9184734,
+    "to": [
+      74.8332054,
+      12.918163
+    ],
+    "length_m": 41.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=szx4geW_-3rsajq5eeeaBQ&heading=57&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6417 to 6459 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8332054,
+    "lat": 12.918163,
+    "to": [
+      74.8334135,
+      12.9178462
+    ],
+    "length_m": 41.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=szx4geW_-3rsajq5eeeaBQ&heading=57&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-10",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6459 to 6500 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8334135,
+    "lat": 12.9178462,
+    "to": [
+      74.8336182,
+      12.9175333
+    ],
+    "length_m": 41.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=szx4geW_-3rsajq5eeeaBQ&heading=57&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6000 to 6056 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8310597,
+    "lat": 12.9212956,
+    "to": [
+      74.8312719,
+      12.9208386
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6056 to 6111 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8312719,
+    "lat": 12.9208386,
+    "to": [
+      74.8314903,
+      12.920379
+    ],
+    "length_m": 56.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6111 to 6167 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8314903,
+    "lat": 12.920379,
+    "to": [
+      74.831737,
+      12.9199344
+    ],
+    "length_m": 56.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6167 to 6222 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.831737,
+    "lat": 12.9199344,
+    "to": [
+      74.8320021,
+      12.9194986
+    ],
+    "length_m": 56.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6222 to 6278 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8320021,
+    "lat": 12.9194986,
+    "to": [
+      74.8322943,
+      12.9190809
+    ],
+    "length_m": 56.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-16",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6278 to 6333 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8322943,
+    "lat": 12.9190809,
+    "to": [
+      74.8325841,
+      12.9186679
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-17",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6333 to 6389 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8325841,
+    "lat": 12.9186679,
+    "to": [
+      74.8328725,
+      12.9182531
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-18",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6389 to 6444 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8328725,
+    "lat": 12.9182531,
+    "to": [
+      74.8331534,
+      12.9178366
+    ],
+    "length_m": 55.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kulursouth-19",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6444 to 6500 m south of Honnakatte junction: no footpath, people walk on bare earth",
+    "lon": 74.8331534,
+    "lat": 12.9178366,
+    "to": [
+      74.8334296,
+      12.9174131
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FXfBVlOmgCyykbbY3zKedQ&heading=236&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
