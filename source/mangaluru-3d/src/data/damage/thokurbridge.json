@@ -1,0 +1,272 @@
+[
+  {
+    "id": "thokurbridge-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1500 to 1542 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8086885,
+    "lat": 12.9548831,
+    "to": [
+      74.8087694,
+      12.9545174
+    ],
+    "length_m": 41.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Zb0CiVEqRWsg3Jtby02KnQ&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1542 to 1583 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8087694,
+    "lat": 12.9545174,
+    "to": [
+      74.8088525,
+      12.9541507
+    ],
+    "length_m": 41.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Zb0CiVEqRWsg3Jtby02KnQ&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1655 to 1708 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8089742,
+    "lat": 12.9535088,
+    "to": [
+      74.8090711,
+      12.9530436
+    ],
+    "length_m": 52.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O2ZJcPODyaWI2sfgwahAHg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1708 to 1760 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8090711,
+    "lat": 12.9530436,
+    "to": [
+      74.8091753,
+      12.9525787
+    ],
+    "length_m": 52.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O2ZJcPODyaWI2sfgwahAHg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1760 to 1813 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8091753,
+    "lat": 12.9525787,
+    "to": [
+      74.8092865,
+      12.952121
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O2ZJcPODyaWI2sfgwahAHg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 1813 to 1866 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8092865,
+    "lat": 12.952121,
+    "to": [
+      74.8094548,
+      12.9516913
+    ],
+    "length_m": 50.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O2ZJcPODyaWI2sfgwahAHg&heading=78&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-7",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1500 to 1542 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8084685,
+    "lat": 12.954837,
+    "to": [
+      74.8085498,
+      12.9544697
+    ],
+    "length_m": 41.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aJs-btnB7y_wTTdo_X6aSg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-8",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1542 to 1583 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8085498,
+    "lat": 12.9544697,
+    "to": [
+      74.8086326,
+      12.9541041
+    ],
+    "length_m": 41.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aJs-btnB7y_wTTdo_X6aSg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-9",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1655 to 1708 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8087679,
+    "lat": 12.9534694,
+    "to": [
+      74.8088666,
+      12.952996
+    ],
+    "length_m": 53.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0B3rycWJwnADkthqVGefLQ&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1708 to 1762 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8088666,
+    "lat": 12.952996,
+    "to": [
+      74.8089721,
+      12.9525253
+    ],
+    "length_m": 53.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0B3rycWJwnADkthqVGefLQ&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1762 to 1815 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8089721,
+    "lat": 12.9525253,
+    "to": [
+      74.8090881,
+      12.9520516
+    ],
+    "length_m": 53.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0B3rycWJwnADkthqVGefLQ&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1815 to 1868 m south of Honnakatte junction: no footpath, people walk on the edge of the carriageway beside the guard rail",
+    "lon": 74.8090881,
+    "lat": 12.9520516,
+    "to": [
+      74.8092714,
+      12.951589
+    ],
+    "length_m": 54.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0B3rycWJwnADkthqVGefLQ&heading=257&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1868 to 1912 m south of Honnakatte junction: no footpath, people walk on gravel and earth",
+    "lon": 74.8092698,
+    "lat": 12.9515882,
+    "to": [
+      74.809461,
+      12.951228
+    ],
+    "length_m": 44.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qY5TlNI7OUo3j_liwYTE0A&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1912 to 1956 m south of Honnakatte junction: no footpath, people walk on gravel and earth",
+    "lon": 74.809461,
+    "lat": 12.951228,
+    "to": [
+      74.8096643,
+      12.9508818
+    ],
+    "length_m": 44.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qY5TlNI7OUo3j_liwYTE0A&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "thokurbridge-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 1956 to 2000 m south of Honnakatte junction: no footpath, people walk on gravel and earth",
+    "lon": 74.8096643,
+    "lat": 12.9508818,
+    "to": [
+      74.8098697,
+      12.9505387
+    ],
+    "length_m": 44.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qY5TlNI7OUo3j_liwYTE0A&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
