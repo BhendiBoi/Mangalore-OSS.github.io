@@ -1,0 +1,272 @@
+[
+  {
+    "id": "kottara-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 6980 to 7034 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8352473,
+    "lat": 12.9134843,
+    "to": [
+      74.8353997,
+      12.9130193
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AmSKR0YLDtFWngOqXO76qQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7034 to 7088 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8353997,
+    "lat": 12.9130193,
+    "to": [
+      74.8355538,
+      12.9125568
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AmSKR0YLDtFWngOqXO76qQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7088 to 7142 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8355538,
+    "lat": 12.9125568,
+    "to": [
+      74.8357131,
+      12.9120963
+    ],
+    "length_m": 53.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AmSKR0YLDtFWngOqXO76qQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7142 to 7196 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8357131,
+    "lat": 12.9120963,
+    "to": [
+      74.8358758,
+      12.9116353
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AmSKR0YLDtFWngOqXO76qQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7196 to 7250 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8358758,
+    "lat": 12.9116353,
+    "to": [
+      74.8360431,
+      12.9111821
+    ],
+    "length_m": 53.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AmSKR0YLDtFWngOqXO76qQ&heading=71&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7300 to 7350 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8361807,
+    "lat": 12.9107613,
+    "to": [
+      74.8363993,
+      12.9103724
+    ],
+    "length_m": 49.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=584AbMMVQ5YSguY4SfuHgA&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 7350 to 7400 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8363993,
+    "lat": 12.9103724,
+    "to": [
+      74.8366409,
+      12.9099889
+    ],
+    "length_m": 49.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=584AbMMVQ5YSguY4SfuHgA&heading=59&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-8",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 6980 to 7032 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8349192,
+    "lat": 12.9133802,
+    "to": [
+      74.8350648,
+      12.9129361
+    ],
+    "length_m": 51.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-9",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7032 to 7083 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8350648,
+    "lat": 12.9129361,
+    "to": [
+      74.835213,
+      12.9124904
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7083 to 7135 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.835213,
+    "lat": 12.9124904,
+    "to": [
+      74.8353661,
+      12.9120458
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7135 to 7187 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8353661,
+    "lat": 12.9120458,
+    "to": [
+      74.8355219,
+      12.9116044
+    ],
+    "length_m": 51.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7187 to 7238 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8355219,
+    "lat": 12.9116044,
+    "to": [
+      74.8356835,
+      12.9111606
+    ],
+    "length_m": 52.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7238 to 7290 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8356835,
+    "lat": 12.9111606,
+    "to": [
+      74.8358645,
+      12.9107176
+    ],
+    "length_m": 52.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tWBdc68pRgjY5ZdfS-0Z7g&heading=251&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7320 to 7360 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8359585,
+    "lat": 12.9104478,
+    "to": [
+      74.8361561,
+      12.9101195
+    ],
+    "length_m": 42.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qPoKUhS_dauXTEgtp5KhEw&heading=239&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "kottara-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 7360 to 7400 m south of Honnakatte junction: no footpath, people walk on the road itself",
+    "lon": 74.8361561,
+    "lat": 12.9101195,
+    "to": [
+      74.8363481,
+      12.9098138
+    ],
+    "length_m": 39.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qPoKUhS_dauXTEgtp5KhEw&heading=239&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

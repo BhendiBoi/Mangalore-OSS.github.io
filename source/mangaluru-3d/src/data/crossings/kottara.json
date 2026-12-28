@@ -1,0 +1,27 @@
+[
+  {
+    "id": "kottara-x1",
+    "kind": "zebra-crossing",
+    "road": "NH 66, Kottara Chowki",
+    "what": "NH 66, 7286 m south of Honnakatte junction: white bars",
+    "lon": 74.8361187,
+    "lat": 12.9108606,
+    "to": [
+      74.8360409,
+      12.9108274
+    ],
+    "width_m": 3.4,
+    "bars": 9,
+    "condition": "worn",
+    "dropped_kerb": "not-seen",
+    "signal": "none",
+    "raised": "no",
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-05",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r7ihEg2FanyY8TjPlNGKAQ&heading=70&pitch=0&fov=90",
+    "basis_position": "estimated",
+    "note": "bars is estimated."
+  }
+]
