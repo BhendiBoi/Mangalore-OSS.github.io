@@ -1,0 +1,226 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "jailroadwest",
+  "place": {
+    "id": "jailroadwest",
+    "name": "Jail Road from MG Road to the grove",
+    "about": "Jail Road in Kodialbail from the corner of MG Road to the grove before the prison, about 125 m, both sides: the high compound wall, the gate of the college, the long front of shops with a tower of flats on it, the side road and the grove.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-28"
+    },
+    "views": [
+      {
+        "id": "jailroadwest",
+        "name": "Jail Road by the college gate",
+        "lon": 74.8418786,
+        "lat": 12.8781534,
+        "heading_deg": 95
+      },
+      {
+        "id": "jailroadwest-shops",
+        "name": "Jail Road, shops under the flats",
+        "lon": 74.8424441,
+        "lat": 12.878105,
+        "heading_deg": 262
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-jailwest-004",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 4 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qmUyrMmW4xRtbJ3QY05izw&viewpoint=12.8781269,74.8415294&heading=75&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          75,
+          165
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-021",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 21 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ROTxHr4ffXG--P_M6xSw1A&viewpoint=12.878146,74.8416921&heading=81&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          81
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-042",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 42 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5A4mK0g3oiKAJkeH-NExdQ&viewpoint=12.8781534,74.8418786&heading=89&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          89,
+          35,
+          150
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-062",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 62 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WJH2D5OKbwiUAZ80LwbBdw&viewpoint=12.8781459,74.8420692&heading=97&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          97,
+          10,
+          165
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-083",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 83 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gXDUQG0R-d7ejb4gOCeHVA&viewpoint=12.8781248,74.8422595&heading=101&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          101,
+          185
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-103",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 103 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hVCfqBCAKnloi--Nz5gC2A&viewpoint=12.878105,74.8424441&heading=95&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          95,
+          185,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-jailwest-124",
+        "type": "street-view",
+        "title": "Street View, Jail Road, 124 m east of the corner of MG Road",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3RDzjhCUxmPwUk00ARZzfg&viewpoint=12.878041,74.8426386&heading=101&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          101,
+          180,
+          275
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-jailwest",
+        "type": "map",
+        "title": "OpenStreetMap, ways 156020180 and 491608639",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/491608639",
+        "date_looked": "2026-12-28",
+        "licence": "ODbL 1.0. Used for the course of the side road."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture was looked at for night or rain. Backs and depths of the buildings, tree species and numbers, the side road beyond its mouth and what lies behind the walls are open. Names on boards are not copied."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8425309,12.8779989],[74.8425235,12.877903],[74.8425069,12.8778126],[74.8424885,12.8777494]]},"properties":{"layer":"roads","code_id":"jailroadwest-side","name":"Side road off Jail Road","kind":"lane","surface":"concrete","width_left_m":5,"width_right_m":5,"line_heights_m":[0.2,-0.5,-1.6,-2.4],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124","osm-jailwest"],"draw":{"slab":true,"grey":0.42,"verge":0.3},"note":"Runs south between the flats over the shops and the grove. Only its first 28 m are drawn. How it falls was not measured: it follows the ground of the model."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417341,12.8782028]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-004","sv-jailwest-021"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420246,12.878204]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":180,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-042","sv-jailwest-062"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8421657,12.8781953]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":190,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8425369,12.8781411]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":190,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417981,12.8780827]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-021"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419504,12.8780838]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":0,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-042","sv-jailwest-062"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8422508,12.8780594]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062","sv-jailwest-083"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8423263,12.8780576]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":10,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424277,12.8780368]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103"],"note":"At the rounded corner of the side road."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8425843,12.8779609]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":330,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Beside the entrance of the grove."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427557,12.8779853]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.5,"heads":1,"arm_deg":0,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Slim grey post with two flat square heads; drawn with one."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841826,12.8782104]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-021"],"note":"One of two poles side by side at the wall, many wires."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841838,12.8782113]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-021"],"note":"The other of the two poles."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8421835,12.8781977]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062","sv-jailwest-083"],"note":"At the end of the college gate, with cross arms and many wires."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8422056,12.8781941]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062"],"note":"Beside it, thinner."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842752,12.8779672]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Behind the low wall of the grove, a coil of cable hangs on it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419495,12.8782791]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-042","sv-jailwest-062"],"note":"Behind the wall, before the gate of the college."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418343,12.8782863]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.6,"height_m":5.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-042"],"note":"Low tree behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8422858,12.878252]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11.55,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842354,12.8782321]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.25,"height_m":13.125,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842424,12.878223]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"height_m":12.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424885,12.8782086]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11.55,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8425585,12.8781977]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.25,"height_m":13.125,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426396,12.8781905]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.15,"height_m":12.075,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427188,12.8781833]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11.55,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8423171,12.8783062]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.2,"height_m":12.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8425217,12.8782863]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.15,"height_m":12.075,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426728,12.8782827]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.2,"height_m":12.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"note":"One of the trees that hang over the wall; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8423908,12.878261]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"height_m":11.55,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Coconut palm behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424572,12.878261]},"properties":{"layer":"trees","kind":"palm","drawn_size":0.95,"height_m":10.45,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Coconut palm behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426009,12.8782465]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.1,"height_m":12.100000000000001,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Coconut palm behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427815,12.8781778]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Coconut palm behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426764,12.8779446]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.55,"height_m":16.275000000000002,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426138,12.877941]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.4,"height_m":14.7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427336,12.8779175]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.25,"height_m":13.125,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426488,12.8778705]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.45,"height_m":15.225,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427133,12.8778253]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.3,"height_m":13.65,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426027,12.877809]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.35,"height_m":14.175,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427778,12.8778]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"height_m":12.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426599,12.8777439]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.3,"height_m":13.65,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"One of the great dark trees of the grove; how many stand there is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427612,12.8779428]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"height_m":11.55,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Palm in the grove."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426967,12.8778976]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.1,"height_m":12.100000000000001,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Palm in the grove."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427944,12.8778614]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"note":"Palm in the grove."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.842177,12.8782185],[74.8422673,12.878205],[74.8423549,12.8781914],[74.8424443,12.8781778],[74.842553,12.8781589],[74.8426986,12.8781444]]},"properties":{"layer":"walls","kind":"wall","height_m":2.6,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062","sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"draw":{"color":"#d8c9a0","cap":"#7c3a30"},"note":"Compound wall: cream panels between dark red posts, a dark red top, black stone below."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8421218,12.8782303],[74.8421641,12.8782131]]},"properties":{"layer":"walls","kind":"wall","height_m":2.1,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062"],"draw":{"color":"#d8d7d1"},"note":"White ribbed wall beside the gate with three dark strips of lettering, which are not copied."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.842682,12.8779699],[74.8427557,12.8779717],[74.8428257,12.8779726]]},"properties":{"layer":"walls","kind":"wall","height_m":1.25,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-124"],"draw":{"color":"#d5c9ab","cap":"#a5523a"},"note":"Low cream wall of the grove, its top painted orange red."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.842623,12.877969],[74.8426046,12.8779627],[74.8425917,12.8779446],[74.8425843,12.877903],[74.8425714,12.8778307],[74.8425548,12.8777674]]},"properties":{"layer":"walls","kind":"wall","height_m":1.25,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"draw":{"color":"#d5c9ab","cap":"#a5523a"},"note":"The same wall turns into the side road."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8421476,12.8780549],[74.8424166,12.8780016],[74.8424664,12.8779808],[74.8424608,12.8780215],[74.8424424,12.8780368],[74.8424094,12.8780458],[74.8423726,12.8780517],[74.8423373,12.8780572],[74.8423004,12.8780621],[74.8422636,12.878067],[74.8422272,12.8780717],[74.8421903,12.8780763],[74.8421557,12.8780804],[74.8421188,12.8780836],[74.8421476,12.8780549]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","seen":"yes","sources":["sv-jailwest-062","sv-jailwest-083","sv-jailwest-103"],"note":"Forecourt of the shops, level with the road: grey blocks, a band of red and grey chequer. Two-wheelers and cars stand on it."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8424682,12.8779934],[74.8424756,12.8779537],[74.8425751,12.8779537],[74.8425917,12.8779717],[74.8425813,12.8780148],[74.8425647,12.8780178],[74.842528,12.8780246],[74.8424912,12.8780314],[74.8424543,12.8780381],[74.8424682,12.8779934]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Mouth of the side road."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8420096,12.8781995],[74.8420714,12.8781973],[74.8421616,12.8781897],[74.8421586,12.8782122],[74.8421218,12.8782285],[74.8421107,12.878346],[74.8420683,12.878346],[74.8420683,12.8782339],[74.8420094,12.8782158],[74.8420096,12.8781995]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-jailwest-042","sv-jailwest-062"],"note":"Apron of the college gate and the first metres of the drive."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8425493,12.8777222],[74.842822,12.8777222],[74.8428239,12.8779699],[74.8426212,12.8779663],[74.8425954,12.8779428],[74.8425493,12.8777222]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-jailwest-103","sv-jailwest-124"],"note":"Floor of the grove; mostly hidden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8424148,12.8779998],[74.8421476,12.8780531],[74.8420961,12.8778051],[74.8423633,12.8777517],[74.8424148,12.8779998]]]},"properties":{"layer":"buildings","code_id":"jwshops","name":"Flats with round balconies over three levels of shops","kind":"building","storeys":14,"ground_floor_height_m":2.9,"floor_height_m":3.1,"height_m":43,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-062","sv-jailwest-083","sv-jailwest-103","sv-jailwest-124"],"draw":{"model":true},"note":"Front line crossed from two positions each: west corner from 60 and 80 m, east corner from 80 and 100 m along the road; the third, at 124 m, agrees within a metre. The tower stands about 4 m behind the front. Its depth and the back are not known."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.841556,12.8782176],[74.8416823,12.8782249],[74.841779,12.8782258],[74.8418804,12.8782267],[74.842002,12.8782185]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.25,"material":"concrete","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-jailwest-004","sv-jailwest-021"],"note":"Core of the high compound wall: grey concrete to 1.6 m, cream panels between dark red posts to about 3.1 m; the model draws both."}}
+  ]
+}

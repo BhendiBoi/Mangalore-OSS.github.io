@@ -1,0 +1,3 @@
+[
+  {"id":"jailroadwest-x1","kind":"zebra-crossing","road":"Jail Road","what":"Before the gate of the college, over the whole road: white bars, partly worn","lon":74.8420821,"lat":12.8780871,"to":[74.8420914,12.8781952],"width_m":3,"condition":"worn","dropped_kerb":"not-seen","signal":"none","raised":"no","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-28","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=WJH2D5OKbwiUAZ80LwbBdw&heading=97&pitch=0&fov=90","basis_position":"estimated"}
+]
