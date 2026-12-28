@@ -1,0 +1,326 @@
+[
+  {
+    "id": "gokulanagar-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 500 to 556 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8065352,
+    "lat": 12.9636516,
+    "to": [
+      74.806657,
+      12.963174
+    ],
+    "length_m": 54.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 556 to 611 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.806657,
+    "lat": 12.963174,
+    "to": [
+      74.8068215,
+      12.9627043
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 611 to 667 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8068215,
+    "lat": 12.9627043,
+    "to": [
+      74.8070038,
+      12.9622375
+    ],
+    "length_m": 55.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 667 to 722 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8070038,
+    "lat": 12.9622375,
+    "to": [
+      74.8071933,
+      12.9617709
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 722 to 778 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8071933,
+    "lat": 12.9617709,
+    "to": [
+      74.8073563,
+      12.9612808
+    ],
+    "length_m": 57.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 778 to 833 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8073563,
+    "lat": 12.9612808,
+    "to": [
+      74.8074735,
+      12.960787
+    ],
+    "length_m": 56.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 833 to 889 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8074735,
+    "lat": 12.960787,
+    "to": [
+      74.8075789,
+      12.9602979
+    ],
+    "length_m": 55.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 889 to 944 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8075789,
+    "lat": 12.9602979,
+    "to": [
+      74.8076949,
+      12.9598092
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 944 to 1000 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8076949,
+    "lat": 12.9598092,
+    "to": [
+      74.8077995,
+      12.9593136
+    ],
+    "length_m": 56.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=68&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 500 to 556 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8063192,
+    "lat": 12.9636049,
+    "to": [
+      74.806446,
+      12.9631088
+    ],
+    "length_m": 56.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 556 to 611 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.806446,
+    "lat": 12.9631088,
+    "to": [
+      74.806614,
+      12.9626289
+    ],
+    "length_m": 56.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 611 to 667 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.806614,
+    "lat": 12.9626289,
+    "to": [
+      74.806798,
+      12.9621579
+    ],
+    "length_m": 55.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 667 to 722 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.806798,
+    "lat": 12.9621579,
+    "to": [
+      74.8069874,
+      12.9616916
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 722 to 778 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8069874,
+    "lat": 12.9616916,
+    "to": [
+      74.8071418,
+      12.9612275
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 778 to 833 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8071418,
+    "lat": 12.9612275,
+    "to": [
+      74.8072568,
+      12.9607434
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-16",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 833 to 889 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8072568,
+    "lat": 12.9607434,
+    "to": [
+      74.8073631,
+      12.9602501
+    ],
+    "length_m": 55.8,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-17",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 889 to 944 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8073631,
+    "lat": 12.9602501,
+    "to": [
+      74.8074792,
+      12.9597608
+    ],
+    "length_m": 55.6,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "gokulanagar-18",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 944 to 1000 m south of Honnakatte junction: no footpath, people walk on the red earth",
+    "lon": 74.8074792,
+    "lat": 12.9597608,
+    "to": [
+      74.8075822,
+      12.9592731
+    ],
+    "length_m": 55.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DmmAf35_amJS91IdOi6wxg&heading=258&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]

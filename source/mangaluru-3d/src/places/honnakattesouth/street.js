@@ -39,7 +39,7 @@ export function withStreet(p) {
   for (const w of p.walls) { const m = w.map.material; if (m === 'laterite') w.mat = 'plaster'; /* the picture of the blocks turns nearly black in the shade */ w.color = m === 'plaster' ? '#ddd6c6' : m === 'laterite' ? '#6d5a50' : m === 'concrete' ? '#9a9488' : w.color; }
   /* The survey of heights ends 800 m from the middle of the city; see ../honnakatte/street.js. Beside the road the ground takes its height (flatL, flatR), further out it lies in steps along the road, behind the houses and trees. */
   const L = p.roads.filter((R) => /-\d$/.test(R.id)).flatMap((R) => R.pts), rise = (s) => { const [e, n] = place(s, 0); let best = [1e9, 0]; for (const q of L) { const d = Math.hypot(q[0] - e, q[1] - n); if (d < best[0]) best = [d, q[2]]; } return best[1]; };
-  const flat = (S, h) => ({ p: [...S.map((s) => place(s, -240)), ...S.slice().reverse().map((s) => place(s, 240))], h }), pads = [flat([-900, -700, -560, -524, -500], rise(-500))]; /* as far as one can see from the barricades */
+  const pads = [];
   for (let s = -500; s < -0.1;) { const q = Math.min(0, s + 25); for (const [a, b] of [[-240, -62], [62, 240]]) pads.push({ p: [[s, a], [s, b], [q + 0.1, b], [q + 0.1, a]].map(([u, t]) => place(u, t)), h: rise((s + q) / 2) }); s = q; }
   return Object.assign(p, { marks, standing, pads, seed: 6621 /* parked vehicles: src/traffic.js */ });
 }
