@@ -1,0 +1,326 @@
+[
+  {
+    "id": "panambursouth-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3000 to 3055 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8145301,
+    "lat": 12.9427411,
+    "to": [
+      74.8147656,
+      12.9422993
+    ],
+    "length_m": 55.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3055 to 3110 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8147656,
+    "lat": 12.9422993,
+    "to": [
+      74.8150027,
+      12.941863
+    ],
+    "length_m": 54.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3110 to 3165 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8150027,
+    "lat": 12.941863,
+    "to": [
+      74.815247,
+      12.9414271
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3165 to 3220 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.815247,
+    "lat": 12.9414271,
+    "to": [
+      74.8154895,
+      12.9409902
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3220 to 3275 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8154895,
+    "lat": 12.9409902,
+    "to": [
+      74.8157317,
+      12.9405537
+    ],
+    "length_m": 55.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3275 to 3330 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8157317,
+    "lat": 12.9405537,
+    "to": [
+      74.8159756,
+      12.9401243
+    ],
+    "length_m": 54.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3330 to 3385 m south of Honnakatte junction: no footpath, people walk on the edge of the road; new slabs of concrete lie behind the grass",
+    "lon": 74.8159756,
+    "lat": 12.9401243,
+    "to": [
+      74.8162511,
+      12.939726
+    ],
+    "length_m": 53.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XN_EIxtGjwwdApGGdC06ZQ&heading=62&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3395 to 3448 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8163016,
+    "lat": 12.9396499,
+    "to": [
+      74.8166202,
+      12.9393054
+    ],
+    "length_m": 51.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lHcJ-HecmHkcbKNr4VrqWA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 3448 to 3500 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8166202,
+    "lat": 12.9393054,
+    "to": [
+      74.8169631,
+      12.9389781
+    ],
+    "length_m": 51.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lHcJ-HecmHkcbKNr4VrqWA&heading=45&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3000 to 3058 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.81427,
+    "lat": 12.9426046,
+    "to": [
+      74.8145145,
+      12.9421458
+    ],
+    "length_m": 57.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3058 to 3115 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8145145,
+    "lat": 12.9421458,
+    "to": [
+      74.8147664,
+      12.9416841
+    ],
+    "length_m": 57.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3115 to 3172 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8147664,
+    "lat": 12.9416841,
+    "to": [
+      74.8150213,
+      12.9412289
+    ],
+    "length_m": 57.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3172 to 3230 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8150213,
+    "lat": 12.9412289,
+    "to": [
+      74.8152742,
+      12.9407727
+    ],
+    "length_m": 57.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3230 to 3288 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8152742,
+    "lat": 12.9407727,
+    "to": [
+      74.815528,
+      12.9403161
+    ],
+    "length_m": 57.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3288 to 3345 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.815528,
+    "lat": 12.9403161,
+    "to": [
+      74.8157952,
+      12.9398583
+    ],
+    "length_m": 58.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7B-2cf4Pcoeep2RhpNSgGw&heading=241&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-16",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3365 to 3410 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8159037,
+    "lat": 12.9396994,
+    "to": [
+      74.8161742,
+      12.939365
+    ],
+    "length_m": 47.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FZPMqvGL_zvFU0UaG17Wyg&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-17",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3410 to 3455 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8161742,
+    "lat": 12.939365,
+    "to": [
+      74.8164656,
+      12.9390602
+    ],
+    "length_m": 46.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FZPMqvGL_zvFU0UaG17Wyg&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "panambursouth-18",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 3455 to 3500 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8164656,
+    "lat": 12.9390602,
+    "to": [
+      74.8167662,
+      12.938775
+    ],
+    "length_m": 45.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FZPMqvGL_zvFU0UaG17Wyg&heading=231&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
