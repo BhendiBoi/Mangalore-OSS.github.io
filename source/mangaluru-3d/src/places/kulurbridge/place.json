@@ -5357,15 +5357,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8261289,
-          12.9270601
+          74.8260488,
+          12.9269977
         ]
       },
       "properties": {
         "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.23,
-        "height_m": 11.4,
+        "kind": "rain",
+        "drawn_size": 1.07,
+        "height_m": 15.2,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -5381,470 +5381,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8263521,
-          12.9266255
+          74.8263176,
+          12.9265917
         ]
       },
       "properties": {
         "layer": "trees",
-        "kind": "rain",
+        "kind": "palm",
         "drawn_size": 0.84,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259581,
-          12.9270971
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.82,
-        "height_m": 10.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.826401,
-          12.9265993
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.0,
-        "height_m": 14.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8257782,
-          12.9273107
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.65,
-        "height_m": 9.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259455,
-          12.9271388
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.62,
-        "height_m": 8.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259506,
-          12.9272343
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.7,
-        "height_m": 6.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260656,
-          12.9270235
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.72,
-        "height_m": 9.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262713,
-          12.9267283
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.04,
-        "height_m": 9.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263029,
-          12.9266831
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.74,
-        "height_m": 6.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262401,
-          12.9268765
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.06,
-        "height_m": 15.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263213,
-          12.9267579
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.92,
-        "height_m": 12.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.826374,
-          12.9267913
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.7,
-        "height_m": 6.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259152,
-          12.9271852
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.88,
-        "height_m": 11.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261638,
-          12.9269372
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.51,
-        "height_m": 6.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262035,
-          12.926785
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.2,
-        "height_m": 11.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.826054,
-          12.9271811
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.61,
-        "height_m": 8.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260757,
-          12.9269413
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.11,
-        "height_m": 10.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263919,
-          12.9266964
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.58,
-        "height_m": 7.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262913,
-          12.9270008
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.33,
-        "height_m": 12.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259526,
-          12.9273277
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.77,
         "height_m": 10.9,
         "basis_position": "estimated",
         "basis_height": "estimated",
@@ -5861,999 +5405,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.82591,
-          12.927273
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.18,
-        "height_m": 11.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260021,
-          12.9271712
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.12,
-        "height_m": 10.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262834,
-          12.9267752
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.98,
-        "height_m": 12.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258501,
-          12.9272308
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.58,
-        "height_m": 7.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260222,
-          12.9270058
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.71,
-        "height_m": 9.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263234,
-          12.9268154
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.83,
-        "height_m": 7.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8265171,
-          12.9267244
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.18,
-        "height_m": 11.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263322,
-          12.926716
+          74.8259136,
+          12.9270682
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "rain",
-        "drawn_size": 0.84,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.826433,
-          12.9266753
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.73,
-        "height_m": 10.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264449,
-          12.9268227
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.22,
-        "height_m": 11.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262087,
-          12.9270415
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.08,
-        "height_m": 15.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263481,
-          12.926922
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.78,
-        "height_m": 10.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261047,
-          12.9271978
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.01,
-        "height_m": 9.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261043,
-          12.926967
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.27,
-        "height_m": 11.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8265048,
-          12.9267801
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.93,
-        "height_m": 13.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264421,
-          12.9266037
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.6,
-        "height_m": 7.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261707,
-          12.9268341
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.88,
-        "height_m": 12.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262447,
-          12.9267855
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.89,
-        "height_m": 12.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258379,
-          12.9273144
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.98,
-        "height_m": 9.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260782,
-          12.9269005
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.31,
-        "height_m": 12.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264189,
-          12.9268607
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.77,
-        "height_m": 11.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262837,
-          12.9268916
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.81,
-        "height_m": 7.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263977,
-          12.9265565
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.01,
-        "height_m": 14.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8265647,
-          12.9267366
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.96,
-        "height_m": 8.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262472,
-          12.9270565
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.85,
-        "height_m": 7.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263814,
-          12.9268869
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.09,
-        "height_m": 10.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259007,
-          12.9273397
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.46,
-        "height_m": 6.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264714,
-          12.9266312
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.9,
-        "height_m": 12.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262592,
-          12.9269793
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.4,
-        "height_m": 13.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.82615,
-          12.9271401
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.28,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262038,
-          12.9269881
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.0,
-        "height_m": 9.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264291,
-          12.9267188
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.27,
-        "height_m": 11.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262562,
-          12.9266898
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.84,
-        "height_m": 7.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261886,
-          12.9271055
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.11,
-        "height_m": 10.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259656,
-          12.9271974
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.55,
-        "height_m": 7.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262095,
-          12.9268424
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.56,
-        "height_m": 7.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.826044,
-          12.9269673
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.81,
-        "height_m": 7.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259893,
-          12.9272637
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.0,
-        "height_m": 9.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258808,
-          12.9271445
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.28,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261166,
-          12.9271014
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.48,
-        "height_m": 6.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260455,
-          12.9272395
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.87,
-        "height_m": 8.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263561,
-          12.9266677
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.92,
-        "height_m": 12.0,
+        "drawn_size": 0.99,
+        "height_m": 14.1,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -6870,14 +5430,14 @@
         "type": "Point",
         "coordinates": [
           74.8263619,
-          12.9267457
+          12.926561
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.92,
-        "height_m": 8.6,
+        "drawn_size": 1.13,
+        "height_m": 10.5,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -6893,320 +5453,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8261513,
-          12.9268002
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.31,
-        "height_m": 12.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259059,
-          12.9273939
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.72,
-        "height_m": 6.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258138,
-          12.927355
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.2,
-        "height_m": 11.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263414,
-          12.926864
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.22,
-        "height_m": 11.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8261195,
-          12.9269062
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.69,
-        "height_m": 9.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264123,
-          12.9267682
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.8,
-        "height_m": 11.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258743,
-          12.9273717
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.74,
-        "height_m": 9.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262709,
-          12.9268255
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.52,
-        "height_m": 6.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259504,
-          12.9272754
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.54,
-        "height_m": 7.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8262325,
-          12.9267386
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.81,
-        "height_m": 11.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8260188,
-          12.9271366
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.73,
-        "height_m": 9.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8264669,
-          12.9267034
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.24,
-        "height_m": 11.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8258663,
-          12.9271871
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.72,
-        "height_m": 9.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8263006,
-          12.9268552
+          74.8257439,
+          12.9272912
         ]
       },
       "properties": {
@@ -7229,15 +5477,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8261623,
-          12.9269753
+          74.8258963,
+          12.9271068
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "palm",
-        "drawn_size": 0.95,
-        "height_m": 12.4,
+        "drawn_size": 0.47,
+        "height_m": 6.1,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7253,14 +5501,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8259724,
-          12.927012
+          74.8258807,
+          12.9271888
         ]
       },
       "properties": {
         "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.8,
+        "kind": "rain",
+        "drawn_size": 0.55,
+        "height_m": 7.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.82601,
+          12.9269802
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.12,
         "height_m": 10.4,
         "basis_position": "estimated",
         "basis_height": "estimated",
@@ -7277,8 +5549,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8263077,
-          12.9269247
+          74.8262315,
+          12.926692
         ]
       },
       "properties": {
@@ -7301,39 +5573,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8263738,
-          12.9268405
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.62,
-        "height_m": 8.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w518",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8259088,
-          12.9271063
+          74.8262658,
+          12.9266492
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.87,
-        "height_m": 8.1,
+        "drawn_size": 1.06,
+        "height_m": 9.9,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7349,15 +5597,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.82589,
-          12.9272372
+          74.8261753,
+          12.9268173
         ]
       },
       "properties": {
         "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.59,
-        "height_m": 8.4,
+        "kind": "broad",
+        "drawn_size": 0.76,
+        "height_m": 7.1,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7373,14 +5621,878 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8265028,
-          12.9266836
+          74.8262971,
+          12.926721
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.06,
+        "height_m": 9.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.825866,
+          12.9271533
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.56,
+        "height_m": 7.3,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261003,
+          12.9268877
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261671,
+          12.9267517
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.33,
+        "height_m": 12.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259337,
+          12.9272428
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "rain",
-        "drawn_size": 0.79,
+        "drawn_size": 0.91,
+        "height_m": 12.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259641,
+          12.9271227
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.1,
+        "height_m": 10.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260346,
+          12.9269092
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.63,
+        "height_m": 9.0,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8263339,
+          12.9266396
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.96,
+        "height_m": 12.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261809,
+          12.9269147
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.26,
+        "height_m": 11.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8258635,
+          12.9272698
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.61,
+        "height_m": 7.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8258447,
+          12.9272305
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.01,
+        "height_m": 14.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8258109,
+          12.9272053
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.75,
+        "height_m": 10.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262525,
+          12.9267507
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.14,
+        "height_m": 10.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8264258,
+          12.926635
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.91,
+        "height_m": 8.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8263704,
+          12.926614
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.69,
+        "height_m": 6.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8263451,
+          12.9267315
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.92,
+        "height_m": 8.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261113,
+          12.9269656
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.06,
+        "height_m": 9.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262482,
+          12.9268308
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.75,
+        "height_m": 10.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8264043,
+          12.9266817
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.06,
+        "height_m": 9.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259651,
+          12.9272079
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.99,
+        "height_m": 14.1,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261309,
+          12.9267978
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.76,
+        "height_m": 9.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8257844,
+          12.927284
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.55,
+        "height_m": 7.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8263164,
+          12.9267671
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.04,
+        "height_m": 14.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8258354,
+          12.9273527
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.5,
+        "height_m": 6.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259045,
+          12.9273008
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.34,
+        "height_m": 12.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262822,
+          12.9267964
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.74,
+        "height_m": 10.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8264101,
+          12.9265712
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.85,
+        "height_m": 12.0,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260475,
+          12.9270602
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.82,
+        "height_m": 10.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261194,
+          12.9269222
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.62,
+        "height_m": 8.0,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260833,
+          12.9270234
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.89,
+        "height_m": 12.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260524,
+          12.9268712
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.05,
+        "height_m": 9.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260057,
+          12.9269375
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.82,
+        "height_m": 11.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259463,
+          12.9271751
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.08,
+        "height_m": 15.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260453,
+          12.9269511
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.13,
+        "height_m": 10.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260228,
+          12.9270282
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.72,
+        "height_m": 6.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262123,
+          12.9267559
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.88,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8263314,
+          12.9266943
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.86,
         "height_m": 11.2,
         "basis_position": "estimated",
         "basis_height": "estimated",
@@ -7397,15 +6509,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8264754,
-          12.9267539
+          74.8264695,
+          12.9266178
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.89,
+        "height_m": 8.3,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260117,
+          12.9271276
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "palm",
-        "drawn_size": 0.46,
-        "height_m": 6.0,
+        "drawn_size": 0.87,
+        "height_m": 11.3,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7421,15 +6557,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8263893,
-          12.9266389
+          74.8257977,
+          12.9273281
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.71,
-        "height_m": 6.6,
+        "drawn_size": 0.97,
+        "height_m": 9.0,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7445,15 +6581,207 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8258002,
-          12.9272773
+          74.8259724,
+          12.9270004
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.7,
-        "height_m": 6.5,
+        "drawn_size": 1.35,
+        "height_m": 12.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262138,
+          12.9267994
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 1.08,
+        "height_m": 15.3,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.825987,
+          12.9271722
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.55,
+        "height_m": 7.1,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8258313,
+          12.9271719
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.31,
+        "height_m": 12.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8260742,
+          12.9269228
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.02,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259084,
+          12.9271461
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.88,
+        "height_m": 12.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8262115,
+          12.9268442
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.31,
+        "height_m": 12.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8261873,
+          12.9267146
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.59,
+        "height_m": 7.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w518",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8259519,
+          12.9270768
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.96,
+        "height_m": 8.9,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -7925,8 +7253,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277588,
-          12.9255329
+          74.8277387,
+          12.9255117
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.98,
+        "height_m": 12.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277691,
+          12.9252734
         ]
       },
       "properties": {
@@ -7949,848 +7301,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277711,
-          12.9252752
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.92,
-        "height_m": 8.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277107,
-          12.9253667
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.11,
-        "height_m": 10.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275154,
-          12.9255739
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.73,
-        "height_m": 9.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276016,
-          12.9256153
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.82,
-        "height_m": 10.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277384,
-          12.9254701
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.98,
-        "height_m": 9.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275931,
-          12.9256548
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.31,
-        "height_m": 12.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276731,
-          12.925421
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.28,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.827803,
-          12.9254619
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.96,
-        "height_m": 8.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277761,
-          12.9253275
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.46,
-        "height_m": 13.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277349,
-          12.9253113
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.43,
-        "height_m": 13.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276409,
-          12.925476
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.03,
-        "height_m": 14.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277151,
-          12.9254209
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.0,
-        "height_m": 14.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275391,
-          12.9255292
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.84,
-        "height_m": 7.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277595,
-          12.9254228
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.87,
-        "height_m": 8.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276883,
-          12.9256166
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.44,
-        "height_m": 13.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277644,
-          12.9254885
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 1.03,
-        "height_m": 13.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8278069,
-          12.9254163
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.73,
-        "height_m": 9.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8278582,
-          12.9254698
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.96,
-        "height_m": 12.5,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8278273,
-          12.9254948
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.76,
-        "height_m": 9.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276861,
-          12.9255398
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.88,
-        "height_m": 8.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8278772,
-          12.9253986
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.11,
-        "height_m": 15.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8278437,
-          12.9253648
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.95,
-        "height_m": 8.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276438,
-          12.9257
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.88,
-        "height_m": 8.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276239,
-          12.9255112
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.37,
-        "height_m": 12.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275637,
-          12.9254834
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.82,
-        "height_m": 7.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276723,
-          12.9255757
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.06,
-        "height_m": 15.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.827832,
-          12.9253225
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.86,
-        "height_m": 8.0,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.827913,
-          12.9254258
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.25,
-        "height_m": 11.6,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276704,
-          12.9253563
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.28,
-        "height_m": 11.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276816,
-          12.9254699
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.13,
-        "height_m": 16.1,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277318,
-          12.9256067
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.57,
-        "height_m": 7.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276573,
-          12.9256436
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.83,
-        "height_m": 11.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.827562,
-          12.9255946
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.8,
-        "height_m": 11.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277966,
-          12.9255357
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.65,
-        "height_m": 8.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275885,
-          12.9255496
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.89,
-        "height_m": 8.3,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276306,
-          12.9254066
+          74.8277059,
+          12.9253625
         ]
       },
       "properties": {
@@ -8813,86 +7325,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277738,
-          12.9253768
+          74.8275092,
+          12.9255672
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "rain",
-        "drawn_size": 1.18,
-        "height_m": 16.7,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276882,
-          12.9254483
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.65,
-        "height_m": 9.2,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277583,
-          12.9255789
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 0.63,
-        "height_m": 8.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276288,
-          12.9255536
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "palm",
-        "drawn_size": 0.82,
+        "drawn_size": 0.75,
         "height_m": 10.6,
         "basis_position": "estimated",
         "basis_height": "estimated",
@@ -8909,32 +7349,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8276814,
-          12.9253981
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 0.96,
-        "height_m": 8.9,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8277363,
-          12.9254584
+          74.8275866,
+          12.9255994
         ]
       },
       "properties": {
@@ -8957,39 +7373,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8274977,
-          12.9255199
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.08,
-        "height_m": 15.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8275933,
-          12.9254442
+          74.8277246,
+          12.9254555
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.8,
-        "height_m": 7.4,
+        "drawn_size": 1.0,
+        "height_m": 9.3,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -9005,15 +7397,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277182,
-          12.9255032
+          74.8275757,
+          12.9256361
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 1.25,
-        "height_m": 11.6,
+        "drawn_size": 0.91,
+        "height_m": 8.5,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
@@ -9029,62 +7421,158 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277175,
-          12.9255704
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "rain",
-        "drawn_size": 1.01,
-        "height_m": 14.4,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8276565,
-          12.9253769
-        ]
-      },
-      "properties": {
-        "layer": "trees",
-        "kind": "broad",
-        "drawn_size": 1.27,
-        "height_m": 11.8,
-        "basis_position": "estimated",
-        "basis_height": "estimated",
-        "seen": "yes",
-        "sources": [
-          "sv-w536",
-          "aerial-1"
-        ],
-        "note": "Thicket: placed at random inside its outline."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8274687,
-          12.925541
+          74.8276681,
+          12.9254157
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "palm",
-        "drawn_size": 0.68,
+        "drawn_size": 0.82,
+        "height_m": 10.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277833,
+          12.9254442
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.93,
+        "height_m": 13.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277693,
+          12.9253214
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.3,
+        "height_m": 12.1,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276334,
+          12.9254681
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.11,
+        "height_m": 10.3,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277062,
+          12.925413
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.69,
+        "height_m": 9.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8275347,
+          12.9255245
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.34,
+        "height_m": 12.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277466,
+          12.9254113
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.63,
         "height_m": 8.9,
         "basis_position": "estimated",
         "basis_height": "estimated",
@@ -9101,15 +7589,711 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.8277932,
-          12.9255546
+          74.827667,
+          12.9255941
         ]
       },
       "properties": {
         "layer": "trees",
         "kind": "broad",
-        "drawn_size": 0.91,
-        "height_m": 8.5,
+        "drawn_size": 1.2,
+        "height_m": 11.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277461,
+          12.925472
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.4,
+        "height_m": 13.0,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277905,
+          12.9254017
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.23,
+        "height_m": 11.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827833,
+          12.9254472
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.18,
+        "height_m": 11.0,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276711,
+          12.9255239
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.73,
+        "height_m": 9.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8278568,
+          12.9253803
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.76,
+        "height_m": 10.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827828,
+          12.9253508
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.35,
+        "height_m": 12.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8278007,
+          12.9254818
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.33,
+        "height_m": 12.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827619,
+          12.9256733
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.94,
+        "height_m": 8.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276152,
+          12.9255019
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.82,
+        "height_m": 11.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8275612,
+          12.9254807
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.13,
+        "height_m": 10.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8278211,
+          12.9253127
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.84,
+        "height_m": 7.8,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277084,
+          12.9253157
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.14,
+        "height_m": 10.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276351,
+          12.925559
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.31,
+        "height_m": 12.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276722,
+          12.9254599
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.22,
+        "height_m": 11.3,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827708,
+          12.9255815
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.37,
+        "height_m": 12.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827636,
+          12.925621
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.86,
+        "height_m": 12.2,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8275507,
+          12.9255827
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.96,
+        "height_m": 8.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277714,
+          12.9255132
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.85,
+        "height_m": 7.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8275791,
+          12.9255396
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.75,
+        "height_m": 10.6,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276293,
+          12.9254053
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 0.85,
+        "height_m": 7.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277629,
+          12.925367
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 0.93,
+        "height_m": 12.1,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8278967,
+          12.9253977
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 1.03,
+        "height_m": 13.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276586,
+          12.925385
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.06,
+        "height_m": 9.9,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277345,
+          12.9255537
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.24,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.827592,
+          12.9254429
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "broad",
+        "drawn_size": 1.24,
+        "height_m": 11.5,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8277031,
+          12.9254873
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.75,
+        "height_m": 10.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8274937,
+          12.9255211
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 1.05,
+        "height_m": 13.7,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8278679,
+          12.9254233
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "rain",
+        "drawn_size": 0.87,
+        "height_m": 12.4,
+        "basis_position": "estimated",
+        "basis_height": "estimated",
+        "seen": "yes",
+        "sources": [
+          "sv-w536",
+          "aerial-1"
+        ],
+        "note": "Thicket: placed at random inside its outline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8276559,
+          12.9253762
+        ]
+      },
+      "properties": {
+        "layer": "trees",
+        "kind": "palm",
+        "drawn_size": 1.05,
+        "height_m": 13.6,
         "basis_position": "estimated",
         "basis_height": "estimated",
         "seen": "yes",
