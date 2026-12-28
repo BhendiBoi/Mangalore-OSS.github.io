@@ -1,0 +1,326 @@
+[
+  {
+    "id": "baikampadysouth-1",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2000 to 2056 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.810124,
+    "lat": 12.9506852,
+    "to": [
+      74.8103804,
+      12.9502464
+    ],
+    "length_m": 55.9,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-2",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2056 to 2111 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8103804,
+    "lat": 12.9502464,
+    "to": [
+      74.8106313,
+      12.9498093
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-3",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2111 to 2167 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8106313,
+    "lat": 12.9498093,
+    "to": [
+      74.8108844,
+      12.9493741
+    ],
+    "length_m": 55.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-4",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2167 to 2222 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8108844,
+    "lat": 12.9493741,
+    "to": [
+      74.8111394,
+      12.9489388
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-5",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2222 to 2278 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8111394,
+    "lat": 12.9489388,
+    "to": [
+      74.8113941,
+      12.9485019
+    ],
+    "length_m": 55.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-6",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2278 to 2333 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8113941,
+    "lat": 12.9485019,
+    "to": [
+      74.811646,
+      12.948066
+    ],
+    "length_m": 55.4,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-7",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2333 to 2389 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.811646,
+    "lat": 12.948066,
+    "to": [
+      74.8119022,
+      12.947632
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-8",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2389 to 2444 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8119022,
+    "lat": 12.947632,
+    "to": [
+      74.8121566,
+      12.9471942
+    ],
+    "length_m": 55.7,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-9",
+    "kind": "no-footpath",
+    "what": "NH 66, east side, 2444 to 2500 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8121566,
+    "lat": 12.9471942,
+    "to": [
+      74.8124092,
+      12.9467579
+    ],
+    "length_m": 55.5,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqqBXqiIzldJaY8Euswylw&heading=60&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-10",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2012 to 2066 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8098658,
+    "lat": 12.9504118,
+    "to": [
+      74.8101119,
+      12.949988
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-11",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2066 to 2120 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8101119,
+    "lat": 12.949988,
+    "to": [
+      74.8103575,
+      12.9495606
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-12",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2120 to 2175 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8103575,
+    "lat": 12.9495606,
+    "to": [
+      74.810606,
+      12.9491343
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-13",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2175 to 2229 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.810606,
+    "lat": 12.9491343,
+    "to": [
+      74.8108549,
+      12.9487094
+    ],
+    "length_m": 54.2,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-14",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2229 to 2283 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8108549,
+    "lat": 12.9487094,
+    "to": [
+      74.8111022,
+      12.9482846
+    ],
+    "length_m": 54.1,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-15",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2283 to 2337 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8111022,
+    "lat": 12.9482846,
+    "to": [
+      74.8113493,
+      12.9478575
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-16",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2337 to 2392 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8113493,
+    "lat": 12.9478575,
+    "to": [
+      74.8116001,
+      12.9474329
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-17",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2392 to 2446 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8116001,
+    "lat": 12.9474329,
+    "to": [
+      74.8118464,
+      12.9470084
+    ],
+    "length_m": 54.0,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  },
+  {
+    "id": "baikampadysouth-18",
+    "kind": "no-footpath",
+    "what": "NH 66, west side, 2446 to 2500 m south of Honnakatte junction: no footpath, people walk on the edge of the service road",
+    "lon": 74.8118464,
+    "lat": 12.9470084,
+    "to": [
+      74.8120935,
+      12.9465819
+    ],
+    "length_m": 54.3,
+    "state": "seen",
+    "found_by": "street-view",
+    "seen_on": "2025-11",
+    "looked": "2026-12-27",
+    "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5V1urkmKzZkk-V20knF7rQ&heading=240&pitch=0&fov=90",
+    "basis_position": "estimated"
+  }
+]
