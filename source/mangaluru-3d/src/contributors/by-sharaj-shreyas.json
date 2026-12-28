@@ -2,7 +2,7 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sharaj-shreyas",
   "github": "sharaj-shreyas",
-  "did": "NH 66 near Surathkal, 10,358 m, and twelve roads that join it",
+  "did": "NH 66 near Surathkal, 10,808 m, and twelve roads that join it",
   "areas": [
     "honnakatte",
     "honnakattenorth",
@@ -37,7 +37,8 @@
     "panambursouth",
     "panamburport",
     "panamburgate",
-    "panamburyard"
+    "panamburyard",
+    "kulurbridge"
   ],
   "made_with": [
     {
