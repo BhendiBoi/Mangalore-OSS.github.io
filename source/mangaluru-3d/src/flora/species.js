@@ -106,4 +106,10 @@ export const TREES = {
     bark: ['#7f7060', '#8d7d6c'], leaf: { shape: 'sprig', twigs: 9, pairs: 5, l: 50, w: 30, green: [[84, 104], [38, 52], [20, 36]] }, flower: { hue: [308, 318] }, light: 1.1,
     seen: [{ at: 'Anegundi Road, over the old laterite wall', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=vuZy9pVZJiyTDruFomUigA&heading=15&pitch=7&fov=90', what: 'magenta bracts in long bunches at the ends of hanging twigs' }],
   },
+  /** The row on the footpath by the school: long leaflets that hang, yellow-green when young; nobody could name it from the pictures. */
+  hangingleaf: {
+    name: '', common: 'Tree with long hanging leaflets, species open', form: 'dome', high: [9, 15], wide: [0.4, 0.52], base: 0.16, fork: [0.16, 0.26], limbs: [3, 5], tips: 130, bunch: [12, 1, 0.7], card: 1.05, trunk: 0.022,
+    bark: ['#5d5248', '#4f463e', '#6b5f53'], leaf: { shape: 'sprig', twigs: 9, pairs: 8, l: 86, w: 21, green: [[68, 92], [42, 56], [24, 38]], young: [[56, 68], [52, 62], 0.22] }, light: 1.3,
+    seen: [{ at: 'Bejai Kavoor Road, footpath along the school', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=VgfdRprz7OGsdAHRgTYKQg&heading=90&pitch=7&fov=90', what: 'closed crowns side by side down to 3 m, long pointed leaflets hanging in tiers, the outer ones yellow-green' }],
+  },
 };

@@ -1,0 +1,4 @@
+[
+  {"id":"kuntikan3-d1","kind":"broken-footpath","what":"An open planting pit in the footpath, half filled with leaves and weeds","lon":74.8420315,"lat":12.8983297,"length_m":1.6,"width_m":1,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=mjtxeldwviU7j4ToBycEgQ&viewpoint=12.8982364,74.8420193&heading=328","basis_position":"estimated"},
+  {"id":"kuntikan3-d2","kind":"broken-surface","what":"A round patch round the lid in the road, edges broken","lon":74.8418417,"lat":12.8979048,"length_m":1.4,"width_m":1.2,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=_BTgfZfChb7_xhOLoamHmA&viewpoint=12.8978835,74.8419303&heading=270","basis_position":"estimated"}
+]

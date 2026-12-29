@@ -1,0 +1,3 @@
+[
+  {"id":"kuntikan5-x1","kind":"zebra-crossing","road":"Kuntikan Road","what":"Across the north carriageway before the junction, on a dark patch of asphalt: seven bars, worn, dirt over them","lon":74.8437084,"lat":12.8993187,"to":[74.8436642,12.8993874],"width_m":3,"bars":7,"condition":"faded","dropped_kerb":"not-seen","signal":"none","raised":"no","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=WsSdFSYTZ6EywWiaaVGNkg&viewpoint=12.8993191,74.8437941&heading=328.4","basis_position":"measured"}
+]

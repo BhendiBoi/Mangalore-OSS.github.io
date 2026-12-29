@@ -78,7 +78,7 @@ export function hull(atlas, o) {
   const zs = [], F = 3000, s0 = Math.max(0, sweep(z0)), s1 = Math.max(0, -sweep(z1)), za = z0 + s0, zb = z1 - s1, acc = [0], NE = seg(12, 5);
   for (let k = 0; k < NE && s0 > 0; k++) zs.push(z0 + s0 * (k / NE) ** 2);
   for (let i = 1; i <= F; i++) { const a = za + (zb - za) * (i - 1) / F, b = za + (zb - za) * i / F; acc.push(acc[i - 1] + Math.hypot(b - a, T(b) - T(a), (B(b) - B(a)) * 0.6, W(b) - W(a))); }
-  const NS = seg((o.stations || 96) * 0.66, 24); for (let k = 0, i = 0; k <= NS; k++) { const t = acc[F] * k / NS; while (i < F && acc[i] < t) i++; zs.push(za + (zb - za) * i / F); }
+  const NS = seg((o.stations || 96) * 0.66, 24); for (let k = 0, i = 0; k <= NS; k++) { const t = acc[F] * k / NS; while (i < F && acc[i] < t) i++; zs.push(i === F ? zb : za + (zb - za) * i / F); } // the last one exactly: a hair past the end gave points without a place
   for (let k = NE - 1; k >= 0 && s1 > 0; k--) zs.push(z1 - s1 * (k / NE) ** 2);
   const nb = 6, nc = 4, nsd = seg((o.sides || 20) * 0.75, 8), nt = seg(10, 4), ring = (z) => {
     const s = z < za ? s0 : z > zb ? -s1 : sweep(z), qm = Math.max(0.03, z < za ? Math.sqrt((z - z0) / s0) : z > zb ? Math.sqrt((z1 - z) / s1) : 1), cl = (q) => Math.max(z0, Math.min(z1, q)), at = (q) => cl(z - s * q * q);

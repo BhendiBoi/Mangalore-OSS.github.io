@@ -297,14 +297,19 @@
   "Anegundi Road",
   "Lane north of the court",
   "7th Cross",
-  "Path towards Anegundi Road"
+  "Path towards Anegundi Road",
+  "Side road to the east below Kuntikan",
+  "Kuntikan Road",
+  "Side road to the south-east at Kuntikan",
+  "Road beside NH 66 at Kuntikan",
+  "Lane to the south-east beside the kiosk"
  ],
  "streets_of_the_city_km": 1255.9,
  "share_percent": 0.27,
  "wards": 66,
  "area_km2": 125.7,
- "area_built_km2": 1.712,
- "area_share_percent": 1.36,
+ "area_built_km2": 1.747,
+ "area_share_percent": 1.39,
  "area_how": "Land within 30 m of the middle of a finished street or 8 m of a building of the dataset. Streets only begun are not counted. With 15 or 50 m instead, the share moves by a few hundredths of a percent.",
  "length_by_kind_km": {
   "unclassified": 202.2,
@@ -321,7 +326,7 @@
  "how": "All public streets of OpenStreetMap from trunk road down to residential, inside the 60 wards. Service lanes, private drives, tracks and footpaths are left out. The two sides of a divided road count once. Lanes missing from the map are missing here too, so the real share is a little lower.",
  "source": "OpenStreetMap contributors, ODbL",
  "map_date": "2026-12-22",
- "streets_begun_km": 92.36,
- "streets_in_3d_km": 53.4,
+ "streets_begun_km": 93.34,
+ "streets_in_3d_km": 54.3,
  "in_3d_percent": 4.3
 }

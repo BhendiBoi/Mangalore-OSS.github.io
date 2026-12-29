@@ -82,7 +82,7 @@ const mango = ([e, n], H, W, view, note) => tree(e, n, { kind: 'broad', s: +(H /
 const high = (...a) => ({ ...rain(...a), shape: 'maidanrainhigh' });
 const airy = (...a) => ({ ...rain(...a), shape: 'maidanrainopen' });
 const mast = ([e, n], H, view, note) => tree(e, n, { kind: 'broad', s: 0.8, plant: 'mast', H, W: 1.9, map: { kind: 'mast', species: 'Monoon longifolium', basis_species: 'seen', height_m: H, crown_radius_m: 1.9, basis_height: 'estimated', basis_position: 'estimated', seen: 'yes', seen_on: S.may, picture: view, note } });
-export const coco = ([e, n], H, view, date, note, lean = [0.8, 0.3]) => tree(e, n, { kind: 'palm', s: +(H / 10.5).toFixed(2), palm: 'coconut', H, lean, map: { species: 'Cocos nucifera', basis_species: 'seen', height_m: H, basis_height: 'estimated', basis_position: 'estimated', seen: 'yes', seen_on: S[date], picture: view, note } });
+export const coco = ([e, n], H, view, date, note, lean = [0.8, 0.3], sure = 'seen') => tree(e, n, { kind: 'palm', s: +(H / 10.5).toFixed(2), palm: 'coconut', H, lean, map: { species: 'Cocos nucifera', basis_species: sure, height_m: H, basis_height: 'estimated', basis_position: 'estimated', seen: 'yes', seen_on: S[date], picture: view, note } });
 /** A tree that was seen but not named: outline by the text, species empty. */
 /** Along Maidan Road the crowns have small leaves; the shapes with large ones of Jyothi stand for others here: [shape, its height]. */
 const FINE = { dome: ['maidanshade', 15.2], great: ['maidandome', 20.6] };
@@ -157,7 +157,7 @@ export const TREES = [
   // Telecom House Road
   ...[95, 109, 123, 137].map((q, i) => rain(telAt(q, -9.9), [16, 17, 16.5, 17][i], [11.5, 12.5, 12, 13][i], V.t2n, 'may', 'one of four about 14 m apart in the footpath, forked at 1.5 m, crown over half the road')),
   mango(telAt(149, 11.4), 13, 8.5, V.t1, 'very wide, over wall and footpath'), mango(telAt(112.5, 10.6), 14, 8, V.t2, 'trunk about 1.2 m thick, takes half the footpath'),
-  rain(telAt(64, 17), 17.5, 13, V.t3, 'may', 'very large, inside the grey wall'), coco(telAt(76, 21), 12, V.t3, 'may', 'palm behind the grey wall; kind not named, coconut by those next to it'),
+  rain(telAt(64, 17), 17.5, 13, V.t3, 'may', 'very large, inside the grey wall'), coco(telAt(76, 21), 12, V.t3, 'may', 'palm behind the grey wall; kind not named, coconut by those next to it', undefined, 'estimated'),
   ...[[20, 15.4, 13], [27, 17.6, 15], [35, 16, 12.4]].map(([q, d, H], i) => coco(telAt(q, d), H, V.t4, 'may', 'behind the mossy wall', [[0.7, 0.4], [-0.8, 0.2], [0.3, -0.7]][i])),
   ...[[23, 23, 'dome', 1], [32, 24, 'great', 0.85], [41, 21, 'dome', 1.05]].map(([q, d, sh, z]) => open(telAt(q, d), sh, z, +((sh === 'dome' ? 13 : 17) * z).toFixed(1), +((sh === 'dome' ? 6.3 : 7.2) * z).toFixed(1), V.t4, 'may', 'dark dense tree behind the mossy wall; leaves not described')),
   ...[[92, 17, 'dome', 0.9], [101, 19, 'great', 0.8]].map(([q, d, sh, z]) => open(telAt(q, d), sh, z, +((sh === 'dome' ? 13 : 17) * z).toFixed(1), +((sh === 'dome' ? 6.3 : 7.2) * z).toFixed(1), V.t2, 'may', 'dark tree over parked cars west of the office; leaves not described')),

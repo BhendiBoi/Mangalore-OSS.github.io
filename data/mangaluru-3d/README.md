@@ -145,11 +145,12 @@ A row that was taken gets the state `applied`. If a row is not wanted, write `de
 - **Storeys** are given only where we are sure of the number. Elsewhere the field is left out.
 - **Building heights** were read from the finished 3D models, in steps of about half a metre. The depth and back of most buildings are guesses.
 - **Trees:** placed one by one, mostly by eye. The wooded patches hold many more that nobody has counted.
+- **Wooded patches made from thickets** (`woods.geojson`, those whose note begins with "a thicket seen from the street"): the thicket was seen, its edge was not traced. The outline is drawn round the trees that the app sets there at random, and `trees_drawn` is their number, not a count. Trees seen one by one, and a few houses, can lie inside an outline. The insides are still to be filled in from pictures taken from above or from other sides. Until 29 December 2026 these 3,907 random trees were listed in `trees.geojson`; they stay there with status `removed`.
 - **Inland Ornate** (area `ornate`): not confirmed yet. Not every look at it, by day and by night, has been finished. `passes.json` says what is open.
 - **St Aloysius High School** (area `aloysius`): no Street View exists there. Places come from one picture from the air that leans, the 360 degree picture from the school tower and the school's own photos, so they are good to about 2 m. The level of the yard above Court Road is estimated, about 3 m either way. The back of the school, the security cabin's place, and the trunks under the crowns are marked as unknown or judged by eye. No lamp is recorded because no picture shows one clearly.
 - **Shop boards:** only place and size. The pictures on them in the app are invented.
 - **St Aloysius PU college:** the courtyard was seen in one picture of December 2016; the backs of the General Block and Loyola Hall and the walls of the canteen building are in no picture.
-- **Not in here:** gutters, drain covers, cracks, and paved areas beside the public roads. Courtyards and playgrounds of the campus are in `open-ground`.
+- **Not in here:** gutters, drain covers, cracks, and paved areas beside the streets of the city centre. Forecourts, courtyards, parking lots and playgrounds of the campus and of every area kept in a place file are in `open-ground`.
 
 ## Using this data
 

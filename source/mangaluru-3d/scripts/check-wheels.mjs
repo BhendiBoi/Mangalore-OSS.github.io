@@ -73,6 +73,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Maidan Road: in from the south, round Hamilton Circle', one: true, by: ['auto', 'car'], at: along('sbup', [-859.5, -1632], [-893.6, -1530]) },
   { name: 'Maidan Road: out of Service Bus Stand Road and round Hamilton Circle', one: true, by: ['auto', 'car', 'bus'], at: along('sbservice', [-790, -1580], [-893.6, -1530]) },
   { name: 'Bejai: from the mall over Lalbagh Road and Bejai Kavoor Road to Kapikad', one: true, by: ['auto', 'car', 'bus'], at: along('gfs', [-404, 1138], [-381, 1944]) },
+  { name: 'Kuntikan: from Kapikad to the bridge of NH 66', one: true, by: ['auto', 'car', 'bus'], at: along('gfs', [-381, 1944], [-160, 2586]) },
+  { name: 'Kuntikan: from the bridge of NH 66 back to Kapikad', one: true, by: ['auto', 'car', 'bus'], at: along('gft', [-160, 2580], [-374, 1944]) },
   { name: 'Bejai: from Kapikad down to the mall', one: true, by: ['auto', 'car', 'bus'], at: along('gft', [-374, 1944], [-396, 1140]) },
   // no traffic runs there: the middle of each carriageway, from barricade to barricade
   { name: 'Temple Square: up Car Street Cross Road, round the great tree and out into Car Street', one: true, by: ['auto', 'car'], at: square() },

@@ -17,6 +17,6 @@ export function northLight({ main, heads, camera, bg, ground, walls, roofs = [],
     if (wait-- > 0 && !hurry()) return; wait = 20; const e = camera.position.x, n = -camera.position.z, A = areaAt(e, n, on), B = A?.box;
     if (A && !A.map && AIR.night.value > 0.02) { A.map = new LampMap({ box: B, ground, walls: walls.filter((b) => b.p.some((p) => p[0] < B[1] && p[0] > B[0] && p[1] > B[2] && p[1] < B[3])), roofs: roofs.filter((b) => b.p.some((p) => p[0] < B[1] && p[0] > B[0] && p[1] > B[2] && p[1] < B[3])), cell: CELL }); show(main); }
     const now = A?.map ? A : null; if (now !== on) { on = now; show(on ? on.map : main); }
-    const k = SHINING.length * 1000 + heads().length; const soon = hurry() && !bg.jobs.some((j) => j.name === 'lamps'); if (on && k !== on.seen && (soon || !bg.busy)) { on.seen = k; if (soon) bg.first('lamps', on.map.add(heads())); else bg.add('lamplight', on.map.add(heads())); }
+    const k = SHINING.length * 1000 + heads().length; const soon = (hurry() || (on && on.seen === undefined)) /* the first light of a map never waits for the houses far away: whoever keeps driving would never see it */ && !bg.jobs.some((j) => j.name === 'lamps'); if (on && k !== on.seen && (soon || !bg.busy)) { on.seen = k; if (soon) bg.first('lamps', on.map.add(heads())); else bg.add('lamplight', on.map.add(heads())); }
   };
 }

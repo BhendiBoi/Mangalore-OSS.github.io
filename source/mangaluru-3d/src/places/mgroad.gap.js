@@ -34,7 +34,7 @@ export const walls = [{ pts: [[-378, 1153.5], [-377.2, 1156]], h: 1.6, mat: 'pla
   { pts: [[-256, 252.7], [-248, 251.6], [-239.7, 250.8]], h: 2.1, mat: 'plaster', color: '#d8c79a', cap: '#8f4034' }];
 /** Double lamps on the divider, three of them seen: 24 m apart, about 9.5 m high. */
 export const lamps = [6, 30.6, 55.4, 80].map((s, i) => { const [e, n] = at(s); return { e, n, H: 9.5, arm: i % 2 ? 98 : 278, double: true, basis: 'estimated', one: true, k: 1.3 }; });
-const told = 'seen in Street View of May 2025, no closer look at leaf or bark (see PICTURES in mgroad.gap.js)', T = (e, n, sort, H, W) => [e, n, sort, H, W, '', told, '', 0, { basis: 'estimated' }];
+const told = 'seen in Street View of May 2025, no closer look at leaf or bark (see PICTURES in mgroad.gap.js)', T = (e, n, sort, H, W) => [e, n, sort, H, W, '', told, '', 0, {}];
 export const trees = [T(-402.6, 1162.5, 'round', 8.5, 6), T(-393.6, 1198.4, 'wide', 8, 8), T(-393, 1210.4, 'round', 8.2, 7.4), T(-392.6, 1221.8, 'round', 7, 5), T(-392, 1229, 'round', 7, 4.6), T(-390.4, 1236, 'wide', 11.4, 9.6),
   T(-379.8, 1154, 'dense', 10, 9), T(-377, 1166.8, 'dense', 10.4, 9), T(-374.4, 1180, 'dense', 10, 9), T(-364, 1208, 'dense', 12.6, 10)];
 const turn = (i) => 278 + (i * 5 % 7 - 3) * 3;
