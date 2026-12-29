@@ -27,8 +27,8 @@ const ALL = eastOf([
   // past the church and the market up to the junction at Bejai; George Fernandes Road is not built, so the end and the slip road are shut. For computers
   { id: 'lcpai-14' }, { id: 'lcpai-15' }, { id: 'lcpai-16' }, { id: 'lcpai-17' }, { id: 'lcpai-18' }, { id: 'lcpai-19', past: 16 }, { id: 'lcpai-20', shut: ['to'], dice: [4300, 0] }, { id: 'lcpaie-lane', to: 12, shut: ['to'], dice: [4700, 0] }, { id: 'lcpaie-slip', shut: ['to'], side: 4, own: true, dice: [4800, 0] },
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern' }, { id: 'pvs-lalbagh' },
-  // George Fernandes Road on past the bus station, down to the end of its divider at the next junction. For computers
-  ...[1, 2, 3, 4, 5, 6, 7].map((i) => ({ id: `georgefernandes-${i}`, side: 6, ...(i === 7 ? { shut: ['to'], dice: [7000, 0] } : {}) })),
+  // George Fernandes Road on past the bus station, over the next junction and the stream to the garden wall past the lane with the red arch. For computers
+  ...[1, 2, 3, 4, 5, 6, 7].map((i) => ({ id: `georgefernandes-${i}`, side: 6 })), ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `georgefernandes2-${i}`, side: 6, ...(i === 6 ? { shut: ['to'], dice: [7050, 0] } : {}) })),
   // Lalbagh Road on over Bejai Kavoor Road and the Bejai junction to Kapikad, opened on 26 December 2026 as far as the contributors built, the same evening on to the north end of Kapikad. For computers
   { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', side: 6 }, ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kapikadnorth-${i}`, side: 6 })),
   // on from there over Kuntikan to the highway NH 66: open as far as it is built. For computers
