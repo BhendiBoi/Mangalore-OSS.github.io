@@ -1,6 +1,6 @@
-// The coverage map in the README of the public repository: a new picture and the numbers under it, both from the dataset.
+// How much of the city stands in 3D, everywhere the public site says it: the picture and the numbers in the README, the card on the home page with its small map, and the README of the source. All from the public dataset.
 // node scripts/readme-coverage.mjs <folder of the public repository>        before every publish that adds a street. Needs Google Chrome.
-import { spawn } from 'node:child_process'; import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
+import { execFileSync, spawn } from 'node:child_process'; import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
 const pub = process.argv[2], P = JSON.parse(readFileSync(`${pub}/data/mangaluru-3d/progress.json`)) /* the public one, made new by every publish: the copy here can be older, and then text and picture disagree */, count = (l) => JSON.parse(readFileSync(`${pub}/data/mangaluru-3d/layers/${l}.geojson`)).features.filter((f) => f.properties.status !== 'removed').length /* of the public data: a few things stay private; withdrawn records do not count */.toLocaleString('en'), km = (v) => String(+v.toFixed(1)), sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 if (!pub) throw new Error('Which folder?');
 let T = readFileSync(join(pub, 'README.md'), 'utf8'); const put = (what, find, text) => { if (!find.test(T)) throw new Error(`The README has no place for: ${what}`); T = T.replace(find, () => text); };
@@ -8,6 +8,11 @@ put('the share', /\*\*[\d.]+ % of the streets stand in 3D\*\*.*/, `**${P.in_3d_p
 put('the share in the description', /about [\d.]+ % of the city's streets so far/, `about ${P.in_3d_percent} % of the city's streets so far`);
 put('the counts', /Scope: [\d,]+ buildings, [\d,]+ street lights, [\d,]+ trees(?: standing one by one, [\d,]+ patches of woodland)?,/, `Scope: ${count('buildings')} buildings, ${count('street-lights')} street lights, ${count('trees')} trees standing one by one, ${count('woods')} patches of woodland,`);
 put('finished and begun', /[\d.]+ km of road count as finished\. Another [\d.]+ km/, `${km(P.streets_built_km)} km of road count as finished. Another ${Math.round(P.streets_in_3d_km - P.streets_built_km)} km`);
+// the card on the home page
+const say = (file, L) => { let t = readFileSync(join(pub, file), 'utf8'); for (const [what, find, text] of L) { if (!find.test(t)) throw new Error(`${file} has no place for: ${what}`); t = t.replace(find, () => text); } writeFileSync(join(pub, file), t); }, city = Math.round(P.streets_of_the_city_km).toLocaleString('en');
+say('index.html', [['the share', /<b>[\d.]+%<\/b><small>of the city’s streets in 3D<br>[\d.,]+ of [\d,]+ km<\/small>/, `<b>${P.in_3d_percent}%</b><small>of the city’s streets in 3D<br>${km(P.streets_in_3d_km)} of ${city} km</small>`], ['the counts', /[\d,]+ buildings, [\d,]+ trees and [\d,]+ street lights so far/, `${count('buildings')} buildings, ${count('trees')} trees and ${count('street-lights')} street lights so far`]]);
+say('source/mangaluru-3d/README.md', [['the share', /about [\d.]+ % of the city's streets stand in 3D so far, [\d.]+ % are finished/, `about ${P.in_3d_percent} % of the city's streets stand in 3D so far, ${P.share_percent} % are finished`]]);
+execFileSync(process.execPath, [join(import.meta.dirname, 'card-map.mjs'), pub], { stdio: 'inherit' });
 const tmp = mkdtempSync(join(tmpdir(), 'readme-')), door = 9500 + process.pid % 90, c = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--no-first-run', `--user-data-dir=${tmp}`, `--remote-debugging-port=${door}`, 'about:blank'], { stdio: 'ignore' });
 try {
   let L; for (let i = 0; i < 60 && !L; i++) { await sleep(300); L = await fetch(`http://127.0.0.1:${door}/json`).then((r) => r.json()).catch(() => null); }
