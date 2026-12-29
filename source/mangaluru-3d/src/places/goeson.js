@@ -7,6 +7,8 @@ const BASE = { surface: 'concrete', slab: true, grey: 0.42, verge: 0.6, flatL: 1
 export const GOES = {
   // Bejai Kavoor Road north of Kapikad towards Kuntikana, dead straight for 370 m; there the map turns it to the north-east. divider: half its width
   kapikadnorth: { id: 'on-kapikad', name: 'Bejai Kavoor Road, going on', pts: [[-354, 2105.5, 1.9], [-350.2, 2126, 1.9], [-346.5, 2160, 1.7], [-345, 2220, 1.3], [-344, 2300, 1], [-341.5, 2380, 0.8], [-334, 2440, 0.6], [-321, 2474, 0.5], [-295, 2498, 0.4], [-240, 2536, 0], [-150, 2597, -0.8]], left: 8, right: 7, divider: 0.7, walls: [2.4, 2.4], ...BASE },
+  // George Fernandes Road past the junction by the unfinished house, on towards Bejai church. Its divider goes on after the junction; the heights are only eased towards the church
+  georgefernandes: { id: 'on-georgefernandes', name: 'George Fernandes Road, going on', pts: [[-216, 1101.7, -10.1], [-198, 1100, -10.7], [-160, 1098.4, -11.4], [-100, 1098, -11.8], [-60, 1096.6, -11.6], [-20, 1093, -11], [20, 1085.6, -10], [60, 1077, -8.4], [110, 1066, -6]], left: 6.8, right: 7.6, divider: 0.3, walls: [2.4, 3], wallsFrom: [14, 5] /* clear of the shop and the transformer at the corner */, ...BASE },
   // Railway Station Road going on to Mangaluru Central; the map bends it to the north after 80 m
   stationroad: { id: 'on-station', name: 'Railway Station Road, going on', pts: [[-332.7, -1331.8, -1.18], [-318, -1337.4, -1.25], [-300, -1341.4, -1.3], [-281, -1341.6, -1.3], [-264, -1336.4, -1.2], [-250, -1325, -1.1], [-236, -1306, -0.8], [-215, -1277, 0], [-206, -1255, 0.8], [-206, -1215, 2]], left: 4.5, right: 4.5, walls: [1.4, 2.6], ...BASE },
 };

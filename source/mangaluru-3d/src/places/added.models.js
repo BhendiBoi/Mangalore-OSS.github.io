@@ -29,6 +29,7 @@ import * as lcpairoadnorth from './lcpairoadnorth/build.js';
 import * as lcpaibend from './lcpaibend/build.js';
 import * as lcpaipark from './lcpaipark/build.js';
 import * as lcpaibejai from './lcpaibejai/build.js';
+import * as georgefernandes from './georgefernandes/build.js';
 import * as carstreetcross from './carstreetcross/build.js';
 import * as carstreetnorth from './carstreetnorth/build.js';
 import * as templesquare from './templesquare/build.js';
@@ -53,4 +54,4 @@ import * as kulursouth from './kulursouth/build.js';
 import * as fourthmile from './fourthmile/build.js';
 import * as kottara from './kottara/build.js';
 
-export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...munchur, ...nitkhostels, ...srinivasnagar, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...beachroad, ...marketroad, ...cross2nd, ...fisheries, ...campusroad , ...lcpairoad, ...lcpairoadnorth, ...lcpaibend, ...lcpaipark, ...lcpaibejai, ...honnakattesouth, ...gokulanagar, ...baikampady, ...thokurbridge, ...baikampadysouth, ...panambur, ...panambursouth, ...panamburport, ...panamburgate, ...panamburyard, ...kulurbridge, ...kulur, ...kulursouth, ...fourthmile, ...kottara };
+export const ADDED_MODELS = { ...balmattacross, ...milagres, ...bejaikapikad, ...kapikadroad, ...lalbaghbejai, ...bejaikavoor, ...bejaijunction, ...theresa, hpcreamth, ...honnakatte, ...stationroad, ...kapikadnorth, ...honnakattenorth, ...hosabettu, ...regentpark, ...iddya, ...surathkal, ...surathkalnorth, ...subhashitanagar, ...thadambail, ...munchur, ...nitkhostels, ...srinivasnagar, ...jailroad, ...carstreetcross, ...carstreetnorth, ...jailroadeast, ...templesquare, ...beachroad, ...marketroad, ...cross2nd, ...fisheries, ...campusroad , ...lcpairoad, ...lcpairoadnorth, ...lcpaibend, ...lcpaipark, ...lcpaibejai, ...georgefernandes, ...honnakattesouth, ...gokulanagar, ...baikampady, ...thokurbridge, ...baikampadysouth, ...panambur, ...panambursouth, ...panamburport, ...panamburgate, ...panamburyard, ...kulurbridge, ...kulur, ...kulursouth, ...fourthmile, ...kottara };
