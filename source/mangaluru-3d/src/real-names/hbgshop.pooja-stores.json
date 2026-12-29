@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbgshop.pooja-stores",
+  "real_place": true,
+  "building": "hbgshop",
+  "kind": "shop",
+  "words": {
+    "en": "SRI MAHAVISHNU POOJA STORES",
+    "kn": "ಶ್ರೀ ಮಹಾವಿಷ್ಣು ಪೂಜಾ ಸ್ಟೋರ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FQnN-h6M8uRs68hsypGBw&heading=74"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hncream.enterprises",
+  "real_place": true,
+  "building": "hncream",
+  "kind": "shop",
+  "words": {
+    "en": "R.K ENTERPRISES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fms4mEOQAz_oa1RhfCDKGg&heading=280"
+  }
+}

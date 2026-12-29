@@ -1,6 +1,7 @@
 // Tools for the models of Hosabettu: boards, slabs, sheds, hedges, bananas. The same as in ../honnakattenorth/build.js, kept here so that both places can change on their own; the later ones are new. The places north of Hosabettu on NH 66 use them too.
 import * as THREE from 'three';
-import { on, side, word, win, slope } from '../../route/parts.js';
+import { on, side, win, slope } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { hexa, bush } from '../../route/shape.js';
 import { ribbon } from '../../route/props.js';
 import { road, around } from '../../route/roads.js';

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hkpink.cng-fitting",
+  "real_place": true,
+  "building": "hkpink",
+  "kind": "shop",
+  "words": {
+    "en": "CNG AUTO FUEL SOLUTIONS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eG3T-ny1PJf6yd354O3ZbA&heading=280"
+  }
+}

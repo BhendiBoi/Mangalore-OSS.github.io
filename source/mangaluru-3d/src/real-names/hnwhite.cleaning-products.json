@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnwhite.cleaning-products",
+  "real_place": true,
+  "building": "hnwhite",
+  "kind": "shop",
+  "words": {
+    "en": "CLINEX INDIA"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YCddS5fO1ux72Qp1fLYJsQ&heading=108"
+  }
+}

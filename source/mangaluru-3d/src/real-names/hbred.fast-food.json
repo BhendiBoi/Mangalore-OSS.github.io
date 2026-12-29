@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbred.fast-food",
+  "real_place": true,
+  "building": "hbred",
+  "kind": "food",
+  "words": {
+    "en": "VARNA FOOD CORNER"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4FE6ZOCIooz10ol2YzzCLQ&heading=256"
+  }
+}
