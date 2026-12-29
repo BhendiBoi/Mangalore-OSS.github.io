@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "muclinic.beauty-parlour",
+  "real_place": true,
+  "building": "muclinic",
+  "kind": "shop",
+  "words": {
+    "en": "SPARSHA BEAUTY PARLOUR"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZfXjqzlE7VSJiBELdkS7vg&heading=84"
+  }
+}

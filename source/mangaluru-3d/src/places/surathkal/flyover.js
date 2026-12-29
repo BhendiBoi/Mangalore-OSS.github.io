@@ -2,7 +2,8 @@
 // One drives on it: it is a road like any other, in four pieces (surathkal-flyover1, -2 and surathkalnorth-flyover1, -2 in the two place.json). Everything here reads its line, its heights and its width from there, through src/route/decks.js, so that wheels and model can never differ. Read from Street View of November 2025 (from the ramp, from both sides, from below); heights within about half a metre, over the junction within about one; places across the road within about one.
 // s, t as in ../hosabettu/line.js, but on the line of the flyover itself: t is right at its middle and edges whatever way it bends. Everything is drawn in metres of the scene, so that it follows the bend and the slope without steps.
 import * as THREE from 'three';
-import { word, on } from '../../route/parts.js';
+import { on } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { hexa, prism, plate } from '../../route/shape.js';
 import { groundHeight } from '../../terrain.js';
 import { rr, pick } from '../../surfaces.js';

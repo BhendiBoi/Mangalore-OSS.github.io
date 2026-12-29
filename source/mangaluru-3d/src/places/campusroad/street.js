@@ -1,6 +1,11 @@
 // Road beside the college campus, Surathkal, beside NH 66 in Surathkal: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. s, t as in ../sideroads/line.js. Words on boards are invented or say only what is sold.
 import { dress } from '../sideroads/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  crschool1: words('crschool.higher-primary-school', { en: 'HIGHER PRIMARY SCHOOL' }),
+};
 const line = [[-4716.63, 12209.79], [-4692.57, 12211.12], [-4662.68, 12213.63], [-4620.64, 12215.21], [-4589.95, 12215.74], [-4567.94, 12216.04], [-4527.92, 12216.74]];
 /** Where it runs and at how many metres it begins; the places along NH 66 end their marks there. */
 export const way = { line, from: 17.2 };
@@ -58,7 +63,7 @@ const tufts = [
   [26, 120, 3.8, 4.6, 50],
 ];
 const signs = {
-  crschool: [{'x': 4, 'y': 3.7, 'w': 17, 'h': 1.1, 't': 'ಶಾಲೆ  HIGHER PRIMARY SCHOOL', 'bg': '#6a3a30', 'fg': '#f2ece0'}, {'x': 1.2, 'y': 1.4, 'w': 2.6, 'h': 1.5, 't': 'TOBACCO FREE SCHOOL', 'bg': '#e9e2c4', 'fg': '#5a3a28'}],
+  crschool: [{'x': 4, 'y': 3.7, 'w': 17, 'h': 1.1, 't': NAMES.crschool1.en, 'bg': '#6a3a30', 'fg': '#f2ece0'}, {'x': 1.2, 'y': 1.4, 'w': 2.6, 'h': 1.5, 't': 'TOBACCO FREE SCHOOL', 'bg': '#e9e2c4', 'fg': '#5a3a28'}],
 };
 
 export const withStreet = (p) => dress(p, { line, behind: -3.69, seed: 8880 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, hoardings, tufts, signs });

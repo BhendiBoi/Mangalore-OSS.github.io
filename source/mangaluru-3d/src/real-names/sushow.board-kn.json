@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sushow.board-kn",
+  "real_place": true,
+  "building": "sushow",
+  "kind": "shop",
+  "words": {
+    "kn": "ಟಾಟಾ ಮೋಟರ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PHGPhAiA9NL9qlexyAopvg&heading=270"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snshoes.mens-wear",
+  "real_place": true,
+  "building": "snshoes",
+  "kind": "shop",
+  "words": {
+    "en": "MEN'S GALLERY"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5hX8smY1hi0wz-Sv1S2TKA&heading=239"
+  }
+}

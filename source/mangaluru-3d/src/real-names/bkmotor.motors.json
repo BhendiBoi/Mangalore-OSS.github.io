@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "bkmotor.motors",
+  "real_place": true,
+  "building": "bkmotor",
+  "kind": "shop",
+  "words": {
+    "en": "KARNATAKA MOTOR.CO"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=paepxu_QnSAydQtWxI9gxA&heading=257"
+  }
+}

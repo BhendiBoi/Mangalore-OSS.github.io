@@ -1,7 +1,8 @@
 // NH 66 before the National Institute of Technology at Srinivasnagar: models of its buildings by hand from Street View of April and November 2025, the west side first. Metres from each front: x left to right, y up, z towards the viewer.
 // Names on the boards are invented or say only what the place is for. Only what can be seen from the road is built; there are no insides. The tools are in ../hosabettu/kit.js and ../surathkal/house.js, what stands in the street in street.models.js.
 import * as THREE from 'three';
-import { side, word, win, slope, glaze, ac, mast } from '../../route/parts.js';
+import { side, win, slope, glaze, ac, mast } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { plate, arch, prism, handrail } from '../../route/shape.js';
 import { rr, pick } from '../../surfaces.js';
 import { groundHeight } from '../../terrain.js';
@@ -9,6 +10,12 @@ import { place, north } from '../hosabettu/line.js';
 import { begin, plain, hip, leftWall } from '../hosabettu/kit.js';
 import { rain, vault } from '../surathkal/house.js';
 import { streetA, streetB, streetC, streetD, streetE } from './street.models.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  srgateout1: words('srgateout.institute-of-technology', { en: 'INSTITUTE OF TECHNOLOGY' }),
+  srgatein1: words('srgatein.institute-of-technology', { en: 'INSTITUTE OF TECHNOLOGY' }),
+};
 /** Mast of steel lattice that shows against the sky: thick legs, thin braces between them, drawn over the ready-made one. */
 const lattice = (k, x, y, z, H, w, c = '#7f8587') => { mast(k, x, y, z, H, w, c); const P = (t) => { const r = w / 2 * (1 - t * 0.55); return [[-r, -r], [r, -r], [r, r], [-r, r]].map(([a, b]) => [x + a, y + H * t, z + b]); }, n = Math.round(H / 3.4); for (let i = 0; i < n; i++) { const a = P(i / n), b = P((i + 1) / n); for (let q = 0; q < 4; q++) { const r = (q + 1) % 4; k.tube('paint', [a[q], b[q]], 0.13, c, 4); k.tube('paint', [a[q], b[r]], 0.05, c, 3); k.tube('paint', [a[r], b[q]], 0.05, c, 3); k.tube('paint', [b[q], b[r]], 0.05, c, 3); } } };
 
@@ -77,8 +84,8 @@ export function srlecture(k, S, b, h) {
 }
 /** Roof of red tiles on four posts over a gate, a board on its edge. */
 const canopy = (k, S, L, d, y, t) => { for (const x of [0.7, L - 1.2]) for (const z of [-0.9, -d + 0.4]) { k.box('conc', x - 0.12, -0.3, z - 0.12, 0.75, 0.9, 0.75, '#6d4a38'); k.box('conc', x, 0.5, z, 0.52, 1.7, 0.52, '#33342f'); k.box('conc', x, 2.2, z, 0.52, y - 2.2, 0.52, '#d6cc92'); } k.box('conc', -0.3, y, -d - 0.3, L + 0.6, 0.9, d + 0.6, '#d9cf98'); k.box('conc', -0.7, y + 0.86, -d - 0.7, L + 1.4, 0.16, d + 1.4, '#c9bd82'); hip(k, L, d, y + 1, y + 2, { over: 0.8, c: '#b04a38', c2: '#9c3f30' }); if (t) { word(S, k, L * 0.26, y + 0.12, 0.42, L * 0.48, 0.44, t, plain({ bg: '#22335c', fg: '#e6e4da' })); k.box('paint', L * 0.34, y - 0.3, 0.32, L * 0.32, 0.3, 0.05, '#22335c'); } };
-export function srgateout(k, S, b, h) { const [L, d] = begin(k, b, h, 9214); canopy(k, S, L, d, 5.3, 'INSTITUTE OF TECHNOLOGY'); streetB(k, S, arguments[4]); }
-export function srgatein(k, S, b, h) { const [L, d] = begin(k, b, h, 9215); canopy(k, S, L, d, 5.3, 'INSTITUTE OF TECHNOLOGY'); }
+export function srgateout(k, S, b, h) { const [L, d] = begin(k, b, h, 9214); canopy(k, S, L, d, 5.3, NAMES.srgateout1.en); streetB(k, S, arguments[4]); }
+export function srgatein(k, S, b, h) { const [L, d] = begin(k, b, h, 9215); canopy(k, S, L, d, 5.3, NAMES.srgatein1.en); }
 export function srpavilion(k, S, b, h) { const [L, d] = begin(k, b, h, 9216); canopy(k, S, L, d, 5.1); }
 export function srguard(k, S, b, h) { void S; const [L, d] = begin(k, b, h, 9217); k.box('plaster', 0, -0.4, -d, L, 3, d, '#e4e3dc'); k.box('conc', -0.3, 2.6, -d - 0.3, L + 0.6, 0.16, d + 0.8, '#c9c7be'); k.box('plaster', 0, -0.4, 0, L, 1, 0.03, '#3a3c40'); win(k, 0.5, 1, 1.1, 1.1, {}); k.box('dark', 2.4, 0, 0.03, 0.9, 2, 0.04, '#4a4038'); k.box('paint', 1.8, 1, 0.04, 0.45, 0.8, 0.02, '#c9c2a8'); }
 export function srmain(k, S, b, h) { void S; const [L, d] = begin(k, b, h, 9218); k.box('plaster', 0, -1.4, -d, L, 19.6, d, '#b5b2a6'); for (let i = 0; i < 5; i++) { k.box('conc', -0.4, i * 3.6 + 3.3, 0, L + 0.8, 0.5, 1.1, '#cfccc0'); k.box('dark', 0.4, i * 3.6 + 0.9, 0.02, L - 0.8, 1.7, 0.05, '#4d5254'); for (let x = 0; x < L; x += 3.4) k.box('plaster', x, i * 3.6, 0, 0.35, 3.4, 1, '#c2bfb2'); } k.box('conc', L / 2 - 6, 18, -8, 12, 3, 6, '#bdbaae'); }

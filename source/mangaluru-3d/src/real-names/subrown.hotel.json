@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "subrown.hotel",
+  "real_place": true,
+  "building": "subrown",
+  "kind": "food",
+  "words": {
+    "en": "SURAJ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eQvvgGVVmRf6HLL-7AnQ5g&heading=109"
+  }
+}

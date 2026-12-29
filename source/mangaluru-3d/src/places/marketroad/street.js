@@ -1,6 +1,20 @@
 // Market Road, beside NH 66 in Surathkal: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. s, t as in ../sideroads/line.js. Words on boards are invented or say only what is sold.
 import { dress } from '../sideroads/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  mkbar1: words('mkbar.bakery-and-sweets', { en: 'BAKERY AND SWEETS' }),
+  mkstep1: words('mkstep.office', { en: 'OFFICE' }),
+  mkcream1: words('mkcream.cakes-and-bakes', { en: 'CAKES AND BAKES' }),
+  mkcream2: words('mkcream.fashion', { en: 'FASHION' }),
+  mkshanti1: words('mkshanti.hotel', { en: 'HOTEL' }),
+  mkshanti2: words('mkshanti.chicken', { en: 'CHICKEN' }),
+  mktower1: words('mktower.yoga', { en: 'YOGA' }),
+  mktower2: words('mktower.coaching', { en: 'COACHING' }),
+  mktower3: words('mktower.mobiles', { en: 'MOBILES' }),
+  mktower4: words('mktower.play-school', { en: 'PLAY SCHOOL' }),
+};
 const line = [[-4807.14, 12573.8], [-4536.38, 12420.83]];
 /** Where it runs and at how many metres it begins; the places along NH 66 end their marks there. */
 export const way = { line, from: 46.0 };
@@ -124,13 +138,13 @@ const tufts = [
 ];
 const signs = {
   mkclinic: [{'x': 1.6, 'y': 2, 'w': 5, 'h': 0.8, 't': 'HEALTH CARE', 'bg': '#27408a', 'fg': '#f2f0e6'}],
-  mkbar: [{'x': 0.1, 'y': 5, 'w': 0.8, 'h': 6, 't': 'BAR', 'bg': '#b0563f', 'fg': '#d8242c'}, {'x': 1.2, 'y': 5.6, 'w': 4, 'h': 1, 't': 'ಊಟ LODGE', 'bg': '#e6e4da', 'fg': '#27408a'}],
-  mkstep: [{'x': 1, 'y': 9.6, 'w': 4.4, 'h': 1.1, 't': 'STUDIO', 'bg': '#2b2b2d', 'fg': '#e6e4da'}, {'x': 0.6, 'y': 6.8, 'w': 4.8, 'h': 0.8, 't': 'ಶಿಕ್ಷಣ COMPUTER CLASSES', 'bg': '#d9a03a', 'fg': '#3a2a24'}],
-  mkcream: [{'x': 1, 'y': 7.6, 'w': 3.6, 'h': 1, 't': 'EYE CLINIC', 'bg': '#e9e7de', 'fg': '#2f5fa8'}, {'x': 5.6, 'y': 7.6, 'w': 3, 'h': 1, 't': 'TAILOR', 'bg': '#2f7a5a', 'fg': '#f2f0e6'}],
+  mkbar: [{'x': 0.1, 'y': 5, 'w': 0.8, 'h': 6, 't': 'BAR', 'bg': '#b0563f', 'fg': '#d8242c'}, {'x': 1.2, 'y': 5.6, 'w': 4, 'h': 1, 't': NAMES.mkbar1.en, 'bg': '#e6e4da', 'fg': '#27408a'}],
+  mkstep: [{'x': 1, 'y': 9.6, 'w': 4.4, 'h': 1.1, 't': NAMES.mkstep1.en, 'bg': '#2b2b2d', 'fg': '#e6e4da'}, {'x': 0.6, 'y': 6.8, 'w': 4.8, 'h': 0.8, 't': 'ಶಿಕ್ಷಣ COMPUTER CLASSES', 'bg': '#d9a03a', 'fg': '#3a2a24'}],
+  mkcream: [{'x': 1, 'y': 7.6, 'w': 3.6, 'h': 1, 't': NAMES.mkcream1.en, 'bg': '#e9e7de', 'fg': '#2f5fa8'}, {'x': 5.6, 'y': 7.6, 'w': 3, 'h': 1, 't': NAMES.mkcream2.en, 'bg': '#2f7a5a', 'fg': '#f2f0e6'}],
   mkmed: [{'x': 0.8, 'y': 7.4, 'w': 5.8, 'h': 1.8, 't': 'CATERING', 'bg': '#3a5a3a', 'fg': '#f2e6c0'}],
-  mkshanti: [{'x': 4, 'y': 11, 'w': 9, 'h': 2, 't': 'HOTEL', 'bg': '#b5242e', 'fg': '#f6efe2'}, {'x': 6, 'y': 7.2, 'w': 7, 'h': 1.1, 't': 'JEWELLERY', 'bg': '#b5242e', 'fg': '#f2e6c0'}],
+  mkshanti: [{'x': 4, 'y': 11, 'w': 9, 'h': 2, 't': NAMES.mkshanti1.en, 'bg': '#b5242e', 'fg': '#f6efe2'}, {'x': 6, 'y': 7.2, 'w': 7, 'h': 1.1, 't': NAMES.mkshanti2.en, 'bg': '#b5242e', 'fg': '#f2e6c0'}],
   mkstandb: [{'x': 0.2, 'y': 0.6, 'w': 5.6, 'h': 2.7, 't': 'CONGRATULATIONS', 'bg': '#2353a0', 'fg': '#f2d24a'}, {'x': 7, 'y': 0.5, 'w': 5.2, 'h': 2.7, 't': 'ಅಭಿನಂದನೆಗಳು', 'bg': '#d9b43a', 'fg': '#8a2a4a'}],
-  mktower: [{'x': 1, 'y': 7.9, 'w': 4, 'h': 1.2, 't': 'YOGA', 'bg': '#c2283f', 'fg': '#f2d24a'}, {'x': 6, 'y': 7.9, 'w': 5, 'h': 1.1, 't': 'COACHING', 'bg': '#7aa03a', 'fg': '#f2f0e6'}, {'x': 11.2, 'y': 7.8, 'w': 3.4, 'h': 1.1, 't': 'TAILOR', 'bg': '#e6e4da', 'fg': '#2f5fa8'}, {'x': 1.4, 'y': 4.7, 'w': 4.4, 'h': 1.2, 't': 'CLASSES', 'bg': '#2f5fa8', 'fg': '#f2f0e6'}, {'x': 7, 'y': 4.7, 'w': 3.6, 'h': 1.1, 't': 'ತರಗತಿ', 'bg': '#c2283f', 'fg': '#f2f0e6'}],
+  mktower: [{'x': 1, 'y': 7.9, 'w': 4, 'h': 1.2, 't': NAMES.mktower1.en, 'bg': '#c2283f', 'fg': '#f2d24a'}, {'x': 6, 'y': 7.9, 'w': 5, 'h': 1.1, 't': NAMES.mktower2.en, 'bg': '#7aa03a', 'fg': '#f2f0e6'}, {'x': 11.2, 'y': 7.8, 'w': 3.4, 'h': 1.1, 't': NAMES.mktower3.en, 'bg': '#e6e4da', 'fg': '#2f5fa8'}, {'x': 1.4, 'y': 4.7, 'w': 4.4, 'h': 1.2, 't': NAMES.mktower4.en, 'bg': '#2f5fa8', 'fg': '#f2f0e6'}, {'x': 7, 'y': 4.7, 'w': 3.6, 'h': 1.1, 't': 'ತರಗತಿ', 'bg': '#c2283f', 'fg': '#f2f0e6'}],
   mkrb: [{'x': 1, 'y': 5.6, 'w': 3, 'h': 1, 't': 'RICE HOUSE', 'bg': '#c2283f', 'fg': '#f2d24a'}],
   mkre: [{'x': 3, 'y': 3.4, 'w': 2.6, 'h': 1.2, 't': 'IN TOP', 'bg': '#26282c', 'fg': '#e6e4da'}, {'x': 6, 'y': 2.6, 'w': 2.4, 'h': 1.1, 't': 'TUITION', 'bg': '#2f7ab0', 'fg': '#f2f0e6'}, {'x': 11, 'y': 2.4, 'w': 2.4, 'h': 1.3, 't': 'ಶಾಲೆ', 'bg': '#d9b23a', 'fg': '#2b4a9a'}],
 };

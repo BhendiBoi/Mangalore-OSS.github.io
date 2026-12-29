@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "idnurs.board-kn",
+  "real_place": true,
+  "building": "idnurs",
+  "kind": "shop",
+  "words": {
+    "kn": "ಸಿಟಿ ಫ್ಲವರ್ ನರ್ಸರಿ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lL_XWEHtK7vNSWwr2cpTnA&heading=51"
+  }
+}

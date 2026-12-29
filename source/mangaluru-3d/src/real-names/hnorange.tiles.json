@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnorange.tiles",
+  "real_place": true,
+  "building": "hnorange",
+  "kind": "shop",
+  "words": {
+    "en": "DHARA CERAMIC"
+  },
+  "seen": {
+    "date_of_image": "2023-04",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YoU1rwFUg7jciWx-03sf3A&heading=91"
+  }
+}

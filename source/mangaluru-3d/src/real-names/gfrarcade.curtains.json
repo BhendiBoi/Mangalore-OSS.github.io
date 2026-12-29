@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrarcade.curtains",
+  "real_place": true,
+  "building": "gfrarcade",
+  "kind": "shop",
+  "words": {
+    "en": "FRIENDS CUSHION & CURTAINS"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8hfd2awEBfmAv59WhNgvVg&viewpoint=12.8856272,74.8486011&heading=325"
+  }
+}

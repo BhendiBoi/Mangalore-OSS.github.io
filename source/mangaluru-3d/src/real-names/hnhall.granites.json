@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnhall.granites",
+  "real_place": true,
+  "building": "hnhall",
+  "kind": "shop",
+  "words": {
+    "en": "MAHADEV GRANITE"
+  },
+  "seen": {
+    "date_of_image": "2023-04",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Tc-W0E1WidmeT4makdMnBg&heading=100"
+  }
+}

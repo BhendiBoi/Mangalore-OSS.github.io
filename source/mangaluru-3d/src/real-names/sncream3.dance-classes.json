@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sncream3.dance-classes",
+  "real_place": true,
+  "building": "sncream3",
+  "kind": "shop",
+  "words": {
+    "en": "TEAM X-CITE DANCE CREW"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g6vkyc0NArOo1DQCUHrQ0A&heading=58"
+  }
+}

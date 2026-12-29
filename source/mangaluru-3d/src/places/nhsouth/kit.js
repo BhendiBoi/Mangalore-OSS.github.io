@@ -1,7 +1,8 @@
 // Models that more than one place along NH 66 south of Honnakatte junction needs. Metres from the front of the building: x left to right, y up, z towards the viewer.
 // Words on boards are invented or say only what is sold.
 import * as THREE from 'three';
-import { on, slope, word } from '../../route/parts.js';
+import { on, slope } from '../../route/parts.js';
+import { word } from './fit.js';
 import { groundHeight } from '../../terrain.js';
 import { rr, pick, setSeed } from '../../surfaces.js';
 import { place, ahead } from './line.js';

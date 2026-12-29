@@ -1,0 +1,765 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "policelane",
+  "place": {
+    "id": "policelane",
+    "name": "Police Lane",
+    "about": "From the gated mouth on Railway Station Road to the broad drive opposite the water taps. Four low blocks of flats on the east, sheet garages and a concrete tower, the walled yard, tree platform and hall on the west. The two nearest corners beyond the last camera are included where visible.",
+    "status": "built",
+    "made": {
+      "by": "Police Lane survey",
+      "with": "GPT-6.3 Astra",
+      "setting": "high",
+      "date": "2026-12-29"
+    },
+    "views": [
+      {
+        "id": "policelane",
+        "name": "Police Lane, Gate and garages",
+        "lon": 74.8409934,
+        "lat": 12.8640716,
+        "heading_deg": 194
+      },
+      {
+        "id": "policelane-090",
+        "name": "Police Lane, Pink flats",
+        "lon": 74.8408941,
+        "lat": 12.8637265,
+        "heading_deg": 105
+      },
+      {
+        "id": "policelane-135",
+        "name": "Police Lane, Tree platform",
+        "lon": 74.8408065,
+        "lat": 12.8633715,
+        "heading_deg": 286
+      },
+      {
+        "id": "policelane-150",
+        "name": "Police Lane, Hall and temple",
+        "lon": 74.84078,
+        "lat": 12.8632835,
+        "heading_deg": 196
+      }
+    ],
+    "sources": [
+      {
+        "id": "pl000",
+        "type": "street-view",
+        "title": "Police Lane, pl000",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WEmQZyf0G1yMFuvR-GpTHg&viewpoint=12.8642196,74.841008&heading=202&pitch=7&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          22,
+          112,
+          202,
+          292
+        ]
+      },
+      {
+        "id": "pl015",
+        "type": "street-view",
+        "title": "Police Lane, pl015",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SgGvp5X1ojhen7Sm-XqP7g&viewpoint=12.8642442,74.8409405&heading=202&pitch=7&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          112,
+          202,
+          292
+        ]
+      },
+      {
+        "id": "pl045",
+        "type": "street-view",
+        "title": "Police Lane, pl045",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wHk2AEql74ZcS9kMgbrbQA&viewpoint=12.8640716,74.8409934&heading=194&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          14,
+          104,
+          194,
+          284
+        ]
+      },
+      {
+        "id": "pl060",
+        "type": "street-view",
+        "title": "Police Lane, pl060",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D1JuSkU4V070vB-dHWBZhA&viewpoint=12.8639862,74.8409604&heading=194&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          104,
+          194,
+          284
+        ]
+      },
+      {
+        "id": "pl075",
+        "type": "street-view",
+        "title": "Police Lane, pl075",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_3j56dz6tBoFU1TZQPkkPg&viewpoint=12.863901,74.8409338&heading=194&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          104,
+          194,
+          284
+        ]
+      },
+      {
+        "id": "pl090",
+        "type": "street-view",
+        "title": "Police Lane, pl090",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XQN51eOToHrtU3tyADtXiQ&viewpoint=12.8637265,74.8408941&heading=195&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          15,
+          105,
+          195,
+          285
+        ]
+      },
+      {
+        "id": "pl105",
+        "type": "street-view",
+        "title": "Police Lane, pl105",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=195&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          105,
+          195,
+          285
+        ]
+      },
+      {
+        "id": "pl120",
+        "type": "street-view",
+        "title": "Police Lane, pl120",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=196&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          106,
+          196,
+          286
+        ]
+      },
+      {
+        "id": "pl135",
+        "type": "street-view",
+        "title": "Police Lane, pl135",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fJI_zNcopCGxrwLCTXrffA&viewpoint=12.8633715,74.8408065&heading=196&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          16,
+          106,
+          196,
+          286
+        ]
+      },
+      {
+        "id": "pl150",
+        "type": "street-view",
+        "title": "Police Lane, pl150",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=exlV0FhFlrmmLfi__R4xOA&viewpoint=12.8632835,74.84078&heading=196&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          106,
+          196,
+          286
+        ]
+      },
+      {
+        "id": "pl165",
+        "type": "street-view",
+        "title": "Police Lane, pl165",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=196&pitch=7&fov=90",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          16,
+          106,
+          196,
+          286
+        ]
+      },
+      {
+        "id": "t01",
+        "type": "street-view",
+        "title": "Police Lane, t01",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wHk2AEql74ZcS9kMgbrbQA&viewpoint=12.8640716,74.8409934&heading=68&pitch=15&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          68
+        ]
+      },
+      {
+        "id": "t03",
+        "type": "street-view",
+        "title": "Police Lane, t03",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WEmQZyf0G1yMFuvR-GpTHg&viewpoint=12.8642196,74.841008&heading=212&pitch=20&fov=45",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          212
+        ]
+      },
+      {
+        "id": "t06",
+        "type": "street-view",
+        "title": "Police Lane, t06",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D1JuSkU4V070vB-dHWBZhA&viewpoint=12.8639862,74.8409604&heading=288&pitch=28&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          288
+        ]
+      },
+      {
+        "id": "t07",
+        "type": "street-view",
+        "title": "Police Lane, t07",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wHk2AEql74ZcS9kMgbrbQA&viewpoint=12.8640716,74.8409934&heading=290&pitch=20&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          290
+        ]
+      },
+      {
+        "id": "t11",
+        "type": "street-view",
+        "title": "Police Lane, t11",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_3j56dz6tBoFU1TZQPkkPg&viewpoint=12.863901,74.8409338&heading=319&pitch=14&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          319
+        ]
+      },
+      {
+        "id": "t08",
+        "type": "street-view",
+        "title": "Police Lane, t08",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D1JuSkU4V070vB-dHWBZhA&viewpoint=12.8639862,74.8409604&heading=143&pitch=5&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          143
+        ]
+      },
+      {
+        "id": "t09",
+        "type": "street-view",
+        "title": "Police Lane, t09",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D1JuSkU4V070vB-dHWBZhA&viewpoint=12.8639862,74.8409604&heading=154&pitch=22&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          154
+        ]
+      },
+      {
+        "id": "t10",
+        "type": "street-view",
+        "title": "Police Lane, t10",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_3j56dz6tBoFU1TZQPkkPg&viewpoint=12.863901,74.8409338&heading=72&pitch=12&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          72
+        ]
+      },
+      {
+        "id": "t12",
+        "type": "street-view",
+        "title": "Police Lane, t12",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_3j56dz6tBoFU1TZQPkkPg&viewpoint=12.863901,74.8409338&heading=219&pitch=22&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          219
+        ]
+      },
+      {
+        "id": "t14",
+        "type": "street-view",
+        "title": "Police Lane, t14",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XQN51eOToHrtU3tyADtXiQ&viewpoint=12.8637265,74.8408941&heading=335&pitch=18&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          335
+        ]
+      },
+      {
+        "id": "t13",
+        "type": "street-view",
+        "title": "Police Lane, t13",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_3j56dz6tBoFU1TZQPkkPg&viewpoint=12.863901,74.8409338&heading=155&pitch=2&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          155
+        ]
+      },
+      {
+        "id": "t15",
+        "type": "street-view",
+        "title": "Police Lane, t15",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XQN51eOToHrtU3tyADtXiQ&viewpoint=12.8637265,74.8408941&heading=312&pitch=15&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          312
+        ]
+      },
+      {
+        "id": "t16",
+        "type": "street-view",
+        "title": "Police Lane, t16",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XQN51eOToHrtU3tyADtXiQ&viewpoint=12.8637265,74.8408941&heading=262&pitch=18&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          262
+        ]
+      },
+      {
+        "id": "t17",
+        "type": "street-view",
+        "title": "Police Lane, t17",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XQN51eOToHrtU3tyADtXiQ&viewpoint=12.8637265,74.8408941&heading=234&pitch=14&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          234
+        ]
+      },
+      {
+        "id": "t18",
+        "type": "street-view",
+        "title": "Police Lane, t18",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=72&pitch=6&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          72
+        ]
+      },
+      {
+        "id": "t19",
+        "type": "street-view",
+        "title": "Police Lane, t19",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=113&pitch=10&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          113
+        ]
+      },
+      {
+        "id": "t20",
+        "type": "street-view",
+        "title": "Police Lane, t20",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=145&pitch=8&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          145
+        ]
+      },
+      {
+        "id": "t24",
+        "type": "street-view",
+        "title": "Police Lane, t24",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=66&pitch=8&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          66
+        ]
+      },
+      {
+        "id": "t21",
+        "type": "street-view",
+        "title": "Police Lane, t21",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=240&pitch=15&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          240
+        ]
+      },
+      {
+        "id": "t22",
+        "type": "street-view",
+        "title": "Police Lane, t22",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fhC4dZ4TsLftKP4eZAlMiA&viewpoint=12.8636417,74.8408728&heading=325&pitch=18&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          325
+        ]
+      },
+      {
+        "id": "t25",
+        "type": "street-view",
+        "title": "Police Lane, t25",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=120&pitch=1&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          120
+        ]
+      },
+      {
+        "id": "t26",
+        "type": "street-view",
+        "title": "Police Lane, t26",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=342&pitch=14&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          342
+        ]
+      },
+      {
+        "id": "t27",
+        "type": "street-view",
+        "title": "Police Lane, t27",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=314&pitch=18&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          314
+        ]
+      },
+      {
+        "id": "t28",
+        "type": "street-view",
+        "title": "Police Lane, t28",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=274&pitch=0&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          274
+        ]
+      },
+      {
+        "id": "t29",
+        "type": "street-view",
+        "title": "Police Lane, t29",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FeDR5OB9YHCxd2sWFooncw&viewpoint=12.8634604,74.8408292&heading=242&pitch=12&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          242
+        ]
+      },
+      {
+        "id": "t30",
+        "type": "street-view",
+        "title": "Police Lane, t30",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fJI_zNcopCGxrwLCTXrffA&viewpoint=12.8633715,74.8408065&heading=331&pitch=10&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          331
+        ]
+      },
+      {
+        "id": "t31",
+        "type": "street-view",
+        "title": "Police Lane, t31",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fJI_zNcopCGxrwLCTXrffA&viewpoint=12.8633715,74.8408065&heading=100&pitch=5&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          100
+        ]
+      },
+      {
+        "id": "t32",
+        "type": "street-view",
+        "title": "Police Lane, t32",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fJI_zNcopCGxrwLCTXrffA&viewpoint=12.8633715,74.8408065&heading=134&pitch=5&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          134
+        ]
+      },
+      {
+        "id": "t33",
+        "type": "street-view",
+        "title": "Police Lane, t33",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=exlV0FhFlrmmLfi__R4xOA&viewpoint=12.8632835,74.84078&heading=306&pitch=18&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          306
+        ]
+      },
+      {
+        "id": "t34",
+        "type": "street-view",
+        "title": "Police Lane, t34",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=exlV0FhFlrmmLfi__R4xOA&viewpoint=12.8632835,74.84078&heading=163&pitch=16&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          163
+        ]
+      },
+      {
+        "id": "t35",
+        "type": "street-view",
+        "title": "Police Lane, t35",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=exlV0FhFlrmmLfi__R4xOA&viewpoint=12.8632835,74.84078&heading=128&pitch=6&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          128
+        ]
+      },
+      {
+        "id": "t36",
+        "type": "street-view",
+        "title": "Police Lane, t36",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=114&pitch=8&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          114
+        ]
+      },
+      {
+        "id": "t37",
+        "type": "street-view",
+        "title": "Police Lane, t37",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=138&pitch=20&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          138
+        ]
+      },
+      {
+        "id": "t38",
+        "type": "street-view",
+        "title": "Police Lane, t38",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=161&pitch=9&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          161
+        ]
+      },
+      {
+        "id": "t39",
+        "type": "street-view",
+        "title": "Police Lane, t39",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=180&pitch=8&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          180
+        ]
+      },
+      {
+        "id": "t40",
+        "type": "street-view",
+        "title": "Police Lane, t40",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oD654WPbETlPfW7yd2DHjg&viewpoint=12.8631102,74.840731&heading=236&pitch=20&fov=45",
+        "date_of_image": "2025-06",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          236
+        ]
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "The gate is closed in both months. Heights between the joints, hidden roofs and depths, distant trees, interiors, rain and night are unresolved. Only the mouths of the side drives were seen."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.840993,12.8641189],[74.840983,12.8640667],[74.8409525,12.8639623],[74.8409302,12.863884],[74.840903,12.8637695],[74.8408727,12.8636465],[74.8408475,12.8635408],[74.8408242,12.863444],[74.8408043,12.863365],[74.8407812,12.8632868],[74.8407561,12.8631998],[74.840731,12.8631102]]},"properties":{"layer":"roads","code_id":"policelane-1","kind":"road","seen":"yes","sources":["pl000","pl015","pl045","pl060","pl075","pl090","pl105","pl120","pl135","pl150","pl165"],"name":"Police Lane","surface":"concrete","width_left_m":2.23,"width_right_m":2.23,"line_heights_m":[3,3,3,3,3,3,3,3,3,3,3,3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"grey":0.32,"verge":2.5},"note":"Fitted to ground edges, not the car path. Width uncertain by about 0.4 m. All nine inside panoramas report the same rounded altitude. Level on the specified 3 m datum. No kerb, dividing paint or footpath."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8410463,12.8640361],[74.8410141,12.863914],[74.8411502,12.8638795],[74.8411823,12.8640016],[74.8410463,12.8640361]]]},"properties":{"layer":"buildings","code_id":"rsflats1","kind":"building","seen":"yes","sources":["pl045","pl060","pl075","pl000","pl015"],"name":"Peach flats with a recessed centre","storeys":3,"ground_floor_height_m":3.27,"floor_height_m":3.27,"height_m":9.82,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"The first block in stationroad, now measured from inside too. North corner and first pipe matched in pl045l and pl060l."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.840993,12.863819],[74.8409471,12.863645],[74.8410658,12.8636149],[74.8411116,12.8637889],[74.840993,12.863819]]]},"properties":{"layer":"buildings","code_id":"plrose","kind":"building","seen":"yes","sources":["pl075","pl090","pl105"],"name":"Pink flats with a green stair grille","storeys":2,"ground_floor_height_m":3.63,"floor_height_m":3.63,"height_m":7.27,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"South parapet in pl090l and pl105l. Upper balcony projects in front of this line."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409345,12.8635995],[74.8408925,12.8634401],[74.8410558,12.8633987],[74.8410978,12.8635581],[74.8409345,12.8635995]]]},"properties":{"layer":"buildings","code_id":"plnorth","kind":"building","seen":"yes","sources":["pl090","pl105","pl120","pl135"],"name":"White flats with blue cloth","storeys":3,"ground_floor_height_m":3.49,"floor_height_m":3.49,"height_m":10.48,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"North projection in pl090l and pl105l. South end measured in pl120l and pl135b."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.84087,12.8633491],[74.8408289,12.8631933],[74.8409953,12.8631511],[74.8410363,12.8633069],[74.84087,12.8633491]]]},"properties":{"layer":"buildings","code_id":"plsouth","kind":"building","seen":"yes","sources":["pl120","pl135","pl150","pl165"],"name":"White flats with green balcony","storeys":3,"ground_floor_height_m":3.48,"floor_height_m":3.48,"height_m":10.44,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Measured from pl135l, pl150l and pl165l. Behind the eaves and stair head the roof is hidden."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411337,12.8635437],[74.8410929,12.8633888],[74.8412213,12.8633562],[74.8412621,12.8635111],[74.8411337,12.8635437]]]},"properties":{"layer":"buildings","code_id":"plinnernorth","kind":"building","seen":"yes","sources":["pl105","pl135","t19"],"name":"Inner flats beyond the first white block","storeys":3,"ground_floor_height_m":3.41,"floor_height_m":3.41,"height_m":10.22,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Partial return behind the stair head in pl135l and beyond the first block in t19. Only the visible bays are detailed. Hidden length and depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8410722,12.8633137],[74.8410267,12.8631412],[74.8411568,12.8631082],[74.8412023,12.8632807],[74.8410722,12.8633137]]]},"properties":{"layer":"buildings","code_id":"plinnersouth","kind":"building","seen":"yes","sources":["pl120","pl165"],"name":"Inner flats beyond the second white block","storeys":3,"ground_floor_height_m":3.45,"floor_height_m":3.45,"height_m":10.36,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Stair head and tanks above the trees in pl120l, cream base, windows and return past the washing in pl165l. The two fragments may be separate wings. Length and depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408172,12.8630863],[74.8407801,12.8629454],[74.8409112,12.8629121],[74.8409484,12.863053],[74.8408172,12.8630863]]]},"properties":{"layer":"buildings","code_id":"plhigh","kind":"building","seen":"yes","sources":["pl150","pl165"],"name":"Cream flats on columns at the drive","storeys":6,"ground_floor_height_m":3.1,"floor_height_m":3.17,"height_m":18.95,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Only the corner and the open parking level are clear. Five to six levels including parking. Extent south is an estimate."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408405,12.863898],[74.840883,12.8640593],[74.8408188,12.8640756],[74.8407762,12.8639143],[74.8408405,12.863898]]]},"properties":{"layer":"buildings","code_id":"plyellow","kind":"building","seen":"yes","sources":["pl045","pl060","pl075","pl090"],"name":"Ochre building with a row of barred openings","storeys":1,"ground_floor_height_m":5.51,"floor_height_m":3,"height_m":5.51,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"South corner matched against the view looking back from the tower. Wall hides the bases."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408121,12.8638094],[74.8408321,12.8638855],[74.8407465,12.8639072],[74.8407264,12.8638311],[74.8408121,12.8638094]]]},"properties":{"layer":"buildings","code_id":"plgable","kind":"building","seen":"yes","sources":["pl060","pl075","pl090"],"name":"Salmon house with grey gable","storeys":1,"ground_floor_height_m":6.36,"floor_height_m":3,"height_m":6.36,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Tile roof behind a fluted gable end. Mast tree hides the southern part."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408383,12.8637287],[74.8408459,12.8637576],[74.840816,12.8637652],[74.8408084,12.8637362],[74.8408383,12.8637287]]]},"properties":{"layer":"buildings","code_id":"pltower","kind":"building","seen":"yes","sources":["pl075","pl090","pl105"],"name":"Four-legged concrete tower","storeys":1,"ground_floor_height_m":6.97,"floor_height_m":3,"height_m":6.97,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Open below two beams. Solid at the top. Function unconfirmed."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8405448,12.8634542],[74.840599,12.8636599],[74.8405321,12.8636769],[74.8404779,12.8634712],[74.8405448,12.8634542]]]},"properties":{"layer":"buildings","code_id":"plyard","kind":"building","seen":"yes","sources":["pl105","pl120","pl135","pl150"],"name":"Old cream and pink building across the yard","storeys":2,"ground_floor_height_m":3.77,"floor_height_m":3.77,"height_m":7.55,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Distant and screened. Red shutters, outside stairs and trees in front. Extent estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8406354,12.8636535],[74.8406762,12.8638084],[74.8406191,12.8638228],[74.8405783,12.8636679],[74.8406354,12.8636535]]]},"properties":{"layer":"buildings","code_id":"pltiles","kind":"building","seen":"yes","sources":["pl090","pl105","pl120"],"name":"Low tiled roof behind the wall","storeys":1,"ground_floor_height_m":4.7,"floor_height_m":3,"height_m":4.7,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Only the top and the row of small openings show."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8406377,12.8633249],[74.8406571,12.8633984],[74.8405768,12.8634188],[74.8405575,12.8633453],[74.8406377,12.8633249]]]},"properties":{"layer":"buildings","code_id":"plstairs","kind":"building","seen":"yes","sources":["pl135","pl150"],"name":"Cream building with an outside staircase","storeys":2,"ground_floor_height_m":3.76,"floor_height_m":3.76,"height_m":7.52,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Behind the stepped tree platform. Stair and two rows of grilles."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8406763,12.8631474],[74.8407173,12.8633027],[74.8405906,12.8633348],[74.8405497,12.8631796],[74.8406763,12.8631474]]]},"properties":{"layer":"buildings","code_id":"plhall","kind":"building","seen":"yes","sources":["pl135","pl150","pl165"],"name":"Cream hall with grille windows and a sheet eave","storeys":1,"ground_floor_height_m":5.62,"floor_height_m":3,"height_m":5.62,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Low wall and gates in front. North gable, south canopy and tap wall."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8406658,12.8629833],[74.840661,12.8631388],[74.8405734,12.8631362],[74.8405782,12.8629807],[74.8406658,12.8629833]]]},"properties":{"layer":"buildings","code_id":"pltemple","kind":"building","seen":"yes","sources":["pl150","pl165"],"name":"Ornamented cream temple front","storeys":1,"ground_floor_height_m":5.42,"floor_height_m":3,"height_m":5.42,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"North part opposite the last view. Entry and continuation to the south visible obliquely. Depth, south end and roof estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409344,12.8640294],[74.8409558,12.8641104],[74.84093,12.864117],[74.8409086,12.8640359],[74.8409344,12.8640294]]]},"properties":{"layer":"buildings","code_id":"plsheet1","kind":"building","seen":"yes","sources":["pl045","pl060"],"name":"Sheet shelter 1","storeys":1,"ground_floor_height_m":2.55,"floor_height_m":3,"height_m":2.55,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409027,12.8639347],[74.8409106,12.8639646],[74.8408736,12.863974],[74.8408657,12.8639441],[74.8409027,12.8639347]]]},"properties":{"layer":"buildings","code_id":"plsheet2","kind":"building","seen":"yes","sources":["pl060","pl075"],"name":"Sheet shelter 2","storeys":1,"ground_floor_height_m":2.42,"floor_height_m":3,"height_m":2.42,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408703,12.8638038],[74.8409041,12.8639322],[74.8408638,12.8639425],[74.8408299,12.863814],[74.8408703,12.8638038]]]},"properties":{"layer":"buildings","code_id":"plsheet3","kind":"building","seen":"yes","sources":["pl060","pl075","pl090"],"name":"Sheet shelter 3","storeys":1,"ground_floor_height_m":2.22,"floor_height_m":3,"height_m":2.22,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408518,12.8637641],[74.840861,12.8637988],[74.8408288,12.863807],[74.8408196,12.8637723],[74.8408518,12.8637641]]]},"properties":{"layer":"buildings","code_id":"plsheet4","kind":"building","seen":"yes","sources":["pl075","pl090"],"name":"Sheet shelter 4","storeys":1,"ground_floor_height_m":2.06,"floor_height_m":3,"height_m":2.06,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8408315,12.8636757],[74.8408447,12.8637259],[74.8408077,12.8637353],[74.8407944,12.8636851],[74.8408315,12.8636757]]]},"properties":{"layer":"buildings","code_id":"plsheet5","kind":"building","seen":"yes","sources":["pl090","pl105"],"name":"Sheet shelter 5","storeys":1,"ground_floor_height_m":2.47,"floor_height_m":3,"height_m":2.47,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.840835,12.863629],[74.8408438,12.8636624],[74.8408009,12.8636732],[74.8407922,12.8636399],[74.840835,12.863629]]]},"properties":{"layer":"buildings","code_id":"plsheet6","kind":"building","seen":"yes","sources":["pl090","pl105","pl120"],"name":"Sheet shelter 6","storeys":1,"ground_floor_height_m":2.59,"floor_height_m":3,"height_m":2.59,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409029,12.863579],[74.8408936,12.8635438],[74.8409136,12.8635387],[74.8409229,12.863574],[74.8409029,12.863579]]]},"properties":{"layer":"buildings","code_id":"plsheet7","kind":"building","seen":"yes","sources":["pl105","pl120"],"name":"Sheet shelter 7","storeys":1,"ground_floor_height_m":2.62,"floor_height_m":3,"height_m":2.62,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Thin posts, not a closed building. Width from the leading edge. Hidden depth estimated."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8409376,12.8641565],[74.8409082,12.8640449]]},"properties":{"layer":"walls","code_id":"plwall1","kind":"wall","seen":"yes","sources":["pl045","pl060"],"height_m":3.2,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#645e50"},"note":"Dark weathered concrete behind the tarps"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8408933,12.8640487],[74.8408687,12.8639556]]},"properties":{"layer":"walls","code_id":"plwall2","kind":"wall","seen":"yes","sources":["pl060","pl075"],"height_m":3.17,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#6e6959"},"note":"High concrete panels over dark stone"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8408628,12.8639571],[74.8408051,12.8637383]]},"properties":{"layer":"walls","code_id":"plwall3","kind":"wall","seen":"yes","sources":["pl075","pl090"],"height_m":2.09,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#5a5749"},"note":"Behind the open sheds"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8408038,12.8637386],[74.8407777,12.8636397]]},"properties":{"layer":"walls","code_id":"plwall4","kind":"wall","seen":"yes","sources":["pl090","pl105"],"height_m":1.56,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#504b40"},"note":"Low wall under the short palm"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407941,12.8635681],[74.8407467,12.8633886]]},"properties":{"layer":"walls","code_id":"plwall5","kind":"wall","seen":"yes","sources":["pl105","pl120","pl135"],"height_m":1.39,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#625d50"},"note":"Blackened top and an opening to the yard"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407428,12.863376],[74.8407239,12.8633044]]},"properties":{"layer":"walls","code_id":"plwall6","kind":"wall","seen":"yes","sources":["pl135","pl150"],"height_m":0.47,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#757063"},"note":"Plinth of arched wire railing"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407424,12.8632989],[74.8407308,12.863255]]},"properties":{"layer":"walls","code_id":"plwall7","kind":"wall","seen":"yes","sources":["pl135","pl150"],"height_m":1.53,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#e7d6ac"},"note":"Balusters and red coping"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407179,12.8632057],[74.840707,12.8631644]]},"properties":{"layer":"walls","code_id":"plwall8","kind":"wall","seen":"yes","sources":["pl150","pl165"],"height_m":1.48,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#e7d6b3"},"note":"Solid cream with red top"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407039,12.8631526],[74.8407006,12.8631401]]},"properties":{"layer":"walls","code_id":"plwall9","kind":"wall","seen":"yes","sources":["pl150","pl165"],"height_m":1.5,"thickness_m":0.24,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#e7d6b3"},"note":"At the taps"}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8407471,12.8633743],[74.8406733,12.863393]]},"properties":{"layer":"walls","code_id":"plwall10","kind":"wall","seen":"yes","sources":["pl135","pl150"],"height_m":1.11,"thickness_m":0.23,"basis_position":"estimated","basis_height":"estimated","material":"concrete","draw":{"color":"#78674e"},"note":"Low return between the raised tree platform and the steps, moss on its coping. Hidden length uncertain."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409819,12.8638802]},"properties":{"layer":"street-lights","code_id":"plpost1","kind":"street-light","seen":"yes","sources":["pl060","pl075"],"height_m":4.65,"basis_position":"estimated","basis_height":"estimated","note":"Tube on the pole at the first corner. Overall support about 8.35 m.","arm_deg":285,"heads":1}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409219,12.8636588]},"properties":{"layer":"street-lights","code_id":"plpost2","kind":"street-light","seen":"yes","sources":["pl090","pl105"],"height_m":4.65,"basis_position":"measured","basis_height":"estimated","note":"Small coil below the tube. Overall support about 8.32 m.","arm_deg":285,"heads":1}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409107,12.8636153]},"properties":{"layer":"poles","code_id":"plpost3","kind":"line-pole","seen":"yes","sources":["pl090","pl105"],"height_m":7.3,"basis_position":"estimated","basis_height":"estimated","note":"Several large cable loops. Overall support about 7.3 m."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408758,12.8634913]},"properties":{"layer":"street-lights","code_id":"plpost4","kind":"street-light","seen":"yes","sources":["pl105","pl120","pl135"],"height_m":4.65,"basis_position":"estimated","basis_height":"estimated","note":"Leaning pole by the grass. Overall support about 8.32 m.","arm_deg":285,"heads":1}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408345,12.8633478]},"properties":{"layer":"street-lights","code_id":"plpost5","kind":"street-light","seen":"yes","sources":["pl120","pl135","pl150"],"height_m":4.65,"basis_position":"estimated","basis_height":"estimated","note":"Oval head below two cross arms. Overall support about 8.36 m.","arm_deg":285,"heads":1}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407931,12.8631937]},"properties":{"layer":"poles","code_id":"plpost6","kind":"line-pole","seen":"yes","sources":["pl150","pl165"],"height_m":8.42,"basis_position":"measured","basis_height":"estimated","note":"Yellow notice just before the drive. Overall support about 8.42 m."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407602,12.8630722]},"properties":{"layer":"street-lights","code_id":"plpost7","kind":"street-light","seen":"yes","sources":["pl150","pl165"],"height_m":4.65,"basis_position":"estimated","basis_height":"estimated","note":"Lamp on far corner of the drive. Overall support about 7.6 m.","arm_deg":285,"heads":1}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409119,12.8640308]},"properties":{"layer":"poles","code_id":"plpowera","kind":"line-pole","seen":"yes","sources":["pl045","pl060"],"height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"Transformer frame, one of two supports."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408965,12.8640347]},"properties":{"layer":"poles","code_id":"plpowerb","kind":"line-pole","seen":"yes","sources":["pl045","pl060"],"height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"Transformer frame, one of two supports."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410803,12.8640967]},"properties":{"layer":"trees","code_id":"pltree-gate","kind":"broad","seen":"yes","sources":["t01","pl000","pl045"],"drawn_size":2.1,"height_m":21,"crown_radius_m":10,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Rough dark low fork and long leaves crowded at the tips. Need fruit or flowers to resolve this broadleaf."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409564,12.8641329]},"properties":{"layer":"trees","code_id":"pltree-gatepalm","kind":"palm","seen":"yes","sources":["t03","pl045","pl000"],"drawn_size":1.74,"height_m":17.4,"crown_radius_m":4.2,"basis_position":"estimated","basis_height":"estimated","note":"Species open. A slim ringed trunk with a high feather crown. Fruit is out of sight."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408844,12.8640489]},"properties":{"layer":"trees","code_id":"pltree-west","kind":"palm","seen":"yes","sources":["t06","pl045","pl060","pl075"],"drawn_size":1.52,"height_m":15.2,"crown_radius_m":4,"basis_position":"estimated","basis_height":"estimated","note":"Cocos nucifera. Curving ringed stem, long arching feather fronds and green nuts just below the crown."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408763,12.8640196]},"properties":{"layer":"trees","code_id":"pltree-east","kind":"palm","seen":"yes","sources":["t06","pl045","pl060","pl075"],"drawn_size":1.57,"height_m":15.69,"crown_radius_m":4,"basis_position":"estimated","basis_height":"estimated","note":"Cocos nucifera. Curving ringed stem, long arching feather fronds and green nuts just below the crown."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407527,12.8640373]},"properties":{"layer":"trees","code_id":"pltree-far","kind":"broad","seen":"yes","sources":["t06","pl075"],"drawn_size":2.0,"height_m":22.5,"crown_radius_m":7,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Only the top of a dark dome above the ochre building. Need a leaf close up."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407516,12.864004]},"properties":{"layer":"trees","code_id":"pltree-farfrond","kind":"palm","seen":"yes","sources":["t06","pl075"],"drawn_size":1.0,"height_m":10,"crown_radius_m":3.8,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Shorter feather crown over the roof. The base and fruit are hidden."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407414,12.8641071]},"properties":{"layer":"trees","code_id":"pltree-fan1","kind":"palm","seen":"yes","sources":["t07","t11","pl045","pl075"],"drawn_size":1.99,"height_m":19.86,"crown_radius_m":2.52,"basis_position":"estimated","basis_height":"estimated","note":"Species open. One of three separate fan crowns over the red roof. Split blades with tips hanging down. Need fruit and a view of the stem."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407427,12.8641454]},"properties":{"layer":"trees","code_id":"pltree-fan2","kind":"palm","seen":"yes","sources":["t07","t11","pl045","pl075"],"drawn_size":2.07,"height_m":20.72,"crown_radius_m":2.52,"basis_position":"estimated","basis_height":"estimated","note":"Species open. One of three separate fan crowns over the red roof. Split blades with tips hanging down. Need fruit and a view of the stem."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407527,12.8641781]},"properties":{"layer":"trees","code_id":"pltree-fan3","kind":"palm","seen":"yes","sources":["t07","t11","pl045","pl075"],"drawn_size":2.05,"height_m":20.54,"crown_radius_m":2.52,"basis_position":"estimated","basis_height":"estimated","note":"Species open. One of three separate fan crowns over the red roof. Split blades with tips hanging down. Need fruit and a view of the stem."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410003,12.8639229]},"properties":{"layer":"trees","code_id":"pltree-banana","kind":"broad","seen":"yes","sources":["t08","pl045","pl060","pl075"],"drawn_size":0.45,"height_m":4.52,"crown_radius_m":2.4,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Banana group (Musa). Split paddle leaves on sheathing stems. Need inflorescence and fruit for a species."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410219,12.8638967]},"properties":{"layer":"trees","code_id":"pltree-loose","kind":"broad","seen":"yes","sources":["t09","pl060"],"drawn_size":1.03,"height_m":10.3,"crown_radius_m":2.63,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Thin open branches and oblong leaves. Need a clear flower or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409727,12.8639135]},"properties":{"layer":"trees","code_id":"pltree-fork","kind":"broad","seen":"yes","sources":["t10","pl060","pl075"],"drawn_size":0.73,"height_m":7.26,"crown_radius_m":2.37,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Low fork, tight dark crown and long narrow leaves. Need fruit to distinguish similar trees."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408853,12.863938]},"properties":{"layer":"trees","code_id":"pltree-fern","kind":"fine","seen":"yes","sources":["t11","pl060","pl075"],"drawn_size":0.66,"height_m":6.6,"crown_radius_m":2.06,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Tiny paired leaflets and thin twigs above the shed. No diagnostic pods visible."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408492,12.8638047]},"properties":{"layer":"trees","code_id":"pltree-mast","kind":"broad","seen":"yes","sources":["t12","t14","t03","pl075","pl090"],"drawn_size":1.79,"height_m":17.92,"crown_radius_m":4.6,"basis_position":"measured","basis_height":"estimated","note":"Monoon longifolium. Narrow spire with curtains of glossy, wavy, lance-shaped leaves on descending branches."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409834,12.863823]},"properties":{"layer":"trees","code_id":"pltree-pink","kind":"broad","seen":"yes","sources":["t13","pl075"],"drawn_size":0.46,"height_m":4.63,"crown_radius_m":1.35,"basis_position":"estimated","basis_height":"estimated","note":"Carica papaya. Single pale unbranched stem and a top rosette of large deeply divided leaves on long stalks."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.840972,12.8638071]},"properties":{"layer":"trees","code_id":"pltree-pinkleaf","kind":"broad","seen":"yes","sources":["t13","pl075"],"drawn_size":0.3,"height_m":4.1,"crown_radius_m":1.27,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Small palmate plant beside a variegated shrub. Need a sharper leaf and fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409507,12.8637806]},"properties":{"layer":"trees","code_id":"pltree-pinkbush","kind":"broad","seen":"yes","sources":["t13","pl075","pl090"],"drawn_size":0.47,"height_m":4.8,"crown_radius_m":2.5,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Many stems under a tight round mass of small leaves. Need flowers or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408384,12.8637639]},"properties":{"layer":"trees","code_id":"pltree-tower","kind":"broad","seen":"yes","sources":["t15","pl090"],"drawn_size":1.13,"height_m":11.3,"crown_radius_m":3.22,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Grey stems drape over the concrete, with some pointed heart-shaped leaves. Need a clear blade and fruit to separate the fig from climbers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407929,12.8637853]},"properties":{"layer":"trees","code_id":"pltree-towerpalm","kind":"palm","seen":"yes","sources":["pl090"],"drawn_size":1.52,"height_m":15.2,"crown_radius_m":3.87,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Feather crown high behind the tower in pl090ru. Trunk and fruit obscured."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84077,12.8637103]},"properties":{"layer":"trees","code_id":"pltree-short","kind":"palm","seen":"yes","sources":["t16","pl090"],"drawn_size":0.88,"height_m":8.77,"crown_radius_m":3.57,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Low, spreading feather fronds by the prop. No fruit clear enough to identify."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407955,12.8636745]},"properties":{"layer":"trees","code_id":"pltree-russet","kind":"broad","seen":"yes","sources":["t17","pl090","pl105"],"drawn_size":0.95,"height_m":9.47,"crown_radius_m":4.17,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Round dense crown, oval glossy leaves and russet old leaves. Need fruit or flowers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409317,12.8636571]},"properties":{"layer":"trees","code_id":"pltree-rosette","kind":"fine","seen":"yes","sources":["t18","pl090","pl105"],"drawn_size":0.46,"height_m":4.56,"crown_radius_m":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Long pinnate leaves radiate from a thin trunk. Need fruit and a close view of leaflet edges."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409425,12.8636052]},"properties":{"layer":"trees","code_id":"pltree-paired","kind":"broad","seen":"yes","sources":["t19","pl105"],"drawn_size":0.78,"height_m":7.84,"crown_radius_m":1.72,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Thin branching stems and oval leaflets. Need a flower or pod."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410101,12.8635938]},"properties":{"layer":"trees","code_id":"pltree-drive","kind":"broad","seen":"yes","sources":["t19","pl105"],"drawn_size":0.41,"height_m":4.1,"crown_radius_m":2.1,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Paddle leaves further down the drive suggest the banana group. No clear view of the stem or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409162,12.8635884]},"properties":{"layer":"trees","code_id":"pltree-papaya1","kind":"broad","seen":"yes","sources":["t20","pl105"],"drawn_size":0.45,"height_m":4.48,"crown_radius_m":1.13,"basis_position":"estimated","basis_height":"estimated","note":"Carica papaya. Top-only deeply lobed leaves on long radial stalks, pale stem with conspicuous leaf scars."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.840918,12.8635832]},"properties":{"layer":"trees","code_id":"pltree-papaya2","kind":"broad","seen":"yes","sources":["t20","pl105"],"drawn_size":0.53,"height_m":5.28,"crown_radius_m":1.13,"basis_position":"estimated","basis_height":"estimated","note":"Carica papaya. Top-only deeply lobed leaves on long radial stalks, pale stem with conspicuous leaf scars."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409181,12.863578]},"properties":{"layer":"trees","code_id":"pltree-papaya3","kind":"broad","seen":"yes","sources":["t20","pl105"],"drawn_size":0.57,"height_m":5.67,"crown_radius_m":1.13,"basis_position":"estimated","basis_height":"estimated","note":"Carica papaya. Top-only deeply lobed leaves on long radial stalks, pale stem with conspicuous leaf scars."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409107,12.8635823]},"properties":{"layer":"trees","code_id":"pltree-papaya4","kind":"broad","seen":"yes","sources":["t20","pl105"],"drawn_size":0.35,"height_m":3.52,"crown_radius_m":1.13,"basis_position":"estimated","basis_height":"estimated","note":"Carica papaya. Top-only deeply lobed leaves on long radial stalks, pale stem with conspicuous leaf scars."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409004,12.8635376]},"properties":{"layer":"trees","code_id":"pltree-porch","kind":"broad","seen":"yes","sources":["t20","t24","pl105","pl120"],"drawn_size":0.55,"height_m":5.54,"crown_radius_m":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Narrow glossy crown by the white car seen from both directions. Need fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408086,12.8636226]},"properties":{"layer":"trees","code_id":"pltree-tier1","kind":"broad","seen":"yes","sources":["t21","pl105"],"drawn_size":0.92,"height_m":9.23,"crown_radius_m":5.4,"basis_position":"estimated","basis_height":"estimated","note":"Terminalia catappa. Broad spoon-shaped leaves in terminal rosettes on strong level tiers, isolated red leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408494,12.8636692]},"properties":{"layer":"trees","code_id":"pltree-pods","kind":"fine","seen":"yes","sources":["t22","pl090","pl105"],"drawn_size":0.88,"height_m":8.75,"crown_radius_m":2.7,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Bipinnate foliage, sprays of hanging flat brown pods. Stands on the verge between the tarpaulin and the lane: pl090ru does not show it. Need pod length and flowers to distinguish legumes."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408888,12.8634936]},"properties":{"layer":"trees","code_id":"pltree-bare","kind":"fine","seen":"yes","sources":["t24","pl120","pl135"],"drawn_size":0.82,"height_m":8.15,"crown_radius_m":2.59,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Half bare, curved narrow leaflets, apparently toothed. Need sharper leaflet edges and fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408789,12.8634275]},"properties":{"layer":"trees","code_id":"pltree-plume","kind":"fine","seen":"yes","sources":["t25","pl120","pl135"],"drawn_size":0.34,"height_m":3.38,"crown_radius_m":1.18,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Bright pinnate leaves on arching stems. Need to see flowers or seed pods."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409119,12.863363]},"properties":{"layer":"trees","code_id":"pltree-pale","kind":"broad","seen":"yes","sources":["t25","pl120","pl135"],"drawn_size":0.52,"height_m":5.17,"crown_radius_m":1.29,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Sparse pale leaves above parked bikes. Detail too small to see the margins."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409415,12.8633509]},"properties":{"layer":"trees","code_id":"pltree-drive1","kind":"broad","seen":"yes","sources":["t25","pl120","pl135"],"drawn_size":0.47,"height_m":4.68,"crown_radius_m":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Small glossy leaves behind bikes. Need a clear twig and fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409767,12.8633445]},"properties":{"layer":"trees","code_id":"pltree-drive2","kind":"broad","seen":"yes","sources":["t25","pl120"],"drawn_size":0.57,"height_m":5.73,"crown_radius_m":1.76,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Dark crown down the side drive. Need a clearer view through foliage."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.840791,12.8635508]},"properties":{"layer":"trees","code_id":"pltree-tier2","kind":"broad","seen":"yes","sources":["t26","pl120"],"drawn_size":0.97,"height_m":9.75,"crown_radius_m":4.78,"basis_position":"estimated","basis_height":"estimated","note":"Terminalia catappa. Leaning trunk at wall end, horizontal whorls, big blunt leaves with scattered orange leaves."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407834,12.8635087]},"properties":{"layer":"trees","code_id":"pltree-steep","kind":"broad","seen":"yes","sources":["t27","pl120","pl135"],"drawn_size":1.34,"height_m":13.43,"crown_radius_m":4.34,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Many upright stems from a low fork and sparse leaves at twig tips. Need a fruit or flower."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407784,12.8634946]},"properties":{"layer":"trees","code_id":"pltree-slim1","kind":"broad","seen":"yes","sources":["t27","pl120"],"drawn_size":0.63,"height_m":6.34,"crown_radius_m":1.22,"basis_position":"estimated","basis_height":"estimated","note":"Species open. One of two slim dark stems with pointed hanging leaves. Need a flower or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407791,12.8634906]},"properties":{"layer":"trees","code_id":"pltree-slim2","kind":"broad","seen":"yes","sources":["t27","pl120"],"drawn_size":0.58,"height_m":5.78,"crown_radius_m":1.22,"basis_position":"estimated","basis_height":"estimated","note":"Species open. One of two slim dark stems with pointed hanging leaves. Need a flower or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407758,12.8634616]},"properties":{"layer":"trees","code_id":"pltree-mound","kind":"broad","seen":"yes","sources":["t28","pl120"],"drawn_size":0.2,"height_m":1.95,"crown_radius_m":1.61,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Mound with ribbed oval leaves in two rows. Need flower details."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407672,12.8634219]},"properties":{"layer":"trees","code_id":"pltree-purple","kind":"broad","seen":"yes","sources":["t29","pl120"],"drawn_size":0.64,"height_m":6.37,"crown_radius_m":2.65,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Purple crinkled flowers in upright panicles, round capsules, opposite oblong leaves. Crape myrtle group, need calyx detail for species."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407653,12.8634408]},"properties":{"layer":"trees","code_id":"pltree-bent","kind":"broad","seen":"yes","sources":["t30","pl135","pl120"],"drawn_size":0.67,"height_m":6.68,"crown_radius_m":2.25,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Smooth curved stem and dark oval leaves. Need flowers or fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407418,12.863441]},"properties":{"layer":"trees","code_id":"pltree-thin","kind":"broad","seen":"yes","sources":["t30","pl135"],"drawn_size":0.59,"height_m":5.94,"crown_radius_m":1.73,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Thin leaning trunk behind the wall. Need a clearer leaf and fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408607,12.8633625]},"properties":{"layer":"trees","code_id":"pltree-corner","kind":"broad","seen":"yes","sources":["t31","pl120","pl135"],"drawn_size":0.54,"height_m":5.36,"crown_radius_m":1.64,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Many stems, drooping sprays of pointed small glossy leaves. Need figs or flowers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408494,12.8633417]},"properties":{"layer":"trees","code_id":"pltree-post","kind":"broad","seen":"yes","sources":["t32","pl120","pl135"],"drawn_size":0.56,"height_m":5.62,"crown_radius_m":1.74,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Dense upright small-leaved crown behind the post. Need fruit or flowers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8406965,12.8633443]},"properties":{"layer":"trees","code_id":"pltree-platform","kind":"broad","seen":"yes","sources":["t33","pl135","pl150","pl165"],"drawn_size":2.07,"height_m":20.67,"crown_radius_m":11.9,"basis_position":"measured","basis_height":"estimated","note":"Ficus religiosa. Heart-shaped blades with very long drip tips and slender stalks, pale spreading limbs and ribbed fused trunk."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408093,12.8631803]},"properties":{"layer":"trees","code_id":"pltree-mango","kind":"broad","seen":"yes","sources":["t34","pl150","pl165"],"drawn_size":1.58,"height_m":15.77,"crown_radius_m":5.48,"basis_position":"measured","basis_height":"estimated","note":"Mangifera indica. Long narrow leaves in dark terminal bunches, rough trunk and green oval fruit on long dangling stalks."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408249,12.8632489]},"properties":{"layer":"trees","code_id":"pltree-climber","kind":"broad","seen":"yes","sources":["t35","pl150"],"drawn_size":0.61,"height_m":6.13,"crown_radius_m":1.01,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Dry hanging stems under glossy foliage. Need to see host leaves separately from the vine."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8408396,12.863266]},"properties":{"layer":"trees","code_id":"pltree-sapling","kind":"broad","seen":"yes","sources":["t35","pl150"],"drawn_size":0.27,"height_m":2.72,"crown_radius_m":0.72,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Thin pale sapling, oval leaves. Too few mature features."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407821,12.8630886]},"properties":{"layer":"trees","code_id":"pltree-copper","kind":"broad","seen":"yes","sources":["t36","pl165"],"drawn_size":0.67,"height_m":6.7,"crown_radius_m":2.16,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Stiff oblong leaves with copper flush. Need vein pattern and fruit."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407725,12.8630659]},"properties":{"layer":"trees","code_id":"pltree-pruned","kind":"broad","seen":"yes","sources":["t37","pl165"],"drawn_size":1.14,"height_m":11.41,"crown_radius_m":3.35,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Pruning scars and pinnate clusters of broad leaflets. Need flowers or pods."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407572,12.8630332]},"properties":{"layer":"trees","code_id":"pltree-young","kind":"broad","seen":"yes","sources":["t38","pl165"],"drawn_size":0.65,"height_m":6.5,"crown_radius_m":2.27,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Pale stem and fresh hanging long leaves. Need fruit to confirm."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8407383,12.8629624]},"properties":{"layer":"trees","code_id":"pltree-beyond","kind":"broad","seen":"yes","sources":["t39","pl165"],"drawn_size":0.94,"height_m":9.36,"crown_radius_m":3.78,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Low fork carrying tufts of long dark leaves. Need clear fruit or flowers."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8405261,12.8630042]},"properties":{"layer":"trees","code_id":"pltree-spire1","kind":"palm","seen":"yes","sources":["t40","pl150","pl165"],"drawn_size":1.24,"height_m":12.41,"crown_radius_m":3.6,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Only feather fronds seen above the roof. Fruit and stem hidden."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8404906,12.8630412]},"properties":{"layer":"trees","code_id":"pltree-spire2","kind":"palm","seen":"yes","sources":["t40","pl150","pl165"],"drawn_size":1.14,"height_m":11.41,"crown_radius_m":3.6,"basis_position":"estimated","basis_height":"estimated","note":"Species open. Only feather fronds seen above the roof. Fruit and stem hidden."}}
+  ]
+}

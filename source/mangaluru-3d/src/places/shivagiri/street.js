@@ -1,6 +1,12 @@
 // Shivagiri Nagar Road, beside NH 66 in Surathkal: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. s, t as in ../sideroads/line.js. Words on boards are invented or say only what is sold.
 import { dress } from '../sideroads/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  svcanteen1: words('svcanteen.canteen', { en: 'CANTEEN' }),
+  svcanteen2: words('svcanteen.board-kn', { kn: 'ಕಟ್ಟಡ' }),
+};
 const line = [[-4402.98, 10766.64], [-4375.71, 10762.57], [-4336.0, 10756.76], [-4329.49, 10759.55], [-4301.92, 10789.85], [-4282.16, 10800.51], [-4252.63, 10809.51], [-4234.83, 10815.25], [-4221.32, 10820.9]];
 /** Where it runs and at how many metres it begins; the places along NH 66 end their marks there. */
 export const way = { line, from: 19.6 };
@@ -49,7 +55,7 @@ const tufts = [
   [192, 202, -7, -3, 30],
 ];
 const signs = {
-  svcanteen: [{'x': 0.3, 'y': 3.2, 'w': 3.2, 'h': 1.1, 't': 'CANTEEN', 'bg': '#c2283f', 'fg': '#f2d24a'}, {'x': 6.6, 'y': 3.2, 'w': 4, 'h': 1, 't': 'ಊಟ ತಿಂಡಿ', 'bg': '#3f7a4a', 'fg': '#f2f0e6'}, {'x': 7, 'y': 6.4, 'w': 2.6, 'h': 0.9, 't': 'ಶ್ರೀನಿಧಿ', 'bg': '#d9d0c2', 'fg': '#b0303a'}],
+  svcanteen: [{'x': 0.3, 'y': 3.2, 'w': 3.2, 'h': 1.1, 't': NAMES.svcanteen1.en, 'bg': '#c2283f', 'fg': '#f2d24a'}, {'x': 6.6, 'y': 3.2, 'w': 4, 'h': 1, 't': 'ಊಟ ತಿಂಡಿ', 'bg': '#3f7a4a', 'fg': '#f2f0e6'}, {'x': 7, 'y': 6.4, 'w': 2.6, 'h': 0.9, 't': NAMES.svcanteen2.kn, 'bg': '#d9d0c2', 'fg': '#b0303a'}],
   svslab: [{'x': 1.4, 'y': 2.7, 'w': 3, 'h': 1.2, 't': 'CLASSES', 'bg': '#2f5fa8', 'fg': '#f2f0e6'}],
 };
 

@@ -1,0 +1,3 @@
+[
+  {"id":"georgefernandesnorth-x1","kind":"zebra-crossing","road":"George Fernandes Road","what":"Across the south carriageway only, white bars before the grey house, a white line on either side; the divider goes on without a gap","lon":74.8499314,"lat":12.8865795,"to":[74.8499853,12.8865482],"width_m":3.5,"condition":"worn","dropped_kerb":"none","signal":"none","raised":"not-seen","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=Y3eH1w03dmIRpaRLQ_Gfcg&viewpoint=12.8866849,74.8500217&heading=215","basis_position":"measured","note":"Vehicles stood on it in both pictures, so it could not be told whether the road rises there. Not seen on the north carriageway."}
+]

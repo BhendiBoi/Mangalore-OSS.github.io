@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwbands.mobiles",
+  "real_place": true,
+  "building": "kwbands",
+  "kind": "shop",
+  "words": {
+    "en": "PALS MOBILE ZONE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gtb0g7tE_xuwXxXN2REX7g&heading=265"
+  }
+}

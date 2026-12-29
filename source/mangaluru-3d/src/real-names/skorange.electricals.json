@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skorange.electricals",
+  "real_place": true,
+  "building": "skorange",
+  "kind": "shop",
+  "words": {
+    "en": "KARKERA ELECTRO CONTROLS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FztDOcptt7neoG1xEEkExA&heading=257"
+  }
+}

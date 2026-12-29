@@ -22,6 +22,8 @@ A place is not finished before its plants have been compared, just like its fron
 | Species | In code | Tell it by |
 | --- | --- | --- |
 | Coconut palm, *Cocos nucifera* | `coconut` | leaves of 4 to 5 m, the old ones hang like curtains; stem swollen at the foot, mostly leaning; nuts in the crown |
+| Fan palm, species open | `fan` | pleated fans with split hanging tips. Height goes to the crown base, length includes the stalk |
+| Feather palm, species open | `feather` | long divided blades, no fruit assumed |
 | Areca palm, *Areca catechu* | `areca` | very thin straight stem with white rings, smooth green sheath, small crown of about ten leaves, nuts below the sheath |
 | Royal palm, *Roystonea regia* | `royal` | thick pale stem like a column, long green sheath |
 | Golden cane palm, *Dypsis lutescens* | `cane` | many thin yellowish stems from one foot, in beds and pots. Sold as "areca", but another plant |
@@ -34,23 +36,29 @@ A place is not finished before its plants have been compared, just like its fron
 | Kind | Tell it by |
 | --- | --- |
 | Rain tree, *Samanea saman* | very wide flat umbrella crown, wider than high, over half a road; fine divided leaves that fold in the evening; thick low branches |
-| Peepal, *Ficus religiosa* | heart-shaped leaves with a long drawn tip that tremble; pale trunk with ribs; often a platform round its foot |
+| Peepal, *Ficus religiosa* | `peepal` has heart-shaped leaves with a long drawn tip that tremble; pale trunk with ribs; often a platform round its foot |
 | Banyan, *Ficus benghalensis* | roots hanging from the branches down to pillars; big oval leathery leaves |
+| Other open identifications | `plume` for one rosette of divided leaves, `pinnate` for a branching tree with fine paired leaflets, `longleaf` for hanging tufts, `flush` for copper new growth and `crapewild` for upright purple flower clusters and opposite leaves. Keep the species field empty |
 | Mango, *Mangifera indica* | dense dark round dome; long narrow leaves in bunches, new ones reddish or yellow-green |
 | Jackfruit, *Artocarpus heterophyllus* | dark glossy dense crown; large fruit straight from the trunk |
 | Indian almond (badam), *Terminalia catappa* | branches in flat storeys; big leaves, some turning red |
 | Gulmohar, *Delonix regia* | flat light crown, feathery leaves, red flowers from about April to June, long woody pods |
 | Copperpod, *Peltophorum pterocarpum* | feathery leaves, upright yellow flowers, flat copper-brown pods |
-| Mast tree (false ashoka), *Monoon longifolium* | narrow column, long hanging leaves with waved edges. Old and uncut it is up to 6 m wide, ragged, with leaves down to 2 m: `mastfull` (`src/places/clocktower.trees.js`) |
+| Mast tree (false ashoka), *Monoon longifolium* | narrow column, long hanging leaves with waved edges. Old and uncut it is up to 6 m wide, ragged, with leaves down to 2 m: `mastfull` (`src/places/clocktower.trees.js`), and `mastspray`, heavier, with hanging sprays (`src/flora/species.js`). `mangofull` and `badamfull` are the denser mango and badam of Police Lane |
 | Pongam, *Pongamia pinnata* | round crown, shining leaves in fives to sevens, small flat pods |
 | Neem, *Azadirachta indica* | leaves divided into toothed sickle-shaped leaflets, light airy crown |
 | Tamarind, *Tamarindus indica* | dense round crown of very small leaflets, brown curved pods |
 | Frangipani, *Plumeria* | thick blunt branches, leaves in tufts at their ends |
 | Breadfruit, *Artocarpus altilis* | very large dark leaves, cut deep into pointed lobes. On Anegundi Road by the stream bridge (Street View `1JQ2O9maiHAgGluOpDO-HQ`, heading 98, May 2025); `breadfruit` in `species.js` |
+| Queen's crape myrtle, *Lagerstroemia speciosa* | large oval leaves in two rows, upright bunches of mauve crinkled flowers above the crown, woody round capsules. Rows beside the Kuntikan flyover (Street View `OLR2yz8pgOBG_Ih00gQyqg`, heading 230, May 2025); `crape` in `species.js` |
+| Golden shower, *Cassia fistula* | yellow flowers in long hanging bunches, few pairs of large leaflets, long round black pods. At the red wall beside the Kuntikan flyover (Street View `V76pKzXFbt_j2iMDBQLL_w`, heading 50, May 2025); `goldenshower` in `species.js` |
 | Teak, *Tectona grandis* | very large rough leaves standing up in pairs, straight pale stem. Young, on the lane past Mathais Mullers Court |
-| Banana, *Musa* | no wood; very large leaves torn in strips |
+| Papaya, *Carica papaya* | `papaya` has a pale unbranched stem with leaf scars, deeply lobed leaves on long stalks in a single rosette at the top (Police Lane, t13 and t20, June 2025) |
+| Banana group, *Musa* | `banana` has arched split paddles and a rolled centre. Draw each visible growing point of a clump separately |
 
 In a place: `P.palm(e, n, height, [lean e, lean n], leafLength, leaves, 'areca')`, or `P.grow('areca', e, n, size)`. For a clump use `P.palms.add('cane', ...)` several times.
+
+Use `P.plant('papaya', e, n, 4.6, { W: 1.35, lean: [.03, .17] })` for one rosette. For a branching tree, `fit: true` reserves some of the recorded crown radius for the leaves beyond the twig tips. For a mature mast with two leaders, `split` gives the sideways offset of each leader in metres. The default is one leader.
 
 ## What stays a model of its own
 
@@ -59,6 +67,14 @@ Some trees are landmarks: the banyan at the foot of Court Road with its hanging 
 ## Green that only fills
 
 Where a picture shows closed green behind the plants that can be told apart, a place may fill the ground: `filling` names a function of its models that lists made-up plants, each with its own `draw`; `turf` gives outlines where grass and fallen leaves cover the earth. Such plants are in no list and no record, and get no species. See `src/places/kapikadhill/green.js`. Plants far from every road take fewer leaves and no fruit.
+
+## Leaves with a shape of their own
+
+At the level full a tree given `blades: true` (in `P.plant`, or on the tree's record in a place that hands its trees to `own()` of `jyoti.trees.js`) carries leaves that are cut out as geometry instead of painted on cards: `src/flora/blades.js` makes one bunch per species from the numbers of its `leaf` card. Use it where a viewer walks under the tree. A darker card or two stay inside the crown and close it. Phones, the middle level and the far version keep the cards.
+
+`P.cards('sod' | 'weed' | 'seedling', list)` draws grass, low weeds and flat rosettes the same way, one unit high with the foot at y = 0.
+
+Cost: 30 to 140 triangles a bunch, 70,000 to 350,000 a tree. Only trees whose crown is within 24 m of the viewer are drawn so; further off, and in every shadow, the cards of the same tree take their place (`byDistance` in `src/flora/tree.js`). Not for every tree of a district.
 
 ## Costs
 

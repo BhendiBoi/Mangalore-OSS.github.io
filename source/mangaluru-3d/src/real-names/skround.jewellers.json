@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skround.jewellers",
+  "real_place": true,
+  "building": "skround",
+  "kind": "shop",
+  "words": {
+    "en": "NEW JAYASHREE JEWELLERS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tSpTW2NcDQys6kOyUuH8FA&heading=133"
+  }
+}

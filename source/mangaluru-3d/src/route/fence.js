@@ -1,6 +1,6 @@
 // Which part of the city is finished and open to walk and drive in. One route, Bunts Hostel, KRR Road, Court Road, Bishop's House, City Centre, and the way round it: KRR Road on to PVS Circle and KS Rao Road past Inland Ornate. From City Centre it goes on to Hampankatta Junction and over Light House Hill back to Jyoti Circle.
 // Pure numbers. To open more, add a road here or move its end. from / to = metres along the road; shut = this end is closed by police barricades; own = the ground behind them belongs to the closed street alone, although it lies within the verge of another road; past = the next piece is closed so soon that this one would reach round its barricades: open no more than this many metres past its own end; cap = the same at both ends, for one that begins just behind a closed end; dice = this end took the place of another one further back: [where its own dice for the barricades begin, how often the old barricades had thrown], so that those of all other streets stand where they stood.
-import { road } from './roads.js';
+import { road, Road, SIDE } from './roads.js';
 import { LAMPS_ALL, BUILDINGS } from '../places/index.js';
 import { LEAN } from '../lean.js';
 import { eastOf } from '../places/balmatta.open.js';
@@ -28,8 +28,11 @@ const ALL = eastOf([
   { id: 'lcpai-6' }, { id: 'lcpai-7' }, { id: 'lcpai-8' }, { id: 'lcpaib-east', to: 10, shut: ['to'], dice: [4400, 0] }, { id: 'lcpaib-sw', to: 17 /* a bus set down here has to fit, and the barricades stand clear of the parked goods rickshaw */, shut: ['to'], dice: [4500, 0] },
   // past the high flats and the park, up to the way to the shrine; the north-west road is shut at its mouth. For computers
   { id: 'lcpai-9' }, { id: 'lcpai-10' }, { id: 'lcpai-11' }, { id: 'lcpai-12' }, { id: 'lcpai-13' }, { id: 'lcpaip-fork', to: 12, shut: ['to'], own: true, dice: [4600, 0] },
-  // past the church and the market up to the junction at Bejai; George Fernandes Road is not built, so the end and the slip road are shut. For computers
-  { id: 'lcpai-14' }, { id: 'lcpai-15' }, { id: 'lcpai-16' }, { id: 'lcpai-17' }, { id: 'lcpai-18' }, { id: 'lcpai-19', past: 16 }, { id: 'lcpai-20', shut: ['to'], dice: [4300, 0] }, { id: 'lcpaie-lane', to: 12, shut: ['to'], dice: [4700, 0] }, { id: 'lcpaie-slip', shut: ['to'], side: 4, own: true, dice: [4800, 0] },
+  // past the church and the market up to the junction at Bejai; the slip road and the way west to the bus station, which is not built, are shut. For computers
+  { id: 'lcpai-14' }, { id: 'lcpai-15' }, { id: 'lcpai-16' }, { id: 'lcpai-17' }, { id: 'lcpai-18' }, { id: 'lcpai-19', past: 16 }, { id: 'lcpai-20' }, { id: 'lcpaie-east' }, { id: 'lcpaie-west', to: 16, shut: ['to'], own: true, dice: [8300, 0] }, { id: 'lcpaie-lane', to: 12, shut: ['to'], dice: [4700, 0] }, { id: 'lcpaie-slip', shut: ['to'], side: 4, own: true, dice: [4800, 0] },
+  // George Fernandes Road from that junction beside Bejai Church up to KPT Junction, with the circle at the war memorial, and the first 125 m of Kadri Park Road; its lanes are shut at their mouths, the slip road to NH 66 and two mouths with vehicles parked in them have no way in yet. No traffic. For computers
+  ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `gfr-${i}` })), ...[1, 2, 3, 4, 5, 6, 7, 13, 8, 9, 10, 11, 12].map((i) => ({ id: `gfn-${i}` })), ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13].map((i) => ({ id: `gfk-${i}`, ...(i === 13 ? { shut: ['to'], dice: [8310, 0] } : {}) })), { id: 'gfk-south' }, { id: 'gfk-north' },
+  ...[1, 2, 3, 4].map((i) => ({ id: `kpr-${i}`, ...(i === 4 ? { shut: ['to'], dice: [8320, 0] } : {}) })), ...['gfr-lane', 'gfn-lane', 'gfk-memorial', 'gfk-circuit'].map((id, i) => ({ id, to: id === 'gfk-memorial' ? 8 /* clear of the parked ones */ : 14, shut: ['to'], own: true, dice: [8330 + i * 10, 0] })),
   { id: 'pvs-kala', to: 60, shut: ['to'] }, { id: 'pvs-lali', to: 62, shut: ['to'] }, { id: 'pvs-nine', to: 44, shut: ['to'] }, { id: 'pvs-nara', to: 56, shut: ['to'] }, { id: 'pvs-nehru', to: 46, shut: ['to'] }, { id: 'pvs-fern' }, { id: 'pvs-lalbagh' },
   // George Fernandes Road on past the bus station, down to the end of its divider at the next junction. For computers
   ...[1, 2, 3, 4, 5, 6, 7].map((i) => ({ id: `georgefernandes-${i}`, side: 6, ...(i === 7 ? { shut: ['to'], dice: [7000, 0] } : {}) })),
@@ -37,6 +40,10 @@ const ALL = eastOf([
   { id: 'pvs-lalbagh-2', side: 6 }, ...['lalbaghbejai', 'bejaikavoor', 'bejaijunction'].flatMap((id) => [1, 2, 3, 4, 5, 6].map((i) => ({ id: `${id}-${i}`, side: 6 }))), ...[1, 2, 3].map((i) => ({ id: `bejaikapikad-${i}`, side: 6 })), { id: 'kapikadroad-1', side: 6 }, { id: 'kapikadroad-2', side: 6 }, { id: 'kapikadroad-3', side: 6 }, ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kapikadnorth-${i}`, side: 6 })),
   // on from there over Kuntikan to the highway NH 66: open as far as it is built. For computers
   ...[1, 2, 3, 4, 5].flatMap((p) => Array.from({ length: 6 }, (_, i) => `kuntikan${p}-${i + 1}`)).filter((id) => road(id)).map((id, i, all) => ({ id, side: 6, ...(i === all.length - 1 ? { shut: ['to'], dice: [7600, 0] } : {}) })), /* kuntikan2-west, the road to the north-west, stays shut: its end would lie beside the lane that leads on */ ...[{ id: 'kuntikan2-side', side: 4, to: 16, shut: ['to'], dice: [7700, 0] }].filter((o) => road(o.id)),
+  // NH 66 at Kuntikan: the flyover from end to end, each carriageway the way it is driven (the parapet stops one up there, side: 9 as at Surathkal); the highway on the ground at both feet as far as it is built; the roads beside it and the passage under it. For computers
+  ...[1, 2, 3, 4, 5, 6].map((i) => ({ id: `kuntikanfly1-flyover${i}`, side: 9 })), { id: 'kuntikanfly2-1' }, { id: 'kuntikanfly2-2', shut: ['to'], dice: [7800, 0] }, { id: 'kuntikanfly3-1' }, { id: 'kuntikanfly5-1' }, { id: 'kuntikanfly6-1' },
+  { id: 'kuntikan5-east', side: 4 }, { id: 'kuntikanfly1-west', side: 4 }, { id: 'kuntikanfly2-west1', side: 4 }, { id: 'kuntikanfly2-west2', side: 5, shut: ['to'], dice: [7900, 0] }, { id: 'kuntikanfly1-under', side: 4 }, { id: 'kuntikanfly1-east', side: 4 }, { id: 'kuntikanfly2-east1', side: 4 }, { id: 'kuntikanfly2-east2', side: 5, shut: ['to'], dice: [7950, 0] },
+  ...['kuntikan5-west', 'kuntikanfly4-west', 'kuntikanfly3-west', 'kuntikanfly5-west', 'kuntikanfly6-west', 'kuntikanfly4-east', 'kuntikanfly3-east', 'kuntikanfly5-east', 'kuntikanfly6-east'].map((id) => ({ id, side: 4 })),
   { id: 'orn-1' }, { id: 'orn-2' }, { id: 'orn-3' }, { id: 'orn-4' }, { id: 'orn-n', to: 20, shut: ['to'] }, { id: 'orn-w', to: 13, shut: ['to'] }, { id: 'orn-sw', to: 20, shut: ['to'], own: true },
   // up to Light House Hill: Balmatta Road over Jyoti Circle, for computers
   { id: 'jyoti-n1' }, { id: 'jyoti-n2' }, { id: 'jyoti-n3' }, { id: 'jyoti-n4' }, { id: 'jyoti-hill3' }, { id: 'jyoti-hill2' }, { id: 'jyoti-hill1' }, { id: 'jyoti-link' }, { id: 'jyoti-sw' }, { id: 'balmattacross-1', side: 6 }, { id: 'balmattacross-2', side: 6 }, { id: 'balmattacross-3', side: 6 }, { id: 'balmattacross-4', side: 6 }, { id: 'balmattacross-5', shut: ['to'], side: 6 }, { id: 'jyoti-e', to: 58, shut: ['to'] }, { id: 'jyoti-bridge', to: 24, shut: ['to'] },
@@ -69,20 +76,46 @@ const ALL = eastOf([
   ...[['marketroad', 3], ['vidyanagar', 3], ['shivagiri', 3], ['cross2nd', 2], ['fisheries', 2], ['regentroad', 2], ['marutiroad', 2], ['campusroad', 2]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}`, side: 6, ...(i === k - 1 ? { shut: ['to'] } : {}) }))),
   { id: 'surathkalnorth-market', side: 6 }, { id: 'surathkalnorth-south', side: 5 }, { id: 'honnakatte-vidya', side: 6 },
   // Its bridges and flyovers, each the way it is driven; the parapet stops one up there (side: 9, as at Surathkal)
-  ...['thokurbridge-east1', 'thokurbridge-east2', 'thokurbridge-east3', 'thokurbridge-west1', 'thokurbridge-west2', 'thokurbridge-west3', 'kulurbridge-east1', 'kulurbridge-east2', 'kulurbridge-east3', 'kulurbridge-west1', 'kulurbridge-west2', 'kulurbridge-west3', 'kulur-flyover1', 'kulur-flyover2', 'kulur-flyover3', 'kottara-flyover1', 'kottara-flyover2'].map((id) => ({ id, side: 9, ...(id === 'kottara-flyover1' ? { shut: ['from'] } : {}) })),
+  ...['thokurbridge-east1', 'thokurbridge-east2', 'thokurbridge-east3', 'thokurbridge-west1', 'thokurbridge-west2', 'thokurbridge-west3', 'kulurbridge-east1', 'kulurbridge-east2', 'kulurbridge-east3', 'kulurbridge-west1', 'kulurbridge-west2', 'kulurbridge-west3', 'kulur-flyover1', 'kulur-flyover2', 'kulur-flyover3', 'kottara-flyover1', 'kottara-flyover2'].map((id) => ({ id, side: 9 })),
   // NH 66 from Honnakatte junction to the south, towards Kottara Chowki, where the piece at Kulai ends. For computers
-  ...[['gokulanagar', 4], ['baikampady', 4], ['thokurbridge', 8], ['baikampadysouth', 4], ['panambur', 4], ['panambursouth', 4], ['panamburport', 4], ['panamburgate', 4], ['panamburyard', 5], ['kulurbridge', 3], ['kulur', 4], ['kulursouth', 4], ['fourthmile', 4], ['kottara', 3]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}` }))).map((o, i, all) => (i === all.length - 1 ? { ...o, shut: ['to'], dice: [6000, 40] } : o)),
+  ...[['gokulanagar', 4], ['baikampady', 4], ['thokurbridge', 8], ['baikampadysouth', 4], ['panambur', 4], ['panambursouth', 4], ['panamburport', 4], ['panamburgate', 4], ['panamburyard', 5], ['kulurbridge', 3], ['kulur', 4], ['kulursouth', 4], ['fourthmile', 4], ['kottara', 3]].flatMap(([name, k]) => Array.from({ length: k }, (_, i) => ({ id: `${name}-${i + 1}` }))),
   // The carriageway towards the south where the two part, from the north to the south
-  ...['panamburyard-south1', 'panamburyard-south2', 'kulurbridge-south1', 'kulurbridge-south2', 'kulurbridge-south3', 'kulurbridge-south4', 'kulur-south1', 'kulur-service1', 'kulur-service2', 'kulur-south2', 'kulursouth-service1', 'kulursouth-service2', 'fourthmile-service1', 'kottara-foot', 'kottara-service2', 'kottara-service3'].map((id, i, all) => (i === all.length - 1 ? { id, shut: ['to'] } : { id })),
+  ...['panamburyard-south1', 'panamburyard-south2', 'kulurbridge-south1', 'kulurbridge-south2', 'kulurbridge-south3', 'kulurbridge-south4', 'kulur-south1', 'kulur-service1', 'kulur-service2', 'kulur-south2', 'kulursouth-service1', 'kulursouth-service2', 'fourthmile-service1', 'kottara-foot', 'kottara-service2', 'kottara-service3'].map((id) => ({ id })),
+  // NH 66 from the Kuntikan descent to Kottara Chowki
+  { id: 'nhkottara1-1' },
+  { id: 'nhkottara2-1' },
+  { id: 'nhkottara3-1' },
+  { id: 'nhkottara4-1' },
+  { id: 'nhkottara5-1' },
+  { id: 'nhkottara5-west' },
+  { id: 'policelane-1', side: 5.8, shut: ['to'], tail: 'sbs-east', dice: [981, 0] },
+  { id: 'nhkottara5-approach' },
+  { id: 'nhkottara5-east' },
+  { id: 'nhkottara5-slabs' },
+  { id: 'nhkottara5-flyover', side: 9 },
+  { id: 'nhkottara6-west' },
+  { id: 'nhkottara6-slabs' },
+  { id: 'nhkottara6-ramp', side: 9 },
+  { id: 'nhkottara6-flyover', side: 9 },
+  // End of Kuntikan descent
 ]);
 /** Phones keep to the one route for now, Bunts Hostel, Court Road, City Centre: KRR Road ends just past the mouth of Court Road, KS Rao Road by Bishop's House. PVS Circle and Inland Ornate are for computers (decided on 2026-12-23, until a phone has shown that it can carry both). */
-const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(kadrikambala|pintoslane|kodialguttu|anegundi|mullers|kottara|fourthmile|kulursouth|kulur|kulurbridge|panamburyard|panamburgate|panamburport|panambursouth|panambur|baikampadysouth|thokurbridge|baikampady|gokulanagar|fieldroad|subhashitaroad|beachroad|munchurroad|campusroad|marutiroad|regentroad|fisheries|cross2nd|shivagiri|vidyanagar|marketroad|carstreet|templesquare|honnakatte|hosabettu|regentpark|iddya|surathkal|subhashitanagar|thadambail|munchur|nitkhostels|srinivasnagar|pvs|lalbaghbejai|bejai|kapikad|kuntikan|jail|lcpai|georgefernandes|ladyhill|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|bm-|ksr-3)/.test(o.id);
+const ENDS = { balmatta: { to: 46, shut: ['to'] }, 'krr-1': { from: 90, shut: ['from'] }, 'ksr-1': { from: 5, shut: ['from'] }, 'ksr-2': { to: 348, shut: ['to'] } }, PHONES = (o) => !/^(gfr|gfn|gfk|kpr|pintoslane|kadrikambala|kodialguttu|anegundi|mullers|kottara|fourthmile|kulursouth|kulur|kulurbridge|panamburyard|panamburgate|panamburport|panambursouth|panambur|baikampadysouth|thokurbridge|baikampady|gokulanagar|fieldroad|subhashitaroad|beachroad|munchurroad|campusroad|marutiroad|regentroad|fisheries|cross2nd|shivagiri|vidyanagar|marketroad|carstreet|templesquare|honnakatte|hosabettu|regentpark|iddya|surathkal|subhashitanagar|thadambail|munchur|nitkhostels|srinivasnagar|pvs|lalbaghbejai|bejai|kapikad|kuntikan|jail|lcpai|georgefernandes|ladyhill|orn|jyoti|balmattacross|hampan|ct-|sb-|stationroad|policelane|bm-|ksr-3|nhkottara)/.test(o.id);
 /** What is open on phones, whatever this page runs on: the map of the whole city says so (scripts/bake-mapgo.mjs). */
 export const ON_PHONES = ALL.filter(PHONES).map((o) => ({ ...o, ...ENDS[o.id] })); const ONE = LEAN.on ? ON_PHONES : null;
 export const OPEN = ONE || ALL;
 /** Is this place left out on phones? */
 export const beyond = (e, n) => !!ONE && room(e, n, true) < -25;
-const R = OPEN.map((o) => { const r = road(o.id), a = o.from ?? 0, b = o.to ?? r.length, x = r.line.map((p) => p[0]), y = r.line.map((p) => p[1]); return { r, a, b, sa: !!o.shut?.includes('from'), sb: !!o.shut?.includes('to'), dice: o.dice, past: o.past, cap: o.cap ?? 1e9, most: o.side ?? 99, level: r.level || 0, w: Math.max(r.left, r.right), box: [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] }; });
+// A gate or a forecourt can open right at the survey seam. Put the game
+// boundary beyond it, at the next point on the unfinished road. This changes
+// only the play area. The two road lines and their counts remain separate.
+function playable(o) {
+  const r = road(o.id);
+  if (!o.tail) return r;
+  const next = SIDE.find(q => q.id === o.tail);
+  return next ? new Road({ ...r, pts: [...r.pts, next.pts[1]] }) : r;
+}
+const R = OPEN.map((o) => { const r = playable(o), a = o.from ?? 0, b = o.to ?? r.length, x = r.line.map((p) => p[0]), y = r.line.map((p) => p[1]); return { r, a, b, sa: !!o.shut?.includes('from'), sb: !!o.shut?.includes('to'), dice: o.dice, past: o.past, cap: o.cap ?? 1e9, most: o.side ?? 99, level: r.level || 0, w: Math.max(r.left, r.right), box: [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] }; });
 /** Closed streets marked `own` above: how far their ground reaches to each side. */
 const OWN = R.filter((_, i) => OPEN[i].own).map((q) => ({ ...q, half: q.w + 1.4 }));
 /** At least this far is a point from the middle of a road whose line lies inside this box. */

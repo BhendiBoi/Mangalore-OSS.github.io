@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "idflats7.complex",
+  "real_place": true,
+  "building": "idflats7",
+  "kind": "office",
+  "words": {
+    "en": "SATHISH COMPLEX"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zjAmgY8IQVfPRSBTd5uiCw&heading=273"
+  }
+}

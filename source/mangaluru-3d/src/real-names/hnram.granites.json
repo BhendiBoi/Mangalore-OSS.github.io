@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnram.granites",
+  "real_place": true,
+  "building": "hnram",
+  "kind": "shop",
+  "words": {
+    "en": "SRI RAM MARBLE & GRANITE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Lc2MYgAPcD7PwHauBeQ_lA&heading=72"
+  }
+}

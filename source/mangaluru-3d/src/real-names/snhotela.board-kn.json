@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snhotela.board-kn",
+  "real_place": true,
+  "building": "snhotela",
+  "kind": "shop",
+  "words": {
+    "kn": "ಹೋಟೆಲ್ ಸದಾನಂದ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uUurq56bOadpYtQeyS8GYQ&heading=191"
+  }
+}

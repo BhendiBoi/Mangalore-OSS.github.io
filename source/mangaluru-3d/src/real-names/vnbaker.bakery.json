@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "vnbaker.bakery",
+  "real_place": true,
+  "building": "vnbaker",
+  "kind": "food",
+  "words": {
+    "en": "BAKER'S HEAVEN"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k-sxRhyTPD2i7s2LbSFe2w&heading=333"
+  }
+}

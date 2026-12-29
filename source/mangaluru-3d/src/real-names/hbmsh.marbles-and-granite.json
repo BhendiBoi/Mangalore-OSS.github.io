@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbmsh.marbles-and-granite",
+  "real_place": true,
+  "building": "hbmsh",
+  "kind": "shop",
+  "words": {
+    "en": "VISHWAKARMA MARBLES & GRANITE"
+  },
+  "seen": {
+    "date_of_image": "2023-04",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ecn-W4weyklB4zrHPUEl8g&heading=89"
+  }
+}

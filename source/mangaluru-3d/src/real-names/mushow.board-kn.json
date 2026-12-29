@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "mushow.board-kn",
+  "real_place": true,
+  "building": "mushow",
+  "kind": "shop",
+  "words": {
+    "kn": "ತ್ರಿಭುವನ್ ಸೇಲ್ಸ್ ಮತ್ತು ಸರ್ವಿಸಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Plvqh5pJP6nD_jtRYjvFKw&heading=259"
+  }
+}

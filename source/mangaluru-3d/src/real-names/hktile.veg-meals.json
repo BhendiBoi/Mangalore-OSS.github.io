@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hktile.veg-meals",
+  "real_place": true,
+  "building": "hktile",
+  "kind": "food",
+  "words": {
+    "en": "SHRI MANJUNATHESHWARA BHAVAN",
+    "kn": "ಶ್ರೀ ಮಂಜುನಾಥೇಶ್ವರ ಭವನ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9jlySoja0Ka2Br7jnGyvsQ&heading=258"
+  }
+}

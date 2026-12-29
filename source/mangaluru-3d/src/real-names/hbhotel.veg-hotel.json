@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbhotel.veg-hotel",
+  "real_place": true,
+  "building": "hbhotel",
+  "kind": "food",
+  "words": {
+    "en": "HOTEL SAI VILAS",
+    "kn": "ಹೋಟೆಲ್ ಸಾಯಿ ವಿಲಾಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6d7to0XgnAWnJCEDXochfg&heading=36"
+  }
+}

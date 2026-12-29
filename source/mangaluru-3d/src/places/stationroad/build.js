@@ -5,7 +5,9 @@ import { on, side, at, word, win, shop, slope, glaze, ac, tank } from '../../rou
 import { prism, steps, handrail, bush, paving } from '../../route/shape.js';
 import { crate } from '../../route/goods.js';
 import { groundHeight } from '../../terrain.js';
-import { rr, rnd, pick, setSeed } from '../../surfaces.js';
+import { rr, rnd, pick, setSeed, getSeed } from '../../surfaces.js';
+import { damp, bloom, wash } from '../../route/weathering.js';
+import { RICH } from '../../lean.js';
 
 // The street's own measure, as in place.json: s metres east from the end of the finished piece, t metres to the right (south) of the straight line to the east end.
 const O = [-480.426, -1274.047], D = [0.934009, -0.357249];
@@ -25,7 +27,7 @@ const shrub = (P, s, t, r, o = {}) => { const [e, n] = X(s, t); bush(P, e, groun
 const round8 = (k, mat, x, y, z, r, h, c, n = 14) => { const g = new THREE.CylinderGeometry(r, r, h, n); g.translate(x, y + h / 2, z); k.add(mat, g, c); };
 const coil = (k, s, t, y, r = 0.35) => spot(k, s, t, () => { for (let i = 0; i < 4; i++) k.tube('dark', Array.from({ length: 13 }, (_, q) => [0.16 + i * 0.03, y + Math.sin(q * Math.PI / 6) * (r + i * 0.03), Math.cos(q * Math.PI / 6) * (r + i * 0.02)]), 0.018, '#232220', 4); });
 /** Bare red earth between two lines along the street. */
-const earth = (k, s0, s1, a, b, lift = 0.02) => { const A = [], B = []; for (let s = s0; s < s1 + 0.01; s += 0.35) { A.push(X(s, a(s))); B.push(X(s, b(s))); } paving(k, 'conc', A, B, lift, '#c49676', 7, Math.abs(a(s0) - b(s0)) > 6 ? 0.8 : 0.35); };
+const earth = (k, s0, s1, a, b, lift = 0.02, color = '#c49676') => { const A = [], B = []; for (let s = s0; s < s1 + 0.01; s += 0.35) { A.push(X(s, a(s))); B.push(X(s, b(s))); } paving(k, 'conc', A, B, lift, color, 7, Math.abs(a(s0) - b(s0)) > 6 ? 0.8 : 0.35); };
 const RUB = ['#b9b3a6', '#a8925a', '#5a6f92', '#9a5f4a', '#2b2c2e', '#8a9a82', '#c2b8a4', '#8a5a62', '#a9aeb0', '#3a3c40', '#c9c4b8'];
 /** Tilt that lets a flat thing lie on the falling street at s, d. */
 const tilt = (s, d) => Math.atan(groundHeight(...X(s + 0.5, d)) - groundHeight(...X(s - 0.5, d)));
@@ -37,6 +39,16 @@ const painted = (k, s0, s1, d, out, h) => { for (let s = s0, i = 0; s < s1; s +=
 const heap = (k, s, d, rs, rd, h, n) => { for (let i = 0; i < n; i++) { const a = rr(0, 6.28), q = Math.sqrt(rnd()), x = Math.cos(a) * q, z = Math.sin(a) * q, y = h * (1 - q) ** 0.8; spot(k, s + x * rs, d + z * rd, () => { if (rnd() < 0.13) { const r = rr(0.08, 0.2), g = new THREE.SphereGeometry(r, 8, 6); g.scale(1, rr(0.6, 0.85), rr(0.8, 1.2)); g.translate(0, y + r * 0.45, 0); k.add('paint', g, pick(RUB)); } else k.box(rnd() < 0.5 ? 'conc' : 'paint', -0.06, y * rr(0.2, 1), -0.08, rr(0.08, 0.26), rr(0.012, 0.05), rr(0.08, 0.3), rnd() < 0.55 ? pick(['#8a6a4a', '#a08258', '#745a40', '#96785a']) : pick(RUB), [rr(-0.4, 0.4), rr(0, 3), rr(-0.4, 0.4)]); }); } };
 /** Loose slabs of an old walk, tilted and apart. */
 const slabs = (k, n, s0, s1, d0, d1, y = 0) => { for (let i = 0; i < n; i++) spot(k, rr(s0, s1), rr(d0, d1), () => k.box('conc', -0.4, y - 0.03, -0.35, rr(0.55, 1), rr(0.08, 0.13), rr(0.5, 0.8), pick(['#a89c8a', '#988c7b', '#b3a794']), [rr(-0.12, 0.12), rr(0, 3), rr(-0.12, 0.12)])); };
+/** Broken end beside Police Lane. Follow both slopes of the earth apron. */
+const gateSlabs = (k, n, s0, s1, d0, d1, y = 0) => {
+  for (let i = 0; i < n; i++) {
+    const s = rr(s0, s1), d = rr(d0, d1);
+    spot(k, s, d, () => {
+      k.m = k.m.clone().multiply(new THREE.Matrix4().makeRotationX(tilt(s, d))).multiply(new THREE.Matrix4().makeRotationZ(lean(s, d)));
+      k.box('conc', -.4, y - .071, -.35, rr(.55, 1), rr(.08, .13), rr(.5, .8), pick(['#8a806e', '#796c56', '#897e6b']), [rr(-.044, .044), rr(0, .17), rr(-.036, .036)]);
+    });
+  }
+};
 /** Posts of concrete along a wall from s0 to s1. */
 const posts = (k, s0, s1, d, h, step, c, w = 0.36) => { for (let s = s0; s <= s1; s += step) spot(k, s, d(s), () => { k.box('conc', -w / 2 - 0.05, -0.2, -w / 2, w + 0.1, h + 0.2, w, c); k.box('conc', -w / 2 - 0.09, h, -w / 2 - 0.05, w + 0.18, 0.09, w + 0.1, '#8f8778'); }); };
 /** Railing of upright bars with spikes on a wall h high. */
@@ -49,6 +61,95 @@ const stall = (k, s, d, len, o = {}) => spot(k, s, d, () => { const C = o.c ?? '
 const gatepost = (k, s, d, h, w, c, cap) => spot(k, s, d, () => { k.box('plaster', -w / 2, -0.3, -w / 2, w, h + 0.3, w, c); k.box('conc', -w / 2 - 0.05, h, -w / 2 - 0.05, w + 0.1, 0.1, w + 0.1, cap); });
 /** Leaf of an iron gate from a to b. */
 const leaf = (k, a, b, h, c) => { const m = k.m, L = on(k, X(...a), X(...b), groundHeight(...X(...a))); for (let x = 0.03; x < L; x += 0.13) k.box('metal', x, 0.1, 0, 0.022, h - 0.1, 0.022, c); for (const y of [0.12, h * 0.45, h * 0.8, h - 0.04]) k.box('metal', 0, y, -0.005, L, 0.045, 0.035, c); k.m = m; };
+
+/** The long wall at the corner of Police Lane, pl000f and pl000r (May 2025). x runs from the old pillar by the red wall westwards or eastwards, whichever way the face looks at the road. */
+function whitewash(k) {
+  const E = toWall([37.0, 6.973]), W = toWall([28.214, 7.456]), m = k.m, y = groundHeight((E[0] + W[0]) / 2, (E[1] + W[1]) / 2), L = Math.hypot(E[0] - W[0], E[1] - W[1]);
+  on(k, W, E, y); const back = k.m.elements[10] > 0; // the face to the road looks north, which is -z in the scene
+  if (back) on(k, E, W, y);
+  const X0 = (a, w) => (back ? a : L - a - w); // a: metres from the pillar
+  const put = (mat, a, h, w, H, d, c) => k.box(mat, X0(a, w), h, .12, w, H, d, c), Z = .16;
+  const was = getSeed(); setSeed(4403);
+  put('conc', -.12, -.5, .92, 4.42, .27, '#5d5546'); put('algae', .8, -.6, 8.1, 1.78, .11, '#8b8374'); put('conc', .8, 1.13, 8.1, .07, .15, '#3c382f');
+  put('plaster', .8, 1.2, 8.1, 1.74, .035, '#c9d0e2'); put('plaster', .92, 1.18, .72, 1.77, .085, '#b9c8e6'); put('plaster', .92, .74, .72, .46, .15, '#3f78b4'); put('conc', .9, -.4, .76, 1.14, .17, '#7a7168'); put('plaster', 8.05, 1.14, .8, 1.86, .085, '#aabfe4'); put('conc', 8.05, -.4, .8, 1.54, .13, '#6d665a');
+  put('paint', 1.08, 2.05, .28, .34, .095, '#dfe0de'); put('paint', 1.42, .88, .1, .13, .165, '#a89a4a');
+  const at0 = (a) => (back ? a : L - a);
+  for (let i = 0; i < 17; i++) bloom(k, at0(rr(1.9, 7.7)), rr(1.5, 2.8), Z + rr(.001, .004), rr(.5, 1.5), rr(.25, .8), pick(['#9fb3dc', '#aab8d6', '#b4bccb', '#8fa8d8']), '#c4ccdf');
+  for (let i = 0; i < 9; i++) bloom(k, at0(rr(1.9, 7.8)), rr(1.24, 1.4), Z + .006, rr(.4, 1.3), rr(.12, .34), '#4a463b', '#8d93a0');
+  for (let i = 0; i < 22; i++) bloom(k, at0(rr(.9, 8.7)), rr(3.05, 3.85), .127 + rr(0, .004), rr(.6, 1.7), rr(.2, .8), pick(['#2f2d25', '#3a372c', '#55503f']), '#6f6852');
+  for (let i = 0; i < 5; i++) bloom(k, at0(rr(8.15, 8.75)), rr(1.3, 2.8), .212, rr(.15, .4), rr(.15, .4), '#b99a45', '#aabfe4');
+  bloom(k, at0(7.75), 2.2, Z + .008, .55, 1.5, '#4b4a49', '#99a1b5');
+  damp(k, back ? .9 : 0, 2.95, Z, 8, 1.1, '#5d5f63', .5); damp(k, back ? 0 : L - .9, 3.9, .4, .85, 3.7, '#2f2c22', 1.6); damp(k, back ? .9 : 0, 3.95, .13, 8, 1, '#26251e', 1.4);
+  for (let i = 0; i < 46; i++) bloom(k, at0(rr(1.7, 8)), rr(.05, 1), .235 + rr(0, .004), rr(.16, .42), rr(.1, .22), pick(['#3b382f', '#5e584b', '#777064', '#474d33']), '#6a6356');
+  k.m = m; setSeed(was);
+}
+/** Trodden laterite before the gate of Police Lane, pl000f: gravel, broken stone, dry leaves and scraps, thickest away from the wheel tracks. */
+function gateEarth(k) {
+  const was = getSeed(), N = RICH.on ? 1500 : 160; setSeed(4417);
+  for (let i = 0; i < N; i++) {
+    const s = rr(38.6, 49.4), d = 5.15 + 3.2 * rnd(), big = i % 19 === 0, leafy = i % 3 === 0, w = big ? rr(.07, .2) : rr(.018, .06);
+    spot(k, s, d, () => { if (leafy) k.box('wood', 0, .05, 0, w * 1.5, .004, w * .8, pick(['#5a4028', '#7a5a34', '#8f6d40', '#4a3524', '#b9ad97']), [rr(-.3, .3), rr(0, 6), rr(-.3, .3)]); else k.box('conc', 0, .036, 0, w, w * .55, w * .8, pick(['#7a5a48', '#95705a', '#6b5a4e', '#a08a78', '#84503a']), [rr(-.3, .3), rr(0, 6), rr(-.3, .3)]); });
+  }
+  setSeed(was);
+}
+/** The red walls on both sides of that gate are old: black moss from the coping down, bare plaster and earth at the foot. */
+function redWalls(k) {
+  const m = k.m;
+  for (const [a, b, H, seed] of [[[37.12, 6.97], [41.8, 6.88], 1.7, 301], [[50.05, 6.76], [66, 6.46], 1.95, 317]]) {
+    let A = toWall(a), B = toWall(b); const y = groundHeight(...A); on(k, A, B, y); let flip = k.m.elements[10] > 0; if (flip) { on(k, B, A, y); }
+    const P = flip ? B : A, Q = flip ? A : B, L = Math.hypot(A[0] - B[0], A[1] - B[1]), n = Math.ceil(L / 1.6);
+    for (const back of [false, true]) { if (back) on(k, Q, P, y);
+    for (let i = 0; i < n; i++) { const t = back ? 1 - (i + .5) / n : (i + .5) / n, dy = groundHeight(P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t) - y; wash(k, L * i / n, dy - .1, .142, L / n + .004, H + .1, '#742f28', { top: dy + H, foot: dy, mildew: 1.5, splash: 1, fade: 1.3, reach: 1.1, soot: '#2f2822', mud: '#6d4a38', green: '#4c4a30', seed: seed + back * 5 }); } }
+  }
+  k.m = m;
+}
+const toWall = ([s, d]) => [O[0] + D[0] * s + D[1] * d, O[1] + D[1] * s - D[0] * d];
+/** The gate at Police Lane has an open brick pattern, with two rings at the
+ * latch. Both pl000f and pl045b show it closed, with a way past on foot. */
+function policeGate(k) {
+  // The posts picked on pl000f, pl015l and pl045b are on the
+  // forecourt, north of the start of the cast concrete (Police Lane).
+  const m = k.m;
+  for (const [s, d, w, h, color] of [[42.55, 7.03, .61, 2.26, '#9a8659'], [47.9, 6.75, .76, 2.31, '#7d7262'], [49.29, 6.77, .44, 2.24, '#8f7d57']]) {
+    gatepost(k, s, d, h, w, color, '#746b55');
+    spot(k, s, d, () => {
+      for (const side of [-1, 1]) for (let j = 0; j < 11; j++) {
+        const length = (.24 + .18 * Math.sin(s * j)) * (j % 2 ? .82 : 1.12);
+        k.box('plaster', (side * w - .028) / 2, -.076, (j / 11 - .5) * w, .032, length * .82, w / 11, j % 3 ? '#887964' : '#917d62');
+      }
+    });
+  }
+  // Returns between the projecting posts and the older boundary wall.
+  for (const [s, d, a, b, H] of [[41.91, 8.67, 42.47, 7.08, 1.69], [49.37, 6.84, 50.16, 8.56, 1.94]]) {
+    const A = X(s, d), B = X(a, b), y = groundHeight(...B), W = on(k, A, B, y);
+    k.box('plaster', 0, -.38, -.126, W, H + .38, .252, '#823d32');
+    k.box('conc', 0, H, -.15, W, .076, .3, '#5d5448');
+    for (let x = .045; x < W - .08; x += .16) k.box('metal', x, H, -.012, .022, .61, .024, '#24201b');
+    for (const q of [.12, .43]) k.box('metal', 0, H + q, -.02, W, .035, .04, '#24201b');
+  }
+  const A = X(42.84, 7.02), B = X(47.54, 6.77);
+  const W = on(k, A, B, (groundHeight(...A) + groundHeight(...B)) / 2) / 2, ink = '#332f2a';
+  for (const x of [0, W + .019]) {
+    const v = W - .018;
+    for (const t of [x, x + v - .047]) k.box('metal', t, .088, -.026, .047, 1.526, .052, ink);
+    for (let j = 0; j <= 9; j++) {
+      const y = .09 + j * .165;
+      k.box('metal', x, y, -.015, v, j && j < 9 ? .022 : .043, .03, ink);
+      if (j === 9) break;
+      for (let z = (j % 2 ? .5 : 1) * v / 8; z < v - .04; z += v / 8) k.box('metal', x + z, y, -.012, .023, .165, .024, ink);
+    }
+    const ring = new THREE.TorusGeometry(.346, .016, 5, 28);
+    ring.translate(x + v * .5, 1.15, .043); k.add('metal', ring, ink);
+  }
+  k.box('metal', W - .16, .95, -.066, .33, .064, .14, '#6d533a');
+  k.box('paint', W + .27, .7, -.072, .53, .68, .148, '#c2d2ce');
+  for (const z of [-.086, .079]) for (let j = 0; j < 5; j++) k.box('paint', W + .29, .75 + j * .128, z, .49, j === 4 ? .083 : .037, .008, j % 2 ? '#749478' : '#406893');
+  k.m = m;
+  spot(k, 48.96, 6.94, () => {
+    k.tube('metal', [[0, -.26, 0], [.05, 2.56, .19], [.12, 5.36, -.31]], .041, '#aeab91', 7);
+    k.box('conc', -.24, -.25, -.36, .34, .41, 1.04, '#8e8874');
+  });
+}
 
 /** Public toilet, a steel box; with it stands all that belongs to the street itself. */
 export function rstoilet(k, S, b, h, P) {
@@ -79,10 +180,18 @@ function street(k, S, P) {
   spot(k, 70.7, -8.7, () => { for (let i = 0; i < 30; i++) { const a = i / 30 * 6.28, r = rr(0.7, 1.25), q = rr(0.25, 0.7); k.tube('bark', [[Math.cos(a) * (r + rr(0.3, 0.9)), -0.1, Math.sin(a) * (r + rr(0.3, 0.9))], [Math.cos(a) * r, 0.7, Math.sin(a) * r], [Math.cos(a + 0.2) * r * 0.7, 3, Math.sin(a + 0.2) * r * 0.7], [Math.cos(a + 0.3) * q * 0.6, rr(4.2, 5.6), Math.sin(a + 0.3) * q * 0.6], [Math.cos(a + 0.3) * rr(0.1, 1.6), rr(6.6, 9), Math.sin(a + 0.3) * rr(0.1, 1.6)]], rr(0.07, 0.16), pick(['#8a7866', '#7a6a5a', '#988672']), 6); } });
   for (const [s, d, r, n] of [[75.6, -8.6, 0.3, 9], [73.6, -8.9, 0.2, 6], [77.6, -8.5, 0.12, 5], [79, -8.4, 0.08, 3], [68.2, -7.8, 0.12, 4], [66.8, -8.6, 0.08, 3]]) spot(k, s, d, () => { for (let i = 0; i < n; i++) { const x = rr(-r, r) * 1.6, z = rr(-r, r) * 1.6; k.tube('bark', [[x * 2.4, -0.05, z * 2.4], [x * 1.3, 0.8, z * 1.3], [x, 3.4, z], [x + rr(-0.4, 0.4), 8.4, z + rr(-0.4, 0.4)]], rr(0.035, 0.09), pick(['#9a8570', '#8a7866', '#a8937c']), 5); } }); for (let i = 0; i < 34; i++) spot(k, rr(60, 80), rr(-8.5, -4.6), () => { const y = rr(3.4, 6); k.tube('bark', [[0, y, 0], [rr(-0.1, 0.1), y + 1.6, rr(-0.1, 0.1)], [rr(-0.2, 0.2), 8.8, rr(-0.2, 0.2)]], 0.014, '#8a7866', 4); });
   // posts of the two old walls, spikes on the red one and before the pink house
-  posts(k, 76.9, 118, (s) => -8.62 - (s > 98 ? (s - 98) * 0.024 : 0), 2.15, 4.4, '#9a9180', 0.26); posts(k, 0.6, 33, () => 8.86, 2.7, 5.3, '#9c9384', 0.34); spikes(k, 21, 33.4, () => 8.8, 2.6, 0.55, '#4a3a30'); spikes(k, 37.3, 41.8, () => 8.7, 1.7, 0.6); const RD = (s) => (s < 66 ? 8.6 - (s - 50) * 0.0094 : s < 98 ? 8.43 : 8.46); posts(k, 50.2, 124.4, RD, 2.35, 4.62, '#b8a983', 0.4); spikes(k, 50.4, 124, RD, 1.98, 0.62);
+  posts(k, 76.9, 118, (s) => -8.62 - (s > 98 ? (s - 98) * 0.024 : 0), 2.15, 4.4, '#9a9180', 0.26); posts(k, 0.6, 28, () => 8.86, 2.7, 5.3, '#9c9384', 0.34); whitewash(k); spikes(k, 21, 27.9, () => 8.8, 2.6, 0.55, '#4a3a30'); spikes(k, 37.3, 41.8, () => 8.7, 1.7, 0.6); const RD = (s) => (s < 66 ? 8.6 - (s - 50) * 0.0094 : s < 98 ? 8.43 : 8.46); posts(k, 50.2, 124.4, RD, 2.35, 4.62, '#b8a983', 0.4); spikes(k, 50.4, 124, RD, 1.98, 0.62);
   // south: the gate of the lane with its old posts, a push cart, broken slabs
-  gatepost(k, 42.3, 8.6, 2.35, 0.6, '#a59a86', '#8a7f6d'); gatepost(k, 48.8, 8.6, 2.3, 0.9, '#a59a86', '#8a7f6d'); gatepost(k, 50.1, 8.6, 2.3, 0.4, '#a59a86', '#8a7f6d'); leaf(k, [42.7, 8.7], [45.4, 8.75], 1.5, '#2b2927'); leaf(k, [45.5, 8.75], [48.2, 8.7], 1.5, '#2b2927'); spot(k, 46.2, 8.6, () => k.box('paint', -0.05, 0.75, -0.3, 0.02, 0.65, 0.55, '#c4d3dc'));
-  spot(k, 45.5, 7.4, () => { k.box('wood', -0.45, 0.62, -1.15, 0.9, 0.08, 2.3, '#a8745a'); for (const x of [-0.4, 0.4]) k.box('metal', x - 0.02, 0.66, -1.15, 0.04, 0.16, 2.3, '#7a4a3a'); for (const z of [-0.6, 0.6]) for (const x of [-0.42, 0.42]) wheel(k, x, z, 0.26, '#6a4a3a'); }); earth(k, 37.4, 49.6, (s) => 4.75 + 0.15 * Math.sin(s * 1.7) + (s < 42 ? (42 - s) * 0.4 : 0), () => 8.4, 0.016); slabs(k, 24, 37.4, 42.2, 5.8, 8, 0.04); heap(k, 47.6, 6.4, 2.6, 1.3, 0.05, 50);
+  policeGate(k);
+  spot(k, 45.21, 6.17, () => {
+    k.m = at(k, 0, .056, 0, 0)
+      .multiply(new THREE.Matrix4().makeRotationX(tilt(45.21, 6.17)))
+      .multiply(new THREE.Matrix4().makeRotationZ(lean(45.21, 6.17)));
+    for (const z of [-.6, .6]) {
+      k.box('metal', -.42, .24, z - .023, .84, .047, .046, '#603e2b');
+      for (const x of [-.34, .34]) k.box('metal', x, .25, z - .03, .04, .4, .06, '#633b2c');
+    }
+    k.box('wood', -0.45, 0.62, -1.15, 0.9, 0.08, 2.3, '#a8745a'); for (const x of [-0.4, 0.4]) k.box('metal', x - 0.02, 0.66, -1.15, 0.04, 0.16, 2.3, '#7a4a3a'); for (const z of [-0.6, 0.6]) for (const x of [-0.42, 0.42]) wheel(k, x, z, 0.26, '#6a4a3a'); }); earth(k, 37.4, 49.6, (s) => 4.75 + 0.15 * Math.sin(s * 1.7) + (s < 42 ? (42 - s) * 0.4 : 0), () => 8.4, 0.048, '#84634e'); gateEarth(k); redWalls(k); gateSlabs(k, 24, 37.4, 42.09, 5.78, 7.97, 0.049); heap(k, 47.6, 6.4, 2.6, 1.3, 0.05, 50);
   // south: slabs of stone, two uneven rows; grass before the grey wall
   for (const [a, b, d0, d1] of [[0.4, 36.8, 5.7, 8.5], [50, 123.6, 5.05, 8.2]]) for (let s = a; s < b; s += 0.98) for (const [u, v] of [[0, 0.52], [0.53, 1]]) spot(k, s + 0.48 + rr(-0.03, 0.03), d0 + (d1 - d0) * (u + v) / 2, () => { const w = (d1 - d0) * (v - u) - 0.03; k.box('conc', -w / 2, rr(-0.01, 0.01), -0.47, w, 0.035, 0.94, pick(['#9b958a', '#8c867b', '#a8a196', '#938b7c']), [tilt(s + 0.48, d0 + 1.5) + rr(-0.01, 0.01), rr(-0.03, 0.03), rr(-0.012, 0.012)]); });
   for (let i = 0; i < 260; i++) P.tuft(...X(rr(139, 158.4), rr(7.9, 9.2)), rr(0.35, 0.65)); for (let i = 0; i < 26; i++) shrub(P, pick([rr(24, 33), rr(124, 132)]), rr(8, 8.5), rr(0.25, 0.5), { N: 16, size: 0.36 }); for (let i = 0; i < 22; i++) shrub(P, rr(125, 139), rr(9.6, 12), rr(0.8, 1.6), { kind: i % 2 ? 'broad' : 'fine', tone: rr(0.9, 1.15) });
@@ -144,8 +253,33 @@ export function rspink(k, S, b, h) {
 
 /** House of dark red blocks: a white band between the floors, small high windows, a sheet roof that slopes to the road, a balcony in the west. */
 export function rsred(k, S, b, h) {
-  setSeed(8107); const L = on(k, b.p[0], b.p[1], h), d = depth(b), C = '#8a3c40', C2 = '#97464a'; k.box('plaster', 0, -0.5, -d, L, 8.3, d, C); for (let y = 0.4; y < 7.6; y += 0.42) k.box('plaster', -0.01, y, -d - 0.01, L + 0.02, 0.025, d + 0.02, '#6f3034'); k.box('plaster', -0.05, 3.7, -d, L + 0.1, 0.5, d + 0.2, '#dcd6ca'); k.box('plaster', L - 2.6, 4.2, 0.2, 2.6, 0.1, 1.1, '#dcd6ca'); handrail(k, [[L - 2.6, 4.3, 1.25], [L, 4.3, 1.25]], 0.95, { color: '#26272a' }); hole(k, L - 2.2, 4.3, 1.8, 2.8); slope(k, 'sheet', -0.8, L + 0.8, 7.5, 1.5, 8.8, -d / 2, 0.08, '#8a4a40', 0, 0); slope(k, 'sheet', -0.8, L + 0.8, 7.5, -d - 1, 8.8, -d / 2, 0.08, '#7d423a', 0, 0); win(k, 1, 5, 1.6, 1.3, { z: 0.03, frame: '#d8d4ca', glass: '#4a5358' });
-  for (const f of [left]) f(k, d, () => { for (let x = 1.4; x < d - 1; x += 2.5) { win(k, x, 6.4, 1.2, 0.7, { z: 0.03, frame: '#dcd6ca', glass: '#5a656a' }); win(k, x, 2.3, 1.2, 0.9, { z: 0.03, frame: '#dcd6ca', glass: '#5a656a' }); } }); side(k, L, () => { for (let x = 1.4; x < d - 1; x += 2.5) win(k, x, 6.4, 1.2, 0.7, { z: 0.03, frame: '#dcd6ca', glass: '#5a656a' }); }); k.box('plaster', 0, 0, -d, L, 0.6, d + 0.05, C2);
+  // East elevation is visible almost square on in pl045r. Seven upper
+  // openings, a shorter lower row, and a pipe crossing the block work.
+  const L = on(k, b.p[0], b.p[1], h + .57), d = depth(b), C = '#af6658', band = '#e3daca';
+  k.box('plaster', 0, -1.32, -d, L, 8.38, d, C);
+  for (let y = .37; y < 7; y += .212) k.box('plaster', -.009, y, -d - .009, L + .018, .013, d + .018, '#773b33');
+  k.box('plaster', -.06, 4.12, -d - .04, L + .12, .36, d + .25, band);
+  k.box('plaster', L - 1.16, 4.12, .12, 1.16, .15, .95, band);
+  handrail(k, [[L - 1.16, 4.27, 1], [L, 4.27, 1]], .93, { color: '#26272a' });
+  hole(k, L - 1.05, 4.28, .96, 2.45);
+  slope(k, 'sheet', -.59, L + .94, 7.06, 1.06, 7.59, -d / 2, .081, '#954b36');
+  slope(k, 'sheet', -.59, L + .94, 7.05, -d - .8, 7.59, -d / 2, .081, '#84402d');
+  left(k, d, () => {
+    for (let i = 0; i < 32; i++) for (let x = .18 + .16 * (i % 2); x < d; x += .32)
+      k.box('plaster', x, .37 + i * .212, .003, .012, .21, .011, '#79392f');
+    for (const [j, x] of [.37, 1.49, 2.61, 3.73, 4.85, 6.14, 7.45].entries()) {
+      win(k, x, 6.26, .63, .42, { z: .026, frame: band, glass: '#48433a', nx: j < 5 ? 2 : 1 });
+      if (j === 6) continue;
+      win(k, x, 3.56, .64, .48, { z: .036, frame: band, glass: '#55483e', nx: j < 5 ? 2 : 1 });
+      if (j < 5) {
+        k.box('plaster', x - .09, 4.09, .04, .82, .086, .34, band);
+        k.box('paint', x - .12, 3.28, .044, .059, 1.28, .08, '#d7c6ae');
+      }
+    }
+    k.tube('paint', [[0, 4.48, .17], [3.89, 5.48, .17], [d, 5.48, .17]], .053, '#843933', 7);
+    k.tube('paint', [[3.89, 5.48, .17], [4.1, 7.05, .26]], .042, '#843933', 7);
+  });
+  side(k, L, () => { for (let x = 1.4; x < d - 1; x += 2.5) win(k, x, 6.13, 1.2, .7, { z: .03, frame: band, glass: '#5a656a' }); });
 }
 
 /** Block of flats: a red stair bay with pierced blocks between open balconies with washing, a low gable roof with a dark edge. */
@@ -156,7 +290,6 @@ function flats(k, b, h, seed) {
   for (const [u, w] of [[0.18, 0.18], [0.64, 0.18]]) for (const y of [0.1, 3.4, 6.7]) { const x = u * L + 0.08 * L * (u > 0.5 ? 1 : 0), W = w * L; k.box('plaster', x, y, -1.4, W, 0.2, 1.7, C); k.box('plaster', x, y + 0.2, 0.15, W, 0.85, 0.12, C); hole(k, x + 0.2, y + 0.2, W - 0.4, 2.7, -1.36); k.tube('metal', [[x, y + 2.2, 0.2], [x + W, y + 2.15, 0.2]], 0.01, '#8d9396', 4); if (rnd() < 0.75) for (let q = x + 0.15; q < x + W - 0.3; q += rr(0.35, 0.6)) if (rnd() < 0.8) { const l = rr(0.5, 1.1); k.box('sheet', q, y + 2.18 - l, 0.18, rr(0.28, 0.5), l, 0.02, pick(['#c9605a', '#3f5f8a', '#d9c08a', '#7a8a5a', '#8a5a7a', '#dcd8cc', '#3a4048'])); } }
   for (const u of [0.4, 0.55]) for (const y of [2, 5.4, 8.6]) for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) k.box('dark', u * L + i * 0.24, y + j * 0.24, 0.005, 0.15, 0.15, 0.01, '#4a3a34'); for (const f of [left, (a, q, c) => side(a, L, c)]) f(k, d, () => { for (const y of [1, 4.4, 7.7]) for (const x of [2, 5.5]) win(k, x, y, 1.2, 1.25, { z: 0.03, frame: '#7a5a4a', glass: '#424a4c' }); });
 }
-export function rsflats1(k, S, b, h) { flats(k, b, h, 8111); }
 export function rsflats2(k, S, b, h) { flats(k, b, h, 8112); }
 export function rsflats3(k, S, b, h) { flats(k, b, h, 8113); }
 

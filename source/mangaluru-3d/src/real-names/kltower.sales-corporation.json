@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kltower.sales-corporation",
+  "real_place": true,
+  "building": "kltower",
+  "kind": "shop",
+  "words": {
+    "en": "LAKSHMI SALES CORPORATION"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6XisuPYh3gLBQJS6i6txfQ&heading=57"
+  }
+}

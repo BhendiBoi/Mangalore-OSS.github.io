@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gnkinga.marble-and-granites-co",
+  "real_place": true,
+  "building": "gnkinga",
+  "kind": "shop",
+  "words": {
+    "en": "KINGS MARBLE & GRANITES CO.",
+    "kn": "ಕಿಂಗ್ಸ್ ಮಾರ್ಬಲ್ & ಗ್ರಾನೈಟ್ಸ್ ಕಂ."
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0KpDP5NVK0IkW8vRRB-ZNw&heading=76"
+  }
+}

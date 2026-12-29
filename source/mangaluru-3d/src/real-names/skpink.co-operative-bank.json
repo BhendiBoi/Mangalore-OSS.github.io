@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skpink.co-operative-bank",
+  "real_place": true,
+  "building": "skpink",
+  "kind": "bank",
+  "words": {
+    "en": "SRI GOKARNANATH CO-OPERATIVE BANK"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0hCKVLoWnVxEvTMsK55BIA&heading=291"
+  }
+}

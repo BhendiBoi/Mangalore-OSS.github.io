@@ -142,6 +142,36 @@
      "licence": "Only what can be seen was noted; no picture is kept."
     },
     {
+     "id": "sv-ka240",
+     "type": "street-view",
+     "title": "Street View, position ka240 (43 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZKiOn73uJvkrzBd3p5q0Qw&viewpoint=12.8990422,74.8441311&heading=320&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      320,
+      50,
+      230
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-ka280",
+     "type": "street-view",
+     "title": "Street View, position ka280 (43 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WsSdFSYTZ6EywWiaaVGNkg&viewpoint=12.8993191,74.8437941&heading=320&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      320,
+      50,
+      230
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
      "id": "sv-bk0475",
      "type": "street-view",
      "title": "Street View, position bk0475 (42 m above sea)",
@@ -153,6 +183,51 @@
       58,
       157.3,
       337.3
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-kd280",
+     "type": "street-view",
+     "title": "Street View, position kd280 (53 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WoxyNa-UMuXjk44c5Ngbrw&viewpoint=12.8994259,74.8439216&heading=320&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      320,
+      50,
+      230
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-kd240",
+     "type": "street-view",
+     "title": "Street View, position kd240 (52 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O5WgccmdctpB7RQm4OIRQw&viewpoint=12.8991426,74.8441676&heading=320&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      320,
+      54.5,
+      230
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0100",
+     "type": "street-view",
+     "title": "Street View, position nh0100 (52 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AyDzk9hoPoVu5cSq0TmrlQ&viewpoint=12.9001066,74.8433124&heading=326&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      326,
+      56.5,
+      236.5
      ],
      "licence": "Only what can be seen was noted; no picture is kept."
     }
@@ -169,7 +244,7 @@
     "surfaces": "part",
     "night": "no",
     "inside": "no",
-    "open": "Night and rain are estimated, no picture shows them. The bridge of NH 66 is drawn as a structure for 130 m; the road on it comes with the highway. What lies beyond the bridge was seen from the junction only. Backs and depths of the houses are estimated."
+    "open": "Night and rain are estimated, no picture shows them. The bridge of NH 66 belongs to the pieces of the flyover (kuntikanfly1). What lies beyond the bridge was seen from the junction only. Backs and depths of the houses are estimated."
    },
    "collected": {
     "humps": "yes",
@@ -190,7 +265,7 @@
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434449,12.8991686],[74.8435665,12.8992319],[74.8436771,12.8992916],[74.8437084,12.8993096]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"kuntikan5-2","width_m":1.5,"height_m":0.28,"paint":"plain","basis_position":"measured","note":"Two rows of worn kerb stones with dry grass and small shrubs between them.","seen":"yes","sources":["sv-bk0550","sv-bk0575"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8437084,12.8993096],[74.8437969,12.8993585],[74.8438982,12.8994181],[74.8440272,12.8994959],[74.8441562,12.8995754]]},"properties":{"layer":"roads","code_id":"kuntikan5-3","name":"Kuntikan Road","kind":"road","surface":"concrete","width_left_m":8.6,"width_right_m":8.6,"line_heights_m":[1.62,1.66,1.68,1.66,1.6],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"slab":true,"verge":1.6},"note":"The junction and the road below the bridge, no divider; seen from the junction only from there on. Heights: whole metres above sea in Street View (42, 42, 43, 43) minus 41, smoothed.","seen":"yes","sources":["sv-bk0575","sv-bk0600"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8437655,12.8994326],[74.8437084,12.8995402],[74.8436126,12.8996477],[74.8435186,12.8997553]]},"properties":{"layer":"roads","code_id":"kuntikan5-west","name":"Road beside NH 66 at Kuntikan","kind":"lane","surface":"asphalt","width_left_m":2.3,"width_right_m":2.3,"line_heights_m":[1.75,2.5,3.15,3.7],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"verge":1.6},"note":"Narrow asphalt with white lines at both edges, west of the bridge; it climbs to the north-west.","seen":"yes","sources":["sv-bk0600","sv-nh0020","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438761,12.8993585],[74.8439406,12.8992681],[74.844018,12.8991614],[74.8441009,12.8990565]]},"properties":{"layer":"roads","code_id":"kuntikan5-east","name":"Road beside NH 66 at Kuntikan","kind":"lane","surface":"asphalt","width_left_m":3.2,"width_right_m":3.2,"line_heights_m":[1.68,1.66,1.6,1.5],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"verge":1.6},"note":"Asphalt with white lines at its edges, leads to the south-east between the bridge and the corner house. Seen from its mouth only.","seen":"yes","sources":["sv-bk0600"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438763,12.8993584],[74.8439437,12.8992659],[74.8440267,12.8991689],[74.8441146,12.899069]]},"properties":{"layer":"roads","code_id":"kuntikan5-east","name":"Road beside NH 66 at Kuntikan","kind":"lane","surface":"asphalt","width_left_m":2.4,"width_right_m":2.4,"line_heights_m":[1.68,1.68,1.78,2],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"verge":1.6},"note":"Asphalt with white lines at its edges, leads to the south-east between the bridge and the corner house. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-bk0600","sv-ka240","sv-ka280"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432477,12.8989969],[74.8432772,12.8989336],[74.843327,12.8988396],[74.8433822,12.8987311]]},"properties":{"layer":"roads","code_id":"kuntikan5-lane","name":"Lane to the south-east beside the kiosk","kind":"lane","surface":"worn","width_left_m":1.7,"width_right_m":1.7,"line_heights_m":[1.12,1.05,0.9,0.7],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","draw":{"verge":0.6},"note":"Seen from its mouth only.","seen":"yes","sources":["sv-bk0525"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432671,12.8991713],[74.8434044,12.8992391]]},"properties":{"layer":"footpaths","kind":"footpath","road":"kuntikan5-1","side":"left","width_m":1.8,"material":"concrete","basis_line":"measured","basis_width":"estimated","note":"Low kerb before the wall, earth and grass on it.","seen":"yes","sources":["sv-bk0525","sv-bk0550"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.843408,12.8992418],[74.8435205,12.8992997]]},"properties":{"layer":"footpaths","kind":"footpath","road":"kuntikan5-2","side":"left","width_m":1.8,"material":"concrete","basis_line":"measured","basis_width":"estimated","note":"Low kerb before the wall, earth on it.","seen":"yes","sources":["sv-bk0550","sv-bk0575"]}},
@@ -200,7 +275,8 @@
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430284,12.8991144],[74.8431703,12.8991939],[74.8431058,12.8993042],[74.8429639,12.8992247],[74.8430284,12.8991144]]]},"properties":{"layer":"buildings","code_id":"ktthreeshops","name":"House of three floors, orange frame with blue glass, four shops below","kind":"building","storeys":3,"ground_floor_height_m":3.9,"floor_height_m":3.5,"height_m":12.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0525","sv-bk0550","sv-bk0500"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8432403,12.8992789],[74.8433214,12.8993241],[74.8432846,12.8993874],[74.8432035,12.8993422],[74.8432403,12.8992789]]]},"properties":{"layer":"buildings","code_id":"ktredsheds","name":"Sheds of dark red sheets behind the wall","kind":"building","storeys":1,"ground_floor_height_m":2.8,"floor_height_m":3.1,"height_m":3.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-bk0525","sv-bk0550"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8431703,12.8994181],[74.8432496,12.8994633],[74.8432016,12.8995447],[74.8431224,12.8994995],[74.8431703,12.8994181]]]},"properties":{"layer":"buildings","code_id":"ktolivehouse","name":"House of two floors behind the plot, brown sunshades","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":7.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-bk0575","sv-bk0550"]}},
-    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8438835,12.8997743],[74.8439941,12.8996532],[74.8441046,12.8997508],[74.8439941,12.8998719],[74.8438835,12.8997743]]]},"properties":{"layer":"buildings","code_id":"ktbrickred","name":"Brick-red house of three floors with white window frames beyond the bridge","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.4,"height_m":12.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Seen under the bridge from the junction only.","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8438254,12.8999045],[74.8439812,12.899749],[74.8440586,12.8998231],[74.8439028,12.8999786],[74.8438254,12.8999045]]]},"properties":{"layer":"buildings","code_id":"ktbrickred","name":"Brick-red block of five floors beside the flyover, windows in white frames, an open terrace under sheets on the roof","kind":"building","storeys":5,"ground_floor_height_m":3.4,"floor_height_m":3.33,"height_m":19.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"note":"Both corners of its front by lines from two and three positions on the flyover. Its ground floor is seen under the bridge only.","seen":"yes","sources":["sv-kd280","sv-kd240","sv-nh0060","sv-bk0600"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8440586,12.8998231],[74.8442235,12.8999813],[74.8441138,12.9000907],[74.8439489,12.8999325],[74.8440586,12.8998231]]]},"properties":{"layer":"buildings","code_id":"ktbeigeblock","name":"Beige block of eight floors with dark grey piers, a hipped roof of orange sheets, a radio mast on it","kind":"building","storeys":8,"ground_floor_height_m":3,"floor_height_m":3.05,"height_m":28.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"note":"The mast by lines from four positions (0.5 m apart), its top 42 m over the ground.","seen":"yes","sources":["sv-kd280","sv-kd240","sv-nh0100"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8431924,12.8991831],[74.8432219,12.8992003]]},"properties":{"layer":"walls","kind":"gate","height_m":1.9,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#8a7a55","leaf":"bars","post":"#cdbb92","pillars_m":2.1},"note":"Cream gate of bars between cream posts, a board on a frame beside it","seen":"yes","sources":["sv-bk0525","sv-bk0550"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432238,12.8992012],[74.8433085,12.8992464],[74.8433878,12.8992843]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#a5967c"},"note":"Cream wall, stained, a faded blue advert painted on it","seen":"yes","sources":["sv-bk0525","sv-bk0550"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433896,12.8992852],[74.8434412,12.8993096]]},"properties":{"layer":"walls","kind":"fence","height_m":1.9,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#7f93a8"},"note":"Sheets, yellow then faded blue, before the plot","seen":"yes","sources":["sv-bk0575"]}},
@@ -215,18 +291,6 @@
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8437268,12.8991415],[74.8436992,12.899127]]},"properties":{"layer":"walls","kind":"wall","height_m":1,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d5d2c9"},"note":"Low white wall and post at the garden of the white house","seen":"yes","sources":["sv-bk0575"]}},
     {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8431501,12.8988974],[74.8431777,12.8988649]]},"properties":{"layer":"walls","kind":"gate","height_m":3.2,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#b08636","leaf":"bars","pillars_m":0},"note":"Tall open gate of yellow rusty steel at the mouth of the side road, one leaf","seen":"yes","sources":["sv-bk0500"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8432496,12.8987094],[74.843303,12.8986859],[74.8433233,12.8987293],[74.8432698,12.8987528],[74.8432496,12.8987094]]]},"properties":{"layer":"buildings","code_id":"ktredroof","name":"Low blue and white shed under red sheets behind the side road","kind":"building","storeys":1,"ground_floor_height_m":2.5,"floor_height_m":3.1,"height_m":3.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"note":"Seen between trees from the main road, place and size estimated.","seen":"yes","sources":["sv-bk0500"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435721,12.8997888],[74.8436015,12.899815]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8436319,12.8998421],[74.8436624,12.8998683]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8436955,12.8996541],[74.843725,12.8996812]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8437554,12.8997074],[74.8437858,12.8997345]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438181,12.8995203],[74.8438485,12.8995465]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"measured","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8438789,12.8995736],[74.8439084,12.8995998]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8440217,12.8992988],[74.8440521,12.899325]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"measured","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8440816,12.8993512],[74.844112,12.8993784]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8441452,12.8991641],[74.8441756,12.8991903]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8442051,12.8992174],[74.8442355,12.8992437]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8442686,12.8990294],[74.8442981,12.8990565]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
-    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8443285,12.8990827],[74.8443589,12.8991099]]},"properties":{"layer":"walls","kind":"wall","height_m":6.6,"thickness_m":1.3,"material":"concrete","basis_position":"estimated","basis_height":"measured","note":"Pier under the bridge of NH 66, a hammerhead on it","seen":"yes","sources":["sv-bk0600","sv-nh0060"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429916,12.89908],[74.8430413,12.899071],[74.8431887,12.8991343],[74.8432496,12.8991686],[74.8432219,12.8991976],[74.8431703,12.8991903],[74.8430284,12.8991108],[74.8429916,12.89908]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Red paving before the shops, dusty concrete at its edge","seen":"yes","sources":["sv-bk0525","sv-bk0500"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8432514,12.8991668],[74.8433915,12.8992337],[74.8435665,12.8993151],[74.8436679,12.8993693],[74.8436789,12.8994308],[74.84362,12.899391],[74.8433859,12.8992807],[74.8432256,12.8991976],[74.8432514,12.8991668]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Edge of earth before the walls; plastic chairs and tubs are sold here","seen":"yes","sources":["sv-bk0550","sv-bk0575"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8433048,12.8989842],[74.8434375,12.8990439],[74.8435813,12.899118],[74.8437066,12.8991524],[74.8437637,12.8991614],[74.8438522,12.8992102],[74.8438485,12.8992699],[74.8437692,12.899259],[74.8436771,12.8992066],[74.8435665,12.8991487],[74.8434375,12.89908],[74.8432993,12.8990186],[74.8433048,12.8989842]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","note":"Strip of red earth under the trees: cars, autorickshaws, scooters","seen":"yes","sources":["sv-bk0550","sv-bk0575","sv-bk0600","sv-bk0525"]}},

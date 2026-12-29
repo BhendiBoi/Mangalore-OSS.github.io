@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrpeach.events",
+  "real_place": true,
+  "building": "gfrpeach",
+  "kind": "office",
+  "words": {
+    "en": "GINGER TANGO",
+    "s": "ENTERTAINMENT'S"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DVMua2l9O3CqlSeUmmZ3sA&viewpoint=12.8856553,74.8487856&heading=337"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "svcanteen.canteen",
+  "real_place": true,
+  "building": "svcanteen",
+  "kind": "food",
+  "words": {
+    "en": "SHREE CHAMUNDESHWARI CANTEEN"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hR0YKu3zExl2tm7KHvVY5g&heading=75"
+  }
+}

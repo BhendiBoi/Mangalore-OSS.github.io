@@ -1,6 +1,25 @@
 // NH 66 at Kulai, Gokula Nagara, 500 to 1000 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, lane, EARTH, DUST, GREEN, DRY, CEMENT } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  gnsilk1: words('gnsilk.silks-and-sarees', { en: 'SILKS AND SAREES' }),
+  gndrive1: words('gndrive.drive-in', { en: 'DRIVE IN' }),
+  gndrive2: words('gndrive.restaurant', { en: 'RESTAURANT' }),
+  gnfour1: words('gnfour.tiles-and-bathware', { en: 'TILES AND BATHWARE' }),
+  gnfour2: words('gnfour.bank', { en: 'BANK' }),
+  gnfourb1: words('gnfourb.bank', { en: 'BANK' }),
+  gnpost1: words('gnpost.automobiles', { en: 'AUTOMOBILES' }),
+  gnpost2: words('gnpost.building', { en: 'BUILDING' }),
+  gnbhav1: words('gnbhav.digital-prints', { en: 'DIGITAL PRINTS' }),
+  gnwine1: words('gnwine.wines', { en: 'WINES' }),
+  gnglass1: words('gnglass.interiors', { en: 'INTERIORS' }),
+  gnglass2: words('gnglass.tower', { en: 'TOWER' }),
+  gnyel1: words('gnyel.finance', { en: 'FINANCE' }),
+  gnpan1: words('gnpan.traders', { en: 'TRADERS' }),
+  gntyre1: words('gntyre.tyres', { en: 'TYRES' }),
+};
 
 const marks = [
   // both carriageways, their edges of red earth, the divider
@@ -99,21 +118,21 @@ const tufts = [
   [896, 908, 10.4, 16, 60],
 ];
 const signs = {
-  gnsilk: [{'x': 1, 'y': 8.4, 'w': 8, 'h': 1.4, 't': 'SILKS AND SAREES', 'bg': '#d9d4ca', 'fg': '#b5242e'}, {'x': 0.6, 'y': 5.6, 'w': 11.6, 'h': 2.2, 't': 'A COMPLETE FAMILY SHOWROOM', 'bg': '#b52a3a', 'fg': '#f6e6c0'}, {'x': 7.4, 'y': 10.6, 'w': 5.4, 'h': 2.2, 't': 'WEDDING', 'bg': '#4a2430', 'fg': '#e6c86a'}],
-  gndrive: [{'x': 0.4, 'y': 4.9, 'w': 5, 'h': 6, 't': 'DRIVE IN', 'bg': '#dcd9d0', 'fg': '#5f8a9e'}, {'x': 5.6, 'y': 4.9, 'w': 11.4, 'h': 6, 't': 'RESTAURANT', 'bg': '#2f86b8', 'fg': '#f2f0e6'}],
+  gnsilk: [{'x': 1, 'y': 8.4, 'w': 8, 'h': 1.4, 't': NAMES.gnsilk1.en, 'bg': '#d9d4ca', 'fg': '#b5242e'}, {'x': 0.6, 'y': 5.6, 'w': 11.6, 'h': 2.2, 't': 'A COMPLETE FAMILY SHOWROOM', 'bg': '#b52a3a', 'fg': '#f6e6c0'}, {'x': 7.4, 'y': 10.6, 'w': 5.4, 'h': 2.2, 't': 'WEDDING', 'bg': '#4a2430', 'fg': '#e6c86a'}],
+  gndrive: [{'x': 0.4, 'y': 4.9, 'w': 5, 'h': 6, 't': NAMES.gndrive1.en, 'bg': '#dcd9d0', 'fg': '#5f8a9e'}, {'x': 5.6, 'y': 4.9, 'w': 11.4, 'h': 6, 't': NAMES.gndrive2.en, 'bg': '#2f86b8', 'fg': '#f2f0e6'}],
   gntile: [{'x': 1, 'y': 1.9, 'w': 4.6, 'h': 1, 't': 'TRANSPORT', 'bg': '#23262a', 'fg': '#e6e4da'}],
-  gnfour: [{'x': 0.4, 'y': 4.2, 'w': 14.6, 'h': 4, 't': 'TILES AND BATHWARE', 'bg': '#d9d8d4', 'fg': '#26282b'}, {'x': 15.4, 'y': 5, 'w': 2.8, 'h': 1.4, 't': 'BANK', 'bg': '#2f7ab8', 'fg': '#f2f0e6'}],
-  gnfourb: [{'x': 3, 'y': 5.4, 'w': 5, 'h': 1.5, 't': 'BANK', 'bg': '#2f7ab8', 'fg': '#f2f0e6'}],
-  gnpost: [{'x': 0.6, 'y': 4, 'w': 3, 'h': 1, 't': 'TRANSPORT', 'bg': '#c22a2c', 'fg': '#f2f0e6'}, {'x': 7.6, 'y': 7.6, 'w': 3.2, 'h': 0.7, 't': 'UPSTAIRS', 'bg': '#2b2b2d', 'fg': '#e6e4da'}],
+  gnfour: [{'x': 0.4, 'y': 4.2, 'w': 14.6, 'h': 4, 't': NAMES.gnfour1.en, 'bg': '#d9d8d4', 'fg': '#26282b'}, {'x': 15.4, 'y': 5, 'w': 2.8, 'h': 1.4, 't': NAMES.gnfour2.en, 'bg': '#2f7ab8', 'fg': '#f2f0e6'}],
+  gnfourb: [{'x': 3, 'y': 5.4, 'w': 5, 'h': 1.5, 't': NAMES.gnfourb1.en, 'bg': '#2f7ab8', 'fg': '#f2f0e6'}],
+  gnpost: [{'x': 0.6, 'y': 4, 'w': 3, 'h': 1, 't': NAMES.gnpost1.en, 'bg': '#c22a2c', 'fg': '#f2f0e6'}, {'x': 7.6, 'y': 7.6, 'w': 3.2, 'h': 0.7, 't': NAMES.gnpost2.en, 'bg': '#2b2b2d', 'fg': '#e6e4da'}],
   gnbus: [{'x': 3, 'y': 2.3, 'w': 4.4, 'h': 0.6, 't': 'BUS STOP', 'bg': '#dfe6ea', 'fg': '#2f6a9a'}],
   gncoop: [{'x': 3, 'y': 7.2, 'w': 8.6, 'h': 0.9, 't': 'CO-OPERATIVE SOCIETY', 'bg': '#2f4f9e', 'fg': '#f2f0e6'}, {'x': 4, 'y': 8.3, 'w': 6, 'h': 0.8, 't': 'ಸಹಕಾರ ಸಂಘ', 'bg': '#e6e4da', 'fg': '#b5242e'}],
-  gnbhav: [{'x': 3, 'y': 7, 'w': 5, 'h': 1.4, 't': 'SHOP FOR RENT', 'bg': '#c9d06a', 'fg': '#b5242e'}, {'x': 9.4, 'y': 9.4, 'w': 4, 'h': 1.8, 't': '11', 'bg': '#a9b84a', 'fg': '#3a4a2a'}],
-  gnwine: [{'x': 0.4, 'y': 4.1, 'w': 11.4, 'h': 1.3, 't': 'COOL DRINKS', 'bg': '#7a1f24', 'fg': '#f2e6d0'}],
-  gnglass: [{'x': 6.2, 'y': 6.6, 'w': 3.4, 'h': 3, 't': 'INTERIORS', 'bg': '#cfe0e6', 'fg': '#b5242e'}, {'x': 5, 'y': 11.4, 'w': 5.6, 'h': 1, 't': 'TOWER', 'bg': '#8fa9ac', 'fg': '#e9ecea'}],
-  gnyel: [{'x': 2, 'y': 7.5, 'w': 6.6, 'h': 1, 't': 'LODGE', 'bg': '#b5242e', 'fg': '#f2f0e6'}, {'x': 9.6, 'y': 4.2, 'w': 4, 'h': 1.1, 't': 'BUILD', 'bg': '#d9d4ca', 'fg': '#b5242e'}],
-  gnbig: [{'x': 2, 'y': 5.6, 'w': 6, 'h': 1.4, 't': 'BUILDPRO', 'bg': '#d9d6cc', 'fg': '#a5302a'}],
-  gnpan: [{'x': 0.3, 'y': 2.9, 'w': 17.4, 'h': 1, 't': 'TRADERS', 'bg': '#4a3a36', 'fg': '#d9b04a'}, {'x': 1, 'y': 4.3, 'w': 5, 'h': 0.8, 't': 'PLYWOOD', 'bg': '#3a4a6a', 'fg': '#f2f0e6'}, {'x': 6.4, 'y': 4.3, 'w': 5, 'h': 0.8, 't': 'LAMINATES', 'bg': '#3a4a6a', 'fg': '#f2f0e6'}, {'x': 9, 'y': 5.2, 'w': 7.6, 'h': 1.7, 't': 'PLY', 'bg': '#d9c23a', 'fg': '#2f6a3a'}],
-  gntyre: [{'x': 1, 'y': 4.5, 'w': 8.4, 'h': 1.1, 't': 'TYRES', 'bg': '#c22a34', 'fg': '#f2f0e6'}, {'x': 9.6, 'y': 4.5, 'w': 5, 'h': 1.1, 't': 'EXCLUSIVE', 'bg': '#e6e4da', 'fg': '#26282b'}],
+  gnbhav: [{'x': 3, 'y': 7, 'w': 5, 'h': 1.4, 't': NAMES.gnbhav1.en, 'bg': '#c9d06a', 'fg': '#b5242e'}, {'x': 9.4, 'y': 9.4, 'w': 4, 'h': 1.8, 't': '11', 'bg': '#a9b84a', 'fg': '#3a4a2a'}],
+  gnwine: [{'x': 0.4, 'y': 4.1, 'w': 11.4, 'h': 1.3, 't': NAMES.gnwine1.en, 'bg': '#7a1f24', 'fg': '#f2e6d0'}],
+  gnglass: [{'x': 6.2, 'y': 6.6, 'w': 3.4, 'h': 3, 't': NAMES.gnglass1.en, 'bg': '#cfe0e6', 'fg': '#b5242e'}, {'x': 5, 'y': 11.4, 'w': 5.6, 'h': 1, 't': NAMES.gnglass2.en, 'bg': '#8fa9ac', 'fg': '#e9ecea'}],
+  gnyel: [{'x': 2, 'y': 7.5, 'w': 6.6, 'h': 1, 't': NAMES.gnyel1.en, 'bg': '#b5242e', 'fg': '#f2f0e6'}, {'x': 9.6, 'y': 4.2, 'w': 4, 'h': 1.1, 't': 'BUILD', 'bg': '#d9d4ca', 'fg': '#b5242e'}],
+  gnbig: [{'x': 2, 'y': 5.6, 'w': 6, 'h': 1.4, 't': 'BUILDING GOODS', 'bg': '#d9d6cc', 'fg': '#a5302a'}],
+  gnpan: [{'x': 0.3, 'y': 2.9, 'w': 17.4, 'h': 1, 't': NAMES.gnpan1.en, 'bg': '#4a3a36', 'fg': '#d9b04a'}, {'x': 1, 'y': 4.3, 'w': 5, 'h': 0.8, 't': 'PLYWOOD', 'bg': '#3a4a6a', 'fg': '#f2f0e6'}, {'x': 6.4, 'y': 4.3, 'w': 5, 'h': 0.8, 't': 'LAMINATES', 'bg': '#3a4a6a', 'fg': '#f2f0e6'}, {'x': 9, 'y': 5.2, 'w': 7.6, 'h': 1.7, 't': 'PLY', 'bg': '#d9c23a', 'fg': '#2f6a3a'}],
+  gntyre: [{'x': 1, 'y': 4.5, 'w': 8.4, 'h': 1.1, 't': 'TYRES', 'bg': '#c22a34', 'fg': '#f2f0e6'}, {'x': 9.6, 'y': 4.5, 'w': 5, 'h': 1.1, 't': NAMES.gntyre1.en, 'bg': '#e6e4da', 'fg': '#26282b'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 500, to: 1000, seed: 9111 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, tufts, signs });

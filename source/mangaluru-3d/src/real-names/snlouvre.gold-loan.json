@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snlouvre.gold-loan",
+  "real_place": true,
+  "building": "snlouvre",
+  "kind": "bank",
+  "words": {
+    "en": "SUPRA PACIFIC"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZAwFst4kumm5fzXTP6NENg&heading=276"
+  }
+}

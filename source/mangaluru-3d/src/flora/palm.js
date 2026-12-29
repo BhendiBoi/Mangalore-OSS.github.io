@@ -4,6 +4,7 @@ import { trunk } from './trunks.js';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { place } from '../reveal.js';
+import { fanCrown } from './radial.js';
 import { PALMS } from './species.js';
 
 /** A row of random numbers that belongs to one plant. */
@@ -54,6 +55,11 @@ export function palmBed(kit) {
     const m1 = foot.clone().lerp(head, 0.35), m2 = foot.clone().lerp(head, 0.7), wob = H * 0.006; m1.x += lean[0] * 0.14 + R.r(-wob, wob); m1.z -= lean[1] * 0.14 + R.r(-wob, wob); m2.x += lean[0] * 0.1 + R.r(-wob, wob); m2.z -= lean[1] * 0.1 + R.r(-wob, wob);
     if (H > 0.3) { if (T.rings) { const gap = R.r(...T.gap), pts = [foot, m1, m2, head]; stem(pts, (t, s) => k * (T.top + (T.r - T.top) * (1 - t) + (T.foot - T.r) * Math.exp(-s / T.rise)), (t) => (t > 0.72 ? '#8d9c70' : tone), 7, 0.8); const K = new THREE.CatmullRomCurve3(pts); for (let s = 0.4; s < H - 0.2; s += gap * R.r(0.8, 1.2) * (1.15 - 0.45 * s / H)) { const t = s / H, a = K.getPointAt(Math.min(1, t)), r = k * (T.top + (T.r - T.top) * (1 - t)) + 0.0035, u = V(a.x, a.y + 0.028, a.z); stem([a, u], () => r, () => T.rings, 7, 1); } }
       else stem([foot, m1, m2, head], (t, s) => k * (T.top + (T.r - T.top) * (1 - t) ** 0.7 + (T.foot - T.r) * Math.exp(-s / T.rise)), (t) => (t > 0.93 ? '#a8987c' : tone), H > 4 ? 9 : 6, 0.7); }
+    if (S.form === 'fan') {
+      kit.frame();
+      fanCrown(kit, S, R, head.toArray(), len, count);
+      return;
+    }
     let top = head; if (sh && H > 1.5) { top = V(head.x, head.y + sh.L * small, head.z); stem([head.clone().setY(head.y - 0.05), V(head.x, head.y + sh.L * small * 0.5, head.z), top], (t) => sh.r * k * (1.12 - 0.5 * t), () => sh.tone, 8, 0.3); }
     if (S.fibre && !plain) stem([V(top.x, top.y - 0.5, top.z), V(top.x, top.y - 0.1, top.z), V(top.x, top.y + 0.35, top.z)], (t) => 0.13 + 0.09 * Math.sin(t * 2.6), (t) => (t < 0.45 ? S.fibre : '#a08a4a'), 8, 0.3);
     const dead = plain ? 0 : R.int(...S.dead), spin = R.r(0, 6.283), lush = R.r(0.88, 1.12), droop = R.r(-0.08, 0.14);

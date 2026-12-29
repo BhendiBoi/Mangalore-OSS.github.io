@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "bkkuk.enterprises",
+  "real_place": true,
+  "building": "bkkuk",
+  "kind": "shop",
+  "words": {
+    "en": "KUKKADY ENTERPRISES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5qke2CU_T5S6V_dSj7wmfQ&heading=213"
+  }
+}
