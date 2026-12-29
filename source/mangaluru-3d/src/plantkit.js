@@ -34,7 +34,7 @@ export function plantKit(scene, M, height, hold = false) {
     });
     I.computeBoundingSphere(); I.userData.leaves = list.length; scene.add(place(I, layer, { alpha: true })); return I;
   }
-  const inCrown = (b, bias = 0.62) => { const d = new THREE.Vector3(rr(-1, 1), rr(-0.75, 1), rr(-1, 1)).normalize(), k = rnd() < 0.12 ? rr(1, 1.2) : Math.pow(rnd(), 0.33) * (1 - bias) + bias; return { d, p: new THREE.Vector3(b[0] + d.x * b[3] * k, b[1] + d.y * b[4] * k, b[2] + d.z * b[3] * k), k }; };
+  const inCrown = (b, bias = 0.62, out = 1.2) => { const d = new THREE.Vector3(rr(-1, 1), rr(-0.75, 1), rr(-1, 1)).normalize(), k = rnd() < 0.12 ? rr(1, out) : Math.pow(rnd(), 0.33) * (1 - bias) + bias; return { d, p: new THREE.Vector3(b[0] + d.x * b[3] * k, b[1] + d.y * b[4] * k, b[2] + d.z * b[3] * k), k }; };
   /** crown: list of lobes [e, h, n, radius, half height] in world metres */
   function tree(e, n, o2) {
     const h0 = height(e, n) - 0.2, lobes = o2.crown.map(([a, h, b, r, v]) => [e + a, h0 + h, -(n + b), r, v ?? r * 0.75]), list = [];
@@ -47,7 +47,7 @@ export function plantKit(scene, M, height, hold = false) {
       const br = o2.branch ?? Math.min(0.42, o2.r * 0.46); wood.tube('bark', [top, m, ctr], br, o2.bark || '#e2d4c2', 7, br * 0.35);
       for (let i = 0; i < (o2.twigs ?? 6); i++) { const t = inCrown(b, 0.75).p, s = m.clone().lerp(ctr, rr(0.1, 1)), w = s.clone().lerp(t, 0.55); w.y += rr(-0.2, 0.5); wood.tube('bark', [s, w, t], Math.min(0.12, br * 0.34), o2.bark || '#e2d4c2', 5, 0.015); }
       const count = Math.round(o2.density * b[3] * (b[3] + b[4]) * 2.2);
-      for (let i = 0; i < count; i++) { const { d, p, k } = inCrown(b); const n2 = d.clone().multiplyScalar(0.8).addScaledVector(up, 0.35).normalize(); list.push({ x: p.x, y: p.y, z: p.z, n: n2, s: o2.size * rr(0.7, 1.25), c: (0.5 + 0.55 * k * (0.6 + 0.4 * (d.y * 0.5 + 0.5))) * (o2.tone || 1) }); }
+      for (let i = 0; i < count; i++) { const { d, p, k } = inCrown(b, 0.62, o2.out /* how far single leaves stand out of the crown; small leaves need less than 1.2 */); const n2 = d.clone().multiplyScalar(0.8).addScaledVector(up, 0.35).normalize(); list.push({ x: p.x, y: p.y, z: p.z, n: n2, s: o2.size * rr(0.7, 1.25), c: (0.5 + 0.55 * k * (0.6 + 0.4 * (d.y * 0.5 + 0.5))) * (o2.tone || 1) }); }
     }
     cards(o2.leaf, list); return { lobes, h0 };
   }

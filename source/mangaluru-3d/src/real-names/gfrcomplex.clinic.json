@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrcomplex.clinic",
+  "real_place": true,
+  "building": "gfrcomplex",
+  "kind": "shop",
+  "words": {
+    "en": "HEALTH FIRST"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yc30OZmgMNQWv836PcjOcA&viewpoint=12.8853882,74.8482382&heading=215"
+  }
+}

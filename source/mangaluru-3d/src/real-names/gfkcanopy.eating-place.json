@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfkcanopy.eating-place",
+  "real_place": true,
+  "building": "gfkcanopy",
+  "kind": "food",
+  "words": {
+    "en": "VRINDAVAN"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wj2xAVjggDVkztj4K08HHw&viewpoint=12.8896717,74.8523927&heading=330"
+  }
+}

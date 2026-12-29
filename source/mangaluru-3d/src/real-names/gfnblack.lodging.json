@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfnblack.lodging",
+  "real_place": true,
+  "building": "gfnblack",
+  "kind": "lodging",
+  "words": {
+    "en": "DOLPHIN"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GqP8OTZcJnEUfMj3R9eaFQ&viewpoint=12.888202,74.8509949&heading=345"
+  }
+}
