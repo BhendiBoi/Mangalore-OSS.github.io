@@ -1,0 +1,4 @@
+[
+  {"id":"bridgeroad-1","kind":"no-footpath","what":"South side of the first half: one walks on the dust between the asphalt and the walls","lon":74.8494922,"lat":12.8739939,"to":[74.8498618,12.8738847],"length_m":42,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=5hY9_0zsPAoCUwW7Ta-Q5Q&heading=105&pitch=0&fov=90","basis_position":"estimated"},
+  {"id":"bridgeroad-2","kind":"no-footpath","what":"South side of the second half","lon":74.8498618,"lat":12.8738847,"to":[74.8502407,12.8737873],"length_m":43,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=h8A3N6S0_lCSy1sLncaTHw&heading=105&pitch=0&fov=90","basis_position":"estimated"}
+]

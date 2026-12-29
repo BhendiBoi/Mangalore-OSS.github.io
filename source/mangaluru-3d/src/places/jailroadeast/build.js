@@ -68,12 +68,12 @@ function north(k, S, P) {
   spot(k, -2.4, 389.3, 100, () => { k.box('plaster', 0, 0, -0.12, 3.6, 1.9, 0.22, '#e6e4dd'); k.box('paint', 0.25, 0.4, 0.105, 3.1, 1.05, 0.012, '#f0eee8'); /* a board of a place of prayer: left blank, its words are neither copied nor made up */ });
   // roundabout: painted kerb, earth, low plants
   { const O = (r0, r1) => Array.from({ length: 21 }, (_, i) => [19.2 + Math.cos(i * Math.PI / 10) * r0, 391.8 + Math.sin(i * Math.PI / 10) * r1]), a = O(2.3, 3.7), c = O(0.1, 0.1); kerb(k, a, { h: 0.24, len: 0.6, colors: ['#26261f', '#c99f33'] }); paving(k, 'conc', a, c, 0.18, '#7a6142', 0, 0.8); hedge(P, O(1.5, 2.7), 1.5, [0.22, 0.42], 1.15, ['broad', 'flower', 'fine'], 0.3); }
-  // raised corner under the great tree
-  { const C = [road(156.6, 6.65), [15.4, 380], [16.6, 381.7], [18.6, 382.7], [21.6, 381.6], [25, 379.4], [30, 377.2], [36, 375.6]], B = [[14.6, 374.9], [15.6, 376.2], [17, 375.8], [18.6, 375.2], [21.6, 374.8], [25, 374.4], [30, 374.2], [36, 374]]; kerb(k, C, { h: 0.17, colors: ['#26261f', '#c99f33'] }); paving(k, 'paver', C, B, 0.14, '#8a5b4e', 0, 1); }
+  // raised corner under the great tree, round into the north arm of Karangalpady Cross Road
+  { const C = [road(156.6, 6.65), [15.4, 380], [16.6, 381.7], [18.6, 382.7], [20.8, 381.6], [22.2, 379.6], [24.3, 373.7], [26.6, 368], [29, 362.3], [31.7, 356.7]], B = [[14.6, 374.9], [15.6, 376.2], [17, 375.8], [18.6, 375.2], [19.6, 374.8], [20.4, 373.8], [21.6, 372], [24, 366.6], [26.5, 361.1], [29.2, 355.4]]; kerb(k, C, { h: 0.17, colors: ['#26261f', '#c99f33'] }); paving(k, 'paver', C, B, 0.14, '#8a5b4e', 0, 1); }
   // the grey wall with its cream piers, the letter box
   for (const [e, n] of [[1.4, 399.4], [3.2, 402.5], [5, 405.6], [7.6, 413], [8.4, 423.4]]) spot(k, e, n, 110, () => { k.box('plaster', -0.28, -0.2, -0.28, 0.56, 2.45, 0.56, '#d8cba0'); k.box('plaster', -0.33, 2.2, -0.33, 0.66, 0.1, 0.66, '#b7a678'); }); spot(k, 2.6, 400.9, 120, () => { k.box('paint', -0.22, 0.95, 0.02, 0.44, 0.62, 0.26, '#b3271f'); k.box('dark', -0.15, 1.4, 0.285, 0.3, 0.05, 0.01, '#1a1a1a'); });
   spot(k, 24.4, 379, 290, () => { k.tube('metal', [[0, 0, 0], [0, 2.7, 0]], 0.03, '#a0a3a1', 6); word(S, k, -0.35, 1.8, 0.14, 0.7, 0.8, 'EVENTS', { bg: '#d7a63a', fg: '#7a2420' }); });
-  for (const [e, n] of [[18.2, 374.6], [24, 373.6], [29.6, 373]]) spot(k, e, n, 0, () => k.box('laterite', -2.7, -0.2, -0.2, 5.4, 1.35, 0.34, pick(['#8f8574', '#857a69'])));
+  for (const [e, n] of [[18.2, 374.6]]) spot(k, e, n, 0, () => k.box('laterite', -2.7, -0.2, -0.2, 5.4, 1.35, 0.34, pick(['#8f8574', '#857a69'])));
 }
 
 /** Low white building with a tiled roof: a dark notice board, two windows, a door. */
