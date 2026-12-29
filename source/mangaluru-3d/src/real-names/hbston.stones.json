@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbston.stones",
+  "real_place": true,
+  "building": "hbston",
+  "kind": "shop",
+  "words": {
+    "en": "VISHISHT STONES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7Xc02JUohC2gDwrRV2sIFg&heading=106"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sklong.beauty-salon",
+  "real_place": true,
+  "building": "sklong",
+  "kind": "shop",
+  "words": {
+    "en": "AARTHI GLOW"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=f2rzAoIItQl_jFOVt4kh5A&heading=283"
+  }
+}

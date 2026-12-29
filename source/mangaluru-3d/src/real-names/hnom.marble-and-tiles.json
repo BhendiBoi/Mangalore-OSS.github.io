@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnom.marble-and-tiles",
+  "real_place": true,
+  "building": "hnom",
+  "kind": "shop",
+  "words": {
+    "en": "OM MARBLES",
+    "kn": "ಓಂ ಮಾರ್ಬಲ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Dv05vv4_iGhuu-kHuxNLMw&heading=68"
+  }
+}

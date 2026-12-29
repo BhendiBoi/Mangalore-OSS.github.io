@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "rpflatb.bank",
+  "real_place": true,
+  "building": "rpflatb",
+  "kind": "bank",
+  "words": {
+    "en": "PUNJAB NATIONAL BANK  SURATHKAL BRANCH"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=44xtBJv-mM4vi6f3hl_YlA&heading=246"
+  }
+}

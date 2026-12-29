@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skbands.jewellers",
+  "real_place": true,
+  "building": "skbands",
+  "kind": "shop",
+  "words": {
+    "en": "SHREE DURGA JEWELLERS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=piZx5WzGEfNOAc8AV2NtzA&heading=270"
+  }
+}

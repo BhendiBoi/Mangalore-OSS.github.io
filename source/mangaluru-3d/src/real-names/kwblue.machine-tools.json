@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwblue.machine-tools",
+  "real_place": true,
+  "building": "kwblue",
+  "kind": "shop",
+  "words": {
+    "en": "KARINJA MACHINE TOOLS",
+    "kn": "ಕಾರಿಂಜ ಮಶಿನ್ ಟೂಲ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZwrWvvOtbosvQbGPiYyhCA&heading=265"
+  }
+}

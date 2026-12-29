@@ -1,14 +1,21 @@
 // NH 66 at Kottara Chowki: buildings that have a model of their own. All other houses are drawn by the general builder from place.json and street.js. Tools: ../nhsouth/kit.js.
 import { barricades, barrier, hall, heaps, lattice, piles, spot, stalls } from '../nhsouth/kit.js';
-import { on, word } from '../../route/parts.js';
+import { on } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { hexa } from '../../route/shape.js';
 import { span } from '../nhsouth/span.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  kovsk1: words('kovsk.motorcycles', { en: 'MOTORCYCLES' }),
+  kovsk2: words('kovsk.towers', { en: 'TOWERS' }),
+};
 
 /** Front with six floors in grey and white: white frames that lean, blue glass, a dark and a green showroom below. */
-const slantfront = (k, S, b, g) => { const h = b.map.height_m, L = on(k, b.p[0], b.p[1], g), T = b.t || 24, W = '#e2e4e4', G = '#7f8a92', B = '#3f7fae'; k.box('conc', 0, -0.4, -T, L, h, T - 0.3, G); k.box('glass', 0.8, 0.4, -0.32, L * 0.42, 4, 0.12, '#1c2226'); k.box('paint', 0.8, 4, -0.2, L * 0.42, 1.1, 0.2, '#24272b'); word(S, k, 2, 4.1, 0.02, 10, 0.9, 'MOTORCYCLES', { unlit: true, bg: '#24272b', bg2: '#24272b', fg: '#e2e2de' }); k.box('glass', L * 0.6, 0.4, -0.32, L * 0.34, 3.2, 0.12, '#2a3a2a'); k.box('paint', L * 0.6, 3.6, -0.2, L * 0.34, 1.2, 0.24, '#a5c03a'); word(S, k, L * 0.66, 3.7, 0.06, 9, 1, 'BATTERIES', { unlit: true, bg: '#a5c03a', bg2: '#a5c03a', fg: '#1f2a1f' }); k.box('conc', L * 0.44, 4.6, -0.3, L * 0.15, 0.4, 3, W);
+const slantfront = (k, S, b, g) => { const h = b.map.height_m, L = on(k, b.p[0], b.p[1], g), T = b.t || 24, W = '#e2e4e4', G = '#7f8a92', B = '#3f7fae'; k.box('conc', 0, -0.4, -T, L, h, T - 0.3, G); k.box('glass', 0.8, 0.4, -0.32, L * 0.42, 4, 0.12, '#1c2226'); k.box('paint', 0.8, 4, -0.2, L * 0.42, 1.1, 0.2, '#24272b'); word(S, k, 2, 4.1, 0.02, 10, 0.9, NAMES.kovsk1.en, { unlit: true, bg: '#24272b', bg2: '#24272b', fg: '#e2e2de' }); k.box('glass', L * 0.6, 0.4, -0.32, L * 0.34, 3.2, 0.12, '#2a3a2a'); k.box('paint', L * 0.6, 3.6, -0.2, L * 0.34, 1.2, 0.24, '#a5c03a'); word(S, k, L * 0.66, 3.7, 0.06, 9, 1, 'BATTERIES', { unlit: true, bg: '#a5c03a', bg2: '#a5c03a', fg: '#1f2a1f' }); k.box('conc', L * 0.44, 4.6, -0.3, L * 0.15, 0.4, 3, W);
   for (let f = 0; f < 4; f++) { const y = 6.2 + f * 3.4, q = f * 0.7; for (const [x, w] of f < 3 ? [[0.8, 5.4], [6.8, 5.4], [13, 5 + q], [20 + q, 5.6], [26, 3], [31.4, 5.4 + q]] : [[0.8, 11.6], [13, 12], [26, 3], [31.4, 9], [42, 9.4]]) { k.box('glass', x, y, -0.3, w, 2.2, 0.1, f < 3 ? B : '#26323c'); for (let i = 0; i <= w; i += 1.35) k.box('paint', x + i, y, -0.22, 0.05, 2.2, 0.05, '#2a4a60'); } }
   k.box('glass', L - 11.6, 5.9, -0.28, 10.8, 6.4, 0.12, B); for (let i = 0; i < 9; i++) k.box('paint', L - 11.6 + i * 1.35, 5.9, -0.18, 0.05, 6.4, 0.05, '#2a4a60'); for (const y of [5.4, h - 5, h - 1]) k.box('conc', -0.3, y, -0.4, L + 0.6, 0.6, 0.9, W); for (const x of [0, 6.2, 12.4]) k.box('conc', x, 5.4, -0.3, 0.5, h - 10, 0.5, W); for (const y of [9, 12.4]) k.box('conc', 18, y, -0.2, 13, 0.7, 0.7, W); k.box('conc', 30.4, 9, -0.2, 0.7, 4, 0.7, W);
-  const lean = (x0, x1, y0, y1) => { const q = (x, y) => [[x - 0.5, y, 0.4], [x + 0.5, y, 0.4], [x + 0.5, y, -0.3], [x - 0.5, y, -0.3]]; hexa(k, 'conc', q(x0, y0), q(x1, y1), W); }; lean(36.6, 39.4, 5.6, h - 4.6); lean(17, 19.6, 5.6, h - 4.6); word(S, k, L - 7, h - 8, -0.24, 5, 1.6, 'TOWERS', { unlit: true, bg: G, bg2: G, fg: '#e6e8e8' }); };
+  const lean = (x0, x1, y0, y1) => { const q = (x, y) => [[x - 0.5, y, 0.4], [x + 0.5, y, 0.4], [x + 0.5, y, -0.3], [x - 0.5, y, -0.3]]; hexa(k, 'conc', q(x0, y0), q(x1, y1), W); }; lean(36.6, 39.4, 5.6, h - 4.6); lean(17, 19.6, 5.6, h - 4.6); word(S, k, L - 7, h - 8, -0.24, 5, 1.6, NAMES.kovsk2.en, { unlit: true, bg: G, bg2: G, fg: '#e6e8e8' }); };
 /** Bus stop: a roof on posts, yellow boards along it, a round sign on top, a bench. */
 const busstop = (k, S, s, t) => spot(k, s, t, () => { for (const x of [-4.4, 0, 4.2]) k.box('metal', x, 0, -1.6, 0.14, 3, 0.14, '#3a3c40'); k.box('sheet', -4.8, 2.9, -2, 9.6, 0.1, 3, '#a9a59a'); k.box('conc', -4.6, 0, -2, 9.2, 0.35, 2.4, '#a5a096'); k.box('conc', -4, 0.35, -1.7, 8, 0.45, 0.5, '#8d8a80'); k.box('paint', -4.4, 0.9, -1.9, 8.8, 1.7, 0.06, '#c9b02c'); k.tube('paint', [[0, 4.7, 0.9], [0, 4.7, 1]], 1.1, '#3a7a3a', 20); }, 90);
 /** A deep drain between walls, water at its bottom. */

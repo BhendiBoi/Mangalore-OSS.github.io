@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snbands.mens-wear",
+  "real_place": true,
+  "building": "snbands",
+  "kind": "shop",
+  "words": {
+    "en": "COLOURS MEN'S WEAR"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EWhhcjjnTsAUXL0RQoydgg&heading=280"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfnwood.flats",
+  "real_place": true,
+  "building": "gfnwood",
+  "kind": "apartments",
+  "words": {
+    "a": "PRESTIGE",
+    "b": "VALLEY CREST"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fEkiD6-RCbGP74e5rajBuQ&viewpoint=12.8869069,74.8501145&heading=0"
+  }
+}

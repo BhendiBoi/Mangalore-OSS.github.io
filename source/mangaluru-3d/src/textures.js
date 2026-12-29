@@ -38,6 +38,20 @@ export function leafCard(kind) {
 }
 export function strandCard(kind) { // hanging dry vines, grass, palm leaflets
   const N = 512, c = canvas(N), x = c.getContext('2d');
+  if (kind === 'wildgrass') {
+    // Broad fountain of bent blades, a small foot and a ragged edge.
+    for (let i = 0; i < 87; i++) {
+      const base = rr(110, 402), side = rr(-1, 1), tip = base + side * rr(81, 132);
+      const h = rr(140, 470) * (1 - .5 * Math.abs(side)), w = rr(3.2, 8.3), light = rr(25, 51);
+      const bend = base + (tip-base)*.54, crown = N - h - 143 * Math.abs(side);
+      const g = x.createLinearGradient(0, N, 0, N-h);
+      const hue = i % 11 ? rr(77, 108) : rr(44, 58);
+      g.addColorStop(0, hsl(hue, 38, light * .51)); g.addColorStop(1, hsl(hue, 43, light * 1.21));
+      x.fillStyle = g; x.beginPath(); x.moveTo(base - w/2, N);
+      x.quadraticCurveTo(bend - w/2, crown, tip, N - h);
+      x.quadraticCurveTo(bend + w/2, crown + w, base + w/2, N); x.fill();
+    }
+  }
   if (kind === 'grass') for (let i = 0; i < 230; i++) { const b = rr(30, N - 30), h = rr(130, 460), L = rr(20, 48); x.strokeStyle = hsl(rr(64, 98), rr(30, 52), L); x.lineWidth = rr(3, 7); x.lineCap = 'round'; x.beginPath(); x.moveTo(b, N); x.quadraticCurveTo(b + rr(-14, 14), N - h * 0.6, b + rr(-90, 90), N - h); x.stroke(); }
   if (kind === 'dry') for (let i = 0; i < 260; i++) { const b = rr(20, N - 20), h = rr(120, 500); x.strokeStyle = hsl(rr(20, 40), rr(18, 36), rr(20, 50)); x.lineWidth = rr(1.4, 4); x.beginPath(); x.moveTo(b, 0); x.bezierCurveTo(b + rr(-40, 40), h * 0.3, b + rr(-40, 40), h * 0.7, b + rr(-50, 50), h); x.stroke(); }
   if (kind === 'root') for (let i = 0; i < 26; i++) { const b = rr(40, N - 40); x.strokeStyle = hsl(rr(20, 34), rr(16, 28), rr(13, 30)); x.lineWidth = rr(2, 7); x.beginPath(); x.moveTo(b, 0); x.bezierCurveTo(b + rr(-16, 16), N * 0.3, b + rr(-22, 22), N * 0.7, b + rr(-14, 14), rr(N * 0.25, N)); x.stroke(); }

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "fmtiles.tiles",
+  "real_place": true,
+  "building": "fmtiles",
+  "kind": "shop",
+  "words": {
+    "en": "ASIAN TILES & SANITARY"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LXAu7OPqyP3ci_tPesU8gw&heading=22"
+  }
+}

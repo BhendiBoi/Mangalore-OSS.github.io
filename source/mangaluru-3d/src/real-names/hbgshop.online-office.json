@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbgshop.online-office",
+  "real_place": true,
+  "building": "hbgshop",
+  "kind": "office",
+  "words": {
+    "en": "JYOTHISHA MITHRA ONLINE",
+    "kn": "ಜ್ಯೋತಿಷ ಮಿತ್ರ ಆನ್ಲೈನ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FQnN-h6M8uRs68hsypGBw&heading=74"
+  }
+}

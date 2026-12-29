@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfngreen.shop",
+  "real_place": true,
+  "building": "gfngreen",
+  "kind": "shop",
+  "words": {
+    "kn": "ಸ್ಮಾರ್ಟ್ ಪಾಯಿಂಟ್",
+    "en": "SMART POINT"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9xoBkJKZ1vIfZlAniY7SfQ&viewpoint=12.8873279,74.8506585&heading=130"
+  }
+}

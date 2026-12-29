@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrwhite.mobile",
+  "real_place": true,
+  "building": "gfrwhite",
+  "kind": "shop",
+  "words": {
+    "kn": "ಎ.ವಿ.ಯಂ ಕಮ್ಯುನಿಕೇಶನ್ಸ್",
+    "en": "A.V.M. COMMUNICATIONS",
+    "en2": "AVM COMMUNICATION"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k_ucb_f9Ge1A1FJohGX0NQ&viewpoint=12.8854397,74.8481496&heading=5"
+  }
+}

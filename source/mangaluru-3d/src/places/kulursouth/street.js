@@ -1,6 +1,14 @@
 // NH 66 at Kulur, south of the flyover, 6000 to 6500 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, paint, lane, EARTH, GREEN, DRY } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  ksshow1: words('ksshow.cars', { en: 'CARS' }),
+  kshall1: words('kshall.logistics', { en: 'LOGISTICS' }),
+  kshall2: words('kshall.news', { en: 'NEWS' }),
+  ksglass1: words('ksglass.house', { en: 'HOUSE' }),
+};
 
 const marks = [
   // the carriageways, the divider, grass and earth beside them
@@ -112,9 +120,9 @@ const tufts = [
   [6000, 6062, 12.4, 14.4, 110],
 ];
 const signs = {
-  ksshow: [{'x': 15, 'y': 5.4, 'w': 6, 'h': 1, 't': 'SERVICE', 'bg': '#e6e8ea', 'fg': '#2a3440'}],
-  kshall: [{'x': 4, 'y': 8, 'w': 9, 'h': 1.2, 't': 'LOGISTICS', 'bg': '#e6e6e2', 'fg': '#2a2a2a'}, {'x': 24, 'y': 8, 'w': 9, 'h': 1.2, 't': 'NEWS', 'bg': '#e6e6e2', 'fg': '#b5302a'}],
-  ksglass: [{'x': 18, 'y': 3.6, 'w': 7, 'h': 0.9, 't': 'CERAMICS', 'bg': '#2a2a2e', 'fg': '#f2f0ea'}],
+  ksshow: [{'x': 15, 'y': 5.4, 'w': 6, 'h': 1, 't': NAMES.ksshow1.en, 'bg': '#e6e8ea', 'fg': '#2a3440'}],
+  kshall: [{'x': 4, 'y': 8, 'w': 9, 'h': 1.2, 't': NAMES.kshall1.en, 'bg': '#e6e6e2', 'fg': '#2a2a2a'}, {'x': 24, 'y': 8, 'w': 9, 'h': 1.2, 't': NAMES.kshall2.en, 'bg': '#e6e6e2', 'fg': '#b5302a'}],
+  ksglass: [{'x': 18, 'y': 3.6, 'w': 7, 'h': 0.9, 't': NAMES.ksglass1.en, 'bg': '#2a2a2e', 'fg': '#f2f0ea'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 6000, to: 6500, seed: 13011 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, tufts, signs });

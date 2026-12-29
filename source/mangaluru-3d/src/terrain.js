@@ -36,7 +36,7 @@ function level(e, n, slab, raw) {
 function open(e, n, slab) {
   const ce = Math.max(SITE.e0, Math.min(SITE.e1, e)), cn = Math.max(SITE.n0, Math.min(SITE.n1, n)), d = Math.hypot(e - ce, n - cn);
   if (d < 0.01) return slab ? siteHeight(e, n) : siteMesh(e, n);
-  for (const q of padsAt(e, n)) if (e >= q.b[0] && e <= q.b[1] && n >= q.b[2] && n <= q.b[3] && inPoly(q.p, e, n)) { const r = roadGround(e, n, slab); return r.near?.R.holds ? q.h + (r.h - q.h) * r.w : q.h; } // a side road that holds its ground lies through the pads of another place
+  for (const q of padsAt(e, n)) if (e >= q.b[0] && e <= q.b[1] && n >= q.b[2] && n <= q.b[3] && inPoly(q.p, e, n)) { const r = roadGround(e, n, slab); if (q.grade) return q.grade(e, n, r.h); return r.near?.R.holds ? q.h + (r.h - q.h) * r.w : q.h; } // a side road that holds its ground lies through the pads of another place
   const k = ss(0, 60, d), base = (k < 1 ? siteMesh(ce, cn) * (1 - k) : 0) + survey(e, n) * k, r = roadGround(e, n, slab), w = r.w * ss(0, 5, d + (r.near && r.near.gap < 2 ? 5 : 0)); return base * (1 - w) + r.h * w - sunk(e, n);
 }
 

@@ -1,6 +1,14 @@
 // NH 66 at Kottara Chowki, 6980 to 7400 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, paint, bars, EARTH, DUST, GREEN } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  kosteel1: words('kosteel.steel', { en: 'STEEL' }),
+  kodsk1: words('kodsk.motorcycles', { en: 'MOTORCYCLES' }),
+  kolime1: words('kolime.marine-service', { en: 'MARINE SERVICE' }),
+  kocars1: words('kocars.cars', { en: 'CARS' }),
+};
 
 const marks = [
   // edge lines, broken lines in the middle and dust along the roads, which bend; the crossing with white bars
@@ -251,10 +259,10 @@ const tufts = [
   [7013, 7028, -26, -17.4, 60],
 ];
 const signs = {
-  kosteel: [{'x': 4, 'y': 4.6, 'w': 8, 'h': 1.2, 't': 'STEEL', 'bg': '#e2e2de', 'fg': '#b5302a'}],
-  kodsk: [{'x': 2, 'y': 7.6, 'w': 10, 'h': 1, 't': 'MOTORCYCLES', 'bg': '#e2e2de', 'fg': '#c9302a'}],
-  kolime: [{'x': 1.2, 'y': 8, 'w': 3.4, 'h': 1.8, 't': 'SODA', 'bg': '#2f5fb0', 'fg': '#e6e6e2'}, {'x': 8, 'y': 8.4, 'w': 5, 'h': 1.4, 't': 'MARINE SERVICE', 'bg': '#e2e2de', 'fg': '#2a2a2a'}, {'x': 6, 'y': 5.2, 'w': 2.6, 'h': 1.6, 't': 'SPICE', 'bg': '#c9302a', 'fg': '#e6e6e2'}],
-  kocars: [{'x': 3, 'y': 6.6, 'w': 9, 'h': 1, 't': 'CARS', 'bg': '#a9adb0', 'fg': '#24272b'}],
+  kosteel: [{'x': 4, 'y': 4.6, 'w': 8, 'h': 1.2, 't': NAMES.kosteel1.en, 'bg': '#e2e2de', 'fg': '#b5302a'}],
+  kodsk: [{'x': 2, 'y': 7.6, 'w': 10, 'h': 1, 't': NAMES.kodsk1.en, 'bg': '#e2e2de', 'fg': '#c9302a'}],
+  kolime: [{'x': 1.2, 'y': 8, 'w': 3.4, 'h': 1.8, 't': 'SODA', 'bg': '#2f5fb0', 'fg': '#e6e6e2'}, {'x': 8, 'y': 8.4, 'w': 5, 'h': 1.4, 't': NAMES.kolime1.en, 'bg': '#e2e2de', 'fg': '#2a2a2a'}, {'x': 6, 'y': 5.2, 'w': 2.6, 'h': 1.6, 't': 'SPICE', 'bg': '#c9302a', 'fg': '#e6e6e2'}],
+  kocars: [{'x': 3, 'y': 6.6, 'w': 9, 'h': 1, 't': NAMES.kocars1.en, 'bg': '#a9adb0', 'fg': '#24272b'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 6980, to: 7400, seed: 15011 /* parked vehicles: src/traffic.js */, wide: 100, near: [-90, 72], marks, vehicles, boards, tufts, signs });

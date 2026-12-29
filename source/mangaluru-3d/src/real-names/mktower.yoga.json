@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "mktower.yoga",
+  "real_place": true,
+  "building": "mktower",
+  "kind": "shop",
+  "words": {
+    "en": "LF YOGA FITNESS CLASS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9rBCsP9uQKbBusYuGW3KcA&heading=56"
+  }
+}

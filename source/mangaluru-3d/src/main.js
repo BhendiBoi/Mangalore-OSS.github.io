@@ -46,7 +46,7 @@ import { joinSteps } from './people/join.js';
 import { Watch } from './watch.js';
 import { Background } from './background.js';
 import { paintCloth } from './ready/cloth.js';
-import { LEAN, settleAll, trim, release, easy } from './lean.js';
+import { LEAN, RICH, settleAll, trim, release, easy } from './lean.js';
 import { Fine } from './fine.js';
 import { Faraway } from './faraway.js';
 import { LampMap } from './lampmap.js';
@@ -68,7 +68,7 @@ import { nearby, away as metresTo, ALL } from './nearby.js';
 // ---- How it is drawn. Nothing here changes a dimension of the place. -------------
 const $ = (s) => document.querySelector(s), params = new URLSearchParams(location.search);
 const renderer = new THREE.WebGLRenderer({ canvas: $('#view'), powerPreference: 'high-performance' });
-const Q = load(renderer, params.get('detail')); renderer.setPixelRatio(Math.min(devicePixelRatio, Q.sharp)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+const Q = load(renderer, params.get('detail')); RICH.on = !LEAN.on && (PRESETS[Q.preset] ? Q.preset : Q.base) === 'full'; /* already here: the first squares are built before setDetail() runs, and tree.js asks while it builds */ renderer.setPixelRatio(Math.min(devicePixelRatio, Q.sharp)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.92;
 setAniso(LEAN.on ? 2 : renderer.capabilities.getMaxAnisotropy()); LEAN.still = LEAN.on && (params.has('race') || matchMedia('(pointer: coarse)').matches); LEAN.gl = renderer;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(60, 1, 0.1, 1000);
@@ -286,6 +286,7 @@ const desk = params.has('desk'), DESK = +params.get('desk') || 120, early = !par
     clad: std(S.plaster, { roughness: 0.55, metalness: 0.35 }, { macro: 0.35 }), paint: std(null, { roughness: 0.62 }, { macro: 0.3 }), metal: std(null, { roughness: 0.55, metalness: 0.45 }, { macro: 0.5 }), dark: std(null, { roughness: 0.85 }), acp: std(null, { roughness: 0.46, metalness: 0.12 }, { macro: 0.16 }), panel: std(null, { roughness: 0.14, metalness: 0.08, envMapIntensity: 1.05 }, { macro: 0.22 }), glass: std(null, { roughness: 0.07, metalness: 0.25, envMapIntensity: 1.35 }, { litglass: true }),
     /* the hill at Kapikad (src/places/anegundi3/earth.js): its laterite is brown-red there, its old stones brown */ hillstone: std(S.laterite, { color: new THREE.Color().setRGB(1.78, 1.5, 1.34) }, { macro: 0.5, streak: 0.18 }), hillcourse: std(S.coursed, { color: new THREE.Color().setRGB(1.7, 1.46, 1.26) }, { macro: 0.5, streak: 0.18 }),
     /* boards far off: one colour each, and that colour shines at night */ lit: std(null, { roughness: 0.6, emissive: '#ffffff', emissiveIntensity: 0 }, { key: 'lit', patch: (sh) => { sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance*=vColor.rgb;'); } }) };
+  M.tar = std(S.asphalt, { roughness: 0.95 }, { macro: 0.5 }); /* the asphalt on the decks of the flyover at Kuntikan: the same stones as in the roads on the ground */
   M.tile.map.repeat.set(0.5, 0.5); mats = M;
   /** The Court Road junction, the part that was made first and by hand. */
   const junction = [['Laying the ground', (G) => groundSteps(G, S)], ['Stacking laterite', (G) => wallSteps(G, M)], ['Raising the buildings', (G) => buildingSteps(G, M)], ['Growing the banyan', function* (G) { yield* plantSteps(G, M); stats.leaves = gatherLeaves(G); }], ['Stringing the wires', (G) => streetSteps(G, M)]];

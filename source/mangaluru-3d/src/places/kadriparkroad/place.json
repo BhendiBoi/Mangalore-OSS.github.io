@@ -1,0 +1,249 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "Kadri Park Road at KPT circle",
+  "place": {
+    "id": "kadriparkroad",
+    "name": "Kadri Park Road at KPT circle",
+    "about": "The first 125 m of Kadri Park Road, from the circle at the war memorial past the plaza and the radio station, both sides.",
+    "status": "built",
+    "made": {
+      "by": "Mangalore OSS",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-29"
+    },
+    "views": [
+      {
+        "id": "kadriparkroad",
+        "name": "Kadri Park Road at the plaza",
+        "lon": 74.8531491,
+        "lat": 12.8896297,
+        "heading_deg": 115
+      },
+      {
+        "id": "kadriparkroad-canopy",
+        "name": "Kadri Park Road at the white canopy",
+        "lon": 74.8537112,
+        "lat": 12.889382,
+        "heading_deg": 205
+      }
+    ],
+    "hides_map_buildings": [
+      [
+        74.8542456,
+        12.8894471
+      ]
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "yes",
+      "trees": "part",
+      "shapes": "yes",
+      "heights": "part",
+      "conditions": "yes",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "Night and rain were not seen in any picture. The backs of the buildings, what lies behind the wall of the radio station and the depths are estimated. The corner at the circle was rebuilt in 2026 and read from videos."
+    },
+    "sources": [
+      {
+        "id": "sv-c9",
+        "type": "street-view",
+        "title": "George Fernandes Road, position C9, carriageway towards KPT Junction",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zk4BCCJFl-c1DS2xUkgTgg&viewpoint=12.8899875,74.8528436&heading=330",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          330,
+          50,
+          130
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-u4",
+        "type": "street-view",
+        "title": "George Fernandes Road, position U4, carriageway towards Bejai",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dPAmSbPgoV9yhYTWGl_Feg&viewpoint=12.8899864,74.8530968&heading=150",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          150,
+          240
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-u5",
+        "type": "street-view",
+        "title": "George Fernandes Road, position U5, carriageway towards Bejai",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=w3Gv-HB_X6bZubMJSJKxOg&viewpoint=12.8896967,74.852614&heading=150",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          150,
+          235
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-k1",
+        "type": "street-view",
+        "title": "Kadri Park Road, position K1",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kq5acrtESrYMnD3WwoHHww&viewpoint=12.8896871,74.8529909&heading=205",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          205,
+          295,
+          30
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-k2",
+        "type": "street-view",
+        "title": "Kadri Park Road, position K2",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6maeQwJAura9rCvFXaD_CA&viewpoint=12.8895915,74.8532915&heading=115",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          115,
+          205,
+          30
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-k4",
+        "type": "street-view",
+        "title": "Kadri Park Road, position K4",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2Pog3sAGO5Xa9U79UZy4xw&viewpoint=12.8893819,74.8537115&heading=115",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          115,
+          205,
+          30
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-k5",
+        "type": "street-view",
+        "title": "Kadri Park Road, position K5",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ehTWcplVpZxEmK5wWPqOqQ&viewpoint=12.8893053,74.8538831&heading=205",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          205,
+          295,
+          30
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "video-t2",
+        "type": "video",
+        "title": "The tank, its base and the wall behind it from across the road",
+        "author": "YouTube",
+        "url": "https://www.youtube.com/watch?v=i7daFiHmvgs",
+        "date_of_image": "2026",
+        "date_looked": "2026-12-29",
+        "times": [
+          "0:01",
+          "0:20"
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm",
+        "type": "map",
+        "title": "Outlines of buildings, the circle and the course of the roads",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/#map=19/12.88980/74.85290",
+        "date_looked": "2026-12-29",
+        "licence": "ODbL; only used to compare depth and course."
+      }
+    ],
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8528727,12.8897418],[74.8528954,12.8897259],[74.8529188,12.889711],[74.8529368,12.8897018],[74.8529553,12.8896934],[74.8529741,12.8896857]]},"properties":{"layer":"roads","code_id":"kpr-1","name":"Kadri Park Road","kind":"road","surface":"concrete","width_left_m":4.4,"width_right_m":4.4,"line_heights_m":[39.4,39.45,39.5,39.53,39.56,39.6],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.38},"note":"From the circle to the crossing.","seen":"yes","sources":["sv-k1","sv-c9"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8529741,12.8896857],[74.8529984,12.8896767],[74.853023,12.8896684],[74.8530478,12.8896604],[74.8530723,12.889653],[74.8530969,12.8896459],[74.8531215,12.8896387],[74.8531462,12.8896312],[74.8531708,12.8896236],[74.8531952,12.8896152],[74.8532169,12.8896066],[74.8532383,12.8895974],[74.8532597,12.8895881]]},"properties":{"layer":"roads","code_id":"kpr-2","name":"Kadri Park Road","kind":"road","surface":"concrete","width_left_m":5,"width_right_m":5,"line_heights_m":[39.6,39.67,39.74,39.8,39.84,39.87,39.9,39.93,39.97,40,40.03,40.06,40.1],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.38},"note":"From the circle to the crossing.","seen":"yes","sources":["sv-k1","sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8532597,12.8895881],[74.8532825,12.8895784],[74.8533053,12.8895685],[74.8533279,12.8895582],[74.8533501,12.8895474],[74.8533721,12.8895362],[74.8533942,12.8895249],[74.8534163,12.889514],[74.8534362,12.8895045],[74.8534562,12.8894951],[74.8534762,12.8894859],[74.8534962,12.8894766],[74.8535162,12.8894673],[74.8535361,12.8894579]]},"properties":{"layer":"roads","code_id":"kpr-3","name":"Kadri Park Road","kind":"road","surface":"concrete","width_left_m":8.2,"width_right_m":7.3,"line_heights_m":[40.1,40.16,40.22,40.3,40.39,40.49,40.59,40.7,40.8,40.9,41.01,41.11,41.21,41.3],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.38},"note":"The widths go from kerb to kerb: two lanes of concrete between white lines, about 7.4 m, and on both sides a strip of red blocks where vehicles park.","seen":"yes","sources":["sv-k2","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8535361,12.8894579],[74.8535561,12.8894483],[74.8535761,12.8894387],[74.8535961,12.8894291],[74.853616,12.8894194],[74.853636,12.8894098],[74.8536559,12.8894001],[74.8536759,12.8893904],[74.8536958,12.8893808],[74.8537158,12.8893711],[74.8537359,12.8893614],[74.8537561,12.8893517],[74.8537762,12.8893419],[74.8537964,12.8893322],[74.8538165,12.8893225],[74.8538367,12.8893128],[74.8538569,12.8893031],[74.853877,12.8892934],[74.8539001,12.8892825],[74.8539231,12.8892717]]},"properties":{"layer":"roads","code_id":"kpr-4","name":"Kadri Park Road","kind":"road","surface":"concrete","width_left_m":8.2,"width_right_m":7.5,"line_heights_m":[41.3,41.39,41.48,41.56,41.65,41.73,41.81,41.88,41.94,42,42.05,42.08,42.11,42.13,42.15,42.17,42.18,42.2,42.21,42.2],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"slab":true,"grey":0.38},"note":"The widths go from kerb to kerb: two lanes of concrete between white lines, about 7.4 m, and on both sides a strip of red blocks where vehicles park.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8532992,12.8896643],[74.8533946,12.8896207],[74.8534827,12.8895776],[74.8535736,12.889535]]},"properties":{"layer":"footpaths","kind":"footpath","road":"kpr-3","side":"left","width_m":2.5,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Slabs in a pattern of grey and light squares, kerb of black and yellow blocks, along the wall of the radio station.","seen":"yes","sources":["sv-k2","sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8535736,12.889535],[74.8536519,12.8894972],[74.8537293,12.8894598],[74.8538066,12.8894225],[74.8538839,12.8893852],[74.8539608,12.8893487]]},"properties":{"layer":"footpaths","kind":"footpath","road":"kpr-4","side":"left","width_m":2.5,"material":"paver","basis_line":"measured","basis_width":"measured","note":"Slabs in a pattern of grey and light squares, kerb of black and yellow blocks, along the wall of the radio station.","seen":"yes","sources":["sv-k2","sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8532466,12.8896388],[74.8532139,12.8895641]]},"properties":{"layer":"crossings-and-dividers","kind":"zebra-crossing","road":"kpr-2","width_m":4,"basis_position":"measured","note":"White bars on black, level with the road, from the pergola to the plaza.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8533044,12.8896536]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":204,"basis_position":"estimated","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.853436,12.8895995]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":207,"basis_position":"estimated","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8536889,12.8894718]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":206,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k4","sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8538046,12.889416]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":206,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.853923,12.889359]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":206,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8532819,12.8894932]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":24,"basis_position":"estimated","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8534462,12.8894159]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":25,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k2","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8535697,12.8893571]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":26,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k4","sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8537764,12.8892573]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":26,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.853166,12.8895713]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7.4,"heads":1,"arm_deg":18,"basis_position":"measured","basis_height":"estimated","draw":{"warm":true},"note":"Dark red post bent in a bow, one flat head.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8534796,12.8896105]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","note":"Behind the wall of the radio station.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8540005,12.8894507]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":10,"basis_position":"measured","basis_height":"estimated","note":"Behind the wall, one of a pair with cross arms and boxes.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8532044,12.8897363]},"properties":{"layer":"trees","kind":"broad","height_m":11,"drawn_size":1.9,"basis_position":"measured","basis_height":"estimated","note":"Dense dark tree behind the pergola; the species was not settled.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8532689,12.8897056]},"properties":{"layer":"trees","kind":"broad","height_m":12,"drawn_size":2,"basis_position":"measured","basis_height":"estimated","note":"Dense dark tree behind the wall; the species was not settled.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8533574,12.8896947]},"properties":{"layer":"trees","kind":"broad","height_m":11,"drawn_size":1.9,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the wall; the species was not settled.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8535822,12.8895212]},"properties":{"layer":"trees","kind":"broad","height_m":12,"drawn_size":2.1,"basis_position":"measured","basis_height":"estimated","note":"Wide tree with many stems at the wall; the species was not settled.","seen":"yes","sources":["sv-k2","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8535085,12.8895736]},"properties":{"layer":"trees","kind":"broad","height_m":9,"drawn_size":1.6,"basis_position":"estimated","basis_height":"estimated","note":"Tree behind the wall; the species was not settled.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8532413,12.8893621]},"properties":{"layer":"trees","kind":"broad","height_m":12,"drawn_size":2,"basis_position":"estimated","basis_height":"estimated","note":"Large tree behind the toilets; the species was not settled.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8531712,12.8894073]},"properties":{"layer":"trees","kind":"broad","height_m":11,"drawn_size":1.8,"basis_position":"measured","basis_height":"estimated","note":"Dense tree behind the plaza; the species was not settled.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8533482,12.889335]},"properties":{"layer":"trees","kind":"broad","height_m":12,"drawn_size":2,"basis_position":"estimated","basis_height":"estimated","note":"Large tree behind the toilets; the species was not settled.","seen":"yes","sources":["sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8530201,12.8894923]},"properties":{"layer":"trees","kind":"broad","height_m":6,"drawn_size":1.3,"basis_position":"estimated","basis_height":"estimated","note":"Low flowering tree behind the parking bay; the species was not settled.","seen":"yes","sources":["sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8529612,12.8895158]},"properties":{"layer":"trees","kind":"broad","height_m":6.4,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Low dense tree behind the parking bay; the species was not settled.","seen":"yes","sources":["sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8528875,12.8895429]},"properties":{"layer":"trees","kind":"broad","height_m":7,"drawn_size":1.4,"basis_position":"measured","basis_height":"estimated","note":"Tree with pink flowers at the corner; the species was not settled.","seen":"yes","sources":["sv-k1","sv-u5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8529059,12.8894615]},"properties":{"layer":"trees","kind":"broad","height_m":10,"drawn_size":1.6,"basis_position":"estimated","basis_height":"estimated","note":"Tall narrow tree behind the parking bay; the species was not settled.","seen":"yes","sources":["sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8539268,12.8893512]},"properties":{"layer":"trees","kind":"fine","height_m":4.4,"drawn_size":0.95,"basis_position":"estimated","basis_height":"estimated","note":"Young light tree in a square bed of the footpath.","seen":"yes","sources":["sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8539839,12.8893151]},"properties":{"layer":"trees","kind":"fine","height_m":5,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Light tree in a bed of the footpath.","seen":"yes","sources":["sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8534771,12.8893078]},"properties":{"layer":"trees","kind":"rain","height_m":14,"drawn_size":2.5,"crown_radius_m":9,"basis_position":"measured","basis_height":"estimated","note":"Wide rain tree beside the plaza.","seen":"yes","sources":["sv-k2","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8537923,12.8891578]},"properties":{"layer":"trees","kind":"rain","height_m":14,"drawn_size":2.4,"crown_radius_m":9,"basis_position":"measured","basis_height":"estimated","note":"Rain tree beside the red shutters, many twisted branches.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8538844,12.8892174]},"properties":{"layer":"trees","kind":"rain","height_m":15,"drawn_size":2.4,"crown_radius_m":8.5,"basis_position":"measured","basis_height":"estimated","note":"One of two rain trees in the round planter.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8538623,12.8892247]},"properties":{"layer":"trees","kind":"rain","height_m":14,"drawn_size":2,"crown_radius_m":7.5,"basis_position":"measured","basis_height":"estimated","note":"The other of the two rain trees in the round planter.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.85396,12.8891361]},"properties":{"layer":"trees","kind":"rain","height_m":14,"drawn_size":2.3,"crown_radius_m":8,"basis_position":"estimated","basis_height":"estimated","note":"Rain tree behind the planter.","seen":"yes","sources":["sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8529427,12.8897526]},"properties":{"layer":"trees","kind":"palm","height_m":4.6,"drawn_size":1.1,"basis_position":"measured","basis_height":"estimated","note":"Date palm in the island with the pots.","seen":"yes","sources":["sv-k1","sv-u4"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8532044,12.8897381],[74.8532597,12.889711],[74.8533233,12.8896839],[74.8533887,12.8896477],[74.8534864,12.8895881],[74.8535785,12.8895447],[74.8536706,12.8894995],[74.8537609,12.8894561],[74.8538531,12.8894127],[74.85396,12.8893621],[74.8540245,12.8893313]]},"properties":{"layer":"walls","kind":"wall","height_m":2.4,"material":"plaster","basis_position":"measured","basis_height":"measured","thickness_m":0.23,"draw":{"color":"#e4d9c2","cap":"#8a8378"},"note":"Cream wall of the radio station, black stains running down from its top.","seen":"yes","sources":["sv-k2","sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8532414,12.8895149],[74.8533139,12.8894841],[74.8533963,12.8894392],[74.8534969,12.8893941],[74.8535953,12.8893467],[74.8536863,12.8893028],[74.8537603,12.8892661]]},"properties":{"layer":"walls","kind":"wall","height_m":0.65,"material":"plaster","basis_position":"measured","basis_height":"measured","thickness_m":0.35,"note":"Low wall of brown tiles with a grey ledge, a bed or the plaza behind it.","seen":"yes","sources":["sv-k2","sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8539047,12.8892337],[74.8539023,12.8892427],[74.8538955,12.8892503],[74.8538853,12.8892554],[74.8538734,12.8892572],[74.8538614,12.8892554],[74.8538512,12.8892503],[74.8538444,12.8892427],[74.853842,12.8892337]]},"properties":{"layer":"walls","kind":"wall","height_m":0.7,"material":"plaster","basis_position":"measured","basis_height":"estimated","thickness_m":0.35,"note":"Round planter of brown tiles with a grey ledge round two rain trees; a painted monkey of sheet metal stands in it.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.853842,12.8892337],[74.8538444,12.8892247],[74.8538512,12.8892171],[74.8538614,12.889212],[74.8538734,12.8892102],[74.8538853,12.889212],[74.8538955,12.8892171],[74.8539023,12.8892247],[74.8539047,12.8892337]]},"properties":{"layer":"walls","kind":"wall","height_m":0.7,"material":"plaster","basis_position":"measured","basis_height":"estimated","thickness_m":0.35,"note":"Round planter of brown tiles with a grey ledge round two rain trees; a painted monkey of sheet metal stands in it.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8530533,12.8895519],[74.8529704,12.8895284],[74.8528819,12.8895736]]},"properties":{"layer":"walls","kind":"wall","height_m":0.75,"material":"plaster","basis_position":"estimated","basis_height":"estimated","thickness_m":0.35,"note":"Low red wall with a bed round the parking bay, a dark fence behind it.","seen":"yes","sources":["sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8539095,12.8893272],[74.8539411,12.8893123]]},"properties":{"layer":"walls","kind":"rail","height_m":0.9,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"color":"#8f979b"},"note":"Railing of steel pipes at the edge of the lane; it goes on beyond this stretch.","seen":"yes","sources":["sv-k5","sv-k4"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8528856,12.8895736],[74.8529704,12.8895302],[74.8530515,12.8895501],[74.853057,12.8894651],[74.8531491,12.8894254],[74.8532597,12.8894597],[74.8532321,12.8895447],[74.8532044,12.889561],[74.8530938,12.889617],[74.8529925,12.8896441],[74.8529151,12.889664],[74.8528543,12.8896279],[74.8528856,12.8895736]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Red blocks with a parking bay before the plaza and the kiosks.","seen":"yes","sources":["sv-k1","sv-k2"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.853256,12.8894507],[74.8533426,12.8894109],[74.8533518,12.8894923],[74.8532321,12.8895411],[74.853256,12.8894507]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"measured","note":"Paved plaza before the toilets.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8535638,12.889288],[74.8537517,12.889203],[74.8537665,12.8892644],[74.8535638,12.8893621],[74.8535638,12.889288]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"measured","note":"Raised plaza below the white canopy.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8531399,12.8896929],[74.853186,12.8896622],[74.8532689,12.889626],[74.8532873,12.8896604],[74.8532044,12.8896911],[74.8532044,12.8897092],[74.853127,12.8897653],[74.8531104,12.8897562],[74.8531399,12.8896929]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"cobble","basis_position":"measured","note":"Paved corner between the tank and the pergola.","seen":"yes","sources":["sv-k2","video-t2"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.853291,12.8896604],[74.8532505,12.8896785],[74.8532406,12.8896571],[74.8532811,12.889639],[74.853291,12.8896604]]]},"properties":{"layer":"buildings","code_id":"kprpergola","name":"Pergola at the crossing","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3.1,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#c9c9c4","model":true},"note":"Four white pillars, beams and slanting slats, stained; it stands over the footpath.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8533666,12.8894199],[74.8532542,12.8894615],[74.8532379,12.8894192],[74.8533503,12.8893776],[74.8533666,12.8894199]]]},"properties":{"layer":"buildings","code_id":"kprtoilet","name":"Public toilets","kind":"building","storeys":1,"ground_floor_height_m":2.9,"floor_height_m":2.9,"height_m":3.1,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#eceeec","model":true},"note":"White with grey fields, a deep flat roof, pots before it; a yellow sign on a post shows what it is.","seen":"yes","sources":["sv-k2","sv-k1"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8532007,12.8894886],[74.8530975,12.8895302],[74.8530736,12.8894742],[74.8531768,12.8894308],[74.8532007,12.8894886]]]},"properties":{"layer":"buildings","code_id":"kprpavilion","name":"Tiled pavilion of the plaza","kind":"building","storeys":1,"ground_floor_height_m":2.9,"floor_height_m":2.9,"height_m":4.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"tile","wall":"#b9a48c","model":true},"note":"Open below, roof of red tiles, small food counters in it. Names are not recorded.","seen":"yes","sources":["sv-k2","sv-k1","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8537545,12.8892066],[74.8535693,12.8892916],[74.8535537,12.8892588],[74.8537389,12.8891738],[74.8537545,12.8892066]]]},"properties":{"layer":"buildings","code_id":"kprshutters","name":"Row of kiosks with red shutters below a white canopy","kind":"building","storeys":1,"ground_floor_height_m":2.8,"floor_height_m":2.8,"height_m":3,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#a9adb0","model":true},"note":"Seven red shutters under a grey band, all closed; before them a white canopy of cloth, stretched over two posts, about 17 m long.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8538217,12.8893805],[74.8538763,12.8893542],[74.8538844,12.8893704],[74.8538298,12.8893967],[74.8538217,12.8893805]]]},"properties":{"layer":"buildings","code_id":"kprshelter","name":"Shelter of dark red steel","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":2.6,"height_m":2.7,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#7a3a40","model":true},"note":"Posts and roof of dark red steel, three benches of concrete.","seen":"yes","sources":["sv-k4","sv-k5"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8540023,12.8894561],[74.8543654,12.8892355],[74.8544944,12.8894742],[74.8541442,12.8896821],[74.8540023,12.8894561]]]},"properties":{"layer":"buildings","code_id":"kprradio","name":"Hall with a blue roof behind the wall","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":3.6,"height_m":8.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"sheet","wall":"#cfd2d2","model":true},"note":"Only its wide blue sheet roof is seen over the wall. The plan follows the map.","seen":"yes","sources":["sv-k4","sv-k5","osm"]}}
+  ]
+}

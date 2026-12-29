@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skgymb.wheels-and-tyres",
+  "real_place": true,
+  "building": "skgymb",
+  "kind": "workshop",
+  "words": {
+    "en": "COASTAL TYRES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fa8_XWYSaC1uNFhpWURibQ&heading=239"
+  }
+}

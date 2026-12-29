@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klhall.building-materials",
+  "real_place": true,
+  "building": "klhall",
+  "kind": "office",
+  "words": {
+    "en": "BHARATH GROUP",
+    "kn": "ಭಾರತ್ ಗ್ರೂಪ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P6K0M-rkBcJybJ7CNTYahQ&heading=90"
+  }
+}

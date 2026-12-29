@@ -1,6 +1,11 @@
 // Vidya Nagar Road, beside NH 66 in Surathkal: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. s, t as in ../sideroads/line.js. Words on boards are invented or say only what is sold.
 import { dress } from '../sideroads/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  vnbaker1: words('vnbaker.bakery', { en: 'BAKERY' }),
+};
 const line = [[-4270.47, 10211.69], [-4247.76, 10220.37], [-4219.54, 10231.61], [-4182.31, 10248.88], [-4155.61, 10262.22], [-4119.85, 10280.25], [-4083.29, 10297.12], [-4056.37, 10310.69], [-4028.43, 10322.44], [-4019.42, 10326.64]];
 /** Where it runs and at how many metres it begins; the places along NH 66 end their marks there. */
 export const way = { line, from: 0.0 };
@@ -119,7 +124,7 @@ const tufts = [
   [213, 219, -9.6, -8.4, 14],
 ];
 const signs = {
-  vnbaker: [{'x': 4, 'y': 5, 'w': 3.4, 'h': 0.9, 't': 'JUICES', 'bg': '#d8b9c4', 'fg': '#a52a4a'}],
+  vnbaker: [{'x': 4, 'y': 5, 'w': 3.4, 'h': 0.9, 't': NAMES.vnbaker1.en, 'bg': '#d8b9c4', 'fg': '#a52a4a'}],
   vnmodern: [{'x': 1.2, 'y': 3.3, 'w': 2.6, 'h': 2.6, 't': '', 'bg': '#9a5440', 'fg': '#9a5440'}, {'x': 4.8, 'y': 0.4, 'w': 2.4, 'h': 8, 't': '', 'bg': '#66696e', 'fg': '#66696e'}],
   vnmandir: [{'x': 5, 'y': 3.2, 'w': 6.6, 'h': 0.9, 't': 'ಭಜನಾ ಮಂದಿರ', 'bg': '#2b4a9a', 'fg': '#f2f0e6'}],
 };

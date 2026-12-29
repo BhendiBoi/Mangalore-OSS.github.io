@@ -1,0 +1,3 @@
+[
+  {"id":"kadriparkroad-x1","kind":"zebra-crossing","road":"Kadri Park Road","what":"White bars from the pergola to the plaza, before the circle","lon":74.8532466,"lat":12.8896388,"to":[74.8532139,12.8895641],"width_m":4,"condition":"clear","dropped_kerb":"both","signal":"none","raised":"no","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=6maeQwJAura9rCvFXaD_CA&viewpoint=12.8895915,74.8532915&heading=205","basis_position":"measured"}
+]

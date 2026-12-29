@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbgrey.bath-fittings",
+  "real_place": true,
+  "building": "hbgrey",
+  "kind": "shop",
+  "words": {
+    "en": "PURVI"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nj4hAMM9cg02cLF0z-9CmA&heading=246"
+  }
+}

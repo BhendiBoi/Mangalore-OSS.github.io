@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pggate.fertiliser-works",
+  "real_place": true,
+  "building": "pggate",
+  "kind": "workshop",
+  "words": {
+    "en": "PARADEEP PHOSPHATES LIMITED"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=a6maRAs0JVuZazQAjR3nNw&heading=60"
+  }
+}

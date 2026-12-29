@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "srgateout.institute-of-technology",
+  "real_place": true,
+  "building": "srgateout",
+  "kind": "public",
+  "words": {
+    "en": "NATIONAL INSTITUTE OF TECHNOLOGY KARNATAKA"
+  },
+  "seen": {
+    "date_of_image": "2025-04",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KN7O_2lVc9e3XFBEznLkMA&heading=101"
+  }
+}

@@ -1,7 +1,7 @@
 // Hosabettu: all that stands between the buildings and the road, in four pieces of about 120 m, so that each piece comes and goes with a building near it (four models in build.js call them, each once).
 // s, t as in line.js. From Street View of 2022 to 2025; names on boards are invented or say only what is sold.
 import * as THREE from 'three';
-import { word } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { bush } from '../../route/shape.js';
 import { crate } from '../../route/goods.js';
 import { groundHeight } from '../../terrain.js';

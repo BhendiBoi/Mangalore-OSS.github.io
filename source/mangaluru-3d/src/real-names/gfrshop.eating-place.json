@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrshop.eating-place",
+  "real_place": true,
+  "building": "gfrshop",
+  "kind": "food",
+  "words": {
+    "en": "HOTEL PULI MUNCHI",
+    "short": "PULI MUNCHI"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LYEG-oEcIhxC9dlmQFkF0w&viewpoint=12.8853362,74.8479578&heading=290"
+  }
+}

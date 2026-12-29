@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "rpgable.fans",
+  "real_place": true,
+  "building": "rpgable",
+  "kind": "shop",
+  "words": {
+    "en": "KARINJA TRADING CORPORATION"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d6ywIUD5Rfjd9T0BP_7mUQ&heading=56"
+  }
+}

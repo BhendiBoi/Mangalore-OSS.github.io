@@ -1,14 +1,21 @@
 // NH 66 at Kulur, south of the flyover: buildings that have a model of their own. All other houses are drawn by the general builder from place.json and street.js. Tools: ../nhsouth/kit.js.
 import { heaps, highsign, kerbposts, lattice, spot, stalls, station, totems } from '../nhsouth/kit.js';
-import { on, word } from '../../route/parts.js';
+import { on } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { pick } from '../../surfaces.js';
 import { hexa } from '../../route/shape.js';
 import { place } from '../nhsouth/line.js';
 import { groundHeight } from '../../terrain.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  ksfurn1: words('ksfurn.board-kn', { kn: 'ಮನೆ ಪೀಠೋಪಕರಣ' }),
+  ksfurn2: words('ksfurn.home-furniture', { en: 'HOME FURNITURE' }),
+};
 
 /** A high front of white panels over glass, a canopy on pillars before it. */
 const bigstore = (k, S, b, g) => { const h = b.map.height_m, L = on(k, b.p[0], b.p[1], g), T = b.t || 28; k.box('conc', 0, -0.4, -T, L, h, T - 0.4, '#d9dbdc'); for (let x = 0; x < L - 0.1; x += 2.6) for (let y = x < 6.5 ? 4.4 : 9; y < h - 0.6; y += 1.7) k.box('paint', x + 0.03, y + 0.03, -0.4, Math.min(2.54, L - x), 1.64, 0.36, pick(['#e4e6e6', '#dfe2e3', '#e8e9e8'])); k.box('paint', 0, h - 0.5, -0.5, L, 0.6, 0.6, '#77736a'); k.box('glass', 0.4, 0.3, -0.39, L - 0.8, 8.4, 0.1, '#24303a'); for (let x = 0.4; x < L; x += 4.6) k.box('conc', x, 0, -0.8, 0.55, 9, 0.7, '#cfd2d3'); k.box('paint', 0.4, 3.6, -0.55, L - 0.8, 0.7, 0.3, '#e2e4e4'); for (let x = 6.5; x < L - 3; x += 8) { k.box('metal', x, 6.4, -0.6, 8, 0.7, 4.4, '#a58a5a'); k.tube('metal', [[x + 4, 9.2, 0], [x + 4, 7.1, 3.4]], 0.07, '#d9d9d4', 6); }
-  for (const [x, w, t] of [[7, 13, 'ಮನೆ ಪೀಠೋಪಕರಣ'], [27, 16, 'HOME FURNITURE']]) word(S, k, x, 11.6, 0.04, w, 2.2, t, { unlit: true, bg: '#e4e6e6', bg2: '#e4e6e6', fg: '#b5302a' }); for (const [x, c] of [[3, '#c9343a'], [13, '#4a4a9a'], [23, '#c9343a'], [33, '#4a4a9a'], [43, '#c9343a']]) { k.tube('metal', [[x, -0.2, 5.4], [x, 7, 5.4]], 0.05, '#c9cccb', 6); k.box('paint', x, 4, 5.38, 1.1, 2.7, 0.04, c); } };
+  for (const [x, w, t] of [[7, 13, NAMES.ksfurn1.kn], [27, 16, NAMES.ksfurn2.en]]) word(S, k, x, 11.6, 0.04, w, 2.2, t, { unlit: true, bg: '#e4e6e6', bg2: '#e4e6e6', fg: '#b5302a' }); for (const [x, c] of [[3, '#c9343a'], [13, '#4a4a9a'], [23, '#c9343a'], [33, '#4a4a9a'], [43, '#c9343a']]) { k.tube('metal', [[x, -0.2, 5.4], [x, 7, 5.4]], 0.05, '#c9cccb', 6); k.box('paint', x, 4, 5.38, 1.1, 2.7, 0.04, c); } };
 /** Fence along the points P: pillars of stone with a lamp on each, iron bars between them. */
 const railing = (k, P, d = 3) => { for (let i = 1; i < P.length; i++) { const [a, b] = [place(...P[i - 1]), place(...P[i])], l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(l / d)), t = Math.atan2(b[0] - a[0], b[1] - a[1]); for (let j = 0; j < n; j++) { const e = a[0] + (b[0] - a[0]) * j / n, q = a[1] + (b[1] - a[1]) * j / n; k.frame(e, groundHeight(e, q), q, Math.PI - t); const w = l / n; k.box('conc', -0.3, -0.4, -0.3, 0.6, 4, 0.6, pick(['#cfc8b8', '#c9c2b2', '#d4cdbe'])); k.box('conc', -0.42, 3.6, -0.42, 0.84, 0.22, 0.84, '#d9d2c4'); k.tube('metal', [[0, 3.8, 0], [0, 4.3, 0]], 0.09, '#6a5a3a', 6); k.tube('metal', [[0, 4.2, 0], [0, 4.55, 0]], 0.17, '#8a7a4a', 6, 0.1); k.box('conc', -0.14, -0.4, 0.3, 0.28, 1, w - 0.6, '#bfb8a8'); for (const y of [0.8, 2.5]) k.box('metal', -0.03, y, 0.3, 0.06, 0.06, w - 0.6, '#2f3130'); for (let z = 0.42; z < w - 0.3; z += 0.16) k.box('metal', -0.012, 0.6, z, 0.024, 2.2, 0.024, '#2f3130'); } } };
 /** Gate houses with a round roof, an arched window and pillars at the corners. */

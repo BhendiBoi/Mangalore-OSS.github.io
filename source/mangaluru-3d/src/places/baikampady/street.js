@@ -1,6 +1,22 @@
 // NH 66 at Baikampady, market yard, 1000 to 1500 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, lane, EARTH, DUST, GREEN, DRY, GREY } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  bkdwara1: words('bkdwara.lodge', { en: 'HOTEL AND LODGE' }),
+  bkfam1: words('bkfam.family-restaurant', { en: 'FAMILY RESTAURANT' }),
+  bkfam2: words('bkfam.fish', { en: 'FISH' }),
+  bkfam3: words('bkfam.restaurant', { en: 'RESTAURANT' }),
+  bkfins1: words('bkfins.hotel', { en: 'HOTEL' }),
+  bkwine1: words('bkwine.wines', { en: 'WINES' }),
+  bkwine2: words('bkwine.complex', { en: 'COMPLEX' }),
+  bkkuk1: words('bkkuk.enterprises', { en: 'ENTERPRISES' }),
+  bkbrick1: words('bkbrick.courier', { en: 'COURIER' }),
+  bkbrick2: words('bkbrick.parcels', { en: 'PARCELS' }),
+  bkbrick3: words('bkbrick.laboratory', { en: 'LABORATORY' }),
+  bkbrick4: words('bkbrick.mobiles', { en: 'MOBILES' }),
+};
 
 const marks = [
   // both carriageways, their edges of red earth, the divider
@@ -123,15 +139,15 @@ const tufts = [
   [1416, 1452, 24, 58, 120],
 ];
 const signs = {
-  bkfam: [{'x': 0.3, 'y': 3, 'w': 4.6, 'h': 1.4, 't': 'FAMILY RESTAURANT', 'bg': '#2a2426', 'fg': '#d9c24a'}, {'x': 5.2, 'y': 3, 'w': 4.4, 'h': 1.3, 't': 'FISH', 'bg': '#5fa5d0', 'fg': '#e6e6e6'}, {'x': 9.8, 'y': 3, 'w': 4.6, 'h': 1.3, 't': 'FOOD COUNTRY', 'bg': '#e0ded6', 'fg': '#c2282e'}, {'x': 14.6, 'y': 3.2, 'w': 6.2, 'h': 1.3, 't': 'RESTAURANT', 'bg': '#3a3436', 'fg': '#c24a3c'}],
+  bkfam: [{'x': 0.3, 'y': 3, 'w': 4.6, 'h': 1.4, 't': NAMES.bkfam1.en, 'bg': '#2a2426', 'fg': '#d9c24a'}, {'x': 5.2, 'y': 3, 'w': 4.4, 'h': 1.3, 't': NAMES.bkfam2.en, 'bg': '#5fa5d0', 'fg': '#e6e6e6'}, {'x': 9.8, 'y': 3, 'w': 4.6, 'h': 1.3, 't': 'FOOD COUNTRY', 'bg': '#e0ded6', 'fg': '#c2282e'}, {'x': 14.6, 'y': 3.2, 'w': 6.2, 'h': 1.3, 't': NAMES.bkfam3.en, 'bg': '#3a3436', 'fg': '#c24a3c'}],
   bkoil: [{'x': 4, 'y': 2.9, 'w': 8, 'h': 1.1, 't': 'ENGINE OILS', 'bg': '#e6e4de', 'fg': '#c2282e'}],
-  bkfins: [{'x': 12.4, 'y': 4.1, 'w': 6, 'h': 1.3, 't': 'LODGING', 'bg': '#d9d9d4', 'fg': '#c2282e'}],
-  bkwine: [{'x': 3.4, 'y': 4.4, 'w': 9, 'h': 3.4, 't': 'WINES', 'bg': '#23262a', 'fg': '#d9a84a'}, {'x': 4.6, 'y': 10.1, 'w': 6, 'h': 0.9, 't': 'COMPLEX', 'bg': '#b0907c', 'fg': '#4a3a34'}],
+  bkfins: [{'x': 12.4, 'y': 4.1, 'w': 6, 'h': 1.3, 't': NAMES.bkfins1.en, 'bg': '#d9d9d4', 'fg': '#c2282e'}],
+  bkwine: [{'x': 3.4, 'y': 4.4, 'w': 9, 'h': 3.4, 't': NAMES.bkwine1.en, 'bg': '#23262a', 'fg': '#d9a84a'}, {'x': 4.6, 'y': 10.1, 'w': 6, 'h': 0.9, 't': NAMES.bkwine2.en, 'bg': '#b0907c', 'fg': '#4a3a34'}],
   bkblueh: [{'x': 4, 'y': 8.6, 'w': 7, 'h': 3.6, 't': '', 'bg': '#3a6ab0', 'fg': '#3a6ab0'}],
   bkpaint: [{'x': 0.2, 'y': 0.5, 'w': 7.6, 'h': 2.3, 't': 'ಸಿಮೆಂಟ್', 'bg': '#2a4a94', 'fg': '#e6e4da'}, {'x': 8.6, 'y': 1, 'w': 3.4, 'h': 1.2, 't': 'CABLES', 'bg': '#a52c34', 'fg': '#f2f0e6'}, {'x': 12.6, 'y': 1, 'w': 3, 'h': 1.2, 't': 'WIRES', 'bg': '#a52c34', 'fg': '#f2f0e6'}],
-  bkdwara: [{'x': 0.4, 'y': 5.2, 'w': 12.8, 'h': 1.4, 't': '', 'bg': '#5a3430', 'fg': '#5a3430'}, {'x': 1, 'y': 5.3, 'w': 1.3, 'h': 1.2, 't': 'IDLI', 'bg': '#b5502c', 'fg': '#f2e6c0'}, {'x': 4, 'y': 5.3, 'w': 1.3, 'h': 1.2, 't': 'MEALS', 'bg': '#b5302c', 'fg': '#f2e6c0'}, {'x': 7.4, 'y': 5.3, 'w': 1.3, 'h': 1.2, 't': 'DOSA', 'bg': '#a5562c', 'fg': '#f2e6c0'}, {'x': 11, 'y': 5.3, 'w': 1.6, 'h': 1.2, 't': 'SNACKS', 'bg': '#c9742c', 'fg': '#f2e6c0'}],
-  bkkuk: [{'x': 1, 'y': 5.6, 'w': 8.4, 'h': 2.4, 't': '', 'bg': '#6d6a66', 'fg': '#6d6a66'}, {'x': 5, 'y': 4, 'w': 3.4, 'h': 1.2, 't': 'PLYWOOD', 'bg': '#c9d06a', 'fg': '#b5242e'}],
-  bkbrick: [{'x': 0.4, 'y': 6.4, 'w': 2.6, 'h': 1, 't': 'COURIER', 'bg': '#e6e4da', 'fg': '#2b4a9a'}, {'x': 3.2, 'y': 6.4, 'w': 2.6, 'h': 1, 't': 'PARCELS', 'bg': '#e6e4da', 'fg': '#2b4a9a'}, {'x': 6, 'y': 6.4, 'w': 2.4, 'h': 1, 't': 'CARGO', 'bg': '#dfe2e6', 'fg': '#a5302a'}, {'x': 0.6, 'y': 3.7, 'w': 3.4, 'h': 1.4, 't': 'LABORATORY', 'bg': '#dfe6ea', 'fg': '#2f6aa8'}, {'x': 4.4, 'y': 3.7, 'w': 4, 'h': 1.4, 't': 'MOBILES', 'bg': '#3f6aa0', 'fg': '#f2f0e6'}],
+  bkdwara: [{'x': 0.4, 'y': 5.2, 'w': 12.8, 'h': 1.4, 't': NAMES.bkdwara1.en, 'bg': '#2e2c2c', 'fg': '#e6e4da'}, {'x': 1, 'y': 6.75, 'w': 1.3, 'h': 1.2, 't': 'IDLI', 'bg': '#b5502c', 'fg': '#f2e6c0'}, {'x': 4, 'y': 6.75, 'w': 1.3, 'h': 1.2, 't': 'MEALS', 'bg': '#b5302c', 'fg': '#f2e6c0'}, {'x': 7.4, 'y': 6.75, 'w': 1.3, 'h': 1.2, 't': 'DOSA', 'bg': '#a5562c', 'fg': '#f2e6c0'}, {'x': 11, 'y': 6.75, 'w': 1.6, 'h': 1.2, 't': 'SNACKS', 'bg': '#c9742c', 'fg': '#f2e6c0'}],
+  bkkuk: [{'x': 1, 'y': 5.6, 'w': 8.4, 'h': 2.4, 't': '', 'bg': '#6d6a66', 'fg': '#6d6a66'}, {'x': 5, 'y': 4, 'w': 3.4, 'h': 1.2, 't': NAMES.bkkuk1.en, 'bg': '#c9d06a', 'fg': '#b5242e'}],
+  bkbrick: [{'x': 0.4, 'y': 6.4, 'w': 2.6, 'h': 1, 't': NAMES.bkbrick1.en, 'bg': '#e6e4da', 'fg': '#2b4a9a'}, {'x': 3.2, 'y': 6.4, 'w': 2.6, 'h': 1, 't': NAMES.bkbrick2.en, 'bg': '#e6e4da', 'fg': '#2b4a9a'}, {'x': 6, 'y': 6.4, 'w': 2.4, 'h': 1, 't': 'CARGO', 'bg': '#dfe2e6', 'fg': '#a5302a'}, {'x': 0.6, 'y': 3.7, 'w': 3.4, 'h': 1.4, 't': NAMES.bkbrick3.en, 'bg': '#dfe6ea', 'fg': '#2f6aa8'}, {'x': 4.4, 'y': 3.7, 'w': 4, 'h': 1.4, 't': NAMES.bkbrick4.en, 'bg': '#3f6aa0', 'fg': '#f2f0e6'}],
   bknat: [{'x': 1, 'y': 7.2, 'w': 10, 'h': 1.1, 't': 'CHAMBERS', 'bg': '#a59cae', 'fg': '#d9d6e0'}],
 };
 

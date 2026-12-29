@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrshop.cold-store",
+  "real_place": true,
+  "building": "gfrshop",
+  "kind": "shop",
+  "words": {
+    "en": "BEJAI COLD STORAGE"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LYEG-oEcIhxC9dlmQFkF0w&viewpoint=12.8853362,74.8479578&heading=290"
+  }
+}

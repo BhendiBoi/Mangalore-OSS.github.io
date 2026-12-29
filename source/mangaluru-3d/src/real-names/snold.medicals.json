@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snold.medicals",
+  "real_place": true,
+  "building": "snold",
+  "kind": "shop",
+  "words": {
+    "en": "ADARSH MEDICALS",
+    "kn": "ಆದರ್ಶ್ ಮೆಡಿಕಲ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r_o_scA7yDpAGfqJEc9XaQ&heading=45"
+  }
+}

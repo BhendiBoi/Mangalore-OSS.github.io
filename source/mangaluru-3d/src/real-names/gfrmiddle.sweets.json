@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrmiddle.sweets",
+  "real_place": true,
+  "building": "gfrmiddle",
+  "kind": "shop",
+  "words": {
+    "en": "BONBONS"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jklcoGk3LMcYD3s7zDRa1g&viewpoint=12.8855907,74.8486523&heading=125"
+  }
+}

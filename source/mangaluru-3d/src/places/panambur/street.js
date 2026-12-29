@@ -1,6 +1,11 @@
 // NH 66 at Panambur, 2500 to 3000 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, bars, lane, EARTH, DUST, GREEN, DRY, CEMENT } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  pnhospb1: words('pnhospb.board-kn', { kn: 'ಆಸ್ಪತ್ರೆ' }),
+};
 
 const marks = [
   // both carriageways, the grass between the roads, the divider
@@ -72,7 +77,7 @@ const tufts = [
   [2768, 2858, 20.2, 22.4, 120],
 ];
 const signs = {
-  pnhospb: [{'x': 10, 'y': 3.6, 'w': 18, 'h': 1, 't': 'HOSPITAL', 'bg': '#dfdfda', 'fg': '#4a4a4c'}],
+  pnhospb: [{'x': 10, 'y': 3.6, 'w': 18, 'h': 1, 't': NAMES.pnhospb1.kn, 'bg': '#dfdfda', 'fg': '#4a4a4c'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 2500, to: 3000, seed: 9611 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, tufts, signs });

@@ -1,0 +1,4 @@
+[
+  {"id":"kuntikanfly4-d1","kind":"no-footpath","what":"South-west road beside the ramp: no footpath (part 1 of 2)","lon":74.8434465,"lat":12.8998059,"to":[74.8431474,12.9001244],"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=zjqYpI4sVjcl7wZDQiHsGg&viewpoint=12.8997549,74.843519&heading=326","basis_position":"estimated"},
+  {"id":"kuntikanfly4-d2","kind":"no-footpath","what":"South-west road beside the ramp: no footpath (part 2 of 2)","lon":74.8431474,"lat":12.9001244,"to":[74.842815,12.9003746],"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=zjqYpI4sVjcl7wZDQiHsGg&viewpoint=12.8997549,74.843519&heading=326","basis_position":"estimated"}
+]

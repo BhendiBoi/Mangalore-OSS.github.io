@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skgreyb.cakes",
+  "real_place": true,
+  "building": "skgreyb",
+  "kind": "food",
+  "words": {
+    "en": "RIBBONS & BALLOONS",
+    "kn": "ರಿಬ್ಬನ್ಸ್ ಎಂಡ್ ಬಲೂನ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0hCKVLoWnVxEvTMsK55BIA&heading=248"
+  }
+}
