@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pinmarket.store",
+  "real_place": true,
+  "building": "pinmarket",
+  "kind": "shop",
+  "words": {
+    "en1": "SRI LAKSHMINARAYANA MAHAMAYA",
+    "kn1": "ಶ್ರೀ ಲಕ್ಷ್ಮೀ ನಾರಾಯಣ ಮಹಾಮಾಯ"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TjHD-5104jmUdkL2yZaYmA&viewpoint=12.8803913,74.8487856&heading=0"
+  }
+}

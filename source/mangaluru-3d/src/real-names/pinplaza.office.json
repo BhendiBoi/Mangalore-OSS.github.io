@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pinplaza.office",
+  "real_place": true,
+  "building": "pinplaza",
+  "kind": "office",
+  "words": {
+    "en": "HYGIENICS"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V-m3ZAOs190HZx8YrRjqww&viewpoint=12.8804801,74.8479452&heading=180"
+  }
+}
