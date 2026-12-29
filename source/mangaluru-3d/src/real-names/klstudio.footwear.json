@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klstudio.footwear",
+  "real_place": true,
+  "building": "klstudio",
+  "kind": "shop",
+  "words": {
+    "en": "MODZEN FOOTWEAR"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uNamscV5J5-WnEAp3WZq-g&heading=62"
+  }
+}

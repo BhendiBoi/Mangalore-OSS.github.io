@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kldecor.decor-and-sanitary-ware",
+  "real_place": true,
+  "building": "kldecor",
+  "kind": "shop",
+  "words": {
+    "en": "A.P DECOR AND SANITARYWARE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yg7j-K7AUpptqzy5ZFeZ8w&heading=99"
+  }
+}

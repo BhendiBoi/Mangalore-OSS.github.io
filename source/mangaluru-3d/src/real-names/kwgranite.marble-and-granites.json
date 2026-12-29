@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwgranite.marble-and-granites",
+  "real_place": true,
+  "building": "kwgranite",
+  "kind": "shop",
+  "words": {
+    "en": "A.P MARBLE AND GRANITES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FFLOVirvxCwPWyJ9Wp9W2A&heading=290"
+  }
+}

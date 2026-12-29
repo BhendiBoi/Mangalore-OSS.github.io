@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klblue.vegetables",
+  "real_place": true,
+  "building": "klblue",
+  "kind": "food",
+  "words": {
+    "en": "KORAGAJJA VEGETABLE & FRUITS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u1tiaqGAT1UB3cdPYUk0Iw&heading=80"
+  }
+}

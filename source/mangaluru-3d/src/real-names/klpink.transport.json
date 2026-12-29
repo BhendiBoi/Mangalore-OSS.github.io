@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klpink.transport",
+  "real_place": true,
+  "building": "klpink",
+  "kind": "office",
+  "words": {
+    "en": "SRI VINAYAKA TRANSPORT"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0qmiNoM0fhksluOC0E5OdQ&heading=109"
+  }
+}

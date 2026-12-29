@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwmarble.board-kn",
+  "real_place": true,
+  "building": "kwmarble",
+  "kind": "shop",
+  "words": {
+    "kn": "ಮಂದೀಪ್ ಮಾರ್ಬಲ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iEVNK6OuvB24cr_X_d9bDg&heading=294"
+  }
+}
