@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sustall.motorcycle-repairs",
+  "real_place": true,
+  "building": "sustall",
+  "kind": "workshop",
+  "words": {
+    "en": "BIKE-CARE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DX0Bkr5uqAIOO_zBQcdSTA&heading=32"
+  }
+}

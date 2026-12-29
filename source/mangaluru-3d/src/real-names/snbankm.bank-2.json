@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "snbankm.bank-2",
+  "real_place": true,
+  "building": "snbankm",
+  "kind": "bank",
+  "words": {
+    "en": "CANARA BANK  SURATHKAL BRANCH",
+    "kn": "ಕೆನರಾ ಬ್ಯಾಂಕ್ ಸುರತ್ಕಲ್ ಶಾಖೆ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uJHo9x2z6B5GVGRN0WvmZQ&heading=19"
+  }
+}

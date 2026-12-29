@@ -1,7 +1,8 @@
 // Surathkal beside the northern part of the flyover: all that stands between the buildings and the road, in five pieces of about 100 m, so that each piece comes and goes with a building near it (five models in build.js call them, each once). The flyover is drawn by ../surathkal/flyover.js, piece by piece.
 // s, t as in ../hosabettu/line.js. From Street View of November 2025; names on boards are invented or say only what is sold.
 import * as THREE from 'three';
-import { word, win } from '../../route/parts.js';
+import { win } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { prism, plate } from '../../route/shape.js';
 import { rr, pick } from '../../surfaces.js';
 import { spot, lie, front, plain, shrub, wild, weeds, thicket, banana, board, bank, transformer, heap, stones, creeper, hoarding, pipes, bars, disc, two } from '../hosabettu/kit.js';

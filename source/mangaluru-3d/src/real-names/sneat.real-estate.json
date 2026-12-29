@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sneat.real-estate",
+  "real_place": true,
+  "building": "sneat",
+  "kind": "office",
+  "words": {
+    "en": "CITY REAL ESTATE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=m7b-seIYVxF2rfu2BHRR0w&heading=305"
+  }
+}
