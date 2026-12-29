@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skcream3.bags",
+  "real_place": true,
+  "building": "skcream3",
+  "kind": "shop",
+  "words": {
+    "en": "METRO BAGS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_avUZ1MyOSyj_6l4TNiVvw&heading=259"
+  }
+}

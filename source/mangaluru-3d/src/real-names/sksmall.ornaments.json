@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sksmall.ornaments",
+  "real_place": true,
+  "building": "sksmall",
+  "kind": "shop",
+  "words": {
+    "en": "JEWEL HUT"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O0dqV0OjL0s1OBYVraU1zw&heading=4"
+  }
+}

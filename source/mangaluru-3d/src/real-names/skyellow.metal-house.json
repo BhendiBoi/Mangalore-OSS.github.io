@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skyellow.metal-house",
+  "real_place": true,
+  "building": "skyellow",
+  "kind": "office",
+  "words": {
+    "en": "SRI RAJARAJESHWARI METAL HOUSE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wzS-LzsSyraj5Dnvado6MQ&heading=264"
+  }
+}

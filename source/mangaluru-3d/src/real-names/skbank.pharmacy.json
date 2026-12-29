@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skbank.pharmacy",
+  "real_place": true,
+  "building": "skbank",
+  "kind": "shop",
+  "words": {
+    "en": "KHUSHI MEDICALS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sGGk21S_N0Sx1AVQAeHdiA&heading=248"
+  }
+}

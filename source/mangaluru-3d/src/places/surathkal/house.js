@@ -1,5 +1,6 @@
 // Tools for the shop houses of NH 66 in Surathkal and north of it: a house of shops made from a list, round roofs, roofs of sheets over a terrace, marks of rain. First written for ./build.js; the place surathkalnorth uses them too.
-import { side, word, win, shop, slope, glaze, ac, tank } from '../../route/parts.js';
+import { side, win, shop, slope, glaze, ac, tank } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { plate, handrail } from '../../route/shape.js';
 import { rr, pick } from '../../surfaces.js';
 import { begin, shut, plain, leftWall } from '../hosabettu/kit.js';

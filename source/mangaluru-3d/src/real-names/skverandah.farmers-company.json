@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skverandah.farmers-company",
+  "real_place": true,
+  "building": "skverandah",
+  "kind": "shop",
+  "words": {
+    "en": "KURAL BIO FARMER PRODUCER COMPANY"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1Wo0Ll-N9JOOt6oJaPxTIw&heading=256"
+  }
+}

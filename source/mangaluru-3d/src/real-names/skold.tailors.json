@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skold.tailors",
+  "real_place": true,
+  "building": "skold",
+  "kind": "shop",
+  "words": {
+    "en": "CHANDRA TAILORS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zVT0GLqxamesotOmBocD_Q&heading=50"
+  }
+}
