@@ -47,6 +47,8 @@ const square = () => { const line = (id, a, b, x = 0) => { const R = road(id), o
 // The line for cars passes the middle of that parked car at 1.6 m; a bus on it had to drive through the car. [there, back]
 const REST = [[-35.4, -441], [-29.6, -433.4], [-18.8, -417.5], [-9, -406], [2, -404], [16, -406.5], [33, -410.5], [46, -417.5], [52.4, -426.6], [56.7, -435], [59.8, -441], [62.6, -446.6], [68.6, -458], [84, -474], [110, -470.5]], BUS = [[[-20, -467], [-28, -466], [-40, -470.5], [-47, -464], [-44.9, -452.6], [-40.3, -446.7], ...REST], [...[...REST].reverse(), [-43.4, -451], [-48.4, -457.6], [-48, -461.6], [-38, -465.4], [-20, -466]]];
 const gfRoad = (back) => { const n = (w, ...i) => i.map((k) => `${w}-${k}`), ids = ['lcpai-20', 'lcpaie-east', ...n('gfr', 1, 2, 3, 4, 5, 6), ...n('gfn', 1, 2, 3, 4, 5, 6, 7, 13, 8, 9, 10, 11, 12), ...n('gfk', 1, 2, 3, 4, 5, 6, 7)], o = []; for (const id of back ? [...ids].reverse() : ids) { const R = road(id), S = []; for (let s = 2; s < R.length - 1; s += 6) S.push(s); if (back) S.reverse(); for (const s of S) o.push(R.at(s, (back ? 1 : -1) * Math.min(2.4, (back ? R.right : R.left) - 1.8)).slice(0, 2)); } return o; };
+/** From the end of Anegundi Road past the circle and up to the lane at Mathais Mullers Court, in the middle, about 7 m apart; round the two corners by hand. */
+const hill = () => { const run = (id, a = 3.5, b = 0) => { const R = road(id), o = []; for (let s = a; s < R.length - b; s += 7) o.push(R.at(s, 0).slice(0, 2)); return o; }; return [...run('anegundi4-3'), ...run('bejainew-1'), [176.5, 1580], [181.5, 1577], [185.6, 1580.5], ...run('bejainew-3', 14), ...run('bejainew-4'), ...run('bejainew-5', 3.5, 8), [191, 1736.4], [187, 1738.6], ...run('mullerslane-1', 8), ...run('mullerslane-2')]; };
 const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [10, -467.5], [-20, -465.5], [-46, -468], [-64, -476], [-80, -489.5], [-103, -508.5]], WAYS = [
   { name: 'Light House Hill Road', by: ['auto', 'car', 'bus'], at: HILL },
   { name: 'on to the court of Lobo Prabhu', by: ['auto', 'car'], at: [[-64, -476], [-80, -489.5], [-103, -508.5], [-113, -517.5], [-124, -520]] },
@@ -89,6 +91,7 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Bejai: from Kapikad down to the mall', one: true, by: ['auto', 'car', 'bus'], at: along('gft', [-374, 1944], [-396, 1140]) },
   // no traffic runs there: the middle of each carriageway, from barricade to barricade
   { name: 'Temple Square: up Car Street Cross Road, round the great tree and out into Car Street', one: true, by: ['auto', 'car'], at: square() },
+  { name: 'Bejai New Road: from Anegundi Road round the circle and up the hill to Mathais Mullers Court', by: ['auto', 'car'], at: hill() },
   { name: 'NH 66 at Surathkal, to the north', one: true, by: ['auto', 'car', 'bus'], at: highway(-1) },
   { name: 'NH 66 at Surathkal, back to the south', one: true, by: ['auto', 'car', 'bus'], at: highway(1).reverse() },
   { name: 'NH 66 at Surathkal: up the flyover, over it to its northern end and down again', by: ['auto', 'car', 'bus'], at: over() },

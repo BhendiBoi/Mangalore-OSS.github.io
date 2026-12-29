@@ -27,7 +27,7 @@ export function* coplanarSteps(list, { gap = 0.008, minArea = 0.002, fix = true,
   let work = 0; for (const [li, L] of list.entries()) {
     const { geo } = L, P = geo.attributes.position, A = P.isInterleavedBufferAttribute || P.normalized ? null : P.array, X = geo.userData.whole || geo.index?.array, N = X ? X.length : P.count, st = L.pieces || [0], E = L.matrix?.elements; let pi = 0; faces.clear();
     const get = (v, o) => { const x = A ? A[v * 3] : P.getX(v), y = A ? A[v * 3 + 1] : P.getY(v), z = A ? A[v * 3 + 2] : P.getZ(v); if (!E) { Q[o] = x; Q[o + 1] = y; Q[o + 2] = z; return; } const w = 1 / (E[3] * x + E[7] * y + E[11] * z + E[15]); Q[o] = (E[0] * x + E[4] * y + E[8] * z + E[12]) * w; Q[o + 1] = (E[1] * x + E[5] * y + E[9] * z + E[13]) * w; Q[o + 2] = (E[2] * x + E[6] * y + E[10] * z + E[14]) * w; };
-    for (let i = 0; i < N; i += 3) { if (++work > 6000) { work = 0; yield; }
+    for (let i = 0; i < N; i += 3) { if (++work > 1500) { work = 0; yield; }
       if (pi + 1 < st.length && st[pi + 1] <= i) { while (pi + 1 < st.length && st[pi + 1] <= i) pi++; faces.clear(); }
       const v0 = X ? X[i] : i, v1 = X ? X[i + 1] : i + 1, v2 = X ? X[i + 2] : i + 2; get(v0, 0); get(v1, 3); get(v2, 6);
       if (L.fixed && zone && ((Q[0] < zone.min.x && Q[3] < zone.min.x && Q[6] < zone.min.x) || (Q[0] > zone.max.x && Q[3] > zone.max.x && Q[6] > zone.max.x) || (Q[1] < zone.min.y && Q[4] < zone.min.y && Q[7] < zone.min.y) || (Q[1] > zone.max.y && Q[4] > zone.max.y && Q[7] > zone.max.y) || (Q[2] < zone.min.z && Q[5] < zone.min.z && Q[8] < zone.min.z) || (Q[2] > zone.max.z && Q[5] > zone.max.z && Q[8] > zone.max.z))) continue;
@@ -38,7 +38,7 @@ export function* coplanarSteps(list, { gap = 0.008, minArea = 0.002, fix = true,
       f.area += area; f.verts.push(v0, v1, v2); pick.push(f); O ||= [ax, ay, az];
     }
     // now that every face has its direction: each triangle as seen from the front
-    for (const f of pick) { if (++work > 6000) { work = 0; yield; } const i = f.done; f.done += 3; get(f.verts[i], 0); get(f.verts[i + 1], 3); get(f.verts[i + 2], 6); for (let j = 0; j < 9; j++) Q[j] -= O[j % 3];
+    for (const f of pick) { if (++work > 1500) { work = 0; yield; } const i = f.done; f.done += 3; get(f.verts[i], 0); get(f.verts[i + 1], 3); get(f.verts[i + 2], 6); for (let j = 0; j < 9; j++) Q[j] -= O[j % 3];
       const { x: nx, y: ny, z: nz } = f.n, cx = (Q[0] + Q[3] + Q[6]) / 3, cy = (Q[1] + Q[4] + Q[7]) / 3, cz = (Q[2] + Q[5] + Q[8]) / 3, d = nx * cx + ny * cy + nz * cz; if (f.name < 0) f.name = under(names, nx, ny, nz, (k) => k);
       let ex = 1, ez = 0; if (Math.abs(ny) <= 0.9) { const k = 1 / Math.sqrt(nx * nx + nz * nz); ex = -nz * k; ez = nx * k; } const fx = ny * ez, fy = nz * ex - nx * ez, fz = -ny * ex, a0 = Q[0] * ex + Q[2] * ez, a1 = Q[3] * ex + Q[5] * ez, a2 = Q[6] * ex + Q[8] * ez, b0 = Q[0] * fx + Q[1] * fy + Q[2] * fz, b1 = Q[3] * fx + Q[4] * fy + Q[5] * fz, b2 = Q[6] * fx + Q[7] * fy + Q[8] * fz;
       const T = { f, d, cx: cx + O[0], cy: cy + O[1], cz: cz + O[2], a0, b0, a1, b1, a2, b2, x0: Math.min(a0, a1, a2), x1: Math.max(a0, a1, a2), y0: Math.min(b0, b1, b2), y1: Math.max(b0, b1, b2) }, cell = Math.floor(d / 0.05), kk = f.name * 131072 + cell + 65536; let B = buckets.get(kk); if (!B) buckets.set(kk, (B = { kk, a: [], w: 0 })); B.a.push(T); if (T.x1 - T.x0 > B.w) B.w = T.x1 - T.x0;
@@ -47,10 +47,10 @@ export function* coplanarSteps(list, { gap = 0.008, minArea = 0.002, fix = true,
   /** How far T lies above S: from the plane of the larger face to the middle of the other's triangle. */
   const above = (S, T) => { const own = S.f.area >= T.f.area, f = own ? S.f : T.f, c = own ? T : S, v = f.n.x * (c.cx - f.at[0]) + f.n.y * (c.cy - f.at[1]) + f.n.z * (c.cz - f.at[2]); return own ? v : -v; };
   const pairs = new Map(), tri = (T) => [[T.a0, T.b0], [T.a1, T.b1], [T.a2, T.b2]], hit = (S, T) => { if (S.y1 <= T.y0 || T.y1 <= S.y0 || S.f === T.f || (S.f.fixed && T.f.fixed) || (S.f.li === T.f.li && S.f.pi === T.f.pi)) return; const v0 = above(S, T); if (Math.abs(v0) >= gap) return; const lo = Math.min(S.f.id, T.f.id), hi = Math.max(S.f.id, T.f.id), k = lo * 4194304 + hi; const p = pairs.get(k), v = p && p[0] !== S.f ? -v0 : v0; if (p && v >= p[2] && v <= p[3]) return; if (clipArea(tri(S), tri(T)) > minArea * 0.4) { if (p) { p[2] = Math.min(p[2], v); p[3] = Math.max(p[3], v); } else pairs.set(k, [S.f, T.f, v, v]); } };
-  for (const B of buckets.values()) { B.a.sort((p, q) => p.x0 - q.x0); if ((work += B.a.length) > 20000) { work = 0; yield; } }
+  for (const B of buckets.values()) { B.a.sort((p, q) => p.x0 - q.x0); if ((work += B.a.length) > 5000) { work = 0; yield; } }
   /** Both lists run along x. Nothing in B is wider than w, so whatever starts more than w before S cannot reach it. */
-  const sweep = (A, B, w, own) => { let j = 0; for (let i = 0; i < A.length; i++) { const S = A[i]; while (j < B.length && B[j].x0 < S.x0 - w) j++; for (let k = own ? i + 1 : j; k < B.length && B[k].x0 < S.x1; k++) if (B[k].x1 > S.x0) hit(S, B[k]); } };
-  for (const B of buckets.values()) { if ((work += B.a.length) > 4000) { work = 0; yield; } if (B.a.length > 1) sweep(B.a, B.a, B.w, true); const C = buckets.get(B.kk + 1); if (C) sweep(B.a, C.a, C.w, false); }
+  const sweep = function* (A, B, w, own) { let j = 0; for (let i = 0; i < A.length; i++) { const S = A[i]; while (j < B.length && B[j].x0 < S.x0 - w) j++; const from = own ? i + 1 : j; let k = from; for (; k < B.length && B[k].x0 < S.x1; k++) if (B[k].x1 > S.x0) hit(S, B[k]); if ((work += 1 + ((k - from) >> 2)) > 1500) { work = 0; yield; } } };
+  for (const B of buckets.values()) { if (B.a.length > 1) yield* sweep(B.a, B.a, B.w, true); const C = buckets.get(B.kk + 1); if (C) yield* sweep(B.a, C.a, C.w, false); }
   if (!fix) return { pairs: pairs.size, list: [...pairs.values()] };
   // Largest faces stay. Each smaller one rises until it clears every larger face it overlaps.
   const near = new Map(); for (const [f, g, least, most] of pairs.values()) { const [big, small] = f.fixed || g.fixed ? (f.fixed ? [f, g] : [g, f]) : f.area > g.area || (f.area === g.area && f.id < g.id) ? [f, g] : [g, f]; (near.get(small) || near.set(small, []).get(small)).push([big, big === g ? most : -least]); }

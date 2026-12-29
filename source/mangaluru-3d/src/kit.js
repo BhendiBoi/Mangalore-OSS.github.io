@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { place } from './reveal.js';
 import { TAGS } from './tags.js';
+import { bar } from './bend.js';
 
 export const V = (e, h, n) => new THREE.Vector3(e, h, -n);
 const col = new THREE.Color();
@@ -40,10 +41,7 @@ export class Kit {
   /** x right, y up, z toward the viewer of the facade; position is the box minimum corner. */
   box(mat, x, y, z, w, h, d, color, rot) { const L = new THREE.Matrix4().makeTranslation(x + w / 2, y + h / 2, z + d / 2); if (rot) L.multiply(new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(...rot))); return this.add(mat, box(w, h, d), color, L); }
   tube(mat, pts, r, color, seg = 6, r2 = r, steps = pts.length === 2 ? 1 : (pts.length - 1) * 4) {
-    const curve = new THREE.CatmullRomCurve3(pts.map((p) => (p.isVector3 ? p : new THREE.Vector3(...p)))), g = new THREE.TubeGeometry(curve, steps, 1, seg, false);
-    const P = g.attributes.position, N = g.attributes.normal, rows = steps, len = curve.getLength(), uv = g.attributes.uv;
-    for (let i = 0; i < P.count; i++) { const t = Math.floor(i / (seg + 1)) / rows, q = r + (r2 - r) * t - 1; P.setXYZ(i, P.getX(i) + N.getX(i) * q, P.getY(i) + N.getY(i) * q, P.getZ(i) + N.getZ(i) * q); uv.setXY(i, t * len, uv.getY(i) * Math.max(0.3, r * 6)); }
-    return this.add(mat, g, color);
+    return this.add(mat, bar(pts.map((p) => (p.isVector3 ? p : new THREE.Vector3(...p))), r, r2, steps, seg), color); // src/bend.js
   }
   build(scene, layer, opt) { for (const _ of this.steps(scene, layer, opt)) void _; }
   /** One material at a time, with a pause after each. */

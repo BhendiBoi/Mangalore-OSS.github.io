@@ -12,6 +12,9 @@ export function shining(matrix, x, y, z, w, h, part = 1) {
   SHINING.push({ e: P0.x, n: -P0.z, y: P0.y, nx: N0.x, nn: -N0.z, area: w * h * part });
 }
 
+/** The heights that a map of this box asks for, with pauses: hand them in as `samples`. */
+export function* lampGround([e0, e1, n0, n1], ground, g = 4) { const w = Math.ceil((e1 - e0) / g) + 2, h = Math.ceil((n1 - n0) / g) + 2, G = new Float32Array(w * h); for (let j = 0; j < h; j++) { for (let i = 0; i < w; i++) G[j * w + i] = ground(e0 + i * g, n1 - j * g); if (j % 12 === 11) yield null; } return G; }
+
 export class LampMap {
   /** box: [e0, e1, n0, n1] in metres; ground(e, n); walls: [{p: [[e, n] ...]}] what stops light. roofs: [{p, top}] bridges: there the light falls on the road on top of them, and what lies below is in their shade. */
   constructor({ box, ground, walls, cell = 1, samples = null, roofs = [] }) {

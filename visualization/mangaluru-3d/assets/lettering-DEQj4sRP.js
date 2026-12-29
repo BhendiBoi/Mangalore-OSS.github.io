@@ -1,0 +1,1 @@
+var e=()=>{let e=[400,500,600,700,800,900].map(e=>[`${e} 40px Poppins`,`A`]).concat([400,700].map(e=>[`${e} 40px "Noto Sans Kannada"`,`ಮಂಗಳೂರು`]),[[`700 40px "Noto Sans Malayalam"`,`മ`],[`700 40px "Dancing Script"`,`A`]]);return Promise.race([Promise.allSettled(e.map(([e,t])=>document.fonts.load(e,t))),new Promise(e=>setTimeout(e,4e3))])};export{e as lettering};

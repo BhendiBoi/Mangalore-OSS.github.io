@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 1119,
-  "lamp_heads": 1823,
-  "poles_with_two_heads": 704,
+  "poles": 1124,
+  "lamp_heads": 1830,
+  "poles_with_two_heads": 706,
   "poles_whose_existence_is_a_guess": 152,
   "other_lights": {
    "ball-lamp": 14,
@@ -3068,17 +3068,17 @@
     "last_light_to_road_end_m": null
    },
    "7th Cross": {
-    "poles": 3,
-    "heads": 3,
-    "lights_per_100_m": 1.72,
-    "spacing_median_m": 32.4,
-    "longest_dark_gap_m": 35.8,
+    "poles": 4,
+    "heads": 4,
+    "lights_per_100_m": 1.68,
+    "spacing_median_m": 35.8,
+    "longest_dark_gap_m": 115.2,
     "longest_dark_gap_between": [
-     "mlr-light-1098",
-     "mlr-light-1099"
+     "mlr-light-1097",
+     "mlr-light-1216"
     ],
-    "road_start_to_first_light_m": 65.6,
-    "last_light_to_road_end_m": 44.2
+    "road_start_to_first_light_m": 44.2,
+    "last_light_to_road_end_m": 13.7
    },
    "Path towards Anegundi Road": {
     "poles": 0,
@@ -3434,12 +3434,45 @@
     ],
     "road_start_to_first_light_m": 36.7,
     "last_light_to_road_end_m": 4.2
+   },
+   "Bejai New Road": {
+    "poles": 3,
+    "heads": 4,
+    "lights_per_100_m": 0.97,
+    "spacing_median_m": 109.2,
+    "longest_dark_gap_m": 167.7,
+    "longest_dark_gap_between": [
+     "mlr-light-1215",
+     "mlr-light-1218"
+    ],
+    "road_start_to_first_light_m": 72.8,
+    "last_light_to_road_end_m": 18.6
+   },
+   "Sankai Gudda Road": {
+    "poles": 1,
+    "heads": 2,
+    "lights_per_100_m": 4.54,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 5.4,
+    "last_light_to_road_end_m": 16.7
+   },
+   "Lane beside the old shop": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 103.802,
+  "named_roads_km": 104.221,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -6062,13 +6095,13 @@
     "no_footpath_recorded_m": 99.1
    },
    "7th Cross": {
-    "length_m": 174.7,
+    "length_m": 237.9,
     "width_min_m": 2.7,
-    "width_median_m": 4.2,
+    "width_median_m": 3.8,
     "width_max_m": 5.2,
-    "width_measured_share": 1,
+    "width_measured_share": 0.74,
     "footpath_recorded_m": 0,
-    "no_footpath_recorded_m": 349.3
+    "no_footpath_recorded_m": 475.8
    },
    "Path towards Anegundi Road": {
     "length_m": 23.7,
@@ -6375,6 +6408,33 @@
     "width_measured_share": 1,
     "footpath_recorded_m": 79.7,
     "no_footpath_recorded_m": 171.5
+   },
+   "Bejai New Road": {
+    "length_m": 309.9,
+    "width_min_m": 4.8,
+    "width_median_m": 6,
+    "width_max_m": 6.6,
+    "width_measured_share": 0.91,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 619.9
+   },
+   "Sankai Gudda Road": {
+    "length_m": 22,
+    "width_min_m": 5,
+    "width_median_m": 5,
+    "width_max_m": 5,
+    "width_measured_share": 1,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 44
+   },
+   "Lane beside the old shop": {
+    "length_m": 23.9,
+    "width_min_m": 3.2,
+    "width_median_m": 3.2,
+    "width_max_m": 3.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 47.8
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
@@ -6390,28 +6450,28 @@
   "divider_m": 18753.3
  },
  "other_street_things": {
-  "ground": 1167,
-  "advert": 1037,
-  "overhead-wires": 908,
-  "parking-place": 654,
-  "drain": 628,
-  "road-marking": 432,
-  "street-furniture": 381,
+  "ground": 1179,
+  "advert": 1045,
+  "overhead-wires": 919,
+  "parking-place": 659,
+  "drain": 638,
+  "road-marking": 433,
+  "street-furniture": 383,
   "footpath-width": 302,
   "access-aid": 33
  },
  "buildings": {
-  "count": 2564,
+  "count": 2590,
   "height_median_m": 8,
   "height_max_m": 140,
-  "footprint_m2": 643708
+  "footprint_m2": 646876
  },
  "trees": {
-  "counted_one_by_one": 7971,
+  "counted_one_by_one": 8059,
   "by_kind": {
-   "broad": 4646,
-   "palm": 2283,
-   "fine": 613,
+   "broad": 4684,
+   "palm": 2322,
+   "fine": 624,
    "rain": 317,
    "banyan": 70,
    "mast": 20,
@@ -6425,7 +6485,7 @@
   "wooded_patches": 131
  },
  "poles": {
-  "line-pole": 1529,
+  "line-pole": 1543,
   "transformer": 32,
   "bench": 15,
   "traffic-signal": 5,
@@ -6434,8 +6494,8 @@
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 1701,
-  "length_m": 44738.6
+  "count": 1747,
+  "length_m": 45162.1
  },
  "signs_and_hoardings": {
   "hoarding": 150,
@@ -6459,17 +6519,17 @@
  "basis": {
   "share_measured": 0.174,
   "share_mapped": 0.014,
-  "share_estimated": 0.812,
+  "share_estimated": 0.813,
   "values": {
-   "measured": 7741,
+   "measured": 7804,
    "mapped": 611,
-   "estimated": 36093
+   "estimated": 36519
   },
   "by_layer": {
    "roads": {
-    "measured": 1118,
+    "measured": 1136,
     "mapped": 10,
-    "estimated": 1355
+    "estimated": 1361
    },
    "road-widths": {
     "measured": 74,
@@ -6487,9 +6547,9 @@
     "estimated": 67
    },
    "road-damage": {
-    "measured": 35,
+    "measured": 37,
     "mapped": 0,
-    "estimated": 883
+    "estimated": 895
    },
    "road-humps": {
     "measured": 9,
@@ -6497,29 +6557,29 @@
     "estimated": 7
    },
    "street-things": {
-    "measured": 1018,
+    "measured": 1032,
     "mapped": 0,
-    "estimated": 5630
+    "estimated": 5677
    },
    "street-lights": {
-    "measured": 688,
+    "measured": 690,
     "mapped": 0,
-    "estimated": 1652
+    "estimated": 1660
    },
    "poles": {
-    "measured": 507,
+    "measured": 511,
     "mapped": 0,
-    "estimated": 2464
+    "estimated": 2488
    },
    "buildings": {
-    "measured": 1734,
+    "measured": 1741,
     "mapped": 601,
-    "estimated": 5357
+    "estimated": 5428
    },
    "trees": {
-    "measured": 742,
+    "measured": 747,
     "mapped": 0,
-    "estimated": 14639
+    "estimated": 14810
    },
    "woods": {
     "measured": 0,
@@ -6527,9 +6587,9 @@
     "estimated": 131
    },
    "open-ground": {
-    "measured": 229,
+    "measured": 230,
     "mapped": 0,
-    "estimated": 613
+    "estimated": 618
    },
    "monuments": {
     "measured": 0,
@@ -6552,9 +6612,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 896,
+    "measured": 906,
     "mapped": 0,
-    "estimated": 2493
+    "estimated": 2575
    },
    "signs-and-hoardings": {
     "measured": 174,

@@ -1,7 +1,7 @@
 // The land south of the painted town (src/far.js ends at n = -800): ground, a few streets and trees round Hampankatta, so that the junction does not stand at the edge of the world. For computers.
 // Estimated: soil and trees are laid out by eye, the heights are carried on from the last measured ones. Houses: outlines read off the satellite map (looked 24 December 2026, 0.58 m a point, good to about 3 m), floors and colours estimated.
 import * as THREE from 'three';
-import { canvas, rr, rnd, setSeed } from '../textures.js';
+import { getSeed, canvas, rr, rnd, setSeed } from '../textures.js';
 import { place } from '../reveal.js';
 import { terrainHeight } from '../terrain.js';
 import { covered } from '../route/ground.js';
@@ -51,18 +51,19 @@ function picture() {
 }
 const street = (e, n, m) => LANES.some(([w, ...p]) => { for (let i = 2; i < p.length; i += 2) { const x = p[i] - p[i - 2], y = p[i + 1] - p[i - 1], t = Math.max(0, Math.min(1, ((e - p[i - 2]) * x + (n - p[i - 1]) * y) / (x * x + y * y))); if (Math.hypot(p[i - 2] + x * t - e, p[i - 1] + y * t - n) < w / 2 + m) return true; } return false; });
 
+const pause = function* () { const s = getSeed(); yield; setSeed(s); }; // whoever draws in between does not move the trees
 /** Called once at the end of buildFar. cards(scene, kind, list, ratio): the far trees of src/far.js; blocks(list): its plain houses. */
-export function buildSouth(root, cards, blocks) {
+export function* buildSouth(root, cards, blocks) {
   setSeed(3251);
-  { const m = W / ST, q = D / ST, pos = [], uv = [], idx = []; for (let j = 0; j <= q; j++) for (let i = 0; i <= m; i++) { const e = E0 + i * ST, n = N0 + j * ST; pos.push(e, terrainHeight(e, n) - (Math.abs(e) <= OLD && n >= -OLD ? 0.05 : 0), -n); uv.push(i / m, j / q); }
-    for (let j = 0; j < q; j++) for (let i = 0; i < m; i++) { const e = E0 + (i + 0.5) * ST, n = N0 + (j + 0.5) * ST; if (inside(e, n) || covered(e, n)) continue; const a = j * (m + 1) + i, b = a + 1, c = a + m + 1; idx.push(a, b, c, b, c + 1, c); }
+  yield* pause(); { const m = W / ST, q = D / ST, pos = [], uv = [], idx = []; for (let j = 0; j <= q; j++, j % 20 || (yield* pause())) for (let i = 0; i <= m; i++) { const e = E0 + i * ST, n = N0 + j * ST; pos.push(e, terrainHeight(e, n) - (Math.abs(e) <= OLD && n >= -OLD ? 0.05 : 0), -n); uv.push(i / m, j / q); }
+    for (let j = 0; j < q; j++, j % 20 || (yield* pause())) for (let i = 0; i < m; i++) { const e = E0 + (i + 0.5) * ST, n = N0 + (j + 0.5) * ST; if (inside(e, n) || covered(e, n)) continue; const a = j * (m + 1) + i, b = a + 1, c = a + m + 1; idx.push(a, b, c, b, c + 1, c); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); const M = new THREE.MeshStandardMaterial({ map: picture(), roughness: 0.96 }); M.userData = { macro: 0.7 }; root.add(place(new THREE.Mesh(g, M), 'far', { cast: false })); }
   const taken = [];
-  { const B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), own = [];
+  yield* pause(); { const B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), own = [];
     for (const [l, tile, ...p] of [...HOUSES, ...BEYOND.houses.map((h) => h.slice(1))]) { const v = []; for (let i = 0; i < p.length; i += 2) v.push([p[i], p[i + 1]]); const c = [0, 1].map((k) => v.reduce((s, q) => s + q[k], 0) / v.length); if (B.some((b) => within(b, ...c) || v.some((q) => within(b, ...q)) || b.some((q) => within(v, ...q))) || v.some((q) => { const r = around(...q)[0]; return r && r.gap < 1; })) continue; taken.push(v); own.push({ p, l, tile, src: 1, wall: BEYOND.houses.find((h) => h[3] === p[0] && h[4] === p[1])?.[0], near: Math.hypot(c[0] + 300, c[1] + 880) < 170 }); }
     for (const [p, l, tile, wall] of OWN) { if (l) own.push({ p, l, tile, src: 1, wall, near: false }); taken.push([0, 2, 4, 6].map((i) => [p[i], p[i + 1]])); } blocks?.(own); }
-  { const T = { broad: [], fine: [], banyan: [], palm: [] }, B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), yards = PLACES.flatMap((p) => [...(p.areas || []), ...(p.pads || [])].map((a) => a.p)).filter((p) => p[0][1] < -600).concat([PARK, [[-580, -1222], [-628, -1230], [-648, -1262], [-640, -1306], [-606, -1306], [-585, -1262]]]), hit = (e, n) => [...B, ...yards, ...taken].some((p) => within(p, e, n) || p.some((v) => Math.hypot(v[0] - e, v[1] - n) < 3.5));
-    for (let q = 0; q < 620; q++) { const ce = rr(-1050, 180), cn = rr(-1500, -800); for (let i = 0, m = Math.floor(rr(1, 6)); i < m; i++) { const e = ce + rr(-13, 13), n = cn + rr(-13, 13); if (inside(e, n) || hit(e, n) || street(e, n, 5)) continue; const r = around(e, n)[0]; if (r && r.gap < 75) continue; /* near the road the trees have records or stand in the belt */ const kind = ['broad', 'fine', 'broad', 'palm', 'banyan'][Math.floor(rnd() * 5)]; const t = { e, n, h: terrainHeight(e, n) - 0.3, s: rr(8, 15), c: rr(0.2, 0.31) }; if (!PLACES.some((p) => p.sideGap?.(e, n) < 14)) T[kind].push(t); /* not in a side street or its houses */ } }
+  yield* pause(); { const T = { broad: [], fine: [], banyan: [], palm: [] }, B = BUILDINGS.filter((b) => b.p[0][1] < -600).map((b) => b.p), yards = PLACES.flatMap((p) => [...(p.areas || []), ...(p.pads || [])].map((a) => a.p)).filter((p) => p[0][1] < -600).concat([PARK, [[-580, -1222], [-628, -1230], [-648, -1262], [-640, -1306], [-606, -1306], [-585, -1262]]]), hit = (e, n) => [...B, ...yards, ...taken].some((p) => within(p, e, n) || p.some((v) => Math.hypot(v[0] - e, v[1] - n) < 3.5));
+    for (let q = 0; q < 620; q++) { if (q % 40 === 0) yield* pause(); const ce = rr(-1050, 180), cn = rr(-1500, -800); for (let i = 0, m = Math.floor(rr(1, 6)); i < m; i++) { const e = ce + rr(-13, 13), n = cn + rr(-13, 13); if (inside(e, n) || hit(e, n) || street(e, n, 5)) continue; const r = around(e, n)[0]; if (r && r.gap < 75) continue; /* near the road the trees have records or stand in the belt */ const kind = ['broad', 'fine', 'broad', 'palm', 'banyan'][Math.floor(rnd() * 5)]; const t = { e, n, h: terrainHeight(e, n) - 0.3, s: rr(8, 15), c: rr(0.2, 0.31) }; if (!PLACES.some((p) => p.sideGap?.(e, n) < 14)) T[kind].push(t); /* not in a side street or its houses */ } }
     for (const k in T) if (T[k].length) cards(root, k, T[k], k === 'palm' ? 0.95 : 1.02).name = 'fartrees'; }
   buildBelt(root); buildPeople(root); junctionPeople(root);
   // the hazy band of treetops goes along to the south as well, so that nobody walks through it

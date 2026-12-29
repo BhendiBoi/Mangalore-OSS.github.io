@@ -13,13 +13,18 @@ function check(search,fast,phone=true,decoder=true){
   boot({search},()=>({matches:phone}),{documentElement:{classList:{add:k=>classes.push(k)}}},
     window,Image,fetch,Object,Object,decoder?Object:undefined,Object);
   assert.equal(!!window.cityOpening,fast,search);
-  assert.deepEqual(classes,fast?['city']:[],search);
+  const desk=!phone&&!(search.includes('fast')&&search.includes('detail=phone'));
+  assert.deepEqual(classes,fast?desk?['city','desk']:['city']:[],search);
+  if(fast)assert.equal(window.cityOpening.desk,desk,search);
   const race=new URLSearchParams(search).has('race');
   assert.deepEqual(requests,fast?[race?'bunts.json':'city.json']:[],search);
   assert(pictures.length<=Number(fast),search);
   return pictures[0];
 }
-for(const q of ['','?fast','?detail=phone','?race','?view=bunts','?race&fast'])check(q,false,false);
+// A computer opens on the ready-made street too: at City Centre, or where the address says when the street reaches there.
+for(const q of ['?race','?detail=phone','?detail=full','?race&fast','?slow','?hold','?desk','?at=-24_1650_0_car','?view=unknown'])check(q,false,false);
+for(const q of ['','?view=bunts','?at=-327_-590_0_auto'])check(q,true,false);
+check('',false,false,false);
 check('?detail=phone&fast',true,false);
 check('?race',false,true,false);
 for(const q of ['slow','slow&fast','race&slow','now','bake','desk','detail=full','rain=1',

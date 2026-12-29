@@ -33,6 +33,8 @@ export function flatten(W, D, h, quad, off = 0.012, same = null) {
 }
 /** The same for every picture under `root`. Call it when that part of the street is finished. */
 export function settleAll(root) { if (KEEP || !LEAN.gl) return; root.traverse((o) => { for (const m of [o.material].flat()) if (m) for (const k in m) if (m[k]?.isTexture) settle(m[k]); }); }
+/** The same with a pause after each picture that goes to the chip. */
+export function* settleSteps(root, known = null /* a WeakSet of materials that are done: for a group that grows and is asked again */) { if (KEEP || !LEAN.gl) return; const L = new Set(), one = (m) => { if (!m || known?.has(m)) return; let late = false; for (const k in m) if (m[k]?.isTexture) { L.add(m[k]); late ||= !!m[k].image?.waiting; } if (!late) known?.add(m); }; root.traverse((o) => { if (Array.isArray(o.material)) o.material.forEach(one); else one(o.material); }); for (const t of L) if (t.image?.getContext && t.image.width > 1) { settle(t); yield null; } }
 /** Throw away a drawing nobody will use. */
 export const drop = (...canvases) => { for (const c of canvases) c.width = c.height = 1; };
 

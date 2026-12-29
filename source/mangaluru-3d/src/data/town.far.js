@@ -63,7 +63,7 @@ export function* taken() {
   const T = new Taken(); yield null; for (const b of BUILDINGS) T.fill(b.p, HOUSE); yield null; for (const b of [...AROUND.buildings, ...TOWN.buildings]) T.fill(pairs(b.p, ...SHIFT), HOUSE); for (const [, , ...p] of SOUTH) T.fill(pairs(p), HOUSE); for (const [p] of OWN) T.fill(pairs(p), HOUSE); yield null;
   for (const [a, b, c, d] of [HILL]) T.fill([[a, c], [b, c], [b, d], [a, d]], KEEP); for (const o of TOWN.open) T.fill(pairs(o.p, ...SHIFT), KEEP);
   for (const R of [...roads, ...SIDE.filter((q) => q.goesOn)]) { const P = [], w = Math.max(R.left, R.right); for (let s = 0; s < R.length; s += 4) P.push(R.at(s, 0).slice(0, 2)); P.push(R.at(R.length, 0).slice(0, 2)); T.line(P, w + 3, ROAD); T.line(P, w + 13, VERGE); yield null; }
-  for (const [i, r] of STREETS.entries()) { T.line(r.p, r.half + 1, STREET); if (i % 80 === 0) yield null; }
+  for (const [i, r] of STREETS.entries()) { T.line(r.p, r.half + 1, STREET); if (i % 20 === 0) yield null; }
   for (const p of PLACES) { for (const a of [...(p.areas || []), ...(p.pads || [])]) T.fill(a.p, KEEP); for (const w of [...(p.walls || []), ...(p.rails || [])]) if (w.pts) T.line(w.pts, 1.5, KEEP); for (const t of p.trees || []) T.disc(t.e, t.n, 3, TREE); for (const [e, n, r] of p.clear || []) T.disc(e, n, r, VERGE);
     for (const [id, side, s0, s1, x0, x1] of p.woods || []) { const R = road(id), k = side === 'L' ? -1 : 1, w = side === 'L' ? R.left : R.right, a = [], b = []; for (let s = s0; s <= s1; s += 4) { a.push(R.at(s, k * (w + x0)).slice(0, 2)); b.unshift(R.at(s, k * (w + x1)).slice(0, 2)); } if (a.length > 1) T.fill([...a, ...b], TREE); } yield null; }
   for (const [, , , ...p] of ROWS) T.line(pairs(p), 9, TREE); for (const [e, n] of DOMES) T.disc(e, n, 4, TREE);
@@ -96,7 +96,7 @@ export function* layout(outlines = []) {
   const cell = 32, seen = new Set(), mark = (e, n) => { const i = Math.floor(e / cell), j = Math.floor(n / cell); for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) seen.add((i + x) * 4096 + j + y); }, mapped = (e, n) => seen.has(Math.floor(e / cell) * 4096 + Math.floor(n / cell));
   for (const b of [...AROUND.buildings, ...TOWN.buildings]) mark(b.p[0] + SHIFT[0], b.p[1] + SHIFT[1]);
   let k = 0; for (const o of [...outlines].sort((a, b) => Math.abs(areaOf(b.p)) - Math.abs(areaOf(a.p)))) {
-    if (++k % 150 === 0) yield null; let p = o.p; const s = areaOf(p), A = Math.abs(s), [e, n] = middle(p); if (s < 0) p = [...p].reverse(); if (!(e > REACH[0] && e < REACH[1] && n > REACH[2] && n < REACH[3])) { count.outside++; continue; } mark(e, n); if (A < 14) { count.small++; continue; }
+    if (++k % 20 === 0) yield null; let p = o.p; const s = areaOf(p), A = Math.abs(s), [e, n] = middle(p); if (s < 0) p = [...p].reverse(); if (!(e > REACH[0] && e < REACH[1] && n > REACH[2] && n < REACH[3])) { count.outside++; continue; } mark(e, n); if (A < 14) { count.small++; continue; }
     if (T.share(p, HOUSE | NEW) > 0.12 || T.share(p, KEEP) > 0.4) { count.covered++; continue; } if (T.share(p, ROAD) > 0.03) { count.street++; continue; }
     T.fill(p, NEW); houses.push(look(p, o.l || floorsOf(o.kind || '', A, e, n), { made: 'map', known: !!o.l })); count.map++;
   }
@@ -104,7 +104,7 @@ export function* layout(outlines = []) {
   // ---- rows by the streets, where the map has none
   const nogo = HOUSE | ROAD | KEEP | NEW | STREET | TREE, main = [...STREETS].sort((a, b) => a.g - b.g);
   for (let row = 0; row < 4; row++) for (const [si, r] of main.entries()) {
-    if (si % 60 === 0) yield null; let along = dice(si, row, 11) * 8;
+    if (si % 8 === 0) yield null; let along = dice(si, row, 11) * 8;
     for (let i = 1; i < r.p.length; i++) { const [a, b] = r.p[i - 1], x = r.p[i][0] - a, y = r.p[i][1] - b, L = Math.hypot(x, y); if (L < 1) continue; const u = [x / L, y / L];
       for (const side of [-1, 1]) for (let s = along % 9; s < L;) {
         const e0 = a + u[0] * s, n0 = b + u[1] * s, q = (c) => dice(e0 * side, n0 + row * 7.3, c), old = bazaar(e0, n0), w = old > 0.5 ? 6 + 7 * q(20) : 9 + 8 * q(20) + (r.g < 2 && !row ? 4 * q(27) : 0), d = old > 0.5 ? 9 + 8 * q(21) : 8 + 7 * q(21), gap = old > 0.5 ? 0.6 + 1.8 * q(22) ** 3 : 3 + 8 * q(22) ** 2, off = r.half + (old > 0.5 ? 1.6 + 1.6 * q(23) : 3 + 5 * q(23)) + row * (old > 0.5 ? 18 : 21 + 3 * q(26)), turn = (q(24) - 0.5) * (old > 0.5 ? 0.05 : 0.2);
@@ -119,7 +119,7 @@ export function* layout(outlines = []) {
   // ---- green: palms and garden trees between the houses, closed woods where no street and no house is near, more palms towards the water
   const trees = [], all = HOUSE | ROAD | KEEP | NEW | STREET | TREE | VERGE, far = new Set(); for (const h of houses) { const i = Math.floor(h.e / 30), j = Math.floor(h.n / 30); for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) far.add((i + x) * 4096 + j + y); }
   for (const b of TOWN.buildings) { const i = Math.floor(b.p[0] / 30), j = Math.floor(b.p[1] / 30); for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) far.add((i + x) * 4096 + j + y); }
-  for (let n0 = REACH[2]; n0 < REACH[3]; n0 += 15) { if (n0 % 60 === 0) yield null; for (let e0 = REACH[0]; e0 < REACH[1]; e0 += 15) {
+  for (let n0 = REACH[2]; n0 < REACH[3]; n0 += 15) { let w = 0; for (let e0 = REACH[0]; e0 < REACH[1]; e0 += 15) { if (++w % 12 === 0) yield null;
     const e = e0 + dice(e0, n0, 31) * 14, n = n0 + dice(e0, n0, 32) * 14, D = inland(e, n); if (D < 8 || covered(e, n) && T.at(e, n) & VERGE) continue; const town = far.has(Math.floor(e / 30) * 4096 + Math.floor(n / 30)), first = Math.abs(e) < 800 && Math.abs(n) < 800, steep = Math.abs(land(e + 15, n) - land(e - 15, n)) + Math.abs(land(e, n + 15) - land(e, n - 15)) > 5, q = dice(e0, n0, 33);
     if (q > (first ? 0.34 : town ? 0.62 : steep ? 0.95 : 0.75)) continue; const r = town ? 2.5 : 4; if ([[0, 0], [r, 0], [-r, 0], [0, r], [0, -r]].some(([x, y]) => T.at(e + x, n + y) & all)) continue;
     const z = dice(e0, n0, 34), palm = town ? 0.5 : D < 500 ? 0.55 : 0.22, kind = z < palm ? 0 : !town && z > 0.62 ? 3 : z < palm + (1 - palm) * 0.6 ? 1 : 2, s = dice(e0, n0, 35); trees.push({ e, n, h: ground(e, n) - 0.4, kind, s: kind === 0 ? 11 + 7 * s : kind === 3 ? 9 + 5 * s : town ? 6 + 6 * s : 9 + 7 * s, c: 0.78 + 0.3 * dice(e0, n0, 36) }); } }

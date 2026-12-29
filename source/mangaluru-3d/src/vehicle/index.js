@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { car, CARS } from './cars.js';
-import { materials } from './hull.js';
+import { materials, Q } from './hull.js';
 import { litBody, lampsOf } from './lights.js';
 import { crewed, crewMaterial, seedOf, inAuto, onTwo, inCar, inCab, inBus } from '../people/riders.js';
 /** Turn a vehicle model into a scene group. Nose points to -z, origin on the ground at the middle. */
@@ -19,17 +19,20 @@ export function make(name, o = {}) {
   if (CARS[name]) { const v = car(name, name === 'van' ? { windows: o.windows, stripe: o.stripe, sideText: o.sideText } : {}); return assemble(o.crew === false ? v : crewed(v, inCar(v, seed), { below: 0.86 }), o); }
   if (EXTRA[name]) return EXTRA[name](o, seed); throw new Error('no vehicle ' + name);
 }
-import { autoRickshaw, carrier } from './three.js';
+import { autoRickshaw, autoSteps, carrier } from './three.js';
 import { twoWheeler } from './bikes.js';
 const Y = '#e79b12';
 // Only what changes the drawing goes to the model; who rides in it is added on top.
+const EA = { body: '#2f7fc4', canopy: '#1d5a9c', trim: '#dfe7ee', seat: '#26282c', band: '#f0efe8', word: 'E-AUTO' };
+/** The body of an auto rickshaw with pauses, before make() asks for it; for the other vehicles there is nothing to do. k: how detailed (Q.k). */
+export function* bodyFirst(name, o, k) { if (name !== 'auto' && name !== 'eauto') return; const { back, look, driver, ...drawn } = { ...(name === 'eauto' ? EA : {}), ...(o.v || {}) }, g = autoSteps(drawn); for (;;) { const was = Q.k; Q.k = k; let r; try { r = g.next(); } finally { Q.k = was; } if (r.done) return; yield null; } }
 const auto = (v, o, s) => { const { back, look, driver, ...drawn } = v; return o.crew === false ? autoRickshaw(drawn) : crewed(autoRickshaw(drawn), inAuto(v, s), { below: 0.42 }); };
 const goods = (kind, v, o, s) => { const { driver, ...drawn } = v, m = carrier(kind, drawn); return o.crew === false ? m : crewed(m, inCab(m, v, s), { below: 0.7 }); };
 const two = (kind, o, s) => { const m = twoWheeler(kind, o.v?.rider ? { rider: true } : {}); return o.crew === false ? m : crewed(m, onTwo(kind, o.v || {}, s)); };
 const town = (livery, o, s) => { const m = bus(livery); return o.crew === false ? m : crewed(m, inBus(s, m.cabin), { below: 1.42 }); };
 register({
   auto: (o, s) => assemble(auto(o.v || {}, o, s), { ...o, color: o.color && o.color !== '#dcdedd' ? o.color : Y }),
-  eauto: (o, s) => assemble(auto({ body: '#2f7fc4', canopy: '#1d5a9c', trim: '#dfe7ee', seat: '#26282c', band: '#f0efe8', word: 'E-AUTO', ...(o.v || {}) }, o, s), { ...o, color: '#3a8bd0' }),
+  eauto: (o, s) => assemble(auto({ ...EA, ...(o.v || {}) }, o, s), { ...o, color: '#3a8bd0' }),
   gas: (o, s) => assemble(goods('ape', { gas: true, name: 'ಶ್ರೀ ದುರ್ಗಾ', ...(o.v || {}) }, o, s), { ...o, color: Y }),
   ape: (o, s) => assemble(goods('ape', { load: 'tan', ...(o.v || {}) }, o, s), { ...o, color: Y }),
   ace: (o, s) => assemble(goods('ace', { load: 'wood', ...(o.v || {}) }, o, s), { ...o, color: o.color || '#e4e4de' }),
