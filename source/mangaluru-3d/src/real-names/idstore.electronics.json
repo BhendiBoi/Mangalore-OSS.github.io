@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "idstore.electronics",
+  "real_place": true,
+  "building": "idstore",
+  "kind": "shop",
+  "words": {
+    "en": "AGARI ENTERPRISES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nmz0vJZTdG-on_ZTnQSBmA&heading=245"
+  }
+}

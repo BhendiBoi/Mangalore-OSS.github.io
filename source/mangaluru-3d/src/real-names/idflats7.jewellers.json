@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "idflats7.jewellers",
+  "real_place": true,
+  "building": "idflats7",
+  "kind": "shop",
+  "words": {
+    "en": "LAXMI DAS JEWELLERS",
+    "kn": "ಲಕ್ಷ್ಮಿದಾಸ್ ಜ್ಯುವೆಲ್ಲರ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zjAmgY8IQVfPRSBTd5uiCw&heading=273"
+  }
+}
