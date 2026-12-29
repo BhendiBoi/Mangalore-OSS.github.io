@@ -3,8 +3,8 @@
   "id": "by-bhendiboi",
   "name": "Sanath Shet",
   "github": "BhendiBoi",
-  "did": "Kodialguttu and George Fernandes roads, start of Kadri Park Road",
-  "areas": ["kodialguttu", "georgefernandeschurch", "georgefernandesnorth", "georgefernandeskpt", "kadriparkroad"],
+  "did": "Kodialguttu, George Fernandes and Kadri Park roads",
+  "areas": ["kodialguttu", "georgefernandeschurch", "georgefernandesnorth", "georgefernandeskpt", "kadriparkroad", "kadriparkmiddle", "kadriparkeast"],
   "made_with": [{ "model": "Claude Opus 5.6", "effort": "high" }],
   "since": "2026-12"
 }

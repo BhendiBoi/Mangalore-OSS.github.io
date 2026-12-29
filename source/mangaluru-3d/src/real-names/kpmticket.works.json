@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kpmticket.works",
+  "real_place": true,
+  "building": "kpmticket",
+  "kind": "public",
+  "words": {
+    "en": "MANGALURU SMART CITY LTD"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ml0o1lgl9DkDxeq4PRumyw&viewpoint=12.8885822,74.8551752&heading=205"
+  }
+}
