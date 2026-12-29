@@ -3,6 +3,7 @@
 import { spawn } from 'node:child_process';
 import { CLOSED } from '../src/route/fence.js';
 if (process.argv.length < 3) { const Q = CLOSED.map((c) => c.R.id), codes = []; await Promise.all(Array.from({ length: 4 }, async (_, i) => { const mine = Q.filter((_, k) => k % 4 === i); codes.push(await new Promise((ok) => spawn(process.execPath, [process.argv[1], ...mine], { stdio: 'inherit' }).on('exit', ok))); })); process.exit(codes.some(Boolean) ? 1 : 0); }
+const none = process.argv.slice(2).filter((id) => !CLOSED.some((c) => c.R.id === id)); if (none.length) { console.log(`WRONG: no closed end is called ${none.join(', ')}`); process.exit(2); } // without this a wrong name, or an end that was opened since, tested nothing and passed
 const { playground, F, VEHICLES } = await import('./playground.mjs'), { goesOn } = await import('../src/game/wayhome.js'), only = process.argv.slice(2), aside = [], G = await playground({ empty: true }), { play, home } = G, bad = [], tally = {}, WAYS = ['walk', ...Object.keys(VEHICLES)];
 for (const c of F.CLOSED) { const { R, s, out } = c; if (only.length && !only.includes(R.id)) continue; const line = [];
   for (const how of WAYS) if (goesOn(c, how)) aside.push(`${how} goes on at the end of ${R.id}: a way leads through`); else for (const x of how === 'walk' ? [-0.6 * R.left, -1.8, 0, 1.8, 0.6 * R.right] : [-1.8, 0, 1.8]) { // metres to the right of the middle

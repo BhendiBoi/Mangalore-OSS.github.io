@@ -1,0 +1,261 @@
+{
+  "type": "FeatureCollection",
+  "name": "anegundi2",
+  "place": {
+   "id": "anegundi2",
+   "name": "Anegundi Road, second part",
+   "about": "Anegundi Road from 129 to 251 m east of Bejai Kavoor Road, both sides, falling to the lowest point of the road. North: a large white bungalow behind a grooved wall, mango trees, a guest house; south: a green shop hall, an old tiled house, turquoise shops with flats above, two villas.",
+   "status": "built",
+   "made": {
+    "by": "Mangalore OSS",
+    "with": "Claude Opus 5.6",
+    "setting": "high",
+    "date": "2026-12-28"
+   },
+   "views": [
+    {
+     "id": "anegundi-bungalow",
+     "name": "Anegundi Road, at the white bungalow",
+     "lon": 74.842834,
+     "lat": 12.8909721,
+     "heading_deg": 93
+    },
+    {
+     "id": "anegundi-shops",
+     "name": "Anegundi Road, turquoise shops",
+     "lon": 74.8432164,
+     "lat": 12.8909622,
+     "heading_deg": 181
+    },
+    {
+     "id": "anegundi-villas",
+     "name": "Anegundi Road, villas",
+     "lon": 74.8435343,
+     "lat": 12.8909414,
+     "heading_deg": 183
+    }
+   ],
+   "sources": [
+    {
+     "id": "sv-ane152",
+     "type": "street-view",
+     "title": "Street View, position ane152 (34 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PbL_3v2matejS4TY5y-ncQ&viewpoint=12.8909721,74.8428339&heading=93&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      93,
+      183,
+      3
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-ane177",
+     "type": "street-view",
+     "title": "Street View, position ane177 (33 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tN2YFcmpFwaDnJRYlkiG3w&viewpoint=12.8909669,74.8430206&heading=91&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      91,
+      181,
+      1
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "osm",
+     "type": "map",
+     "title": "OpenStreetMap, the lines of the roads and the outline of the court",
+     "author": "OpenStreetMap contributors",
+     "url": "https://www.openstreetmap.org/#map=18/12.89150/74.84400",
+     "date_of_image": "2026-12-28",
+     "date_looked": "2026-12-28",
+     "licence": "ODbL"
+    },
+    {
+     "id": "sv-ane202",
+     "type": "street-view",
+     "title": "Street View, position ane202 (32 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ehIHkmU_5WUjAt835ycSlw&viewpoint=12.8909626,74.8432163&heading=91&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      91,
+      181,
+      1
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-ane227",
+     "type": "street-view",
+     "title": "Street View, position ane227 (31 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b_2U6H6Iy5UPCPMgPuTTiw&viewpoint=12.890941,74.843534&heading=93&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      93,
+      183,
+      3
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-ane252",
+     "type": "street-view",
+     "title": "Street View, position ane252 (31 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y7ugtGdOh7iaAOBPY9_q4g&viewpoint=12.8909489,74.8437381&heading=93&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      93,
+      183,
+      3
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-ane127",
+     "type": "street-view",
+     "title": "Street View, position ane127 (35 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YTobzeLILoIyPjafV13NrA&viewpoint=12.8909719,74.8425491&heading=85&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      85,
+      175,
+      355
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "satellite",
+     "type": "map",
+     "title": "Satellite picture of the hill at Kapikad, outlines of the roofs",
+     "author": "Google, Airbus, CNES, Maxar",
+     "url": "https://www.google.com/maps/@12.8914,74.8458,258m/data=!3m1!1e3",
+     "date_of_image": "2026",
+     "date_looked": "2026-12-28",
+     "licence": "Only what can be seen was noted; no picture is kept."
+    }
+   ],
+   "passes": {
+    "roads": "yes",
+    "lights": "yes",
+    "trees": "part",
+    "shapes": "yes",
+    "heights": "part",
+    "conditions": "part",
+    "windows": "part",
+    "boards": "part",
+    "surfaces": "part",
+    "night": "no",
+    "inside": "no",
+    "open": "Night and rain are estimated, no picture shows them. Sides and backs that no picture shows are plain."
+   },
+   "collected": {
+    "humps": "yes",
+    "parking": "yes",
+    "wires": "yes",
+    "footpath_widths": "yes",
+    "advertising": "yes",
+    "road_markings": "yes",
+    "building_ages": "yes",
+    "drains": "yes",
+    "ground": "yes"
+   }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426451,12.8909603],[74.8427557,12.8909603],[74.8428663,12.8909603],[74.8429953,12.8909612],[74.8431058,12.8909594]]},"properties":{"layer":"roads","code_id":"anegundi2-1","name":"Anegundi Road","kind":"road","surface":"concrete","width_left_m":2.85,"width_right_m":2.75,"line_heights_m":[-6.25,-6.65,-7.1,-7.65,-8.1],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"slab":true,"verge":0.8},"note":"Concrete of 5.6 m between grass on both sides. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-ane152","sv-ane177","osm"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8431058,12.8909594],[74.8432348,12.890954],[74.8433638,12.8909504],[74.8434928,12.8909495]]},"properties":{"layer":"roads","code_id":"anegundi2-2","name":"Anegundi Road","kind":"road","surface":"concrete","width_left_m":2.95,"width_right_m":2.9,"line_heights_m":[-8.1,-8.65,-9.15,-9.6],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"slab":true,"verge":0.8},"note":"Concrete of 5.8 m. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-ane202","sv-ane227","osm"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434928,12.8909495],[74.8436034,12.8909495],[74.8437139,12.8909468],[74.8437692,12.8909441]]},"properties":{"layer":"roads","code_id":"anegundi2-3","name":"Anegundi Road","kind":"road","surface":"concrete","width_left_m":3.9,"width_right_m":3.7,"line_heights_m":[-9.6,-9.8,-9.95,-10],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"slab":true,"verge":0.8},"note":"Wider: concrete up to the aprons of the houses. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-ane227","sv-ane252","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8426543,12.8910887],[74.8427483,12.8910941],[74.84274,12.8912243],[74.842646,12.8912189],[74.8426543,12.8910887]]]},"properties":{"layer":"buildings","code_id":"agyellow","name":"Yellow house with outside stairs","kind":"building","storeys":3,"ground_floor_height_m":3,"floor_height_m":2.9,"height_m":10.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane152","sv-ane127","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426488,12.8910327],[74.8427336,12.8910309],[74.8427428,12.8910652],[74.8427502,12.8911375]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.22,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#dcc999","cap":"#8a4a3e"},"note":"Yellow wall with a dark red stripe at each pillar, along the lane to the north","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8427502,12.8909875],[74.8427723,12.8909911],[74.8427704,12.8912279],[74.8427465,12.8912279],[74.8427409,12.8910652],[74.8427317,12.891029],[74.842728,12.8909929],[74.8427502,12.8909875]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"asphalt","basis_position":"estimated","note":"Narrow lane going north between yellow house and bungalow; how it goes on was not seen","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428239,12.8911032],[74.8428755,12.8911032],[74.8428755,12.8911249],[74.8429123,12.8911249],[74.8429123,12.8910851],[74.8429713,12.8910851],[74.8429713,12.8911448],[74.8430063,12.8911448],[74.8430063,12.8912406],[74.8428239,12.8912406],[74.8428239,12.8911032]]]},"properties":{"layer":"buildings","code_id":"agbung","name":"White bungalow of two floors with grooved walls","kind":"building","storeys":2,"ground_floor_height_m":4.2,"floor_height_m":3.7,"height_m":9,"basis_front":"measured","basis_depth":"mapped","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane152","sv-ane177","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8427796,12.8910471],[74.8427815,12.89102],[74.8427925,12.8910055],[74.8428294,12.8910001],[74.8429123,12.8909992],[74.8430137,12.8909992],[74.8431058,12.8909983],[74.843198,12.8909965],[74.8432661,12.8909956]]},"properties":{"layer":"walls","kind":"wall","height_m":2.45,"thickness_m":0.24,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#ddd3bd"},"note":"Cream wall with grooves on a plain foot, gaps with wrought iron beside every pillar","seen":"yes","sources":["sv-ane152","sv-ane177","sv-ane202","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429455,12.8910137],[74.8431021,12.8910137],[74.8431021,12.8910779],[74.8429455,12.8910779],[74.8429455,12.8910137]]]},"properties":{"layer":"buildings","code_id":"agcarport","name":"Car port with two gables of brown slats","kind":"building","storeys":1,"ground_floor_height_m":6,"floor_height_m":3.1,"height_m":7,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane177","sv-ane202","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.843279,12.8910236],[74.8433362,12.8910218],[74.8433399,12.8911448],[74.8432827,12.8911466],[74.843279,12.8910236]]]},"properties":{"layer":"buildings","code_id":"aglow","name":"Low old house with a tiled roof and boards at the road","kind":"building","storeys":1,"ground_floor_height_m":2.7,"floor_height_m":3.1,"height_m":4.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane202","sv-ane227","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8432717,12.8910001],[74.8433325,12.8909965]]},"properties":{"layer":"walls","kind":"wall","height_m":0.85,"thickness_m":0.35,"material":"laterite","basis_position":"estimated","basis_height":"estimated","note":"Low laterite wall before the old house","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433859,12.8910236],[74.8434246,12.8910218]]},"properties":{"layer":"walls","kind":"gate","height_m":1.7,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#26282a","leaf":"bars","post":"#ddd3bd","pillars_m":1.75,"cap":"#cfc7b4"},"note":"Tall black gate, its top bent down in the middle","seen":"yes","sources":["sv-ane227","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8433767,12.8910652],[74.8434873,12.8910616],[74.8434891,12.8912189],[74.8433786,12.8912225],[74.8433767,12.8910652]]]},"properties":{"layer":"buildings","code_id":"agcream","name":"Cream house of three floors with grooved walls","kind":"building","storeys":3,"ground_floor_height_m":3.4,"floor_height_m":3.2,"height_m":10.8,"basis_front":"measured","basis_depth":"mapped","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane227","sv-ane202","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434302,12.8910218],[74.8434744,12.8910182],[74.8435131,12.8910155]]},"properties":{"layer":"walls","kind":"wall","height_m":1.35,"thickness_m":0.24,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#dcc48c","cap":"#cbb680"},"note":"Yellow wall with panels, a purple board stands on it","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435214,12.8910146],[74.8435628,12.8910137]]},"properties":{"layer":"walls","kind":"gate","height_m":1.6,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#2a2b2c","leaf":"bars","post":"#cdb67e","pillars_m":1.6,"cap":"#b9a56e","arch_m":0.2},"note":"Black gate with a round ornament","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8435039,12.8910616],[74.8435684,12.8910598],[74.8435702,12.8911556],[74.8435057,12.8911574],[74.8435039,12.8910616]]]},"properties":{"layer":"buildings","code_id":"agsmall","name":"Small old house with a columned porch","kind":"building","storeys":1,"ground_floor_height_m":3.9,"floor_height_m":3.1,"height_m":5.3,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane227","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8435757,12.8910489],[74.843655,12.8910471],[74.8436568,12.8911556],[74.8435776,12.8911574],[74.8435757,12.8910489]]]},"properties":{"layer":"buildings","code_id":"agcornice","name":"Yellow house of three floors with golden cornices","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.3,"height_m":11.4,"basis_front":"measured","basis_depth":"mapped","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane227","sv-ane227","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435684,12.8910137],[74.8435979,12.8910128]]},"properties":{"layer":"walls","kind":"fence","height_m":1.3,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#2a2c2e"},"note":"Black fence with small spikes between square yellow pillars","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8436089,12.8910119],[74.8436439,12.891011]]},"properties":{"layer":"walls","kind":"gate","height_m":1.4,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#2a2c2e","leaf":"bars","post":"#c9a75c","pillars_m":1.5,"cap":"#b8954a","spikes":true},"note":"Black gate with small spikes","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436642,12.8910507],[74.8437932,12.8910652],[74.8437711,12.891255],[74.8436458,12.8912406],[74.8436642,12.8910507]]]},"properties":{"layer":"buildings","code_id":"agguest","name":"Guest house: yellow, brown and grey-blue fronts, three floors over a low basement","kind":"building","storeys":3,"ground_floor_height_m":5,"floor_height_m":3.35,"height_m":14.6,"basis_front":"measured","basis_depth":"mapped","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane252","sv-ane227","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436624,12.8910227],[74.8438024,12.8910245],[74.8437932,12.8910634],[74.8436624,12.8910489],[74.8436624,12.8910227]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Red blocks before the guest house, behind a chain on short posts","seen":"yes","sources":["sv-ane252","sv-ane252"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436605,12.8909829],[74.8438337,12.8909766],[74.8438337,12.8910001],[74.8436605,12.8910055],[74.8436605,12.8909829]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Yellowish blocks between road and slabs","seen":"yes","sources":["sv-ane252","sv-ane252"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436605,12.8910055],[74.84383,12.8910001],[74.8438319,12.8910227],[74.8436624,12.8910227],[74.8436605,12.8910055]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","note":"Row of grey slabs over the drain along the houses","seen":"yes","sources":["sv-ane252","sv-ane252"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428515,12.8908537],[74.8426506,12.8908519],[74.8426506,12.8907488],[74.8428515,12.8907506],[74.8428515,12.8908537]]]},"properties":{"layer":"buildings","code_id":"aggreen","name":"Green hall with a repair shop under sloping roofs of sheets","kind":"building","storeys":1,"ground_floor_height_m":4.2,"floor_height_m":3.1,"height_m":6.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane152","sv-ane127","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428147,12.8908862],[74.8427557,12.8908835],[74.8426506,12.890888]]},"properties":{"layer":"walls","kind":"wall","height_m":1.75,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#8fa38e"},"note":"Grey-green wall with a band of pierced blocks","seen":"yes","sources":["sv-ane152","sv-ane127"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428534,12.8908907],[74.8428174,12.890888]]},"properties":{"layer":"walls","kind":"gate","height_m":1.6,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#2f7f7c","leaf":"bars","post":"#7fae90","pillars_m":1.95},"note":"Teal gate of crossed bars between green pillars","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428607,12.8908302],[74.8428552,12.8907307],[74.842881,12.8907307],[74.8428939,12.8908302],[74.8429031,12.8909188],[74.8428663,12.8909151],[74.8428607,12.8908302]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"asphalt","basis_position":"estimated","note":"Narrow way going south between hall and old house, red earth at its mouth; it was not walked","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430653,12.8908247],[74.8429086,12.8908175],[74.8429123,12.8907163],[74.843069,12.8907235],[74.8430653,12.8908247]]]},"properties":{"layer":"buildings","code_id":"agtiled","name":"Old house with a tiled roof in a garden","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3.1,"height_m":5.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-ane152","sv-ane177","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8430763,12.8908871],[74.8429879,12.8908808]]},"properties":{"layer":"walls","kind":"wall","height_m":1.05,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#d9c48f","cap":"#8a4238"},"note":"Yellow garden wall with a dark red cap, shrubs hang over it","seen":"yes","sources":["sv-ane177","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429437,12.8908772],[74.8429068,12.8908799],[74.8428994,12.8908428]]},"properties":{"layer":"walls","kind":"wall","height_m":1.05,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#d9c48f","cap":"#8a4238"},"note":"Yellow garden wall with a dark red cap","seen":"yes","sources":["sv-ane177","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429805,12.8908799],[74.8429501,12.8908781]]},"properties":{"layer":"walls","kind":"gate","height_m":1.25,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#2b2927","leaf":"bars","post":"#d9c48f","pillars_m":1.5},"note":"Low black gate between pillars with a red stripe","seen":"yes","sources":["sv-ane177","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8431252,12.8908889],[74.8430856,12.8908871]]},"properties":{"layer":"walls","kind":"gate","height_m":1.3,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#34312e","leaf":"bars","post":"#dccb9c","pillars_m":1.55},"note":"Gate with bars like rays, cream pillars","seen":"yes","sources":["sv-ane177","sv-ane177","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8432588,12.8908772],[74.8431353,12.8908727],[74.843139,12.8907669],[74.8432625,12.8907714],[74.8432588,12.8908772]]]},"properties":{"layer":"buildings","code_id":"agturq","name":"Turquoise building: four shops, flats with a balcony over them, roof of sheets","kind":"building","storeys":2,"ground_floor_height_m":3.6,"floor_height_m":3.4,"height_m":10.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane202","sv-ane177","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8431261,12.8909314],[74.8431279,12.8908736],[74.8432717,12.890879],[74.8432772,12.890926],[74.8431261,12.8909314]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"measured","note":"Tiles and old concrete before the shops, red dust at the road","seen":"yes","sources":["sv-ane202","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8433177,12.8908338],[74.843303,12.8908808],[74.8432698,12.890888],[74.843268,12.8908482]]},"properties":{"layer":"walls","kind":"wall","height_m":1.1,"thickness_m":0.2,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#d6c08e"},"note":"Yellow wall round the corner of a side way","seen":"yes","sources":["sv-ane202","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8435076,12.8908537],[74.8433583,12.8908482],[74.8433638,12.8907],[74.8435131,12.8907054],[74.8435076,12.8908537]]]},"properties":{"layer":"buildings","code_id":"agcurve","name":"Orange villa: tiled roofs, curved balcony with wrought iron","kind":"building","storeys":2,"ground_floor_height_m":3.5,"floor_height_m":3.7,"height_m":10,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane227","sv-ane202","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434937,12.8908953],[74.8434486,12.890888]]},"properties":{"layer":"walls","kind":"gate","height_m":1.6,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#232527","leaf":"bars","post":"#dca57f","pillars_m":1.85,"cap":"#cfcabd"},"note":"Black gate with ornament, orange pillars with grey heads","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434412,12.8908898],[74.8433454,12.8908953]]},"properties":{"layer":"walls","kind":"wall","height_m":1.35,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#d9a286"},"note":"Pink-orange wall with pillars, plants behind it","seen":"yes","sources":["sv-ane202","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435334,12.8908898],[74.8435011,12.8908925]]},"properties":{"layer":"walls","kind":"gate","height_m":1.35,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#5a4438","leaf":"bars","post":"#dca57f","pillars_m":1.6,"cap":"#cfcabd"},"note":"Brown gate of flat bars to the way between the villas","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8436992,12.8908428],[74.8435573,12.8908482],[74.8435536,12.8907362],[74.8436955,12.8907307],[74.8436992,12.8908428]]]},"properties":{"layer":"buildings","code_id":"agporch","name":"Orange villa with a porch of tiles and red pillars","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":3.5,"height_m":10,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-ane227","sv-ane227","sv-ane252","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435979,12.890888],[74.8435628,12.8908862]]},"properties":{"layer":"walls","kind":"gate","height_m":1.4,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#5a4438","leaf":"bars","post":"#dca57f","pillars_m":1.75,"cap":"#cfcabd"},"note":"Brown gate of flat bars, a scroll along its foot","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435592,12.8908862],[74.8435361,12.890888]]},"properties":{"layer":"walls","kind":"wall","height_m":1.55,"thickness_m":0.22,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d9a37e"},"note":"Orange wall between the gates","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8437011,12.8908898],[74.8436495,12.890888],[74.8436061,12.8908862]]},"properties":{"layer":"walls","kind":"wall","height_m":0.95,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#d9a37e","cap":"#e3dccd"},"note":"Orange wall in two steps with a white band, plants on it","seen":"yes","sources":["sv-ane227","sv-ane252"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432293,12.8909875]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","note":"Black mark on it, strings of a banner","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429086,12.8909929]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Dark pole, a small red and white board on it","seen":"yes","sources":["sv-ane152","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427566,12.8908898]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Dark pole with coils of cable","seen":"yes","sources":["sv-ane152","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428828,12.8908925]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":7.5,"basis_position":"measured","basis_height":"estimated","note":"Leaning steel pole","seen":"yes","sources":["sv-ane152","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429179,12.8909025]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-ane152","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431003,12.8908998]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Dark pole with a bill","seen":"yes","sources":["sv-ane177","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432901,12.8908971]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Leaning pole with a coil of cable","seen":"yes","sources":["sv-ane202","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433693,12.890907]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843537,12.8908989]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":9,"basis_position":"measured","basis_height":"estimated","note":"Many cables; a thin steel pole beside it","seen":"yes","sources":["sv-ane227","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427566,12.8908944]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.6,"heads":1,"arm_deg":5,"basis_position":"estimated","basis_height":"estimated","note":"On a line pole, a flat head on a short arm over the road","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427981,12.8910309]},"properties":{"layer":"trees","kind":"broad","height_m":9.5,"crown_radius_m":4,"drawn_size":1.61,"basis_position":"estimated","basis_height":"estimated","note":"Slender tree, some twigs with dry red leaves; species open","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428349,12.8910272]},"properties":{"layer":"trees","kind":"broad","height_m":6,"crown_radius_m":2.8,"drawn_size":1.02,"basis_position":"estimated","basis_height":"estimated","note":"Dense dark tree with stiff rounded leaves; species open: jackfruit is possible, no fruit in the picture","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428902,12.8910182]},"properties":{"layer":"trees","kind":"broad","height_m":5.2,"crown_radius_m":3,"drawn_size":0.88,"basis_position":"measured","basis_height":"estimated","note":"Loose shrub-like tree over the wall; species open","seen":"yes","sources":["sv-ane152","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429437,12.8910254]},"properties":{"layer":"trees","kind":"broad","height_m":6.5,"crown_radius_m":2.8,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Tree behind the wall by the pole; species open","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430727,12.8910037]},"properties":{"layer":"trees","kind":"broad","height_m":4.4,"crown_radius_m":2.8,"drawn_size":0.75,"basis_position":"measured","basis_height":"estimated","note":"Shrub with yellow trumpet flowers over the wall; species open: Tecoma or Allamanda, needs a near leaf","seen":"yes","sources":["sv-ane177","sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431851,12.8910381]},"properties":{"layer":"trees","kind":"broad","height_m":11.5,"crown_radius_m":5.6,"drawn_size":1.95,"basis_position":"measured","basis_height":"estimated","note":"Mangifera indica: long narrow leaves in bunches, new ones yellow-green, low heavy limbs","seen":"yes","sources":["sv-ane202","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843244,12.8910526]},"properties":{"layer":"trees","kind":"broad","height_m":10,"crown_radius_m":4.6,"drawn_size":1.69,"basis_position":"estimated","basis_height":"estimated","note":"Mangifera indica: the same leaves, right of the first","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431187,12.8910706]},"properties":{"layer":"trees","kind":"broad","height_m":9.5,"crown_radius_m":4.6,"drawn_size":1.61,"basis_position":"estimated","basis_height":"estimated","note":"Mangifera indica: dense dark dome behind the car port","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432735,12.890992]},"properties":{"layer":"trees","kind":"broad","height_m":8.5,"crown_radius_m":4.2,"drawn_size":1.44,"basis_position":"measured","basis_height":"estimated","note":"Terminalia catappa: very large leaves in rosettes, stands beside the broken slabs","seen":"yes","sources":["sv-ane202","sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430487,12.8908925]},"properties":{"layer":"trees","kind":"broad","height_m":8.5,"crown_radius_m":5.4,"drawn_size":1.44,"basis_position":"measured","basis_height":"estimated","note":"Terminalia catappa: two stems from one foot, leaves in flat storeys, single red leaves","seen":"yes","sources":["sv-ane177","sv-ane177","sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435186,12.8910055]},"properties":{"layer":"trees","kind":"fine","height_m":11.5,"crown_radius_m":7,"drawn_size":1.95,"basis_position":"measured","basis_height":"estimated","note":"Two leaning stems, wide crown of feathered leaves over the road; species open: needs a flower or a pod","seen":"yes","sources":["sv-ane227","sv-ane227","sv-ane252"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435739,12.8910046]},"properties":{"layer":"trees","kind":"fine","height_m":4.8,"crown_radius_m":2.4,"drawn_size":0.81,"basis_position":"measured","basis_height":"estimated","note":"Soft light green shrub, very fine leaves; species open","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843655,12.8910092]},"properties":{"layer":"trees","kind":"broad","height_m":5.5,"crown_radius_m":2.2,"drawn_size":0.93,"basis_position":"measured","basis_height":"estimated","note":"Loose young tree at the gate, open; species open","seen":"yes","sources":["sv-ane227","sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434596,12.8910327]},"properties":{"layer":"trees","kind":"palm","height_m":6.5,"crown_radius_m":3,"drawn_size":0.81,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm, young, over the yellow wall","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430358,12.8911285]},"properties":{"layer":"trees","kind":"palm","height_m":14,"crown_radius_m":3.4,"drawn_size":1.75,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430874,12.8911646]},"properties":{"layer":"trees","kind":"palm","height_m":15,"crown_radius_m":3.4,"drawn_size":1.88,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431335,12.8911375]},"properties":{"layer":"trees","kind":"palm","height_m":16,"crown_radius_m":3.4,"drawn_size":2,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431648,12.8911918]},"properties":{"layer":"trees","kind":"palm","height_m":14.5,"crown_radius_m":3.4,"drawn_size":1.81,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427962,12.8911646]},"properties":{"layer":"trees","kind":"palm","height_m":13,"crown_radius_m":3.4,"drawn_size":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430505,12.8908537]},"properties":{"layer":"trees","kind":"palm","height_m":13,"crown_radius_m":3.4,"drawn_size":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane177"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431003,12.8908175]},"properties":{"layer":"trees","kind":"palm","height_m":12.5,"crown_radius_m":3.4,"drawn_size":1.56,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432864,12.8908211]},"properties":{"layer":"trees","kind":"palm","height_m":11,"crown_radius_m":3.4,"drawn_size":1.38,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433306,12.8907578]},"properties":{"layer":"trees","kind":"palm","height_m":12.5,"crown_radius_m":3.4,"drawn_size":1.56,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432993,12.8907307]},"properties":{"layer":"trees","kind":"palm","height_m":12,"crown_radius_m":3.4,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane202"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843526,12.8908446]},"properties":{"layer":"trees","kind":"palm","height_m":11.5,"crown_radius_m":3.4,"drawn_size":1.44,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435186,12.8907578]},"properties":{"layer":"trees","kind":"palm","height_m":10,"crown_radius_m":3.4,"drawn_size":1.25,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane227"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430137,12.890691]},"properties":{"layer":"trees","kind":"palm","height_m":13,"crown_radius_m":3.4,"drawn_size":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429584,12.8906819]},"properties":{"layer":"trees","kind":"palm","height_m":12,"crown_radius_m":3.4,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428699,12.8906729]},"properties":{"layer":"trees","kind":"palm","height_m":12.5,"crown_radius_m":3.4,"drawn_size":1.56,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane152"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428257,12.8906855]},"properties":{"layer":"trees","kind":"palm","height_m":11.5,"crown_radius_m":3.4,"drawn_size":1.44,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-ane152"]}}
+  ]
+}

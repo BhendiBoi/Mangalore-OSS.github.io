@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kodbank.bank",
+  "real_place": true,
+  "building": "kodbank",
+  "kind": "bank",
+  "words": {
+    "kn": "ಇಂಡಿಯನ್ ಓವರ್‌ಸೀಸ್ ಬ್ಯಾಂಕ್",
+    "hi": "इण्डियन ओवरसीज़ बैंक",
+    "en": "Indian Overseas Bank"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RbtI9u8t2vdbjmK6q8GtUg&viewpoint=12.8810845,74.8420667&heading=333"
+  }
+}

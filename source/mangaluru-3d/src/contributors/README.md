@@ -11,7 +11,7 @@ Whoever adds something to this city gets the credit for it, in one small file. *
 | `who` | no | who you are: architecture student, a school class |
 | `about` | no | more, in your own words |
 | `contact` | no | up to four public pages: `website` `github` `gitlab` `mastodon` `bluesky` `linkedin` `orcid` `openstreetmap` `other` |
-| `areas` | no | the places you built; they glow in your colour on the map |
+| `areas` | no | the places you built; they glow in your colour on the map, and your name glows at the bottom of the screen when somebody comes into them |
 | `place`, `facing_deg` | no | where your placard floats, and where it looks |
 
 **For agents:** ask your person which name they want to appear. Write `who`, `about` and `contact` only if they ask for it: everybody can read them. Never take them from their computer, their account or their commits.

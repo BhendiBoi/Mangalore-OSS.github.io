@@ -2,6 +2,8 @@
 
 Trees, palms, bushes and undergrowth are part of the record of the city. Which kinds grow where is worth knowing by itself, so every plant that can be told apart is written down with its kind, and with how sure we are.
 
+How many of each kind there are, and where: `node scripts/query.mjs species`. It reads the property, the note and the plant a tree is drawn as (`src/query/`), so write the kind plainly in the note: "Mango behind the gate", or "perhaps a mango" if the picture leaves it open.
+
 ## The way to work
 
 1. **Look first.** Street View shows most plants of a street: coconut palms over the walls, rain trees, mango, bougainvillea. Go through the pictures of your stretch once only for the plants. Note the link and the date, as for a building.
@@ -44,6 +46,8 @@ A place is not finished before its plants have been compared, just like its fron
 | Neem, *Azadirachta indica* | leaves divided into toothed sickle-shaped leaflets, light airy crown |
 | Tamarind, *Tamarindus indica* | dense round crown of very small leaflets, brown curved pods |
 | Frangipani, *Plumeria* | thick blunt branches, leaves in tufts at their ends |
+| Breadfruit, *Artocarpus altilis* | very large dark leaves, cut deep into pointed lobes. On Anegundi Road by the stream bridge (Street View `1JQ2O9maiHAgGluOpDO-HQ`, heading 98, May 2025); `breadfruit` in `species.js` |
+| Teak, *Tectona grandis* | very large rough leaves standing up in pairs, straight pale stem. Young, on the lane past Mathais Mullers Court |
 | Banana, *Musa* | no wood; very large leaves torn in strips |
 
 In a place: `P.palm(e, n, height, [lean e, lean n], leafLength, leaves, 'areca')`, or `P.grow('areca', e, n, size)`. For a clump use `P.palms.add('cane', ...)` several times.
@@ -51,6 +55,10 @@ In a place: `P.palm(e, n, height, [lean e, lean n], leafLength, leaves, 'areca')
 ## What stays a model of its own
 
 Some trees are landmarks: the banyan at the foot of Court Road with its hanging roots. Such a tree is built once, from many pictures, as its own thing. It is not a set of ranges.
+
+## Green that only fills
+
+Where a picture shows closed green behind the plants that can be told apart, a place may fill the ground: `filling` names a function of its models that lists made-up plants, each with its own `draw`; `turf` gives outlines where grass and fallen leaves cover the earth. Such plants are in no list and no record, and get no species. See `src/places/kapikadhill/green.js`. Plants far from every road take fewer leaves and no fruit.
 
 ## Costs
 

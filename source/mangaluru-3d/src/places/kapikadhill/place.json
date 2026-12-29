@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "kapikadhill",
+  "place": {
+   "id": "kapikadhill",
+   "name": "Slope of the hill at Kapikad",
+   "about": "The slope between Anegundi Road and the lane past Mathais Mullers Court: houses among palms and trees that no road leads past.",
+   "status": "built",
+   "made": {
+    "by": "Mangalore OSS",
+    "with": "Claude Opus 5.6",
+    "setting": "high",
+    "date": "2026-12-28"
+   },
+   "views": [
+    {
+     "id": "kapikadhill",
+     "name": "Slope below the court",
+     "lon": 74.8459272,
+     "lat": 12.8914666,
+     "heading_deg": 200
+    }
+   ],
+   "sources": [
+    {
+     "id": "satellite",
+     "type": "map",
+     "title": "Satellite picture of the hill at Kapikad, outlines of the roofs",
+     "author": "Google, Airbus, CNES, Maxar",
+     "url": "https://www.google.com/maps/@12.8914,74.8458,258m/data=!3m1!1e3",
+     "date_of_image": "2026",
+     "date_looked": "2026-12-28",
+     "licence": "Only what can be seen was noted; no picture is kept."
+    }
+   ],
+   "passes": {
+    "roads": "no",
+    "lights": "no",
+    "trees": "part",
+    "shapes": "part",
+    "heights": "no",
+    "conditions": "part",
+    "windows": "no",
+    "boards": "no",
+    "surfaces": "no",
+    "night": "no",
+    "inside": "no",
+    "open": "From the satellite picture alone: outlines and colours of the roofs are mapped, heights, windows and walls are guessed. The green between the houses is drawn as an area; where each palm stands is made up, none of them is counted. The paths on the slope were not seen."
+   },
+   "collected": {
+    "humps": "yes",
+    "parking": "yes",
+    "wires": "yes",
+    "footpath_widths": "yes",
+    "advertising": "yes",
+    "road_markings": "yes",
+    "building_ages": "yes",
+    "drains": "yes",
+    "ground": "yes"
+   }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8454305,12.8909531],[74.8455199,12.8909531],[74.8455199,12.8910833],[74.8454305,12.8910833],[74.8454305,12.8909531]]]},"properties":{"layer":"buildings","code_id":"khredlong","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.6,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Red and brown roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8455125,12.8907741],[74.8455991,12.8907741],[74.8455991,12.8908754],[74.8455125,12.8908754],[74.8455125,12.8907741]]]},"properties":{"layer":"buildings","code_id":"khredcross","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.8,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Red roof in two parts","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8454222,12.8907814],[74.8454978,12.8907814],[74.8454978,12.8908428],[74.8454222,12.8908428],[74.8454222,12.8907814]]]},"properties":{"layer":"buildings","code_id":"khgrey","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Grey roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8452656,12.8908844],[74.8453411,12.8908844],[74.8453411,12.8909603],[74.8452656,12.8909603],[74.8452656,12.8908844]]]},"properties":{"layer":"buildings","code_id":"khsheet","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3.8,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Grey sheets","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8462791,12.8907217],[74.8464192,12.8907217],[74.8464192,12.8908537],[74.8462791,12.8908537],[74.8462791,12.8907217]]]},"properties":{"layer":"buildings","code_id":"khredwide","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":5.2,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Large red roof, a step at its south-west corner","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8462349,12.8910074],[74.8463307,12.8910074],[74.8463307,12.8910833],[74.8462349,12.8910833],[74.8462349,12.8910074]]]},"properties":{"layer":"buildings","code_id":"khbrown","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.4,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Brown-red roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8463584,12.8909802],[74.8464413,12.8909802],[74.8464413,12.8910507],[74.8463584,12.8910507],[74.8463584,12.8909802]]]},"properties":{"layer":"buildings","code_id":"khredsmall","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.4,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Red roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8464542,12.8909965],[74.8466072,12.8909965],[74.8466072,12.8911014],[74.8464542,12.8911014],[74.8464542,12.8909965]]]},"properties":{"layer":"buildings","code_id":"khcream","name":"House on the slope, seen from above only","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":3,"height_m":6.8,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Half red, half flat and cream","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8461151,12.8906928],[74.846211,12.8906928],[74.846211,12.8907524],[74.8461151,12.8907524],[74.8461151,12.8906928]]]},"properties":{"layer":"buildings","code_id":"khdark","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.2,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Dark roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8464321,12.890577],[74.8465205,12.890577],[74.8465205,12.8906946],[74.8464321,12.8906946],[74.8464321,12.890577]]]},"properties":{"layer":"buildings","code_id":"khtwinw","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.6,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Dark brown roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8465556,12.8905861],[74.8466219,12.8905861],[74.8466219,12.8906982],[74.8465556,12.8906982],[74.8465556,12.8905861]]]},"properties":{"layer":"buildings","code_id":"khtwine","name":"House on the slope, seen from above only","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":4.6,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Dark brown roof","sources":["satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8441157,12.89119],[74.844217,12.89119],[74.844217,12.8913364],[74.8441157,12.8913364],[74.8441157,12.89119]]]},"properties":{"layer":"buildings","code_id":"khstream","name":"House on the slope, seen from above only","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":3,"height_m":6.8,"basis_front":"estimated","basis_depth":"mapped","basis_height":"estimated","seen":"unknown","draw":{"model":true},"note":"Red roof with a gable, by the stream","sources":["satellite"]}}
+  ]
+}

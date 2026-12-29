@@ -34,6 +34,7 @@ register({
   ape: (o, s) => assemble(goods('ape', { load: 'tan', ...(o.v || {}) }, o, s), { ...o, color: Y }),
   ace: (o, s) => assemble(goods('ace', { load: 'wood', ...(o.v || {}) }, o, s), { ...o, color: o.color || '#e4e4de' }),
   truck: (o, s) => assemble(goods('truck', { board: 'tan', ...(o.v || {}) }, o, s), { ...o, color: o.color || '#e7e4d8' }),
+  tanker: (o, s) => assemble(goods('tanker', { tank: '#e3ac24', stripe: '#c9632b', ...(o.v || {}) }, o, s), { ...o, color: o.color || '#c8602a' }), // parked only (Anegundi Road)
   bike: (o, s) => assemble(two('bike', o, s), o), scooter: (o, s) => assemble(two('scooter', o, s), o),
 });
 import { bus } from './bus.js';

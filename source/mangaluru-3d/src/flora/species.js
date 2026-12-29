@@ -71,4 +71,39 @@ export const TREES = {
     name: 'Terminalia catappa', common: 'Indian almond, badam', form: 'tiers', high: [7, 13], wide: [0.36, 0.5], base: 0.28, fork: [0.95, 0.95], limbs: [1, 1], tips: 66, tiers: [4, 6], bunch: [8, 0.75, 0.35], card: 1.1, trunk: 0.02,
     bark: ['#7c7165', '#6d6358'], leaf: { shape: 'rosette', stars: 6, n: 10, l: 92, w: 27, green: [[84, 100], [40, 56], [24, 40]], young: [[2, 26], [58, 70], 0.07] }, light: 1.1, seen: [],
   },
+  /** A leafy tree whose kind no picture settles: plain pointed leaves of 8 to 12 cm along the twigs. Not a species; whoever plants it leaves the species open. */
+  leafy: {
+    name: '', common: 'Leafy tree, species open', form: 'dome', high: [6, 14], wide: [0.3, 0.46], base: 0.24, fork: [0.18, 0.3], limbs: [3, 5], tips: 92, bunch: [12, 0.95, 0.75], card: 0.92, trunk: 0.024,
+    bark: ['#73685b', '#665b50', '#80746a'], leaf: { shape: 'sprig', twigs: 10, pairs: 7, l: 50, w: 24, green: [[80, 104], [36, 52], [18, 33]], young: [[58, 72], [48, 58], 0.05] }, light: 1.08,
+    seen: [{ at: 'Lane past Mathais Mullers Court, trees on the bank', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=xIwZ1bU_SYKdPCr3V21_Lw&heading=356&pitch=7&fov=90', what: 'only the size of the leaves against the tree and how loose the crown is' }],
+  },
+  /** Mango trees seen from a few metres: narrow leaves of 10 to 14 cm along the twigs, a dense dome nearly down to the ground. */
+  mangofine: {
+    name: 'Mangifera indica', common: 'Mango', form: 'dome', high: [6, 13], wide: [0.4, 0.55], base: 0.14, fork: [0.14, 0.22], limbs: [3, 5], tips: 120, bunch: [13, 0.95, 0.72], card: 0.98, trunk: 0.028,
+    bark: ['#675c50', '#5b5147', '#73685b'], leaf: { shape: 'sprig', twigs: 11, pairs: 8, l: 74, w: 17, green: [[82, 104], [36, 50], [15, 29]], young: [[36, 58], [36, 46], 0.05] }, light: 1.05,
+    seen: [{ at: 'Lane past Mathais Mullers Court, over the garden wall', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=JukHMrNliDzvQ3qxqd1ERg&heading=157&pitch=7&fov=90', what: 'long narrow leaves in loose bunches, dark; the crown closed and round, one hardly looks through' }],
+  },
+  /** The upright fig before Mathais Mullers Court: many stems from the ground, small dark hanging leaves. */
+  fig: {
+    name: 'Ficus', common: 'Small-leaved fig, weeping fig is likely', form: 'column', high: [6, 12], wide: [0.16, 0.24], base: 0.05, fork: [0.9, 0.9], limbs: [1, 1], tips: 210, blunt: 1.15, twigs: 2, hang: 0.35, bunch: [11, 0.6, 1], card: 0.62, trunk: 0.012,
+    bark: ['#8a7a68', '#7d6d5c'], leaf: { shape: 'sprig', twigs: 13, pairs: 5, l: 52, w: 25, green: [[88, 110], [34, 48], [15, 28]] }, light: 1.2,
+    seen: [{ at: 'Before Mathais Mullers Court', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=uNmymWVi-6lcK9jwhwZxSA&heading=330&pitch=45&fov=90', what: 'tall and narrow with several pointed tops, leaves about 6 cm, dark and shining, hanging twigs, leaves nearly down to the ground' }],
+  },
+  /** Young Indian almonds that stand at the edge of a road: the big blunt leaves hang in tufts, hardly one is red in May. */
+  badamroad: {
+    name: 'Terminalia catappa', common: 'Indian almond, badam', form: 'dome', high: [6, 11], wide: [0.42, 0.56], base: 0.3, fork: [0.3, 0.4], limbs: [3, 5], tips: 84, bunch: [10, 0.85, 0.6], card: 1.05, trunk: 0.024,
+    bark: ['#8d8375', '#7f7568', '#9a9082'], leaf: { shape: 'sprig', twigs: 6, pairs: 3, l: 104, w: 56, green: [[84, 104], [36, 52], [19, 35]], young: [[20, 40], [56, 66], 0.015] }, light: 1.3,
+    seen: [{ at: 'Anegundi Road, before the white flats', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=TPWbEl3nsJjLfYCcBi814Q&heading=25&pitch=7&fov=90', what: 'leaves of 20 to 25 cm, widest near their end, hanging in tufts; pale spotted trunk; no red leaves but one or two' }],
+  },
+  breadfruit: {
+    name: 'Artocarpus altilis', common: 'Breadfruit', form: 'dome', high: [8, 14], wide: [0.34, 0.5], base: 0.28, fork: [0.24, 0.36], limbs: [3, 5], tips: 58, bunch: [10, 1.05, 0.7], card: 1.05, trunk: 0.024,
+    bark: ['#7d7264', '#6f6558'], leaf: { shape: 'sprig', twigs: 5, pairs: 2, l: 178, w: 116, lobes: 5, green: [[86, 106], [40, 54], [16, 30]] }, light: 1,
+    seen: [{ at: 'Anegundi Road, by the stream bridge', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=1JQ2O9maiHAgGluOpDO-HQ&heading=98&pitch=7&fov=90', what: 'dark leaves of about half a metre, cut into pointed lobes, spreading in tufts' }],
+  },
+  /** Only for its flowers: the shrub over an old wall. */
+  bougainvillea: {
+    name: 'Bougainvillea', common: 'Bougainvillea', form: 'umbrella', high: [2, 4], wide: [0.7, 0.9], base: 0.2, fork: [0.1, 0.2], limbs: [4, 6], tips: 90, twigs: 2, hang: 0.5, bunch: [6, 0.45, 0.7], card: 0.85, trunk: 0.014,
+    bark: ['#7f7060', '#8d7d6c'], leaf: { shape: 'sprig', twigs: 9, pairs: 5, l: 50, w: 30, green: [[84, 104], [38, 52], [20, 36]] }, flower: { hue: [308, 318] }, light: 1.1,
+    seen: [{ at: 'Anegundi Road, over the old laterite wall', imagery: '2025-05', looked: '2026-12-29', link: 'https://www.google.com/maps/@?api=1&map_action=pano&pano=vuZy9pVZJiyTDruFomUigA&heading=15&pitch=7&fov=90', what: 'magenta bracts in long bunches at the ends of hanging twigs' }],
+  },
 };

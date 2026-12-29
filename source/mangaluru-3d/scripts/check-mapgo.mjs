@@ -9,6 +9,7 @@ const bad = [], wrong = (t) => { bad.push(t); }, p1 = (q) => `${q.e.toFixed(0)},
 
 // 1
 try { execFileSync(process.execPath, ['scripts/bake-mapgo.mjs', '--check'], { cwd: new URL('..', import.meta.url).pathname.replaceAll('%20', ' ') }); } catch { wrong('src/map3d/streets.json is old: node scripts/bake-mapgo.mjs'); }
+try { execFileSync(process.execPath, ['scripts/bake-trees.mjs', '--check'], { cwd: new URL('..', import.meta.url).pathname.replaceAll('%20', ' ') }); } catch { wrong('src/map3d/trees.json is old: node scripts/bake-trees.mjs'); }
 
 // 2
 const P = pieces(), G = await playground(), KINDS = ['walk', 'auto', 'car', 'bus'], inside = (p, e, n) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > n) !== (p[j][1] > n) && e < (p[j][0] - p[i][0]) * (n - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };
@@ -27,7 +28,7 @@ for (const kind of KINDS) { G.play.go(kind); const S = kind === 'walk' ? { L: 0.
 // 3
 const LINE = { open: '', foot: 'On foot', look: 'Only to look at' }; let count = {};
 for (const q of P) { const a = says(q); count[q.state] = (count[q.state] || 0) + 1; ok(a.yes, `${q.id}: a built street without a Yes`); ok(a.line === (q.state === 'foot' ? 'On foot' : q.begun ? 'Still being built' : LINE[q.state]), `${q.id}: says "${a.line}"`); }
-for (const o of STREETS) { const R = road(o.id), is = OPEN.find((x) => x.id === o.id), ph = ON_PHONES.find((x) => x.id === o.id); ok(!!o.open === !!is && !!o.phone === !!ph, `${o.id}: open here and shut there`); ok(Math.abs(R.length - o.R.length) < 0.5, `${o.id}: not as long as in the city`);
+for (const o of STREETS) { const R = road(o.id), is = OPEN.find((x) => x.id === o.id), ph = ON_PHONES.find((x) => x.id === o.id); const stub = (x) => !!x?.shut?.length && Math.min(x.to ?? R.length, R.length) - (x.from ?? 0) < 9 * x.shut.length + 2; /* no room before the barricades: only to look at */ ok(!!o.open === (!!is && !stub(is)) && !!o.phone === (!!ph && !stub(ph)), `${o.id}: open here and shut there`); ok(Math.abs(R.length - o.R.length) < 0.5, `${o.id}: not as long as in the city`);
   for (let s = 1; s < R.length; s += 5) { const [e, n] = R.at(s), a = is && s > (is.from ?? 0) + 10 && s < (is.to ?? R.length) - 10, q = P.filter((x) => x.id === o.id && s >= x.a && s <= x.b)[0]; if (a) ok(q?.state === 'open', `${o.id} at ${s} m is open, the map says ${q?.state}`); if (q?.state === 'look' && !around(e, n).some((x) => x.R !== R && x.gap < 8)) ok(room(e, n, 'car') < 2 || WAYS.some((w) => nearest({ R: w.R, a: 0, b: w.R.length }, e, n).d < w.R.left * 4 + 20), `${o.id} at ${s} m: the map says closed, but one may drive there`); } }
 for (const q of pieces(true)) { const a = says(q), phone = ON_PHONES.some((o) => o.id === q.id); if (q.state === 'open') ok(phone && a.yes, `phone: ${q.id} is not in its part`); else ok(!a.yes && a.line === 'On a computer for now', `phone: ${q.id} says "${a.line}"${a.yes ? ' with a Yes' : ''}`); }
 { const a = says({ state: 'none', name: 'x' }); ok(!a.yes && a.line === 'Not built yet', 'a street that is not built'); const lines = CITY.roads.map((g) => g.length); for (const [t, L] of Object.entries(names.names)) for (const i of L) if (!(i % 10000 < lines[Math.floor(i / 10000)])) wrong(`name "${t}" belongs to no street`); }
