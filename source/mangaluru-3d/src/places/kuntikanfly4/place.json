@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "name": "kuntikanfly4",
+  "place": {
+   "id": "kuntikanfly4",
+   "name": "Beside the north-west ramp of the flyover, Kuntikan",
+   "about": "Both sides of the north-west ramp of the Kuntikan flyover just behind the junction. South-west: a narrow road, a broken laterite wall, an open hall under a wide roof of red sheets, a cream house, a plot of red earth. North-east: a white house with green gables behind tall coconut palms, a car showroom behind a silver portal, a white building of open decks.",
+   "status": "built",
+   "made": {
+    "by": "Mangalore OSS",
+    "with": "Claude Opus 5.6",
+    "setting": "high",
+    "date": "2026-12-29"
+   },
+   "views": [
+    {
+     "id": "kuntikanfly-hall",
+     "name": "Beside the ramp of the Kuntikan flyover",
+     "lon": 74.8435186,
+     "lat": 12.8997553,
+     "heading_deg": 311
+    }
+   ],
+   "sources": [
+    {
+     "id": "sv-nh0060",
+     "type": "street-view",
+     "title": "Street View, position nh0060 (45 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zjqYpI4sVjcl7wZDQiHsGg&viewpoint=12.8997549,74.843519&heading=326&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      326,
+      56.5,
+      236.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0140",
+     "type": "street-view",
+     "title": "Street View, position nh0140 (51 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c8SWaJIWM79TO1VKIkRCZw&viewpoint=12.9003502,74.8430381&heading=308&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      308,
+      39.4,
+      219.4
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0180",
+     "type": "street-view",
+     "title": "Street View, position nh0180 (49 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=l2jx4hsH4mRinox7WT0WKw&viewpoint=12.9005609,74.8427235&heading=308&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      308,
+      38.5,
+      218.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0100",
+     "type": "street-view",
+     "title": "Street View, position nh0100 (52 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AyDzk9hoPoVu5cSq0TmrlQ&viewpoint=12.9001066,74.8433124&heading=326&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      326,
+      56.5,
+      236.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0220",
+     "type": "street-view",
+     "title": "Street View, position nh0220 (48 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HnoxN-rbTDtlsLgsu6acbQ&viewpoint=12.9007677,74.8423876&heading=308&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      308,
+      38.5,
+      218.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    }
+   ],
+   "passes": {
+    "roads": "yes",
+    "lights": "yes",
+    "trees": "part",
+    "shapes": "yes",
+    "heights": "part",
+    "conditions": "part",
+    "windows": "part",
+    "boards": "part",
+    "surfaces": "part",
+    "night": "no",
+    "inside": "no",
+    "open": "The road on the north-east side cannot be seen in any picture here, the parapet hides it: its line and height are estimated. Backs of the houses, night and rain are estimated."
+   },
+   "collected": {
+    "humps": "yes",
+    "parking": "yes",
+    "wires": "yes",
+    "footpath_widths": "yes",
+    "advertising": "yes",
+    "road_markings": "yes",
+    "building_ages": "yes",
+    "drains": "yes",
+    "ground": "yes"
+   }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8435186,12.8997553],[74.8434538,12.8998357],[74.8431623,12.9001404],[74.8429531,12.9002978],[74.8428053,12.9003925]]},"properties":{"layer":"roads","code_id":"kuntikanfly4-west","name":"Road beside NH 66 at Kuntikan","kind":"road","surface":"asphalt","width_left_m":2.4,"width_right_m":2.4,"line_heights_m":[3.7,3.81,4.3,5.7,6.82],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","draw":{"verge":0.8},"note":"Narrow asphalt, white lines at both edges, climbs beside the ramp. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-nh0060","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.84383,12.8996966],[74.8437545,12.8997924],[74.8435904,12.9000656],[74.8434053,12.9002611],[74.8431089,12.9005063],[74.8429486,12.9006111]]},"properties":{"layer":"roads","code_id":"kuntikanfly4-east","name":"Road beside NH 66 at Kuntikan","kind":"road","surface":"asphalt","width_left_m":2.8,"width_right_m":2.8,"line_heights_m":[2.3,2.95,3.28,4.4,6,6.56],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","draw":{"verge":0.8},"note":"Road beside the ramp in the north-east. Hidden behind the parapet in every picture; its line follows the ramp wall.","seen":"yes","sources":["sv-nh0140","sv-nh0180","sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8433355,12.8998095],[74.8431391,12.9000531],[74.8430303,12.8999687],[74.8432274,12.8997255],[74.8433355,12.8998095]]]},"properties":{"layer":"buildings","code_id":"kghall","name":"Open hall under a wide roof of red sheets on steel posts, a low cream wall with a red edge round it","kind":"building","storeys":1,"ground_floor_height_m":6,"floor_height_m":3.1,"height_m":9.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0060","sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.843104,12.9001377],[74.8430155,12.9001974],[74.8429741,12.9001377],[74.8430625,12.900078],[74.843104,12.9001377]]]},"properties":{"layer":"buildings","code_id":"kgcreamtwo","name":"Cream house of two floors with red edges and red sheets on its roof","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":8.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0140","sv-nh0100","sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430082,12.9000473],[74.8429289,12.9001413],[74.8428792,12.9001006],[74.8429584,12.9000066],[74.8430082,12.9000473]]]},"properties":{"layer":"buildings","code_id":"kgcreamlow","name":"Low cream house behind it","kind":"building","storeys":1,"ground_floor_height_m":3.1,"floor_height_m":3.1,"height_m":4.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0140","sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428387,12.9002902],[74.8428058,12.9003095],[74.8427916,12.900286],[74.8428248,12.900267],[74.8428387,12.9002902]]]},"properties":{"layer":"buildings","code_id":"kgshed","name":"Small shed painted ochre on a plot of red earth","kind":"building","storeys":1,"ground_floor_height_m":2.5,"floor_height_m":3.1,"height_m":2.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8426193,12.9002878],[74.8425779,12.9003655],[74.8425124,12.9003321],[74.8425539,12.9002543],[74.8426193,12.9002878]]]},"properties":{"layer":"buildings","code_id":"kgdarkred","name":"Dark red house of two floors under sheets, high behind a wall of grey blocks","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":3,"height_m":7.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8425392,12.9001178],[74.8424747,12.9002579],[74.8424074,12.9002281],[74.8424719,12.900088],[74.8425392,12.9001178]]]},"properties":{"layer":"buildings","code_id":"kgoldtiles","name":"Old houses under roofs of tiles and rusty sheets","kind":"building","storeys":2,"ground_floor_height_m":2.8,"floor_height_m":2.7,"height_m":7.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8433721,12.9005156],[74.8434477,12.900455],[74.8435002,12.9005183],[74.8434246,12.9005789],[74.8433721,12.9005156]]]},"properties":{"layer":"buildings","code_id":"kggable","name":"White house of two floors, green gables, a roof of pink-red sheets","kind":"building","storeys":2,"ground_floor_height_m":3.3,"floor_height_m":3.1,"height_m":9.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429238,12.9007249],[74.8431579,12.9005719],[74.8432192,12.900662],[74.8429851,12.9008148],[74.8429238,12.9007249]]]},"properties":{"layer":"buildings","code_id":"kgshow","name":"Car showroom: glass between grey panels, a rounded silver portal at its end","kind":"building","storeys":1,"ground_floor_height_m":5.6,"floor_height_m":3.1,"height_m":7.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0140","sv-nh0180","sv-nh0220"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430902,12.9010092],[74.8434311,12.9007606],[74.8435297,12.9008907],[74.8431887,12.9011393],[74.8430902,12.9010092]]]},"properties":{"layer":"buildings","code_id":"kgdecks","name":"White building of open decks for cars, dark sheets on top","kind":"building","storeys":5,"ground_floor_height_m":4,"floor_height_m":3.4,"height_m":18.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0140","sv-nh0180","sv-nh0100","sv-nh0220"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.843526,12.8996649],[74.8435103,12.8996866],[74.8434891,12.8997011]]},"properties":{"layer":"walls","kind":"wall","height_m":1.25,"thickness_m":0.35,"material":"laterite","basis_position":"estimated","basis_height":"estimated","note":"Old laterite wall with a broken end, creepers on it","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8434127,12.8997598],[74.8433813,12.8997888],[74.8433401,12.8999053],[74.8433084,12.8999469]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.35,"material":"laterite","basis_position":"measured","basis_height":"measured","note":"The same old laterite wall behind the gap, its end in steps, the upper row missing here and there","seen":"yes","sources":["sv-nh0060","sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428817,12.9003162],[74.842764,12.9003789]]},"properties":{"layer":"walls","kind":"fence","height_m":0.95,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#8c3a34"},"note":"Low fence of red sheets before the plot of red earth","seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8427394,12.9003643],[74.8426744,12.9002913],[74.8425895,12.9001944]]},"properties":{"layer":"walls","kind":"wall","height_m":3.4,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#77716a"},"note":"Wall of grey blocks at the edge of the plot, stained","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429889,12.9002324],[74.8427651,12.9003739],[74.84261,12.9001922],[74.8427766,12.9000616],[74.8429889,12.9002324]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Plot of bare red earth, heaps, a banana plant","seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8431606,12.9000879],[74.8430589,12.9001812],[74.8430505,12.9001714],[74.8431379,12.9000641],[74.8431606,12.9000879]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Yard before the cream house","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428904,12.9006837],[74.8431918,12.9004852],[74.8432058,12.9005341],[74.8429198,12.9007254],[74.8428904,12.9006837]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"concrete","basis_position":"estimated","note":"Forecourt of the car showroom, small trees in it","seen":"yes","sources":["sv-nh0180","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8434909,12.8997459],[74.8434363,12.8998094],[74.8434063,12.8997967],[74.8434477,12.8997343],[74.8434909,12.8997459]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Gap in the wall: earth, weeds and bags of rubbish","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433915,12.8996658]},"properties":{"layer":"trees","kind":"broad","height_m":14.9,"crown_radius_m":6,"drawn_size":2.53,"basis_position":"estimated","basis_height":"estimated","note":"Great dark tree behind the gap in the wall, bent trunk; species open: needs a near leaf","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433168,12.8997607]},"properties":{"layer":"trees","kind":"broad","height_m":14.8,"crown_radius_m":3.6,"drawn_size":2.51,"basis_position":"estimated","basis_height":"estimated","note":"Tall thin tree, brown dry creepers on its trunk; species open","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843502,12.8996206]},"properties":{"layer":"trees","kind":"broad","height_m":9,"crown_radius_m":3.6,"drawn_size":1.53,"basis_position":"estimated","basis_height":"estimated","note":"Tree with fine light leaves over the wall; species open","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434523,12.8996161]},"properties":{"layer":"trees","kind":"broad","height_m":13.4,"crown_radius_m":3.6,"drawn_size":2.27,"basis_position":"estimated","basis_height":"estimated","note":"Tree with fine light leaves over the wall; species open","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434523,12.8997065]},"properties":{"layer":"trees","kind":"broad","height_m":3.1,"crown_radius_m":0.9,"drawn_size":0.53,"basis_position":"estimated","basis_height":"estimated","note":"Papaya plant in the gap of the wall: a thin stem, large leaves cut like a hand","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435168,12.8995564]},"properties":{"layer":"trees","kind":"broad","height_m":8.9,"crown_radius_m":4,"drawn_size":1.51,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the wall; species open","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433012,12.8997635]},"properties":{"layer":"trees","kind":"broad","height_m":14.8,"crown_radius_m":6,"drawn_size":2.51,"basis_position":"estimated","basis_height":"estimated","note":"Dark tree behind the hall; species open: needs a near leaf","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431989,12.8996875]},"properties":{"layer":"trees","kind":"broad","height_m":15.6,"crown_radius_m":4,"drawn_size":2.64,"basis_position":"estimated","basis_height":"estimated","note":"Tree far behind the hall; species open","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432376,12.8999931]},"properties":{"layer":"trees","kind":"palm","height_m":8.8,"crown_radius_m":2.8,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Young coconut palm before the hall","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431731,12.9000175]},"properties":{"layer":"trees","kind":"palm","height_m":11.8,"crown_radius_m":3,"drawn_size":1.48,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm before the hall","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431031,12.9001431]},"properties":{"layer":"trees","kind":"palm","height_m":14.8,"crown_radius_m":3.4,"drawn_size":1.85,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm before the cream house","seen":"yes","sources":["sv-nh0140","sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430413,12.9001919]},"properties":{"layer":"trees","kind":"palm","height_m":13.5,"crown_radius_m":3.5,"drawn_size":1.69,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm before the cream house","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429575,12.9000717]},"properties":{"layer":"trees","kind":"palm","height_m":16.8,"crown_radius_m":3.4,"drawn_size":2.1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the cream house","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429418,12.9001648]},"properties":{"layer":"trees","kind":"broad","height_m":13.9,"crown_radius_m":4.2,"drawn_size":2.36,"basis_position":"estimated","basis_height":"estimated","note":"Dense green tree in the plot; species open: needs a leaf","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430174,12.9002073]},"properties":{"layer":"trees","kind":"broad","height_m":8,"crown_radius_m":3,"drawn_size":1.36,"basis_position":"estimated","basis_height":"estimated","note":"Low bushy tree over the parapet; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842693,12.9001088]},"properties":{"layer":"trees","kind":"broad","height_m":15.9,"crown_radius_m":4.6,"drawn_size":2.69,"basis_position":"estimated","basis_height":"estimated","note":"Light green tree behind the plot; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426166,12.9001269]},"properties":{"layer":"trees","kind":"palm","height_m":16.8,"crown_radius_m":2.8,"drawn_size":2.1,"basis_position":"estimated","basis_height":"estimated","note":"Slender palm with a small crown far behind; species open: areca palm or fishtail palm","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424912,12.9001892]},"properties":{"layer":"trees","kind":"broad","height_m":14.6,"crown_radius_m":4.6,"drawn_size":2.47,"basis_position":"estimated","basis_height":"estimated","note":"Flat umbrella crown on a bare trunk, dark; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424599,12.9002344]},"properties":{"layer":"trees","kind":"broad","height_m":13.8,"crown_radius_m":4.2,"drawn_size":2.34,"basis_position":"estimated","basis_height":"estimated","note":"Flat umbrella crown on a bare trunk, dark; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428377,12.9002833]},"properties":{"layer":"trees","kind":"broad","height_m":5.6,"crown_radius_m":2.2,"drawn_size":0.95,"basis_position":"estimated","basis_height":"estimated","note":"Young tree in the plot; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427916,12.9003149]},"properties":{"layer":"trees","kind":"palm","height_m":3.8,"crown_radius_m":1.8,"drawn_size":0.47,"basis_position":"estimated","basis_height":"estimated","note":"Banana plants in the plot","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427253,12.900361]},"properties":{"layer":"trees","kind":"palm","height_m":16.5,"crown_radius_m":3.6,"drawn_size":2.06,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm on the hill above the high wall","seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426811,12.9003881]},"properties":{"layer":"trees","kind":"broad","height_m":14.5,"crown_radius_m":4,"drawn_size":2.46,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree above the high wall; species open","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433371,12.9004134]},"properties":{"layer":"trees","kind":"palm","height_m":17.2,"crown_radius_m":3.6,"drawn_size":2.15,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm before the white house","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843397,12.9004216]},"properties":{"layer":"trees","kind":"palm","height_m":16.4,"crown_radius_m":3.6,"drawn_size":2.05,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm before the white house","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434163,12.9003963]},"properties":{"layer":"trees","kind":"palm","height_m":16.6,"crown_radius_m":3.4,"drawn_size":2.08,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm before the white house","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434587,12.9004089]},"properties":{"layer":"trees","kind":"palm","height_m":16.9,"crown_radius_m":3.5,"drawn_size":2.11,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm before the white house","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434725,12.9003275]},"properties":{"layer":"trees","kind":"broad","height_m":15.9,"crown_radius_m":6,"drawn_size":2.69,"basis_position":"measured","basis_height":"estimated","note":"Great dense dark tree beside the palms; species open: needs a near leaf","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435416,12.9003031]},"properties":{"layer":"trees","kind":"broad","height_m":14.6,"crown_radius_m":4,"drawn_size":2.47,"basis_position":"measured","basis_height":"estimated","note":"Dense dark tree; species open","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436237,12.9003167]},"properties":{"layer":"trees","kind":"palm","height_m":17.1,"crown_radius_m":3.2,"drawn_size":2.14,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436467,12.9002588]},"properties":{"layer":"trees","kind":"broad","height_m":15.2,"crown_radius_m":2,"drawn_size":2.58,"basis_position":"estimated","basis_height":"estimated","note":"Narrow tree wrapped in creepers; species open","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435923,12.900163]},"properties":{"layer":"trees","kind":"palm","height_m":16.6,"crown_radius_m":3.6,"drawn_size":2.08,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436255,12.9001106]},"properties":{"layer":"trees","kind":"palm","height_m":17.2,"crown_radius_m":3.4,"drawn_size":2.15,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436366,12.9000654]},"properties":{"layer":"trees","kind":"palm","height_m":16.9,"crown_radius_m":3.6,"drawn_size":2.11,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8436716,12.9000247]},"properties":{"layer":"trees","kind":"palm","height_m":16.1,"crown_radius_m":3.3,"drawn_size":2.01,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8437444,12.8999361]},"properties":{"layer":"trees","kind":"palm","height_m":16,"crown_radius_m":3.6,"drawn_size":2,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the gardens","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435352,12.9001793]},"properties":{"layer":"trees","kind":"broad","height_m":13.5,"crown_radius_m":3.6,"drawn_size":2.29,"basis_position":"estimated","basis_height":"estimated","note":"Dense bush of light leaves below the parapet; species open","seen":"yes","sources":["sv-nh0100"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8437241,12.8999605]},"properties":{"layer":"trees","kind":"broad","height_m":14.9,"crown_radius_m":4.2,"drawn_size":2.53,"basis_position":"measured","basis_height":"estimated","note":"Dense broad tree below the parapet; species open","seen":"yes","sources":["sv-nh0100","sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433564,12.9005969]},"properties":{"layer":"trees","kind":"palm","height_m":15.4,"crown_radius_m":3.2,"drawn_size":1.93,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the hoarding","seen":"yes","sources":["sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430929,12.9005879]},"properties":{"layer":"trees","kind":"broad","height_m":8.9,"crown_radius_m":2.6,"drawn_size":1.51,"basis_position":"measured","basis_height":"estimated","note":"Small tree with spreading branches in the forecourt; species open","seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430266,12.9006394]},"properties":{"layer":"trees","kind":"broad","height_m":7.2,"crown_radius_m":2.4,"drawn_size":1.22,"basis_position":"measured","basis_height":"estimated","note":"Small tree with spreading branches in the forecourt; species open","seen":"yes","sources":["sv-nh0140","sv-nh0180"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8431372,12.9000645]},"properties":{"layer":"trees","kind":"palm","height_m":13.5,"crown_radius_m":3.6,"drawn_size":1.69,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm between the hall and the cream house","seen":"yes","sources":["sv-nh0100","sv-nh0140","sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430892,12.9001223]},"properties":{"layer":"trees","kind":"broad","height_m":15,"crown_radius_m":6.6,"drawn_size":2.54,"basis_position":"measured","basis_height":"estimated","note":"Great round dark tree beside the cream house, dense small leaves; species open: mango is possible, needs a near leaf","seen":"yes","sources":["sv-nh0100","sv-nh0140"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8435134,12.8998059]},"properties":{"layer":"trees","kind":"broad","height_m":5,"crown_radius_m":2.6,"drawn_size":0.85,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434893,12.8998339]},"properties":{"layer":"trees","kind":"broad","height_m":5.2,"crown_radius_m":2.6,"drawn_size":0.88,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434502,12.8998799]},"properties":{"layer":"trees","kind":"broad","height_m":5,"crown_radius_m":2.6,"drawn_size":0.85,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8434092,12.8999281]},"properties":{"layer":"trees","kind":"broad","height_m":5.4,"crown_radius_m":2.6,"drawn_size":0.92,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433623,12.8999818]},"properties":{"layer":"trees","kind":"broad","height_m":5,"crown_radius_m":2.6,"drawn_size":0.85,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433089,12.9000398]},"properties":{"layer":"trees","kind":"broad","height_m":4.8,"crown_radius_m":2.6,"drawn_size":0.81,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8432468,12.9001015]},"properties":{"layer":"trees","kind":"broad","height_m":4.6,"crown_radius_m":2.6,"drawn_size":0.78,"basis_position":"estimated","basis_height":"estimated","note":"Young tree between the road and the ramp, large leaflets in pairs; species open: needs a flower or fruit","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8433951,12.8997671]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"estimated","basis_height":"estimated","note":"Dark leaning pole before the hall","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.843315,12.8998385]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"Pole before the hall, two cross arms","seen":"yes","sources":["sv-nh0060"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428239,12.9002263]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":7.6,"basis_position":"estimated","basis_height":"estimated","note":"Thin pole in the plot","seen":"yes","sources":["sv-nh0140"]}}
+  ]
+}

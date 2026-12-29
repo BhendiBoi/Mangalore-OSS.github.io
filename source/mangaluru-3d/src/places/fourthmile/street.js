@@ -1,6 +1,16 @@
 // NH 66 at 4th Mile Bridge, 6500 to 6980 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, paint, bars, lane, EARTH, GREEN, DRY } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  fmgoel1: words('fmgoel.wood', { en: 'WOOD' }),
+  fmtiles1: words('fmtiles.marble', { en: 'MARBLE' }),
+  fmtiles2: words('fmtiles.tiles', { en: 'TILES' }),
+  fmmoto1: words('fmmoto.motorcycles', { en: 'MOTORCYCLES' }),
+  fmteal1: words('fmteal.tiles', { en: 'TILES' }),
+  fmkia1: words('fmkia.cars', { en: 'CARS' }),
+};
 
 const marks = [
   // the carriageways, the divider, the crossings, earth and grass beside them
@@ -102,11 +112,11 @@ const tufts = [
   [6918, 6950, 18, 60, 460],
 ];
 const signs = {
-  fmgoel: [{'x': 1, 'y': 6, 'w': 10, 'h': 1.4, 't': 'WOOD', 'bg': '#c9302a', 'fg': '#e6e6e2'}],
-  fmtiles: [{'x': 3, 'y': 4.8, 'w': 9, 'h': 1.1, 't': 'MARBLE', 'bg': '#e6e6e2', 'fg': '#d9702c'}, {'x': 20, 'y': 4.8, 'w': 12, 'h': 1.1, 't': 'TILES', 'bg': '#e6e6e2', 'fg': '#b5302a'}],
-  fmmoto: [{'x': 5, 'y': 5.6, 'w': 10, 'h': 1.1, 't': 'MOTORCYCLES', 'bg': '#3f454a', 'fg': '#c9302a'}],
-  fmteal: [{'x': 6, 'y': 3.4, 'w': 10, 'h': 1.2, 't': 'TILES', 'bg': '#e6e6e2', 'fg': '#247a6e'}],
-  fmkia: [{'x': 6, 'y': 6.2, 'w': 6, 'h': 1.1, 't': 'CARS', 'bg': '#1f2226', 'fg': '#e6e6e2'}],
+  fmgoel: [{'x': 1, 'y': 6, 'w': 10, 'h': 1.4, 't': NAMES.fmgoel1.en, 'bg': '#c9302a', 'fg': '#e6e6e2'}],
+  fmtiles: [{'x': 3, 'y': 4.8, 'w': 9, 'h': 1.1, 't': NAMES.fmtiles1.en, 'bg': '#e6e6e2', 'fg': '#d9702c'}, {'x': 20, 'y': 4.8, 'w': 12, 'h': 1.1, 't': NAMES.fmtiles2.en, 'bg': '#e6e6e2', 'fg': '#b5302a'}],
+  fmmoto: [{'x': 5, 'y': 5.6, 'w': 10, 'h': 1.1, 't': NAMES.fmmoto1.en, 'bg': '#3f454a', 'fg': '#c9302a'}],
+  fmteal: [{'x': 6, 'y': 3.4, 'w': 10, 'h': 1.2, 't': NAMES.fmteal1.en, 'bg': '#e6e6e2', 'fg': '#247a6e'}],
+  fmkia: [{'x': 6, 'y': 6.2, 'w': 6, 'h': 1.1, 't': NAMES.fmkia1.en, 'bg': '#1f2226', 'fg': '#e6e6e2'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 6500, to: 6980, seed: 14011 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, tufts, signs, level: [[6512, 6529, -36, -14.6, -19.2], [6518, 6536, -62, -36, -19.2], [6524, 6542, -140, -62, -19.2], [6510, 6527, 14.6, 38, -19.2], [6502, 6518, 38, 62, -19.2], [6494, 6510, 62, 140, -19.2], [6600, 6692, -60, -28, -17.8]] });

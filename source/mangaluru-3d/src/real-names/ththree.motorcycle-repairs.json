@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "ththree.motorcycle-repairs",
+  "real_place": true,
+  "building": "ththree",
+  "kind": "workshop",
+  "words": {
+    "en": "JAGADAMBA AUTO CARE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Dp9t-345WhkZUXXMzSz9Sw&heading=238"
+  }
+}

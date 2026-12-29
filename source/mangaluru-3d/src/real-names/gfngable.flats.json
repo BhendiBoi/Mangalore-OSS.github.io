@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfngable.flats",
+  "real_place": true,
+  "building": "gfngable",
+  "kind": "apartments",
+  "words": {
+    "en": "EDEN PARADISE"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aMkoJjFrCINSbQzyXZmODw&viewpoint=12.8863595,74.8498222&heading=112"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "mukiosk.snacks",
+  "real_place": true,
+  "building": "mukiosk",
+  "kind": "food",
+  "words": {
+    "en": "SNACK ZONE"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r-RQCQlJXZTHvy3ZnUaW3w&heading=218"
+  }
+}

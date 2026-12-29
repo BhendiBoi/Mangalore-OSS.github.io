@@ -1,6 +1,11 @@
 // NH 66 at Baikampady, bridge over the railway at Thokur, 1500 to 2000 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, lane, EARTH, DUST, GREEN, DRY } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  thshop1: words('thshop.transport', { en: 'TRANSPORT' }),
+};
 
 const marks = [
   // both carriageways, their edges, the divider
@@ -52,7 +57,7 @@ const tufts = [
   [1906, 2000, -13.6, -11.8, 160],
 ];
 const signs = {
-  thshop: [{'x': 0, 'y': 3, 'w': 10, 'h': 1.6, 't': 'WORKSHOP', 'bg': '#8a7a68', 'fg': '#d9d6c9'}],
+  thshop: [{'x': 0, 'y': 3, 'w': 10, 'h': 1.6, 't': NAMES.thshop1.en, 'bg': '#8a7a68', 'fg': '#d9d6c9'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 1500, to: 2000, seed: 9311 /* parked vehicles: src/traffic.js */, marks, vehicles, boards, tufts, signs, level: [[1584.6, 1594, -12.9, 0, -7.6], [1594, 1620, -12.9, 0, -14.6], [1620, 1653.4, -12.9, 0, -7.6], [1584.6, 1607.2, 0, 12.9, -7.6], [1607.2, 1642.8, 0, 12.9, -14.6], [1642.8, 1653.4, 0, 12.9, -7.6], [1590, 1624, -260, -12.9, -14.6], [1604, 1652, 12.9, 260, -14.6]], banks: [[1500, 1540, -12.6, -19, -13.9], [1540, 1660, -13.6, -20, -14.6], [1660, 1745, -13.6, -20, -13], [1745, 1812, -12.4, -17, -12.6], [1500, 1540, 12.6, 19, -13.9], [1540, 1700, 13.6, 20, -14.6], [1700, 1760, 13.6, 20, -13.9], [1760, 1810, 12.4, 17, -13.2], [1810, 1866, 11.4, 15, -12.7]] });

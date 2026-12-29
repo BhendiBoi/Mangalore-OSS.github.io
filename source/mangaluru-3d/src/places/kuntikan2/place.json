@@ -162,6 +162,45 @@
       270
      ],
      "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-kw15",
+     "type": "street-view",
+     "title": "Street View, position kw15 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NEsGO4H2NzkTkkGYjiXpRw&viewpoint=12.8970867,74.8416869&heading=40&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      40
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-kw16",
+     "type": "street-view",
+     "title": "Street View, position kw16 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CO8qXmHASYpx4bCQp7eCTg&viewpoint=12.8972433,74.8416337&heading=330&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      330
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-kw17",
+     "type": "street-view",
+     "title": "Street View, position kw17 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CO8qXmHASYpx4bCQp7eCTg&viewpoint=12.8972433,74.8416337&heading=230&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      230
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
     }
    ],
    "passes": {
@@ -212,7 +251,7 @@
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8415956,12.8968671],[74.8416049,12.8969403],[74.8414491,12.8969593],[74.8414399,12.896886],[74.8415956,12.8968671]]]},"properties":{"layer":"buildings","code_id":"ktgrey","name":"Narrow house of three floors, grey and beige, a shutter over the whole ground floor, a tower for the tanks","kind":"building","storeys":3,"ground_floor_height_m":3.8,"floor_height_m":3.8,"height_m":14.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0225","sv-bk0250","sv-bk0200"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416012,12.8970289],[74.8415634,12.8971346],[74.8414537,12.8970967],[74.8414915,12.8969909],[74.8416012,12.8970289]]]},"properties":{"layer":"buildings","code_id":"ktbluewall","name":"White house of one floor under a hip roof of tiles","kind":"building","storeys":1,"ground_floor_height_m":3.6,"floor_height_m":3.1,"height_m":7.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0225","sv-bk0250","sv-bk0200"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8415072,12.8971545],[74.8414878,12.8972522],[74.8413883,12.8972332],[74.8414077,12.8971355],[74.8415072,12.8971545]]]},"properties":{"layer":"buildings","code_id":"ktshutters","name":"Cream house of three floors, blue shutters below, windows in groups","kind":"building","storeys":3,"ground_floor_height_m":3.9,"floor_height_m":3.3,"height_m":11,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-bk0225","sv-bk0250"]}},
-    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417458,12.8972178],[74.8417569,12.8972567],[74.8417514,12.8972874],[74.8416592,12.8972955],[74.8416592,12.8972178],[74.8417458,12.8972178]]]},"properties":{"layer":"buildings","code_id":"ktpinkcorner","name":"Pink corner house of two floors under a glazed top floor","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.8,"height_m":10.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0250","sv-bk0225","sv-bk0275","sv-bk0200"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417514,12.8972142],[74.8417587,12.8972567],[74.8417532,12.8972892],[74.8416924,12.8972955],[74.8417108,12.8972033],[74.8417514,12.8972142]]]},"properties":{"layer":"buildings","code_id":"ktpinkcorner","name":"Pink corner house of two floors under a glazed top floor","kind":"building","storeys":3,"ground_floor_height_m":4,"floor_height_m":3.8,"height_m":10.6,"basis_front":"measured","basis_depth":"measured","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0250","sv-bk0225","sv-bk0275","sv-bk0200","sv-kw15"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417753,12.89747],[74.8417772,12.8975107],[74.8416666,12.8975152],[74.8416647,12.8974745],[74.8417753,12.89747]]]},"properties":{"layer":"buildings","code_id":"ktorange","name":"Narrow orange house, two floors over a pair of shops, a gable of sheets","kind":"building","storeys":3,"ground_floor_height_m":3.7,"floor_height_m":3.2,"height_m":11.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0275","sv-bk0300","sv-bk0250"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417772,12.8975125],[74.841779,12.8975631],[74.8416684,12.8975676],[74.8416666,12.897517],[74.8417772,12.8975125]]]},"properties":{"layer":"buildings","code_id":"ktred","name":"House with a closed front of red panels, a place to eat below","kind":"building","storeys":2,"ground_floor_height_m":3.3,"floor_height_m":4.7,"height_m":10.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0300","sv-bk0275"]}},
     {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.841779,12.8975649],[74.8417808,12.8976192],[74.8416703,12.8976237],[74.8416684,12.8975695],[74.841779,12.8975649]]]},"properties":{"layer":"buildings","code_id":"ktyellow","name":"Yellow house of three floors, balconies with stone rails","kind":"building","storeys":3,"ground_floor_height_m":3.7,"floor_height_m":3.2,"height_m":13.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-bk0300","sv-bk0275"]}},
@@ -279,7 +318,8 @@
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417145,12.8973516]},"properties":{"layer":"trees","kind":"broad","height_m":15,"crown_radius_m":6,"drawn_size":2.54,"basis_position":"measured","basis_height":"estimated","note":"Great dark tree in the plot, small leaves; species open: needs a near leaf","seen":"yes","sources":["sv-bk0250","sv-bk0275"]}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417182,12.8974076]},"properties":{"layer":"trees","kind":"broad","height_m":17,"crown_radius_m":5,"drawn_size":2.88,"basis_position":"measured","basis_height":"estimated","note":"Tall dense tree in the plot, small shining leaves; species open: needs a near leaf","seen":"yes","sources":["sv-bk0275","sv-bk0250"]}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417421,12.897451]},"properties":{"layer":"trees","kind":"broad","height_m":11,"crown_radius_m":3.4,"drawn_size":1.86,"basis_position":"measured","basis_height":"estimated","note":"Beside the orange house, large leaves on long stalks; species open: needs a near leaf","seen":"yes","sources":["sv-bk0275","sv-bk0250"]}},
-    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416316,12.8973751]},"properties":{"layer":"trees","kind":"broad","height_m":13,"crown_radius_m":6,"drawn_size":2.2,"basis_position":"measured","basis_height":"estimated","note":"Behind the corner house; species open","seen":"yes","sources":["sv-bk0250","sv-bk0225"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415044,12.8972612],[74.8414842,12.897357],[74.8414528,12.8974836]]},"properties":{"layer":"walls","kind":"wall","height_m":1.3,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#c9bb95"},"note":"Cream garden wall along the road to the north-west, fields of white lattice in it","seen":"yes","sources":["sv-kw16","sv-kw17"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416601,12.8973715]},"properties":{"layer":"trees","kind":"broad","height_m":13,"crown_radius_m":6.4,"drawn_size":2.2,"basis_position":"measured","basis_height":"estimated","note":"Mangifera indica: great dense dome over the road, long narrow leaves in bunches, reddish new ones; was: behind the corner house; species open","seen":"yes","sources":["sv-bk0250","sv-bk0225","sv-kw16"]}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419356,12.8964078]},"properties":{"layer":"trees","kind":"broad","height_m":12.5,"crown_radius_m":7,"drawn_size":2.12,"basis_position":"estimated","basis_height":"estimated","note":"Wide tree at the footpath, leaning limbs, yellow-green leaves in bunches; species open: needs a near leaf","seen":"yes","sources":["sv-bk0150"]}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419329,12.8965118]},"properties":{"layer":"trees","kind":"fine","height_m":11.5,"crown_radius_m":7.5,"drawn_size":1.95,"basis_position":"estimated","basis_height":"estimated","note":"In the footpath, forks at 2 m, large feathered leaves; species open: needs a flower or a pod","seen":"yes","sources":["sv-bk0175"]}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419393,12.8966284]},"properties":{"layer":"trees","kind":"fine","height_m":13,"crown_radius_m":8.5,"drawn_size":2.2,"basis_position":"measured","basis_height":"estimated","note":"Thick dark trunk at the wall, large feathered leaves; species open: needs a flower or a pod","seen":"yes","sources":["sv-bk0175","sv-bk0200"]}},

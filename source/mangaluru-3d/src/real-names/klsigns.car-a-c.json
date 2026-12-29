@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klsigns.car-a-c",
+  "real_place": true,
+  "building": "klsigns",
+  "kind": "shop",
+  "words": {
+    "en": "SOUZA CAR A/C WORKS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q4In9rJgpBx2U6No674MoA&heading=80"
+  }
+}

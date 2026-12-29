@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kosteel.steel",
+  "real_place": true,
+  "building": "kosteel",
+  "kind": "shop",
+  "words": {
+    "en": "ABCO STEEL INTERNATIONAL PVT. LTD."
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7xhMO70VW_E9tcI69hPPZA&heading=64"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbcream.office",
+  "real_place": true,
+  "building": "hbcream",
+  "kind": "office",
+  "words": {
+    "en": "RV ENTERPRISES"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zr6KWB12FZJyNFA-6YuKIQ&heading=270"
+  }
+}

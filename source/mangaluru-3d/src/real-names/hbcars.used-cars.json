@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbcars.used-cars",
+  "real_place": true,
+  "building": "hbcars",
+  "kind": "shop",
+  "words": {
+    "en": "CAR MART"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UXF6zoTKK3pdTarhMbpZtw&heading=101"
+  }
+}

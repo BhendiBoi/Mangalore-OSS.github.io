@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kolime.marine-service",
+  "real_place": true,
+  "building": "kolime",
+  "kind": "workshop",
+  "words": {
+    "en": "MAS MARINE SERVICES PVT LTD"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=85tdldWxKfiSpoUp6Q9B7A&heading=303"
+  }
+}

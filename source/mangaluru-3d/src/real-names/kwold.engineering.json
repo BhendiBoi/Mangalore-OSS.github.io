@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwold.engineering",
+  "real_place": true,
+  "building": "kwold",
+  "kind": "workshop",
+  "words": {
+    "en": "NAVADURGA ENGINEERING WORKS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PAN2esBF10zXaujmGGQaxg&heading=277"
+  }
+}

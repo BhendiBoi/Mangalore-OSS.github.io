@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "rprow.roadlines",
+  "real_place": true,
+  "building": "rprow",
+  "kind": "shop",
+  "words": {
+    "en": "SHREE MAHALAXMI ROADLINES",
+    "kn": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮಿ ರೋಡ್‌ಲೈನ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q6Zsm0TovOZ7VnKak6jEig&heading=270"
+  }
+}

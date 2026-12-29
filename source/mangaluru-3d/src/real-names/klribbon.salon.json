@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "klribbon.salon",
+  "real_place": true,
+  "building": "klribbon",
+  "kind": "shop",
+  "words": {
+    "en": "KIRAN MEN'S SALON"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y2q-F1T7He3AR1iv5lIDsw&heading=61"
+  }
+}

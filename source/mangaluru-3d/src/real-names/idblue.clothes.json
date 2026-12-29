@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "idblue.clothes",
+  "real_place": true,
+  "building": "idblue",
+  "kind": "shop",
+  "words": {
+    "en": "SHREE LAXMI",
+    "kn": "ಶ್ರೀ ಲಕ್ಷ್ಮೀ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=froH84ECTSl-0bvu4FIR1A&heading=239"
+  }
+}

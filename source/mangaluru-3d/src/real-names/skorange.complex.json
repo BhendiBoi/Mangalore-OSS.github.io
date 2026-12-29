@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skorange.complex",
+  "real_place": true,
+  "building": "skorange",
+  "kind": "office",
+  "words": {
+    "en": "SHREE VITTAL"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FztDOcptt7neoG1xEEkExA&heading=257"
+  }
+}

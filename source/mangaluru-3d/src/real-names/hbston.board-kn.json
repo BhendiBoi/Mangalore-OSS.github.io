@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbston.board-kn",
+  "real_place": true,
+  "building": "hbston",
+  "kind": "shop",
+  "words": {
+    "kn": "ವಿಶಿಷ್ಟ್ ಸ್ಟೋನ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7Xc02JUohC2gDwrRV2sIFg&heading=106"
+  }
+}

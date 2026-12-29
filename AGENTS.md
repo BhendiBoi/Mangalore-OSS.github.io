@@ -240,14 +240,15 @@ A part never decides **where** something stands. That comes from your picture. N
 
 | To draw | Call | Choices | File |
 | --- | --- | --- | --- |
-| Palm | `P.palm(e, n, height, lean, leafLength, leaves, kind)` | `coconut` `areca` `royal` `cane` | `src/flora/species.js` |
-| Leafy tree, by species | `P.plant(kind, e, n, height, { W, lean })` | `rain` `gulmohar` `copperpod` `mango` `jackfruit` `mast` `badam` | `src/flora/species.js` |
+| Palm | `P.palm(e, n, height, lean, leafLength, leaves, kind)` | `coconut` `areca` `royal` `cane` `fan` `feather` | `src/flora/species.js` |
+| Leafy tree, by species | `P.plant(kind, e, n, height, { W, lean })` | `rain` `gulmohar` `copperpod` `mango` `jackfruit` `mast` `mastfull` `mastspray` `badam` `peepal` `papaya` `banana` `plume` `pinnate` `longleaf` `flush` `crapewild` `mangofull` `badamfull` | `src/flora/species.js` |
 | Leafy tree, species not known | `P.grow(kind, e, n, size)` | `broad` `fine` `tall` | `src/plantkit.js` |
 | Bush, tuft of grass | `P.shrub(e, n, radius, leaf)`, `P.tuft(e, n, size)`; `tufts: [{ e, n, s }]` in a place | leaf `broad` `fine` | `src/plantkit.js`, `src/route/build.js` |
 | Plant in a pot or a bed | `pot(k, P, x, y, z, size)`, `bush(P, e, y, n, radius)` | | `src/route/parts.js`, `src/route/shape.js` |
 | Footpath, kerb, divider along a road | `foot`, `edge`, `median` of the road | material, width, height, gaps | `src/route/props.js` |
 | Footpath of single tiles, sunk or broken | `tiles(k, A, B, { weak, holes })` | colours, bands | `src/route/shape.js` |
 | Kerb | `stones(k, pts, { gaps })`, `kerb(k, pts, { colors })` | worn stone, or painted blocks | `src/route/shape.js` |
+| Weathering on a wall | `damp(k, x, y, z, w, fall, color)`, `bloom(k, x, y, z, w, h, color, rim)` | runs from the top or discoloured patches in wall coordinates | `src/route/weathering.js` |
 | Marks on the ground | `marks: [{ k, pts, w }]` | `joint` `crack` `drain` `paint` `silt` `stain` `patch` `break` `cover` | `src/route/ground.js` |
 | Drain grate, manhole lid | `lids: [{ e, n, kind, w, l, dir }]` | `grate` `plate` `round`; true to its size, on the road or on the footpath | `src/route/props.js` |
 | Bollard | `bollards: [{ e, n, h, w }]` | height, width; three rings under the cap | `src/route/props.js` |

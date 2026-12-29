@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbbank.gym",
+  "real_place": true,
+  "building": "hbbank",
+  "kind": "shop",
+  "words": {
+    "en": "EVOLUTION FITNESS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q2hpZSSDMFRrhXcNArRFMA&heading=245"
+  }
+}

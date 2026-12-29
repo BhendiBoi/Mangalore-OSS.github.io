@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwhut.roof-tiles",
+  "real_place": true,
+  "building": "kwhut",
+  "kind": "shop",
+  "words": {
+    "en": "EXPERT ROOF TECH"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PAN2esBF10zXaujmGGQaxg&heading=277"
+  }
+}

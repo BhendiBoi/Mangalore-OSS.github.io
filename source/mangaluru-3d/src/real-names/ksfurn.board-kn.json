@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "ksfurn.board-kn",
+  "real_place": true,
+  "building": "ksfurn",
+  "kind": "shop",
+  "words": {
+    "kn": "ರಾಯಲ್ ಓಕ್"
+  },
+  "seen": {
+    "date_of_image": "2025-04",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mwP2WsoM_Ccqt-IH5wSvWg&heading=100"
+  }
+}

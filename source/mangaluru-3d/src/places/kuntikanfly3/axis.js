@@ -1,0 +1,7 @@
+// Places along the middle of NH 66 between the Kuntikan flyover and Kottara: u metres along it (from the south-east end of the flyover's axis), r metres to the north-east. Measured from Street View; axis.json is written by the same measuring.
+import AX from './axis.json' with { type: 'json' };
+export const A = (u, r = 0) => { let i = 1; while (i < AX.length - 1 && AX[i][0] < u) i++; const [a, b] = [AX[i - 1], AX[i]], t = (u - a[0]) / (b[0] - a[0]), d = (j) => { const p = AX[Math.max(0, j - 1)], q = AX[Math.min(AX.length - 1, j + 1)], l = Math.hypot(q[1] - p[1], q[2] - p[2]); return [(q[1] - p[1]) / l, (q[2] - p[2]) / l]; }, [v, w] = [d(i - 1), d(i)], q = Math.max(0, Math.min(1, t)), x = v[0] + (w[0] - v[0]) * q, y = v[1] + (w[1] - v[1]) * q, l = Math.hypot(x, y); return [+(a[1] + (b[1] - a[1]) * t + y / l * r).toFixed(2), +(a[2] + (b[2] - a[2]) * t - x / l * r).toFixed(2)]; };
+/** A line of such places; between two of them a point every 7 m, because the highway bends. */
+export const row = (L) => L.flatMap(([u, r], i) => { if (!i) return [A(u, r)]; const [v, q] = L[i - 1], N = Math.max(1, Math.ceil(Math.abs(u - v) / 7)); return Array.from({ length: N }, (_, j) => A(v + (u - v) * (j + 1) / N, q + (r - q) * (j + 1) / N)); });
+/** Compass direction of the highway there, as one goes to the north-west. */
+export const way = (u) => { const a = A(u - 2), b = A(u + 2); return (Math.atan2(b[0] - a[0], b[1] - a[1]) * 180 / Math.PI + 360) % 360; };

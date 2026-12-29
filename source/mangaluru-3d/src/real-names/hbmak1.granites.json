@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbmak1.granites",
+  "real_place": true,
+  "building": "hbmak1",
+  "kind": "shop",
+  "words": {
+    "en": "MAKRANA"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UXF6zoTKK3pdTarhMbpZtw&heading=45"
+  }
+}

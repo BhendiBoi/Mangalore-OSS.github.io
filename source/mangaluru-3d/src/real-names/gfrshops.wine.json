@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfrshops.wine",
+  "real_place": true,
+  "building": "gfrshops",
+  "kind": "shop",
+  "words": {
+    "en": "WINE GATE"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P9MSUkyoW2mGRyPNhpF0Hw&viewpoint=12.885855,74.8494374&heading=318"
+  }
+}

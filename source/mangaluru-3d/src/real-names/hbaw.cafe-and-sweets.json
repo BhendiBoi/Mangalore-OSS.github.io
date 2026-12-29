@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbaw.cafe-and-sweets",
+  "real_place": true,
+  "building": "hbaw",
+  "kind": "food",
+  "words": {
+    "en": "NANDINI CAFE MOO",
+    "kn": "ನಂದಿನಿ ಕೆಫೆ ಮೂ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LKA07JfZt5GKmCxyNHkjCQ&heading=93"
+  }
+}

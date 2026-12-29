@@ -1,0 +1,207 @@
+{
+  "type": "FeatureCollection",
+  "name": "kuntikanfly5",
+  "place": {
+   "id": "kuntikanfly5",
+   "name": "NH 66 before the hotel, Kuntikan",
+   "about": "NH 66 on the ground north-west of the Kuntikan flyover. North-east: a hotel of six floors behind a white gateway with two towers, a low house under a long roof of tiles, the red arch over the way to a small temple. South-west: trees, stalls under sheets and tarpaulins below the wide crowns of old trees.",
+   "status": "built",
+   "made": {
+    "by": "Mangalore OSS",
+    "with": "Claude Opus 5.6",
+    "setting": "high",
+    "date": "2026-12-29"
+   },
+   "views": [
+    {
+     "id": "kuntikanfly-hotel",
+     "name": "NH 66 before the hotel",
+     "lon": 74.8415477,
+     "lat": 12.9014132,
+     "heading_deg": 40
+    },
+    {
+     "id": "kuntikanfly-arch",
+     "name": "NH 66 at the arch of the temple",
+     "lon": 74.8413939,
+     "lat": 12.9017161,
+     "heading_deg": 330
+    }
+   ],
+   "sources": [
+    {
+     "id": "sv-nh0340",
+     "type": "street-view",
+     "title": "Street View, position nh0340 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=H8_iOwqKRQ8opPNPZI-4qQ&viewpoint=12.9014133,74.8415481&heading=330&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      330,
+      59.6,
+      239.6
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0380",
+     "type": "street-view",
+     "title": "Street View, position nh0380 (42 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qh6rbCJA0XrbUArn4HVbVA&viewpoint=12.901716,74.8413935&heading=330&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      330,
+      59.6,
+      239.6
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0420",
+     "type": "street-view",
+     "title": "Street View, position nh0420 (40 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zuWL0yWKtqMNoMAQV2mKqw&viewpoint=12.9020256,74.8411595&heading=330&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      330,
+      59.6,
+      239.6
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0300",
+     "type": "street-view",
+     "title": "Street View, position nh0300 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MEYMcos-ejwKwGGb60fnjQ&viewpoint=12.9012446,74.8418547&heading=308&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      308,
+      38.5,
+      218.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-nh0220",
+     "type": "street-view",
+     "title": "Street View, position nh0220 (48 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HnoxN-rbTDtlsLgsu6acbQ&viewpoint=12.9007677,74.8423876&heading=308&pitch=7&fov=90",
+     "date_of_image": "2025-06",
+     "date_looked": "2026-12-29",
+     "headings_deg": [
+      308,
+      38.5,
+      218.5
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    }
+   ],
+   "passes": {
+    "roads": "yes",
+    "lights": "yes",
+    "trees": "part",
+    "shapes": "yes",
+    "heights": "part",
+    "conditions": "part",
+    "windows": "part",
+    "boards": "part",
+    "surfaces": "part",
+    "night": "no",
+    "inside": "no",
+    "open": "Backs of the houses and what lies behind the trees in the south-west are estimated, night and rain too."
+   },
+   "collected": {
+    "humps": "yes",
+    "parking": "yes",
+    "wires": "yes",
+    "footpath_widths": "yes",
+    "advertising": "yes",
+    "road_markings": "yes",
+    "building_ages": "yes",
+    "drains": "yes",
+    "ground": "yes"
+   }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417395,12.9012682],[74.8416489,12.9013495],[74.8415615,12.9014342],[74.8414773,12.901522],[74.8413966,12.9016129],[74.8413208,12.9017077],[74.8412503,12.9018064],[74.8411837,12.9019077],[74.8411194,12.9020103],[74.8410577,12.9021147]]},"properties":{"layer":"roads","code_id":"kuntikanfly5-1","name":"NH 66","kind":"road","surface":"asphalt","width_left_m":9,"width_right_m":9,"line_heights_m":[3.61,3.27,2.91,2.31,1.7,1.1,0.49,-0.12,-0.73,-1.19],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","note":"Two lanes each way, falls to the north-west. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-nh0340","sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417395,12.9012682],[74.8416489,12.9013495],[74.8415615,12.9014342],[74.8414773,12.901522],[74.8413966,12.9016129],[74.8413208,12.9017077],[74.8412503,12.9018064],[74.8411837,12.9019077],[74.8411194,12.9020103],[74.8410577,12.9021147]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"kuntikanfly5-1","width_m":2,"height_m":0.22,"paint":"plain","basis_position":"measured","note":"Two rows of kerb stones, black and faded white, some out of line; dry grass and single shrubs between them.","seen":"yes","sources":["sv-nh0340","sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416533,12.901173],[74.8414667,12.9013483],[74.8412447,12.9015967],[74.8410138,12.9019405],[74.8409522,12.9020568]]},"properties":{"layer":"roads","code_id":"kuntikanfly5-west","name":"Road beside NH 66 at Kuntikan","kind":"road","surface":"asphalt","width_left_m":2.6,"width_right_m":2.6,"line_heights_m":[3.42,2.75,1.1,-0.85,-1.33],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"verge":0.8},"note":"Asphalt without lines behind the guard rail, earth beside it. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-nh0340","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418253,12.9013629],[74.8416617,12.9015095],[74.841448,12.9017509],[74.8412226,12.9020648],[74.8411595,12.9021704]]},"properties":{"layer":"roads","code_id":"kuntikanfly5-east","name":"Road beside NH 66 at Kuntikan","kind":"road","surface":"asphalt","width_left_m":2.9,"width_right_m":2.9,"line_heights_m":[2.97,2.45,0.75,-0.85,-1.32],"basis_line":"measured","basis_width":"measured","basis_heights":"measured","draw":{"verge":0.8},"note":"Asphalt with white lines at both edges. Heights: whole metres above sea in Street View minus 41, smoothed.","seen":"yes","sources":["sv-nh0340","sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8419624,12.9020659],[74.8421724,12.9016004],[74.842307,12.9016591],[74.8420969,12.9021247],[74.8419624,12.9020659]]]},"properties":{"layer":"buildings","code_id":"kghotel","name":"Hotel of six floors, cream with brown bands, a tower of stairs with blue glass","kind":"building","storeys":6,"ground_floor_height_m":4.4,"floor_height_m":3.4,"height_m":22,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0340","sv-nh0300","sv-nh0380","sv-nh0220"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416724,12.9016345],[74.8417541,12.9015516],[74.8417808,12.9015769],[74.8416988,12.90166],[74.8416724,12.9016345]]]},"properties":{"layer":"buildings","code_id":"kggate","name":"White gateway: two square towers and a bridge between them","kind":"building","storeys":2,"ground_floor_height_m":5,"floor_height_m":3,"height_m":8,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0340","sv-nh0300","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416417,12.9017441],[74.8416915,12.9016971],[74.8417421,12.9017495],[74.8416924,12.9017965],[74.8416417,12.9017441]]]},"properties":{"layer":"buildings","code_id":"kgredroof","name":"House under red sheets behind the white wall","kind":"building","storeys":2,"ground_floor_height_m":3,"floor_height_m":2.8,"height_m":6.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8415072,12.9018463],[74.8415763,12.901679],[74.8416445,12.9017061],[74.8415754,12.9018734],[74.8415072,12.9018463]]]},"properties":{"layer":"buildings","code_id":"kgtiled","name":"Long low house under a roof of tiles, a porch of old sheets","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":5,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414504,12.9018155],[74.8414625,12.9017995],[74.8414777,12.9018101],[74.8414648,12.9018264],[74.8414504,12.9018155]]]},"properties":{"layer":"buildings","code_id":"kgshrine","name":"Small white shrine with red edges","kind":"building","storeys":1,"ground_floor_height_m":2,"floor_height_m":3.1,"height_m":2.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413651,12.9014039],[74.8413209,12.9014522],[74.841287,12.9014223],[74.8413312,12.9013735],[74.8413651,12.9014039]]]},"properties":{"layer":"buildings","code_id":"kgstallone","name":"Stall under blue sheets beside the road","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":3.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411736,12.9015928],[74.8411137,12.9016754],[74.841076,12.9016492],[74.8411359,12.9015669],[74.8411736,12.9015928]]]},"properties":{"layer":"buildings","code_id":"kgstalltwo","name":"Low stall of boards under old sheets","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":3.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8411055,12.9016839],[74.8410502,12.9017665],[74.8410115,12.9017414],[74.8410668,12.9016591],[74.8411055,12.9016839]]]},"properties":{"layer":"buildings","code_id":"kgstallthree","name":"Workshop for vehicles under sheets, blue tarpaulin","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":3.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409953,12.9018387],[74.8409438,12.9019212],[74.8409046,12.9018978],[74.8409562,12.9018155],[74.8409953,12.9018387]]]},"properties":{"layer":"buildings","code_id":"kgstallfour","name":"Brown shed of boards below the great tree","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":3.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0420","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8409405,12.9019373],[74.8408951,12.9020147],[74.8408548,12.9019918],[74.8409009,12.901915],[74.8409405,12.9019373]]]},"properties":{"layer":"buildings","code_id":"kgstallfive","name":"Open shed with goods and old iron before it","kind":"building","storeys":1,"ground_floor_height_m":2.6,"floor_height_m":3.1,"height_m":3.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416197,12.901683],[74.8416672,12.901632]]},"properties":{"layer":"walls","kind":"wall","height_m":2.2,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#dfded9"},"note":"White wall beside the gateway","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417515,12.9015466],[74.841803,12.9014926],[74.8418607,12.9014358]]},"properties":{"layer":"walls","kind":"wall","height_m":2.2,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#dfded9"},"note":"White wall beside the gateway","seen":"yes","sources":["sv-nh0340","sv-nh0300"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415638,12.9017128],[74.8416119,12.9016806]]},"properties":{"layer":"walls","kind":"fence","height_m":1.8,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#b5ae96"},"note":"Beige fence of close bars","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414373,12.9018103],[74.8414912,12.901741],[74.841547,12.9016765]]},"properties":{"layer":"walls","kind":"wall","height_m":1.35,"thickness_m":0.2,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#b89c86"},"note":"Plastered wall before the tiled house, cream above, red with earth below","seen":"yes","sources":["sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414283,12.9018039],[74.8414144,12.9018243]]},"properties":{"layer":"walls","kind":"gate","height_m":4.3,"material":"steel","basis_position":"estimated","basis_height":"estimated","note":"Red arch over the way to the temple, its board blank here","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8414069,12.901841],[74.8413759,12.9019053]]},"properties":{"layer":"walls","kind":"wall","height_m":1,"thickness_m":0.2,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#c9c4b8"},"note":"Low white wall beside the arch","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.841417,12.9018396],[74.8414753,12.9018839]]},"properties":{"layer":"walls","kind":"wall","height_m":1.1,"thickness_m":0.2,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#77746e"},"note":"Grey wall along the way to the temple","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8413224,12.9020414],[74.8413825,12.9019548],[74.8414562,12.9018951]]},"properties":{"layer":"walls","kind":"wall","height_m":2.3,"thickness_m":0.35,"material":"laterite","basis_position":"estimated","basis_height":"estimated","note":"Old wall of laterite, tarpaulins and firewood before it","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417982,12.9013331],[74.8416317,12.901488]]},"properties":{"layer":"walls","kind":"rail","height_m":0.95,"material":"steel","basis_position":"measured","basis_height":"measured","note":"Railing of pipes in yellow and black between the highway and the road beside it","seen":"yes","sources":["sv-nh0340","sv-nh0300"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8415185,12.9016109],[74.8414114,12.9017372],[74.8413142,12.9018715],[74.841222,12.9020131],[74.8411349,12.902157]]},"properties":{"layer":"walls","kind":"rail","height_m":0.95,"material":"steel","basis_position":"measured","basis_height":"measured","note":"Railing of pipes in yellow and black between the highway and the road beside it","seen":"yes","sources":["sv-nh0380","sv-nh0420","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8416764,12.9011985],[74.8414716,12.9013915],[74.8412835,12.9016023],[74.84112,12.9018323],[74.8409749,12.9020692]]},"properties":{"layer":"walls","kind":"rail","height_m":0.75,"material":"steel","basis_position":"measured","basis_height":"measured","note":"Guard rail of folded steel on short posts","seen":"yes","sources":["sv-nh0340","sv-nh0380","sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8413047,12.901989],[74.8412416,12.9020862],[74.8411832,12.9021834]]},"properties":{"layer":"walls","kind":"rail","height_m":0.75,"material":"steel","basis_position":"estimated","basis_height":"estimated","note":"Guard rail of folded steel on short posts, grass before it","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8415371,12.9016906],[74.8418432,12.9013881],[74.8418699,12.9014253],[74.841749,12.9015465],[74.8416706,12.9016258],[74.8416169,12.9016806],[74.8415371,12.9016906]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Paved slope before the gateway of the hotel","seen":"yes","sources":["sv-nh0340","sv-nh0300"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416939,12.9016122],[74.8417278,12.9015777],[74.8419947,12.9017255],[74.8419357,12.9020233],[74.8416939,12.9016122]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Drive and yard before the hotel","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8414014,12.9018331],[74.8414711,12.9017469],[74.8414783,12.9017525],[74.841427,12.9018507],[74.8414014,12.9018331]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Red earth before the arch and the wall","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8413226,12.9014612],[74.8409226,12.9020405],[74.8408856,12.9020203],[74.8411722,12.9015917],[74.8413087,12.9014494],[74.8413226,12.9014612]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"measured","note":"Earth and dust before the stalls, small trucks and cars on it","seen":"yes","sources":["sv-nh0420","sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414482,12.9012614]},"properties":{"layer":"trees","kind":"broad","height_m":14,"crown_radius_m":4.6,"drawn_size":2.37,"basis_position":"estimated","basis_height":"estimated","note":"Tall light green tree with fine leaves, hangs over the road; species open: needs a near leaf","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414012,12.9012758]},"properties":{"layer":"trees","kind":"broad","height_m":15.2,"crown_radius_m":3.6,"drawn_size":2.58,"basis_position":"estimated","basis_height":"estimated","note":"Tall light green tree with fine leaves; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413717,12.9013355]},"properties":{"layer":"trees","kind":"broad","height_m":13.5,"crown_radius_m":3.6,"drawn_size":2.29,"basis_position":"estimated","basis_height":"estimated","note":"Dark round tree on a thin stem, large leaves; species open: needs a near leaf","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413036,12.9013708]},"properties":{"layer":"trees","kind":"broad","height_m":9.4,"crown_radius_m":3,"drawn_size":1.59,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413183,12.9013943]},"properties":{"layer":"trees","kind":"palm","height_m":8.9,"crown_radius_m":2.4,"drawn_size":1.11,"basis_position":"estimated","basis_height":"estimated","note":"Slender palm, small crown; species open: areca palm or fishtail palm","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412372,12.9014494]},"properties":{"layer":"trees","kind":"palm","height_m":10.8,"crown_radius_m":3.2,"drawn_size":1.35,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the bushes","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412676,12.9014684]},"properties":{"layer":"trees","kind":"palm","height_m":12.1,"crown_radius_m":3.5,"drawn_size":1.51,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the bushes","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413459,12.9014205]},"properties":{"layer":"trees","kind":"broad","height_m":5.5,"crown_radius_m":3.6,"drawn_size":0.93,"basis_position":"estimated","basis_height":"estimated","note":"Bushes and creepers beside the road; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413054,12.9014675]},"properties":{"layer":"trees","kind":"broad","height_m":5.6,"crown_radius_m":3.4,"drawn_size":0.95,"basis_position":"estimated","basis_height":"estimated","note":"Bushes and creepers beside the road; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412464,12.901538]},"properties":{"layer":"trees","kind":"broad","height_m":9,"crown_radius_m":4.6,"drawn_size":1.53,"basis_position":"measured","basis_height":"estimated","note":"Light green tree with branches in storeys behind the stall; species open","seen":"yes","sources":["sv-nh0340","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411875,12.9013943]},"properties":{"layer":"trees","kind":"palm","height_m":13,"crown_radius_m":3.4,"drawn_size":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the stalls","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410981,12.9014431]},"properties":{"layer":"trees","kind":"palm","height_m":16.1,"crown_radius_m":3.5,"drawn_size":2.01,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the stalls","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.841123,12.9013961]},"properties":{"layer":"trees","kind":"palm","height_m":14.6,"crown_radius_m":3.2,"drawn_size":1.82,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the stalls","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410778,12.9016148]},"properties":{"layer":"trees","kind":"broad","height_m":14.4,"crown_radius_m":4.6,"drawn_size":2.44,"basis_position":"estimated","basis_height":"estimated","note":"Light green tree behind the stalls; species open","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84158,12.9017739]},"properties":{"layer":"trees","kind":"broad","height_m":9.6,"crown_radius_m":4.6,"drawn_size":1.63,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the tiled house; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8416224,12.9017305]},"properties":{"layer":"trees","kind":"broad","height_m":8.7,"crown_radius_m":3.6,"drawn_size":1.47,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree beside the red roof; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417007,12.9018209]},"properties":{"layer":"trees","kind":"palm","height_m":11.1,"crown_radius_m":3.2,"drawn_size":1.39,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the red roof","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415837,12.9016411]},"properties":{"layer":"trees","kind":"broad","height_m":4.8,"crown_radius_m":2.2,"drawn_size":0.81,"basis_position":"estimated","basis_height":"estimated","note":"Bush at the end of the paved slope; species open","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415772,12.9017224]},"properties":{"layer":"trees","kind":"broad","height_m":6.5,"crown_radius_m":2.6,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Bushes behind the tiled house, creepers; species open","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415394,12.9017333]},"properties":{"layer":"trees","kind":"broad","height_m":3.9,"crown_radius_m":1.6,"drawn_size":0.66,"basis_position":"estimated","basis_height":"estimated","note":"Young tree beside the porch; species open","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414418,12.9019466]},"properties":{"layer":"trees","kind":"palm","height_m":10.3,"crown_radius_m":3.4,"drawn_size":1.29,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the arch","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414123,12.9019321]},"properties":{"layer":"trees","kind":"broad","height_m":8.1,"crown_radius_m":4,"drawn_size":1.37,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the old wall; species open","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413588,12.9019882]},"properties":{"layer":"trees","kind":"palm","height_m":15,"crown_radius_m":3.8,"drawn_size":1.88,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm over the road","seen":"yes","sources":["sv-nh0420","sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413413,12.9020524]},"properties":{"layer":"trees","kind":"broad","height_m":10.1,"crown_radius_m":4,"drawn_size":1.71,"basis_position":"estimated","basis_height":"estimated","note":"Dense dark tree, large leaves; species open: needs a near leaf","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413708,12.9020081]},"properties":{"layer":"trees","kind":"broad","height_m":10,"crown_radius_m":3.8,"drawn_size":1.69,"basis_position":"estimated","basis_height":"estimated","note":"Dense dark tree behind the palm; species open","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413045,12.9021373]},"properties":{"layer":"trees","kind":"broad","height_m":10.2,"crown_radius_m":4,"drawn_size":1.73,"basis_position":"estimated","basis_height":"estimated","note":"Tree covered with creepers; species open","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412566,12.902169]},"properties":{"layer":"trees","kind":"broad","height_m":6.8,"crown_radius_m":3.4,"drawn_size":1.15,"basis_position":"estimated","basis_height":"estimated","note":"Dense feathery bushes, light green, fine leaves; species open: needs a near leaf","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412105,12.9021807]},"properties":{"layer":"trees","kind":"broad","height_m":6.2,"crown_radius_m":3.6,"drawn_size":1.05,"basis_position":"estimated","basis_height":"estimated","note":"Dense feathery bushes, light green, fine leaves; species open: needs a near leaf","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414077,12.9019059]},"properties":{"layer":"trees","kind":"broad","height_m":6.6,"crown_radius_m":3.4,"drawn_size":1.12,"basis_position":"estimated","basis_height":"estimated","note":"Tree behind the old wall; species open","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8414685,12.9018074]},"properties":{"layer":"trees","kind":"broad","height_m":11.5,"crown_radius_m":5.4,"drawn_size":1.95,"basis_position":"estimated","basis_height":"estimated","note":"Great tree before the tiled house, forked low, large leaves widest near their end like Terminalia catappa, branches not in storeys; species open: needs a near leaf","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8410548,12.9018399]},"properties":{"layer":"trees","kind":"broad","height_m":13.5,"crown_radius_m":11.5,"drawn_size":2.29,"basis_position":"measured","basis_height":"estimated","note":"Very wide umbrella crown on a short trunk that forks low, fine leaves; species open: looks like a rain tree, needs a flower or fruit","seen":"yes","sources":["sv-nh0420","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409442,12.9020072]},"properties":{"layer":"trees","kind":"broad","height_m":14.5,"crown_radius_m":12.5,"drawn_size":2.46,"basis_position":"measured","basis_height":"estimated","note":"Very wide umbrella crown on a short trunk that forks low, fine leaves; species open: looks like a rain tree, needs a flower or fruit","seen":"yes","sources":["sv-nh0420","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8409184,12.9018996]},"properties":{"layer":"trees","kind":"broad","height_m":14,"crown_radius_m":11,"drawn_size":2.37,"basis_position":"measured","basis_height":"estimated","note":"Very wide umbrella crown on a short trunk that forks low, fine leaves; species open: looks like a rain tree, needs a flower or fruit","seen":"yes","sources":["sv-nh0420","sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8412326,12.9021816]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"estimated","basis_height":"estimated","note":"Old pole behind the guard rail, cross arms and coils of cable","seen":"yes","sources":["sv-nh0420"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413755,12.9018926]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"Pole beside the arch","seen":"yes","sources":["sv-nh0380"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415422,12.9017014]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"South pole of the transformer frame beside the tiled house","seen":"yes","sources":["sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415311,12.9017144]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North pole of the transformer frame beside the tiled house","seen":"yes","sources":["sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415597,12.901463]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":8.6,"basis_position":"estimated","basis_height":"estimated","note":"stay pole: heavy post of rusty steel in the divider, leans, carries nothing","seen":"yes","sources":["sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8415402,12.9014559]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.4,"heads":2,"arm_deg":50,"basis_position":"measured","basis_height":"measured","note":"In the divider, one arm over each carriageway.","seen":"yes","sources":["sv-nh0300","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8411952,12.9018898]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.4,"heads":2,"arm_deg":50,"basis_position":"measured","basis_height":"measured","note":"In the divider, one arm over each carriageway.","seen":"yes","sources":["sv-nh0380","sv-nh0340"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8413524,12.9016669]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9.4,"heads":2,"arm_deg":50,"basis_position":"estimated","basis_height":"measured","note":"In the divider, one arm over each carriageway.","seen":"yes","sources":["sv-nh0340"]}}
+  ]
+}

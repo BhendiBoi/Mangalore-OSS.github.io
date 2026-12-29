@@ -1,0 +1,74 @@
+// What the pictures of the second stretch of George Fernandes Road show and the form of place.json has no word for: covers, bands and dirt on the ground, shapes of the trees, plants, lower and higher ground beside the road, and vehicles that stood there.
+// Only for the picture; what counts stands in place.json and in src/data. Street View, May and June 2025, looked at 2026-12-29.
+import { toMetres } from '../../geo.js';
+import { beside, shapeOf } from '../georgefernandeschurch/draw.js';
+import RECORDS from '../../data/street/georgefernandesnorth.json' with { type: 'json' };
+
+/** The road as one line [east, north, height, metres from the start], filled by draw(). */
+export const LINE = [];
+/** The point s metres along the road and d metres to its right (left: minus), with the direction of the road and its height there. */
+export const off = (s, d) => { let i = 1; while (i < LINE.length - 1 && LINE[i][3] < s) i++; const a = LINE[i - 1], b = LINE[i], L = b[3] - a[3], u = (b[0] - a[0]) / L, v = (b[1] - a[1]) / L, t = s - a[3]; return [a[0] + u * t + v * d, a[1] + v * t - u * d, u, v, a[2] + (b[2] - a[2]) * t / L]; };
+const at = (s, d) => off(s, d).slice(0, 2);
+/** Bands across the footpaths, filled by draw() and drawn in build.js: [from, to, width, colour, metres along the road]. */
+export const BANDS = [];
+/** Norfolk pines on record, filled by draw() and drawn in build.js: [east, north, height]. */
+export const PINES = [];
+
+/** Vehicles that stood there: [kind, east, north, compass, extras]. Each read from one or two positions: ESTIMATED. They are only for the picture and are not counted; where they park is on record. */
+const STANDING = [
+  ['suv', 473, 1120.6, 312, { color: '#eceeee' }], ['suv', 482.6, 1131.6, 330, { color: '#1f2123' }], ['bike', 478.6, 1127.2, 300, { i: 1 }], ['scooter', 479.8, 1128.4, 300, { i: 2 }],
+  ['hatch', 521.6, 1152.4, 62, { color: '#eceeee' }], ['scooter', 524.6, 1158, 20, { i: 1 }], ['bike', 526, 1155.8, 25, { i: 2 }], ['scooter', 527.2, 1153.8, 20, { i: 3 }], ['auto', 517, 1147.4, 28, { i: 1 }], ['hatch', 531.4, 1169.8, 300, { color: '#e6e8e8' }],
+  ['bigsuv', 566.8, 1227, 38, { color: '#4a4038' }], ['bike', 576.4, 1258, 60, { i: 1 }], ['scooter', 580.4, 1260.8, 62, { i: 2 }],
+  ['bike', 611, 1262.8, 330, { i: 0 }], ['bike', 612.6, 1264, 340, { i: 2 }], ['scooter', 609.4, 1260, 325, { i: 1 }], ['scooter', 607, 1258.2, 320, { i: 3 }], ['scooter', 604.4, 1256.4, 330, { i: 2 }], ['scooter', 600.6, 1254.6, 300, { i: 0 }], ['bike', 599.4, 1253.6, 310, { i: 3 }],
+  ['bike', 616.6, 1286.6, 110, { i: 1 }], ['scooter', 618.2, 1287.6, 110, { i: 2 }], ['bike', 620, 1288.9, 110, { i: 0 }], ['scooter', 621.8, 1290, 110, { i: 3 }], ['suv', 637, 1297.6, 44, { color: '#a5261f' }],
+  ['bike', 642.3, 1318.4, 345, { i: 2 }], ['bike', 641.2, 1321.4, 345, { i: 1 }], ['suv', 641.4, 1336.4, 172, { color: '#eceeee' }], ['bike', 638.4, 1348.6, 90, { i: 0 }], ['bike', 638, 1350.4, 90, { i: 3 }],
+  ['auto', 628.8, 1377.4, 90, { i: 0 }], ['suv', 633.6, 1386.4, 80, { color: '#c3c7c9' }], ['hatch', 661.6, 1353.4, 95, { color: '#e6e8e8' }], ['hatch', 663.4, 1347, 95, { color: '#a5261f' }], ['sedan', 665, 1341.6, 95, { color: '#d9dcdc' }],
+  ['sedan', 671.6, 1298, 108, { color: '#eceeee' }], ['hatch', 663, 1301.4, 112, { color: '#dfe2e2' }], ['suv', 688, 1293.4, 108, { color: '#5a5d60' }],
+];
+const SHAPE = (r) => (r.form === 'grate' ? 'grate' : r.lid === 'round' ? 'round' : 'plate');
+
+/** Takes the place as fromMap() gives it and adds what is drawn on top. */
+export function draw(P) {
+  const lines = P.roads.filter((r) => /-\d+$/.test(r.id)); LINE.length = 0; for (const r of lines) for (const q of r.pts) { const a = LINE.at(-1), l = a ? Math.hypot(q[0] - a[0], q[1] - a[1]) : 0; if (!a || l > 0.05) LINE.push([...q, a ? a[3] + l : 0]); }
+  Object.assign(P, { computers: true /* closed on phones: they do not build it */, seed: 7661 /* a dice of its own, so that no parked vehicle elsewhere moves */, cleared: Array.from({ length: 27 }, (_, i) => i * 16).flatMap((s) => [-32, -18, -4, 10, 24, 36].map((d) => [...at(s, d), 13])), standing: STANDING, boards: [], marks: [], lids: [], bollards: [], cabinets: [], tufts: [], shrubs: [], pots: [] });
+  const M = (k, pts, o) => P.marks.push({ k, pts, ...o });
+  for (const r of RECORDS) { if (r.state !== 'seen' || r.kind !== 'drain' || r.to) continue; const [e, n] = toMetres(r.lon, r.lat); let best = [1e9]; for (let s = 0; s < LINE.at(-1)[3]; s += 1) { const q = off(s, 0), l = Math.hypot(q[0] - e, q[1] - n); if (l < best[0]) best = [l, q[2], q[3]]; } P.lids.push({ e, n, kind: SHAPE(r), w: r.width_m, l: r.length_m || r.width_m, dir: [best[1], best[2]], ...(/rusty/.test(r.what) ? { color: '#7a4a32' } : /steel/.test(r.what) ? { color: '#4a443e' } : {}) }); }
+  for (const a of P.areas) if (a.surface === 'worn') a.surface = 'soil'; // earth, as the pictures show it: red and bare
+  for (const r of lines) r.joins = true; // the road climbs: no dip where two pieces meet
+  P.zebras.forEach((z) => { z.r = [0.6, 7.4]; }); // only across the south carriageway
+  for (const r of lines) if (r.median?.w > 1.5) r.median.turf = true; // the island between KPT Junction and the bend: grass between two plain kerbs
+  // black bollards on the south footpath, in rows across it
+  for (const [s, D] of [[29, [9.2, 9.7, 10.1]], [55, [7.9, 8.5, 9.1]], [65, [8.4, 8.9, 9.4, 9.8]]]) for (const d of D) { const [e, n] = at(s, d); P.bollards.push({ e, n, h: 0.95, w: 0.15 }); }
+  // the look of the footpaths, from the record's own note
+  for (const r of lines) for (const [side, f] of [[-1, r.foot.l], [1, r.foot.r]]) { if (!f) continue; const note = f.map.note || '', dark = /^Dark small/.test(note); Object.assign(f, { painted: /black and yellow/.test(note), look: 'flag', tint: dark ? '#77726c' : /^Strip/.test(note) ? '#a39c90' : '#a8a196', ...(/^Strip/.test(note) ? { h: 0.06 } : {}) }); const red = /red bands|Red and grey|red slabs/.test(note); if (!red) continue; const w = f.w - 0.22, start = LINE.find((q) => Math.hypot(q[0] - r.pts[0][0], q[1] - r.pts[0][1]) < 0.1)[3]; for (const [e, n, u, v] of beside(r, side * ((side < 0 ? r.left : r.right) + 0.18), (f.from || 0) + 1, Math.min(f.to ?? 1e9, r.pts.slice(1).reduce((L, p, i) => L + Math.hypot(p[0] - r.pts[i][0], p[1] - r.pts[i][1]), 0)) - 1, side < 0 ? 3.4 : 3.1, f.gaps)) BANDS.push([[e, n], [e + side * v * w, n - side * u * w], /Red and grey/.test(note) ? 1.1 : 0.4, side < 0 ? '#8a5a50' : '#934f44', start + (f.from || 0)]); }
+  for (const p of P.poles) { p.color = p.map.material === 'steel' ? '#3a3330' : !p.map.material ? '#5a4e44' : '#8b8479'; p.H = p.map.height_m; }
+  for (const l of P.lamps) l.heads = [[1.52, 0, 0], [-1.52, 0, 0]]; // where the light of the two heads hangs
+  { const T = P.poles.filter((p) => /transformer/.test(p.map.note || '')); P.transformers = [0, 2, 4].map((i) => ({ a: [T[i][0], T[i][1]], b: [T[i + 1][0], T[i + 1][1]], H: 8.6, map: { ...T[i].map, note: 'Transformer between two poles' } })); }
+  // drawn in build.js, still on record: the railing, the cutting, the grown-over wall, the fences of sheets
+  { const own = (w) => /^(Railing: slanting|Steep cutting|Old wall, wholly|Stained wall with a row)/.test(w.map.note || '') || w.map.kind === 'fence'; P.drawnWalls = [...P.walls, ...P.rails].filter(own); P.walls = P.walls.filter((w) => !own(w)); P.rails = P.rails.filter((w) => !own(w)); }
+  for (const t of P.trees) { const note = t.map.note || '', H = t.map.height_m * (t.n < 1180 && t.e < 507 && t.kind !== 'palm' ? 1.3 : 1) /* the dense ones behind the old wall fill the sky */; if (t.kind === 'palm') Object.assign(t, { palm: /^Young/.test(note) ? 'areca' : 'coconut', H: /^Young/.test(note) ? 1.1 : Math.max(1.4, H - 2), lean: [((Math.abs(t.e * 7) % 10) - 5) * 0.2, ((Math.abs(t.n * 3) % 10) - 5) * 0.12] }); else if (!/^Tall Norfolk/.test(note)) Object.assign(t, { shape: shapeOf(note), s2: H / 6 }); }
+  P.drawnTrees = P.trees.filter((t) => /^Tall Norfolk/.test(t.map.note || '')); P.trees = P.trees.filter((t) => !P.drawnTrees.includes(t)); PINES.length = 0; PINES.push(...P.drawnTrees.map((t) => [t.e, t.n, t.map.height_m])); // a cone of whorls, drawn in build.js
+  // the ground beside the road: lower on the south side at first, high above it at the cutting. Read by eye: how far down the plots lie was seen only from the road
+  const pad = (a, b, d0, d1, h) => { const m = Math.max(1, Math.round((b - a) / 9)); P.pads.push({ p: [...Array.from({ length: m + 1 }, (_, i) => at(a + (b - a) * i / m, d0)), ...Array.from({ length: m + 1 }, (_, i) => at(b - (b - a) * i / m, d1))], h }); }; P.pads = [];
+  pad(124, 138, 11.4, 34, 8.4); pad(138, 151, 11.4, 34, 9); pad(164, 180, 10.6, 32, 8.8); pad(180, 192, 10.4, 32, 9); pad(196, 219, 12, 24, 12.6); pad(243, 268, 10.8, 30, 19.6); for (const [a, b] of [[351, 361], [361, 371], [371, 381], [381, 392], [392, 403], [403, 412.6]]) pad(a, b, 16.1 + (a > 390 ? 1 : 0), 40, off((a + b) / 2, 0)[4] + 8.2);
+  M('patch', [...[351, 371, 391, 403].map((s) => at(s, 16.4)), at(412.4, 16.4), at(412.4, 40), at(380, 40), at(351, 40)], { c: 'rgba(76,80,46,.8)' }); // everything grows there
+  // joints of the slabs along the lanes, dust along the divider and the kerbs, stains, patches, cracks
+  for (const r of lines) { for (const d of [-r.left / 2, r.right / 2]) M('joint', beside(r, d).map((p) => [p[0], p[1]]), { w: 0.03 }); for (const [d, w] of [[-0.7, 0.6], [0.7, 0.6]]) M('silt', beside(r, d).map((p) => [p[0], p[1]]), { w, c: '158,132,102' }); M('silt', beside(r, -r.left + 0.4).map((p) => [p[0], p[1]]), { w: 0.8, c: '156,132,104' }); M('silt', beside(r, r.right - 0.4).map((p) => [p[0], p[1]]), { w: 0.7, c: '160,136,106' }); }
+  M('patch', [[492.4, 1135.9], [493.2, 1135.4], [494.8, 1138.7], [494, 1139.2]], { c: 'rgba(132,128,122,.35)' }); M('patch', [at(222, 1), at(228, 1.2), at(228, 3.4), at(222, 3.2)], { c: 'rgba(150,140,126,.3)' }); M('stain', [at(330, -4), at(338, -4.2), at(348, -4.6)], { w: 1.4 }); M('stain', [at(20, -3.6), at(34, -3.8)], { w: 1 }); M('stain', [at(236, -3), at(252, -3.2)], { w: 0.9 }); M('crack', [at(262, -4.6), at(268, -3.8), at(275, -4.2)], { w: 0.06 }); M('crack', [at(268, -5.4), at(272, -4.6), at(279, -5)], { w: 0.05 }); M('crack', [at(306, 5.6), at(309, 4.8), at(312, 5.4)], { w: 0.05 }); M('crack', [at(84, 4), at(88, 5), at(92, 4.6)], { w: 0.05 });
+  // plants: where they grow was seen, how each one stands is made up
+  const odd = (i, q) => ((i * q + 3) % 23) / 23; let i = 0; const B = (s, d, r, kind = 'broad', tone = 1, N = 34) => { i++; const [e, n] = at(s, d); P.shrubs.push({ e, n, r, kind, tone: tone * (0.92 + 0.2 * odd(i, 13)), N }); };
+  for (let s = 1; s < 34; s += 2.6) { B(s, 12.2 + 1.6 * odd(i, 7), 1.3, odd(i, 5) > 0.5 ? 'fine' : 'broad', 1.25); B(s + 1, 15.8 + 2 * odd(i, 11), 1.7, odd(i, 3) > 0.6 ? 'fine' : 'broad', 1.1); if (odd(i, 9) > 0.35) B(s, 21 + 3 * odd(i, 5), 2, 'broad', 0.95); } // green plot
+  for (let s = 34; s < 78; s += 2.4) { B(s, 12.4 + 1.2 * odd(i, 7), 1.4, 'broad', s > 62 ? 1.35 : 0.9); B(s + 1.2, 15.4 + 2 * odd(i, 11), 2, 'broad', 0.85); } // behind the old wall and the red one
+  for (let s = 47; s < 101; s += 2.6) { B(s, -11.6 - 1.4 * odd(i, 7), 1.5, s < 88 ? 'vine' : 'broad', s < 88 ? 1.2 : 0.95); B(s + 1.1, -15 - 2.6 * odd(i, 11), 2, odd(i, 3) > 0.6 ? 'fine' : 'broad', 0.95); } for (const [s, d] of [[72, -14.6], [74, -15.8], [76, -14.4], [78, -16], [80, -14.8], [82, -15.6]]) for (const r of [2.2, 1.7]) B(s, d - r, r, 'fine', 1.9, 44); // creepers, and the bamboo
+  for (let s = 119; s < 151; s += 1.5) { B(s, 10.3 + 0.4 * odd(i, 7), 0.7, odd(i, 5) > 0.5 ? 'vine' : 'broad', 1.35); B(s + 0.7, 13 + 2.2 * odd(i, 11), 2, odd(i, 3) > 0.7 ? 'fine' : 'broad', 1); } for (let s = 164; s < 193; s += 1.7) { B(s, 9.2 + 0.9 * odd(i, 7), 0.9, odd(i, 5) > 0.4 ? 'broad' : 'vine', 1.25); B(s + 0.8, 11.8 + 2 * odd(i, 11), 1.5, 'broad', 1.05); } // below the railing, behind the shelter
+  for (const [s, d, r, k, t] of [[156, -10.6, 0.7, 'broad', 1.3], [157.4, -11.6, 0.9, 'broad', 1.3], [159, -12.4, 0.7, 'broad', 1.2], [168.6, -10.4, 0.5, 'broad', 1.2], [170, -10.3, 0.5, 'fine', 1.3], [167.4, -10.4, 0.45, 'broad', 1.3], [185, -12.4, 1.1, 'broad', 1.1], [187, -12.6, 1.4, 'broad', 1.4], [189.4, -12.4, 1.6, 'broad', 1.5], [191.8, -12.6, 1.7, 'broad', 1.45], [194, -12.8, 1.5, 'broad', 1.2], [196, -13.4, 1.4, 'vine', 1.1], [186, -14.8, 2, 'broad', 0.9], [190, -15.4, 2.1, 'broad', 1.1], [194, -15.6, 2, 'broad', 0.9], [229.6, -12, 1.2, 'broad', 1.9], [231.6, -13.4, 1.3, 'broad', 1.7], [234.4, -12, 1.2, 'broad', 1.35], [236.4, -12.2, 1.4, 'broad', 1.2], [232.6, -10.8, 0.6, 'fine', 1.2]]) B(s, d, r, k, t);
+  for (let s = 203; s < 222; s += 1.8) B(s, 10.4, 0.6, odd(i, 5) > 0.5 ? 'vine' : 'broad', 1.2); for (const [s, r] of [[242, 0.9], [245, 0.7], [248.6, 1], [252, 0.8], [256, 1.1], [258.4, 0.9], [262, 0.7], [265.4, 1.2], [268, 1.1]]) B(s, 9.2 + 0.4 * odd(i, 7), r, odd(i, 5) > 0.6 ? 'banana' : 'broad', 1.15); // at the low wall; bed below the terrace
+  for (const s of [309.6, 311]) B(s, 13.6, 1.2, 'vine', 1.2); // bank
+  for (let s = 277; s < 300; s += 2) B(s, -9.6 - 0.8 * odd(i, 7), 0.8, 'fine', 1.2); for (const [e, n, r] of [[640.2, 1326.4, 0.9], [639, 1327.6, 1], [641, 1328, 0.7]]) P.shrubs.push({ e, n, r, kind: 'banana', tone: 1.2, N: 20 }); // grass before the low house, papayas
+  for (let s = 341; s < 362; s += 1.7) { B(s, -14.6 - 1.4 * odd(i, 7), 1.6, odd(i, 5) > 0.4 ? 'vine' : 'broad', 1.35); B(s + 0.8, -17.6 - 2 * odd(i, 11), 2.1, 'vine', 1.1); if (odd(i, 9) > 0.4) B(s, -20.6, 2.4, 'broad', 1); } // grown-over plot before the restaurant
+  for (let s = 351; s < 412; s += 2.2) { const e = s > 390 ? 0.8 : 0; B(s, 15.8 + e + 0.7 * odd(i, 7), 1.4, odd(i, 5) > 0.6 ? 'fine' : 'broad', 1); B(s + 1, 18.4 + e + 2 * odd(i, 11), 2.4, 'broad', 0.9); B(s, 21.6 + e + 2.6 * odd(i, 5), 2.8, 'broad', 0.8); if (odd(i, 9) > 0.35) B(s, 12.4 + 0.6 * odd(i, 5), 0.42, 'broad', 1.3, 18); } // above the cutting and at its foot
+  for (const [s, r] of [[348.6, 0.5], [354, 0.6], [364, 0.5], [372, 0.55], [383, 0.4], [399, 0.35], [406, 0.3]]) B(s, 0, r, 'broad', 1.1, 22); // on the island
+  const T = (a, b, m, w) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), x = -(b[1] - a[1]) / L, y = (b[0] - a[0]) / L; for (let q = 0; q < m; q++) { const t = (q + odd(q, 7)) / m, d = (odd(q, 11) - 0.5) * w; P.tufts.push({ e: a[0] + (b[0] - a[0]) * t + x * d, n: a[1] + (b[1] - a[1]) * t + y * d, s: 0.09 + 0.17 * odd(q, 5) }); } }, along = (a, b, d, per, w) => { for (let s = a; s < b; s += 8) T(at(s, d), at(Math.min(b, s + 8), d), Math.round(per * Math.min(8, b - s)), w); };
+  along(47, 86, -8.4, 5, 1.2); along(346, 394, 0, 16, 1.7); along(2, 34, 0.5, 2, 0.3); along(108, 130, 0.5, 1.4, 0.3); along(196, 212, 8.6, 12, 1.4); along(306, 344, 0, 5, 0.4);  along(396, 412, 0, 5, 0.4); for (const t of P.tufts) t.s *= 0.8;
+  return P;
+}

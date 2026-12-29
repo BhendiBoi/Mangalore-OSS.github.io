@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kwbrown.mens-wear",
+  "real_place": true,
+  "building": "kwbrown",
+  "kind": "shop",
+  "words": {
+    "en": "YO GUYS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1GjAbFue_qkl6qtmmESFRQ&heading=293"
+  }
+}

@@ -8,8 +8,8 @@ const main = (w = 4.2, foot = 1.6) => ({ left: w, right: w, surface: 'concrete',
 const street = (id, name, pts, kind, o = {}) => ({ id, name, pts, ...kind, flatL: 7, flatR: 7, blend: 16, basis: 'estimated', placeholder: true, floors: [0, 2], shops: 0, seed: 100, ...o });
 /** pts: [e, n, height]; heights join the streets there. mouth: where a barricade closes it, metres from its start or its end; rows: false where the closed rows of statebank.stand.fill.js stand there already; from: metres from the start without houses, where gardens were seen; begin, end: the far end is only the edge of the list, houses and trees close it. */
 export const SIDE = LEAN.on ? [] : [
-  // PLACEHOLDER: street east of Maidan Road, from the gate on Railway Station Road (place stationroad) to the short arm of Telecom House Road. Course from the map, the rest estimated.
-  street('sbs-east', 'Street east of Maidan Road', [[-441.3, -1298.8, 1.4], [-454.5, -1333.5, 3.3], [-461, -1350, 4.1], [-493.5, -1465, 4.75], [-526, -1580, 4.8], [-532, -1608, 4.8], [-533, -1631, 4.8], [-541.5, -1648, 4.8], [-551, -1664, 4.85], [-556, -1692, 5]], lane(3.2), { seed: 131, shops: 0.15, from: 30, mouth: { start: 1.5, end: 3 } }),
+  // PLACEHOLDER: street east of Maidan Road, from the last view in Police Lane (pl165) to the short arm of Telecom House Road. Course from the map, the rest estimated.
+  street('sbs-east', 'Street east of Maidan Road', [[-469.74, -1410.383, 3], [-475.2, -1428.3, 3], [-481, -1440.6, 4.75], [-493.5, -1465, 4.75], [-526, -1580, 4.8], [-532, -1608, 4.8], [-533, -1631, 4.8], [-541.5, -1648, 4.8], [-551, -1664, 4.85], [-556, -1692, 5]], lane(3.2), { unmarked: 24, seed: 131, shops: 0.15, from: 30, mouth: { end: 3 } }),
   // PLACEHOLDER: second cross street, out of Maidan Road. Course from the map, the rest estimated.
   street('sbs-cross2', 'Second cross street east of Maidan Road', [[-577, -1412.4, 5], [-560, -1417.2, 4.95], [-487, -1439, 4.75], [-481, -1440.6, 4.75]], lane(2.8), { seed: 151, from: 36, mouth: { start: 1.2 } }),
   // PLACEHOLDER: third cross street. Course from the map, the rest estimated.

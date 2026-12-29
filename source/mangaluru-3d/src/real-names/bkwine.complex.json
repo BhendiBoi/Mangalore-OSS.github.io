@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "bkwine.complex",
+  "real_place": true,
+  "building": "bkwine",
+  "kind": "office",
+  "words": {
+    "en": "SHAKTHI COMPLEX"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hqdVIGJBLFkNjyOysZ1AfQ&heading=105"
+  }
+}

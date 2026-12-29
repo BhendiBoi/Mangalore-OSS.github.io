@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "murest.board-kn",
+  "real_place": true,
+  "building": "murest",
+  "kind": "shop",
+  "words": {
+    "kn": "ಮಂಜುನಾಥ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WyaLzHxEBuE_Ff3H2sZ9WQ&heading=88"
+  }
+}

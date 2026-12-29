@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbice.ice-cream",
+  "real_place": true,
+  "building": "hbice",
+  "kind": "food",
+  "words": {
+    "en": "IDEAL TRADERS",
+    "kn": "ಐಡಿಯಲ್ ಟ್ರೇಡರ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dcwoPkj29PFBQA3eayGCSA&heading=36"
+  }
+}

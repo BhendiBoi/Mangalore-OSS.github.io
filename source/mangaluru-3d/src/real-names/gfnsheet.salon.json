@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gfnsheet.salon",
+  "real_place": true,
+  "building": "gfnsheet",
+  "kind": "shop",
+  "words": {
+    "en": "SHINE"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U_Z2uG-o3gCAJw3bIs9iSA&viewpoint=12.8873884,74.850665&heading=5"
+  }
+}

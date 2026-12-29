@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skunf.textiles",
+  "real_place": true,
+  "building": "skunf",
+  "kind": "shop",
+  "words": {
+    "en": "VIJAYALAXMI TEXTILES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gbIJHFz6BiFCR94Ddfjeyw&heading=71"
+  }
+}

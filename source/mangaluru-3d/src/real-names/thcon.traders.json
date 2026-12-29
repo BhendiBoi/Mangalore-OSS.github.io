@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "thcon.traders",
+  "real_place": true,
+  "building": "thcon",
+  "kind": "shop",
+  "words": {
+    "en": "DEEPA TRADERS"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lOdY_uYHIM3tJosI3HV69A&heading=203"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbmarw.marbles",
+  "real_place": true,
+  "building": "hbmarw",
+  "kind": "shop",
+  "words": {
+    "en": "ABHAY MARBLES"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ObLX6X7eNLKLKbW44Pb3Rw&heading=280"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "musite.general-store",
+  "real_place": true,
+  "building": "musite",
+  "kind": "shop",
+  "words": {
+    "en": "SHABARI ENTERPRISES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S1yDRhCdCQDanNKFwaj6qQ&heading=273"
+  }
+}

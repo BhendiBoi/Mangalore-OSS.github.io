@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sknarrow.mattresses",
+  "real_place": true,
+  "building": "sknarrow",
+  "kind": "shop",
+  "words": {
+    "en": "I LOVE AGARI"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qPD1fibS_NooxEWIkXPHLQ&heading=267"
+  }
+}

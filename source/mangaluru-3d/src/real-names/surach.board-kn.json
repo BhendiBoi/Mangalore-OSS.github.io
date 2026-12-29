@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "surach.board-kn",
+  "real_place": true,
+  "building": "surach",
+  "kind": "shop",
+  "words": {
+    "kn": "ರಚನಾ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cBmVjeB7DbJ6_1Exx7sZzA&heading=66"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "sntower.lodging",
+  "real_place": true,
+  "building": "sntower",
+  "kind": "lodging",
+  "words": {
+    "en": "SHRINIVAS LODGING & BOARDING"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uJHo9x2z6B5GVGRN0WvmZQ&heading=79"
+  }
+}

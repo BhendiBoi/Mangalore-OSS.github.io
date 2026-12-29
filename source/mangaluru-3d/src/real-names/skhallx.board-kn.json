@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "skhallx.board-kn",
+  "real_place": true,
+  "building": "skhallx",
+  "kind": "shop",
+  "words": {
+    "kn": "ಫ್ಯಾಮಿಲಿ ಶಾಪಿಂಗ್ ಸೆಂಟರ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jcgtMzxRV3t99Lu4Wyv3Pw&heading=47"
+  }
+}

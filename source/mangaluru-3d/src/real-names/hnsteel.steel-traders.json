@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hnsteel.steel-traders",
+  "real_place": true,
+  "building": "hnsteel",
+  "kind": "shop",
+  "words": {
+    "en": "BANGALORE STEEL TRADERS"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CH6D0wwxVeuOhloSPCFSkw&heading=256"
+  }
+}

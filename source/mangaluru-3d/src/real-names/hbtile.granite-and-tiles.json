@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "hbtile.granite-and-tiles",
+  "real_place": true,
+  "building": "hbtile",
+  "kind": "shop",
+  "words": {
+    "en": "PATODI MARBLES & TILES"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=l7k_mHEwCqZS2EQRXEL-mw&heading=79"
+  }
+}

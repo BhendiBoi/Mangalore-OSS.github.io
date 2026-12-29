@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "iddealer.motorcycles",
+  "real_place": true,
+  "building": "iddealer",
+  "kind": "shop",
+  "words": {
+    "en": "MATRIX HONDA",
+    "kn": "ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಹೋಂಡಾ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HMmsugN9yAtKVop8bSiozw&heading=246"
+  }
+}
