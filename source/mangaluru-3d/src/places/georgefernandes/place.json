@@ -1,0 +1,471 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "georgefernandes",
+  "place": {
+    "id": "georgefernandes",
+    "name": "George Fernandes Road past the bus station",
+    "about": "George Fernandes Road from the yellow shopping house and the bus station down to the end of the divider at the next junction; 145 m, both carriageways and both sides. It goes on where the piece from Lalbagh ends.",
+    "status": "built",
+    "made": {
+      "by": "Mangalore OSS",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-29"
+    },
+    "views": [
+      {
+        "id": "georgefernandes",
+        "name": "George Fernandes Road at the bus station",
+        "lon": 74.8417652,
+        "lat": 12.8859007,
+        "heading_deg": 80
+      },
+      {
+        "id": "georgefernandes-hotels",
+        "name": "George Fernandes Road before the hotels",
+        "lon": 74.842354,
+        "lat": 12.8858944,
+        "heading_deg": 10
+      },
+      {
+        "id": "georgefernandes-crossing",
+        "name": "George Fernandes Road at the raised crossing",
+        "lon": 74.8428699,
+        "lat": 12.885804,
+        "heading_deg": 40
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-a",
+        "type": "street-view",
+        "title": "George Fernandes Road, position A, before the yellow shopping house",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g7bj7-XuW95HBaCAgRpYMQ&viewpoint=12.8859006,74.8417653&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          125,
+          170,
+          180,
+          350
+        ]
+      },
+      {
+        "id": "sv-b",
+        "type": "street-view",
+        "title": "George Fernandes Road, position B, before the wall of the bus station",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_TaL_lP-Fq-WxWHqhvaMoA&viewpoint=12.885904,74.841862&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          170,
+          180
+        ]
+      },
+      {
+        "id": "sv-c",
+        "type": "street-view",
+        "title": "George Fernandes Road, position C, at the way into the yard of the bus station",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Roi9WODAXeZMxZFVK6bkwQ&viewpoint=12.8859058,74.8419503&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          90,
+          180
+        ]
+      },
+      {
+        "id": "sv-d",
+        "type": "street-view",
+        "title": "George Fernandes Road, position D, before the auto stand",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_1PIyuz2y5gHD9a9rwDcoA&viewpoint=12.8859058,74.8420456&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180,
+          265
+        ]
+      },
+      {
+        "id": "sv-e",
+        "type": "street-view",
+        "title": "George Fernandes Road, position E, at the lane with the arch",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TKiIMMCUBRujKe6cllvCUg&viewpoint=12.8859,74.8421495&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180,
+          230
+        ]
+      },
+      {
+        "id": "sv-g",
+        "type": "street-view",
+        "title": "George Fernandes Road, position G, at the lane beside the white hotel",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VDD-r9Opt76SyVFApQwEqA&viewpoint=12.8858959,74.8422527&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          140,
+          180
+        ]
+      },
+      {
+        "id": "sv-g2",
+        "type": "street-view",
+        "title": "George Fernandes Road, position G2, before the white hotel",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-4XhBvbvkfPXTzEJQ7f6Sw&viewpoint=12.8858944,74.842354&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-h",
+        "type": "street-view",
+        "title": "George Fernandes Road, position H, between the two hotels",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qNAJhXEMNR2aHf_vIx_VcA&viewpoint=12.885877,74.8423995&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-i",
+        "type": "street-view",
+        "title": "George Fernandes Road, position I, before the arches of the brown house",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FCuxvvI_UbBDC12aqr1TAw&viewpoint=12.8858797,74.8424454&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-j",
+        "type": "street-view",
+        "title": "George Fernandes Road, position J, before the ribbed hotel",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YVOeJvKKKGTskg4onPDIZw&viewpoint=12.8858688,74.8424871&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          125,
+          180
+        ]
+      },
+      {
+        "id": "sv-k",
+        "type": "street-view",
+        "title": "George Fernandes Road, position K, at the east end of the ribbed hotel",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CQYrOHaavIo6muJwAxzFEw&viewpoint=12.8858556,74.8425857&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180,
+          265
+        ]
+      },
+      {
+        "id": "sv-l",
+        "type": "street-view",
+        "title": "George Fernandes Road, position L, before the garden",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lmQF_889Jr4pzdF8LYzx6g&viewpoint=12.8858534,74.8426306&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          130,
+          180
+        ]
+      },
+      {
+        "id": "sv-m",
+        "type": "street-view",
+        "title": "George Fernandes Road, position M, before the house with yellow columns",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B-eg_cDvIr1lUARWiOk5aA&viewpoint=12.8858233,74.842777&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-n",
+        "type": "street-view",
+        "title": "George Fernandes Road, position N, at the gap in the divider",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6AI8GtYx3BKPlfh3GC4qrA&viewpoint=12.8858038,74.8428697&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          130,
+          180
+        ]
+      },
+      {
+        "id": "sv-o",
+        "type": "street-view",
+        "title": "George Fernandes Road, position O, beside the raised crossing, west end",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7kl6O3sstYtglJ8kX4vVGw&viewpoint=12.8857966,74.8429042&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          80
+        ]
+      },
+      {
+        "id": "sv-p",
+        "type": "street-view",
+        "title": "George Fernandes Road, position P, beside the raised crossing",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sf51bTT0Cnyd__4NJh_hYA&viewpoint=12.885787,74.8429569&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          180
+        ]
+      },
+      {
+        "id": "sv-q",
+        "type": "street-view",
+        "title": "George Fernandes Road, position Q, before the unfinished house",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6W2ByE-1AO2htsno3szqpQ&viewpoint=12.8857811,74.8429948&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          10,
+          80,
+          180,
+          265
+        ]
+      },
+      {
+        "id": "sv-r",
+        "type": "street-view",
+        "title": "George Fernandes Road, position R, at the end of the divider",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SOhvDC9sFAPKNvHbPzrXgA&viewpoint=12.8857741,74.8430553&heading=0",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          0,
+          80,
+          190
+        ]
+      },
+      {
+        "id": "sv-2023",
+        "type": "street-view",
+        "title": "George Fernandes Road, the raised crossing in an older picture",
+        "author": "Google Street View",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CXD-GpgeC2W5QjacpXY16w&viewpoint=12.8858066,74.8430023&heading=40",
+        "date_of_image": "2023-01",
+        "date_looked": "2026-12-28",
+        "headings_deg": [
+          40
+        ]
+      },
+      {
+        "id": "yt-night",
+        "type": "video",
+        "title": "The road from Bejai church to the bus station before sunrise; the lamps on the divider are lit white. The day it was filmed was not read, about 2023",
+        "url": "https://www.youtube.com/shorts/z_FMxWpFBCc",
+        "date_looked": "2026-12-29"
+      },
+      {
+        "id": "osm",
+        "type": "map",
+        "title": "Outline of the bus station and course of the streets",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/#map=19/12.88585/74.84240",
+        "date_looked": "2026-12-28",
+        "licence": "ODbL"
+      }
+    ],
+    "passes": {
+      "roads": "part",
+      "lights": "yes",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "part",
+      "inside": "no",
+      "open": "The north half of the road was only seen across the divider, no picture was taken from it: its width, footpath and drains are estimated. Rain: no picture found. Night: one film of the lamps, windows and boards are estimated. Backs and depths of all houses, the lanes beyond their mouths, the yard of the bus station and which species several trees are."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417421,12.8859432],[74.8417974,12.8859445],[74.8418527,12.885945]]},"properties":{"layer":"roads","code_id":"georgefernandes-1","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":8.2,"width_right_m":8.1,"line_heights_m":[-2.8,-3.12,-3.46],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Eased over from the wider road that was built before. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418527,12.885945],[74.841908,12.8859441],[74.8419633,12.8859423]]},"properties":{"layer":"roads","code_id":"georgefernandes-2","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":7.4,"width_right_m":7.5,"line_heights_m":[-3.46,-3.8,-4.15],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Eased over from the wider road that was built before; at its east end the south half measured 7 m. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-a","sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8419633,12.8859423],[74.8420554,12.8859391],[74.8421476,12.885935]]},"properties":{"layer":"roads","code_id":"georgefernandes-3","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":6.8,"width_right_m":7.1,"line_heights_m":[-4.15,-4.75,-5.35],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. South half read at the way into the bus station, north half across the divider. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8421476,12.885935],[74.8422028,12.8859323],[74.8422526,12.8859292],[74.8423318,12.8859233],[74.8424056,12.8859165]]},"properties":{"layer":"roads","code_id":"georgefernandes-4","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":6.5,"width_right_m":7.3,"line_heights_m":[-5.35,-5.7,-6,-6.5,-6.95],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-e","sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8424056,12.8859165],[74.8424885,12.8859079],[74.8425714,12.8858984],[74.8426451,12.8858889]]},"properties":{"layer":"roads","code_id":"georgefernandes-5","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":6.6,"width_right_m":7.1,"line_heights_m":[-6.95,-7.45,-7.93,-8.33],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-h","sv-i","sv-j","sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426451,12.8858889],[74.8427096,12.8858799],[74.8427741,12.8858695],[74.8428478,12.8858546]]},"properties":{"layer":"roads","code_id":"georgefernandes-6","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":6.3,"width_right_m":7.7,"line_heights_m":[-8.33,-8.67,-9,-9.35],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428478,12.8858546],[74.8429215,12.8858401],[74.8429953,12.8858284],[74.843069,12.8858193]]},"properties":{"layer":"roads","code_id":"georgefernandes-7","name":"George Fernandes Road","kind":"road","surface":"concrete","width_left_m":6.5,"width_right_m":8,"line_heights_m":[-9.35,-9.66,-9.92,-10.1],"basis_line":"measured","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"grey":0.42,"verge":0.4},"note":"Two carriageways of concrete slabs; the line is the middle of the divider. All pictures were taken from the south carriageway, so the north half is read across the divider. Heights from the altitude Street View gives (whole metres, 41 = 0), the slope between is eased.","seen":"yes","sources":["sv-n","sv-o","sv-p","sv-q","sv-r","sv-2023"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8417421,12.8859432],[74.8417974,12.8859445],[74.8418527,12.885945]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-1","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"One row of concrete kerb blocks, black and yellow, the paint worn and dark with dust.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418527,12.885945],[74.841908,12.8859441],[74.8419633,12.8859423]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-2","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"One row of concrete kerb blocks, black and yellow, the paint worn and dark with dust.","seen":"yes","sources":["sv-a","sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8419633,12.8859423],[74.8420554,12.8859391],[74.8421476,12.885935]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-3","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"One row of concrete kerb blocks, black and yellow, the paint worn and dark with dust.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8421476,12.885935],[74.8422028,12.8859323],[74.8422526,12.8859292],[74.8423318,12.8859233],[74.8424056,12.8859165]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-4","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"One row of concrete kerb blocks, black and yellow, the paint worn and dark with dust.","seen":"yes","sources":["sv-e","sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8424056,12.8859165],[74.8424885,12.8859079],[74.8425714,12.8858984],[74.8426451,12.8858889]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-5","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"One row of concrete kerb blocks, black and yellow, the paint worn and dark with dust.","seen":"yes","sources":["sv-h","sv-i","sv-j","sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426451,12.8858889],[74.8427096,12.8858799],[74.8427741,12.8858695],[74.8428395,12.8858563]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-6","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"Kerb blocks, black and yellow, worn and stained. A gap of about one step before the lamp at the raised crossing.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428478,12.8858546],[74.8429215,12.8858401],[74.8429953,12.8858284],[74.8430607,12.8858203]]},"properties":{"layer":"crossings-and-dividers","kind":"divider-kerb","road":"georgefernandes-7","width_m":0.55,"height_m":0.33,"paint":"black and yellow","basis_position":"measured","note":"Kerb blocks, worn; the end at the junction is broken and lies askew.","seen":"yes","sources":["sv-n","sv-o","sv-p","sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426576,12.8859502],[74.8427586,12.8859352],[74.8428605,12.8859157]]},"properties":{"layer":"footpaths","kind":"footpath","road":"georgefernandes-6","side":"left","width_m":1.2,"material":"slab","basis_line":"estimated","basis_width":"estimated","note":"Raised strip of slabs before the garden and the restaurant. Seen across the road only.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428609,12.8859175],[74.8428699,12.8859157],[74.8428791,12.8859139]]},"properties":{"layer":"footpaths","kind":"footpath","road":"georgefernandes-7","side":"left","width_m":1.2,"material":"slab","basis_line":"estimated","basis_width":"estimated","note":"Raised strip before the stained wall, up to the way into the yard. Seen across the road only.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429364,12.8859028],[74.8429689,12.8858976],[74.8430014,12.8858924]]},"properties":{"layer":"footpaths","kind":"footpath","road":"georgefernandes-7","side":"left","width_m":1.2,"material":"slab","basis_line":"estimated","basis_width":"estimated","note":"Raised strip before the wall between the yard and the unfinished house. Seen across the road only.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8417514,12.8859434]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":178,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway. Paper slips on it.","seen":"yes","sources":["sv-a","sv-b","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419688,12.8859421]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":178,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway. Two adverts back to back on it.","seen":"yes","sources":["sv-c","sv-d","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8422056,12.8859321]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":178,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway.","seen":"yes","sources":["sv-e","sv-g","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424092,12.8859161]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":174,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway. Paper slips on it.","seen":"yes","sources":["sv-g2","sv-h","sv-j","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426359,12.8858901]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":174,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway.","seen":"yes","sources":["sv-k","sv-l","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428478,12.8858546]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":172,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway. At the gap in the divider, two adverts back to back on it.","seen":"yes","sources":["sv-m","sv-n","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430505,12.8858216]},"properties":{"layer":"street-lights","kind":"street-light","height_m":9,"heads":2,"arm_deg":172,"basis_position":"measured","basis_height":"estimated","note":"Tall steel post on a base plate on the divider, one arm to each carriageway. At the broken end of the divider, leans a little, two adverts back to back on it.","seen":"yes","sources":["sv-q","sv-r","yt-night"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418979,12.886011]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North side before the yellow shopping house, cross arms and many cables.","seen":"yes","sources":["sv-a","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420775,12.8860037]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"measured","basis_height":"estimated","note":"North side before the yellow shopping house, dark, coils of cable.","seen":"yes","sources":["sv-c","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8422526,12.8859965]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North side beside the lane: a green transformer hangs on it, meter boxes below.","seen":"yes","sources":["sv-e","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424562,12.8859766]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North side before the ribbed hotel.","seen":"yes","sources":["sv-h","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426239,12.8859703]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"West pole of the transformer before the garden.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426433,12.8859676]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":8,"basis_position":"measured","basis_height":"estimated","note":"East pole of the transformer before the garden.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427511,12.8859459]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North side beside the restaurant, leans.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429446,12.8859097]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"North side at the wall before the unfinished house, a small board on it.","seen":"yes","sources":["sv-n","sv-q"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418748,12.8858401]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"East pole of the transformer at the wall of the bus station.","seen":"yes","sources":["sv-a","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418527,12.885841]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"West pole of the transformer at the wall of the bus station.","seen":"yes","sources":["sv-a","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420812,12.8858401]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.2,"basis_position":"measured","basis_height":"estimated","note":"South side beside the arch of the lane, leans, cloth and slips on it.","seen":"yes","sources":["sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8423779,12.8858338]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":7.6,"basis_position":"estimated","basis_height":"estimated","note":"South side before the black showroom: thin steel, wires to all houses.","seen":"yes","sources":["sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424341,12.8858392]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":8,"basis_position":"estimated","basis_height":"estimated","note":"East pole of the transformer before the arches.","seen":"yes","sources":["sv-h","sv-i","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8424148,12.885841]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":8,"basis_position":"estimated","basis_height":"estimated","note":"West pole of the transformer before the arches.","seen":"yes","sources":["sv-h","sv-i"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426506,12.8858058]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"measured","basis_height":"estimated","note":"South side past the arches, coils of cable.","seen":"yes","sources":["sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426783,12.8857877]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.2,"basis_position":"estimated","basis_height":"estimated","note":"South side before the house with yellow columns, a shield for a hairdresser on it.","seen":"yes","sources":["sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430745,12.8857172]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"East pole of the transformer past the grey showroom.","seen":"yes","sources":["sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8430634,12.885728]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"estimated","basis_height":"estimated","note":"West pole beside the transformer past the grey showroom, coils of cable.","seen":"yes","sources":["sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418361,12.8860155]},"properties":{"layer":"trees","kind":"broad","height_m":6.4,"drawn_size":0.9,"basis_position":"measured","basis_height":"estimated","note":"Young upright tree before the yellow shopping house, storeys of large light leaves, green down to the ground; probably an Indian almond.","seen":"yes","sources":["sv-a","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426783,12.8860336]},"properties":{"layer":"trees","kind":"broad","height_m":8.4,"drawn_size":1.3,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree in the garden.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427115,12.8860625]},"properties":{"layer":"trees","kind":"broad","height_m":9,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree in the garden, further back.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426599,12.8860896]},"properties":{"layer":"trees","kind":"broad","height_m":9.6,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree in the garden, beside the hotel.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427391,12.8861565]},"properties":{"layer":"trees","kind":"palm","height_m":12,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428036,12.886161]},"properties":{"layer":"trees","kind":"palm","height_m":11.4,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842881,12.8861656]},"properties":{"layer":"trees","kind":"palm","height_m":12.6,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429308,12.8861746]},"properties":{"layer":"trees","kind":"palm","height_m":11.8,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428423,12.8861023]},"properties":{"layer":"trees","kind":"palm","height_m":8.6,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427778,12.8860932]},"properties":{"layer":"trees","kind":"palm","height_m":9,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8426967,12.8861656]},"properties":{"layer":"trees","kind":"palm","height_m":11.6,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429731,12.8861927]},"properties":{"layer":"trees","kind":"palm","height_m":12.2,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428386,12.8862198]},"properties":{"layer":"trees","kind":"palm","height_m":13,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427704,12.8862288]},"properties":{"layer":"trees","kind":"palm","height_m":12.4,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm behind the restaurant and the sheds.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427317,12.8860571]},"properties":{"layer":"trees","kind":"broad","height_m":9,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree between the garden and the restaurant.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8427649,12.8861836]},"properties":{"layer":"trees","kind":"broad","height_m":9.5,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the restaurant, one of a closed row.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8428478,12.88618]},"properties":{"layer":"trees","kind":"broad","height_m":9,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the sheds, one of a closed row.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429215,12.8861384]},"properties":{"layer":"trees","kind":"broad","height_m":9.4,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the sheds, one of a closed row.","seen":"yes","sources":["sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8429372,12.8859938]},"properties":{"layer":"trees","kind":"fine","height_m":11,"drawn_size":1.4,"basis_position":"measured","basis_height":"estimated","note":"Conifer in storeys of level twigs before the unfinished house, probably a Norfolk Island pine or its kin.","seen":"yes","sources":["sv-m","sv-n","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418656,12.8857931]},"properties":{"layer":"trees","kind":"broad","height_m":10.6,"drawn_size":2,"basis_position":"measured","basis_height":"estimated","note":"Large broad tree behind the wall of the bus station.","seen":"yes","sources":["sv-a","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418011,12.8857551]},"properties":{"layer":"trees","kind":"broad","height_m":8,"drawn_size":1.4,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the kiosk.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8418306,12.8857009]},"properties":{"layer":"trees","kind":"broad","height_m":8.8,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree behind the kiosk, further back.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420094,12.8857081]},"properties":{"layer":"trees","kind":"palm","height_m":13.4,"drawn_size":1,"basis_position":"measured","basis_height":"estimated","note":"Coconut palm in the yard of the bus station.","seen":"yes","sources":["sv-c","sv-d"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420388,12.8856991]},"properties":{"layer":"trees","kind":"palm","height_m":10,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm in the yard of the bus station, the lower one.","seen":"yes","sources":["sv-c","sv-d"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8419872,12.8856539]},"properties":{"layer":"trees","kind":"broad","height_m":5.6,"drawn_size":0.9,"basis_position":"estimated","basis_height":"estimated","note":"Low round tree in the yard of the bus station.","seen":"yes","sources":["sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8420757,12.8857732]},"properties":{"layer":"trees","kind":"broad","height_m":6.6,"drawn_size":1.1,"basis_position":"estimated","basis_height":"estimated","note":"Dense tree over the wall of the lane.","seen":"yes","sources":["sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.842072,12.8856828]},"properties":{"layer":"trees","kind":"palm","height_m":11.4,"drawn_size":1,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm over the auto stand.","seen":"yes","sources":["sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8419412,12.8858428],[74.8418804,12.8858437]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.24,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#7a7166"},"note":"Low stained wall of the bus station, a pillar at its end.","seen":"yes","sources":["sv-c"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8418472,12.8858446],[74.8417762,12.8858464]]},"properties":{"layer":"walls","kind":"wall","height_m":1.1,"thickness_m":0.24,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#857b6e"},"note":"Low stained wall of the bus station behind the rickshaws, up to the next way in.","seen":"yes","sources":["sv-a","sv-b"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8420794,12.8858184],[74.842072,12.8857316],[74.8420665,12.8856412]]},"properties":{"layer":"walls","kind":"wall","height_m":1.4,"thickness_m":0.24,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#6f675c"},"note":"Stained wall between the lane and the auto stand, bikes along it.","seen":"yes","sources":["sv-e"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426414,12.885964],[74.8426792,12.8859585]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.24,"material":"laterite","basis_position":"measured","basis_height":"estimated","draw":{"color":"#8a6a55"},"note":"Wall of the garden, creepers over it.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8427179,12.8859522],[74.8427483,12.8859477]]},"properties":{"layer":"walls","kind":"wall","height_m":1.2,"thickness_m":0.24,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#b9ab98"},"note":"Low wall between the gate and the restaurant.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428202,12.885935],[74.8428718,12.885926]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.24,"material":"plaster","basis_position":"measured","basis_height":"estimated","draw":{"color":"#85796a"},"note":"Stained wall with a stronger pillar at its end.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429234,12.885916],[74.8429538,12.8859115]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.24,"material":"laterite","basis_position":"measured","basis_height":"estimated","draw":{"color":"#94826d"},"note":"Dark wall between the yard and the unfinished house, rubbish before it.","seen":"yes","sources":["sv-n","sv-q"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8429538,12.8859115],[74.8429621,12.8859486],[74.8429713,12.8859893]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.24,"material":"laterite","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#8d7e6c"},"note":"The same wall going back beside the paved ground; its end was not seen.","seen":"yes","sources":["sv-q"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8426801,12.8859585],[74.842717,12.8859531]]},"properties":{"layer":"walls","kind":"gate","height_m":1.5,"material":"steel","basis_position":"measured","basis_height":"estimated","draw":{"leaf":"bars","color":"#5d6a55","post":"#8f7f6d","cap":"#7c6c5c","pillars_m":1.6},"note":"Closed gate of bars into the garden.","seen":"yes","sources":["sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8428736,12.8859251],[74.8429215,12.885916]]},"properties":{"layer":"walls","kind":"gate","height_m":1.5,"material":"laterite","basis_position":"measured","basis_height":"estimated","draw":{"leaf":"none","post":"#a5553f","cap":"#8d4a38","pillars_m":1.75},"note":"Two brick-red pillars, the way into the yard between them stands open.","seen":"yes","sources":["sv-n","sv-p","sv-q"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417403,12.8860146],[74.841853,12.8860101],[74.8419654,12.8860019],[74.842095,12.8859971],[74.8422158,12.8859886],[74.8422121,12.8860209],[74.8419264,12.8860408],[74.8417421,12.8860544],[74.8417403,12.8860146]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"estimated","note":"Earth, gravel and scraps of grass between the road and the yellow shopping house; two-wheelers stand there.","seen":"yes","sources":["sv-a","sv-c","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417606,12.8860191],[74.8418232,12.8860155],[74.841826,12.886048],[74.8417606,12.8860526],[74.8417606,12.8860191]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","note":"Brown paving before the drive under the hotel in the middle of the yellow house.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8422158,12.8859886],[74.8422567,12.885986],[74.8422643,12.8859854],[74.8422618,12.8860064],[74.8422637,12.8861475],[74.8422139,12.8861475],[74.8422121,12.8860209],[74.8422158,12.8859886]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Mouth of the lane that goes up beside the white hotel: earth washed out by rain.","seen":"yes","sources":["sv-e","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8422643,12.8859854],[74.8423367,12.88598],[74.8424133,12.8859739],[74.8424092,12.886001],[74.8422618,12.8860064],[74.8422643,12.8859854]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","note":"Worn ground before the white hotel, rubble at its west end.","seen":"yes","sources":["sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8424133,12.8859739],[74.8425322,12.8859612],[74.8426493,12.8859467],[74.8426396,12.8859974],[74.8424332,12.8859983],[74.8424092,12.886001],[74.8424133,12.8859739]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Worn red and grey paving before the ribbed hotel.","seen":"yes","sources":["sv-j","sv-k"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8426505,12.8859557],[74.8426916,12.88595],[74.8426801,12.8859585],[74.8426414,12.885964],[74.8426505,12.8859557]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"estimated","note":"Green verge by the transformer.","seen":"yes","sources":["sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.842752,12.8859269],[74.8428165,12.8859251],[74.8428183,12.8860661],[74.8427502,12.8860661],[74.842752,12.8859269]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","note":"Floor under the roof of the restaurant and before it.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428817,12.8859079],[74.8429339,12.8858977],[74.8429234,12.885916],[74.8429695,12.8859667],[74.8429676,12.8860752],[74.8428202,12.8860752],[74.8428202,12.8859359],[74.8428736,12.8859251],[74.8428817,12.8859079]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","note":"Yard with the sheds, cars stand in it.","seen":"yes","sources":["sv-m","sv-n","sv-q"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8429663,12.8858934],[74.8430304,12.8858842],[74.8430765,12.8858785],[74.8431648,12.8858618],[74.8431556,12.8859531],[74.8430008,12.8859811],[74.8429731,12.8859793],[74.8429593,12.8859179],[74.8429663,12.8858934]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Paving in a black and white pattern before the unfinished house.","seen":"yes","sources":["sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8417385,12.8858473],[74.8418527,12.8858446],[74.8419412,12.8858437],[74.8419334,12.8858781],[74.8418524,12.8858772],[74.8417421,12.8858699],[74.8417385,12.8858473]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"cobble","basis_position":"measured","note":"Grey blocks between the road and the wall of the bus station, old stone slabs among them; auto-rickshaws wait here between yellow lines.","seen":"yes","sources":["sv-a","sv-b","sv-c"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8419412,12.8858383],[74.8417385,12.8858401],[74.8417385,12.8858473],[74.8416316,12.8858401],[74.8416408,12.8856593],[74.8416592,12.8856141],[74.8419909,12.885596],[74.8420665,12.8856232],[74.8420794,12.8858184],[74.8420801,12.8858738],[74.8420163,12.8858762],[74.8419334,12.8858781],[74.8419412,12.8858383]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"worn","basis_position":"estimated","note":"Yard of the bus station: old asphalt, rows of two-wheelers under the house.","seen":"yes","sources":["sv-a","sv-c","sv-d"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8420794,12.8858184],[74.8420683,12.8856051],[74.8421273,12.8856051],[74.8421328,12.8858202],[74.8421317,12.8858715],[74.8420801,12.8858738],[74.8420794,12.8858184]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","note":"Lane under the arch, two-wheelers along both sides.","seen":"yes","sources":["sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8421347,12.8858256],[74.8422913,12.8858275],[74.8422862,12.8858605],[74.8422169,12.8858653],[74.8421317,12.8858715],[74.8421347,12.8858256]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"measured","note":"Paving before the house with the blue glass, worn, cars and bikes on it.","seen":"yes","sources":["sv-e","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8422913,12.8858275],[74.842365,12.8858293],[74.8424111,12.8858293],[74.8424042,12.8858503],[74.8423624,12.8858542],[74.8422862,12.8858605],[74.8422913,12.8858275]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"measured","note":"Broken paving, earth and rubble before the black showroom.","seen":"yes","sources":["sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8424129,12.8858293],[74.8426451,12.8858021],[74.8426451,12.8857497],[74.8426801,12.8857497],[74.8426684,12.8858163],[74.8426362,12.8858253],[74.842527,12.8858389],[74.8424044,12.8858521],[74.8424129,12.8858293]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"measured","note":"Strip of earth, grass and rubbish before the arches.","seen":"yes","sources":["sv-h","sv-i","sv-j","sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.842682,12.8857714],[74.8428441,12.8857533],[74.8428626,12.8857136],[74.8428428,12.8857827],[74.8427534,12.8858023],[74.8426684,12.8858163],[74.842682,12.8857714]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"measured","note":"Earth, rubble and weeds before the house with yellow columns.","seen":"yes","sources":["sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428663,12.8857407],[74.8430561,12.8857063],[74.8430634,12.8857461],[74.8429467,12.8857637],[74.8428428,12.8857827],[74.8428663,12.8857407]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"cobble","basis_position":"measured","note":"Paving of six-cornered blocks before the grey showroom.","seen":"yes","sources":["sv-p","sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430561,12.8857063],[74.8430616,12.8856593],[74.8431021,12.8856593],[74.8431003,12.8857389],[74.8430634,12.8857461],[74.8430561,12.8857063]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"earth","basis_position":"estimated","note":"Earth round the transformer at the corner.","seen":"yes","sources":["sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416187,12.8860625],[74.8422121,12.8860209],[74.8422232,12.8861742],[74.8416298,12.8862158],[74.8416187,12.8860625]]]},"properties":{"layer":"buildings","code_id":"gfyellow","name":"Long yellow shopping house with a hotel","kind":"building","storeys":3,"ground_floor_height_m":3.1,"floor_height_m":4.5,"height_m":12,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"sheet","wall":"#d99a22","model":true},"note":"A closed yellow front with slanted squares and dark diamonds in a magenta frame, a magenta field over the drive of the hotel; below it shops on two levels, the upper ones on a gallery. A rusty sheet roof over all. Heights read from three places.","seen":"yes","sources":["sv-a","sv-c","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8422618,12.8860064],[74.8424083,12.886001],[74.8424139,12.8861456],[74.8422674,12.886151],[74.8422618,12.8860064]]]},"properties":{"layer":"buildings","code_id":"gfwhite","name":"White hotel under a wide sheet roof","kind":"building","storeys":5,"ground_floor_height_m":2.8,"floor_height_m":2.6,"height_m":12.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"sheet","wall":"#dcdcd8","model":true},"note":"Three floors of rooms with white bands, over an arcade on two levels; an open gable roof of sheet stands over it, its ridge at right angles to the road.","seen":"yes","sources":["sv-e","sv-g2","sv-h","sv-j"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8424332,12.8859983],[74.8426341,12.8859974],[74.8426348,12.8861601],[74.842434,12.886161],[74.8424332,12.8859983]]]},"properties":{"layer":"buildings","code_id":"gfribbed","name":"Cream hotel with ribbed walls and a glass bay","kind":"building","storeys":5,"ground_floor_height_m":3.3,"floor_height_m":3.3,"height_m":16.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#d8cdbb","model":true},"note":"Ribbed cream walls, a bay of dark glass behind four round columns, a gallery with doors under it; glass fronts below. Two large adverts one over the other on its east side.","seen":"yes","sources":["sv-g2","sv-j","sv-k","sv-l","sv-m"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8427538,12.8859667],[74.8428128,12.8859567],[74.8428315,12.8860636],[74.8427726,12.8860736],[74.8427538,12.8859667]]]},"properties":{"layer":"buildings","code_id":"gfrestaurant","name":"Open restaurant under a sheet roof","kind":"building","storeys":1,"ground_floor_height_m":3.6,"floor_height_m":3,"height_m":3.8,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"sheet","wall":"#6d5f52","model":true},"note":"Low open hall, a dark board over its front, tables inside.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428239,12.8860426],[74.8429547,12.8860209],[74.8429639,12.8860744],[74.8428331,12.8860961],[74.8428239,12.8860426]]]},"properties":{"layer":"buildings","code_id":"gfsheds","name":"Low sheds in the yard","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":3.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"sheet","wall":"#c9c9c4","model":true},"note":"Row of low sheds with flat boards over their fronts, behind the wall.","seen":"yes","sources":["sv-m","sv-n","sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430008,12.8859811],[74.8431556,12.8859531],[74.8432024,12.886202],[74.8430476,12.8862301],[74.8430008,12.8859811]]]},"properties":{"layer":"buildings","code_id":"gfunfinished","name":"White house that is not finished","kind":"building","storeys":6,"ground_floor_height_m":5,"floor_height_m":2.95,"height_m":20.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#dfe0dc","model":true},"note":"White front with three columns of empty window holes under an open top floor; its long west side is bare grey concrete. A shop with black shutters under a dark blue band below.","seen":"yes","sources":["sv-m","sv-n","sv-q","sv-r"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8421015,12.8855707],[74.8416592,12.8855978],[74.8416403,12.8853001],[74.8420825,12.885273],[74.8421015,12.8855707]]]},"properties":{"layer":"buildings","code_id":"gfbus","name":"Bus station, east part","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.5,"height_m":10.6,"basis_front":"mapped","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#c9c2b2","model":true},"note":"Long house of three floors with bands of dark windows, a red sheet roof over the way in. Outline from the open map, moved by 4.5 m to fit the pictures.","seen":"yes","sources":["sv-a","sv-c","sv-d","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8416408,12.8856376],[74.8414197,12.8856521],[74.8413804,12.8850748],[74.8416016,12.8850603],[74.8416408,12.8856376]]]},"properties":{"layer":"buildings","code_id":"gfbuswest","name":"Bus station, west part","kind":"building","storeys":3,"ground_floor_height_m":3.6,"floor_height_m":3.5,"height_m":11,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#cfc8b9","model":true},"note":"The part that comes forward, adverts on its front. Outline from the open map, moved to fit the pictures.","seen":"yes","sources":["sv-a","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8418103,12.8858347],[74.8417679,12.8858356],[74.8417674,12.8858121],[74.8418098,12.8858112],[74.8418103,12.8858347]]]},"properties":{"layer":"buildings","code_id":"gfkiosk","name":"Kiosk with a striped awning","kind":"building","storeys":1,"ground_floor_height_m":3.2,"floor_height_m":3,"height_m":3.2,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#2b5fb0","model":true},"note":"Blue kiosk behind the wall of the bus station, a long board over it, blue and white striped cloth.","seen":"yes","sources":["sv-a"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8420702,12.8858329],[74.8420094,12.8858347],[74.8420035,12.8856449],[74.8420643,12.8856431],[74.8420702,12.8858329]]]},"properties":{"layer":"buildings","code_id":"gfautostand","name":"Auto stand under a red roof","kind":"building","storeys":1,"ground_floor_height_m":3.1,"floor_height_m":3,"height_m":3.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"sheet","wall":"#b9492f","model":true},"note":"Open stand under a long rounded roof of red sheet, flags on it, yellow and blue booths at its side.","seen":"yes","sources":["sv-c","sv-d","sv-e"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8422895,12.8858266],[74.8421365,12.8858247],[74.8421387,12.885644],[74.8422917,12.8856458],[74.8422895,12.8858266]]]},"properties":{"layer":"buildings","code_id":"gfblue","name":"Commercial house with blue glass","kind":"building","storeys":5,"ground_floor_height_m":3.4,"floor_height_m":2.9,"height_m":16.6,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#c3b9a5","model":true},"note":"Blue glass between bands of cream stone, a deep stone band over the ground floor; steps up to a red front, a dark one below the street.","seen":"yes","sources":["sv-c","sv-d","sv-e","sv-g"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8423659,12.8858293],[74.8422904,12.8858275],[74.8422949,12.8856467],[74.8423704,12.8856485],[74.8423659,12.8858293]]]},"properties":{"layer":"buildings","code_id":"gfblack","name":"Showroom of black glass in the same block","kind":"building","storeys":5,"ground_floor_height_m":3.8,"floor_height_m":2.9,"height_m":17.5,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#b9b3a5","model":true},"note":"Two floors of glass in a black frame, a red band over them, then blue glass and stone bands as next door; a low shop below the steps.","seen":"yes","sources":["sv-g2","sv-h"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8426451,12.885803],[74.8424129,12.8858302],[74.8423933,12.8856686],[74.8426255,12.8856415],[74.8426451,12.885803]]]},"properties":{"layer":"buildings","code_id":"gfarches","name":"Brown commercial house with round columns and arches","kind":"building","storeys":4,"ground_floor_height_m":2.6,"floor_height_m":2.6,"height_m":11.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"style":"blank","roof":"flat","wall":"#8d7765","model":true},"note":"Round brown columns, two galleries with orange railings, wide arches on top; wide steps up to the shops, more shops below the street.","seen":"yes","sources":["sv-h","sv-i","sv-j","sv-k","sv-l"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8428451,12.8857533],[74.842682,12.8857732],[74.8426649,12.8856387],[74.842828,12.8856188],[74.8428451,12.8857533]]]},"properties":{"layer":"buildings","code_id":"gfcolumns","name":"Cream house with yellow columns","kind":"building","storeys":5,"ground_floor_height_m":3.8,"floor_height_m":4,"height_m":18,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#ddd0b4","model":true},"note":"Slim yellow columns and galleries, steps between two railings into a passage through the house, shops with shutters below and beside it.","seen":"yes","sources":["sv-l","sv-m","sv-n"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8430542,12.8857045],[74.8428663,12.8857416],[74.8428336,12.885582],[74.8430215,12.885545],[74.8430542,12.8857045]]]},"properties":{"layer":"buildings","code_id":"gfshowroom","name":"Grey showroom with red bands","kind":"building","storeys":5,"ground_floor_height_m":4.2,"floor_height_m":3.6,"height_m":19,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#8f9294","model":true},"note":"A long shop with shutters under a band of white ribbed sheet, an open floor above, then glass between red bands and a golden corner; steps at both ends, low shops below.","seen":"yes","sources":["sv-n","sv-p","sv-q","sv-r"]}}
+  ]
+}

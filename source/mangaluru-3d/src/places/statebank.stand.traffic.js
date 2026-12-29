@@ -35,7 +35,7 @@ export const SHARE = { sbloop: ['mix', 42], sbservice: ['mix', 10], sbup: ['smal
 export const HALTS = [['sbbus2', l(1, -1424, 3.3)], ['sbbus2', l(1, -1386, 3.3)], ['sbbus3', l(2, -1366)]];
 /** Who waits for whom, in the form of GIVE in src/traffic.js. */
 export const YIELD = [
-  ...['sbservice', 'sbbus2', 'sbbus3', 'sbdown'].map((P) => ({ P, with: ['sbloop'], at: [-884, -1325], r: 16 })), // out of the west into Bunder Road
+  ...['sbservice', 'sbbus2', 'sbbus3', 'sbdown'].map((P) => ({ P, with: ['sbloop'], at: [-884, -1325], r: 16, back: 7 })), // out of the west into Bunder Road. They wait 7 m before the lane of the loop: at 2.6 m the nose of a waiting bus stood 0.2 m from the tail of one on the loop, and the two held each other for more than two minutes (reported by manasshettyn)
   ...['sbbus2', 'sbbus3'].map((P) => ({ P, with: ['sbloop', 'sbdown', 'sbservice'], at: [-868, -1323.4], r: 11 })), // out of the stand
   { P: 'sbservice', with: ['sbloop', 'sbdown', 'sbbus2', 'sbbus3'], at: [-803, -1604.6], r: 11 }, { P: 'sbup', with: ['sbloop', 'sbservice', 'sbbus2', 'sbbus3'], at: [-868, -1603.6], r: 9 },
 ];

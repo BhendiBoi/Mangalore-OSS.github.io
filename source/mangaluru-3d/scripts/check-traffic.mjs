@@ -5,7 +5,9 @@ import { spawn } from 'node:child_process';
 import { Traffic, crowdFleet, busy, FLEET, parking, overlap, boxOf } from '../src/traffic.js';
 import { EDGE } from '../src/site.js';
 import { LAMPS_ALL as LAMPS } from '../src/places/index.js';
-if (process.argv.length < 3) { const codes = await Promise.all([['light', 0], ['light', 83], ['normal', 0], ['normal', 37], ['heavy', 59], ['jam', 141]].map(([k, o]) => new Promise((ok) => spawn(process.execPath, [process.argv[1], '4', String(o), k], { stdio: 'inherit' }).on('exit', ok)))); process.exit(codes.some(Boolean) ? 1 : 0); }
+if (process.argv.length < 3) { // three at a time: each takes some 300 MB, and six at once pushed the memory of a 16 GB computer onto its disk
+  const jobs = [['jam', 141], ['heavy', 59], ['normal', 0], ['normal', 37], ['light', 0], ['light', 83]], codes = [], one = async () => { while (jobs.length) { const [k, o] = jobs.shift(); codes.push(await new Promise((ok) => spawn(process.execPath, [process.argv[1], '4', String(o), k], { stdio: 'inherit' }).on('exit', ok))); } };
+  await Promise.all([one(), one(), one()]); process.exit(codes.some((c) => c !== 0) ? 1 : 0); }
 const minutes = +process.argv[2], start = +process.argv[3] || 0, level = process.argv[4] || 'normal', { k, jam } = busy(level), P = parking(EDGE, LAMPS), still = P.map((p) => ({ ...boxOf(p.e, p.n, p.h, p.L, p.W), kind: p.kind })); let bad = 0;
 if (!start) { for (let i = 0; i < still.length; i++) for (let j = 0; j < i; j++) if (overlap(still[i], still[j])) { bad++; console.log('PARKED OVERLAP', i, P[i].kind, j, P[j].kind, P[i].e.toFixed(1), P[i].n.toFixed(1)); }
   for (const l of LAMPS) still.forEach((b, i) => { if (overlap(b, boxOf(l.e, l.n, 0, 0.3, 0.3))) { bad++; console.log('PARKED ON LAMP', P[i].kind, l.e, l.n); } }); }

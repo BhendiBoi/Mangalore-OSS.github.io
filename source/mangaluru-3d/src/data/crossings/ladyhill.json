@@ -1,0 +1,3 @@
+[
+  {"id":"ladyhill-x1","kind":"zebra-crossing","road":"MG Road","what":"Before the circle, over the carriageway towards it only: white bars, worn","lon":74.8351609,"lat":12.8882371,"to":[74.8352511,12.8882804],"width_m":3,"condition":"worn","dropped_kerb":"not-seen","signal":"none","raised":"no","state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-28","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=9ZTRz5MyzLLfqDlL-rHB9g&heading=333&pitch=0&fov=90","basis_position":"estimated"}
+]

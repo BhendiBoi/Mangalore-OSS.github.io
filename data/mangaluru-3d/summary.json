@@ -1,9 +1,9 @@
 {
  "about": "Worked out from the layer files by the scripts. Do not edit by hand. Only things with status \"present\" are counted.",
  "street_lights": {
-  "poles": 1026,
-  "lamp_heads": 1652,
-  "poles_with_two_heads": 626,
+  "poles": 1041,
+  "lamp_heads": 1682,
+  "poles_with_two_heads": 641,
   "poles_whose_existence_is_a_guess": 152,
   "other_lights": {
    "ball-lamp": 14,
@@ -112,17 +112,17 @@
     "last_light_to_road_end_m": null
    },
    "MG Road": {
-    "poles": 45,
-    "heads": 89,
+    "poles": 52,
+    "heads": 103,
     "lights_per_100_m": 3.01,
     "spacing_median_m": 30,
-    "longest_dark_gap_m": 54.1,
+    "longest_dark_gap_m": 130.3,
     "longest_dark_gap_between": [
-     "mlr-light-0259",
-     "mlr-light-0260"
+     "mlr-light-0285",
+     "mlr-light-1121"
     ],
     "road_start_to_first_light_m": 17,
-    "last_light_to_road_end_m": 126.8
+    "last_light_to_road_end_m": 17.8
    },
    "Govinda Pai Circle": {
     "poles": 2,
@@ -326,17 +326,17 @@
     "last_light_to_road_end_m": null
    },
    "George Fernandes Road": {
-    "poles": 11,
-    "heads": 21,
-    "lights_per_100_m": 1.08,
-    "spacing_median_m": 25.4,
-    "longest_dark_gap_m": 73.9,
+    "poles": 16,
+    "heads": 31,
+    "lights_per_100_m": 1.59,
+    "spacing_median_m": 25.3,
+    "longest_dark_gap_m": 74,
     "longest_dark_gap_between": [
      "mlr-light-0278",
      "mlr-light-0279"
     ],
     "road_start_to_first_light_m": 0,
-    "last_light_to_road_end_m": 693.2
+    "last_light_to_road_end_m": 562.4
    },
    "Lalbagh Road": {
     "poles": 4,
@@ -3142,12 +3142,55 @@
     "longest_dark_gap_between": null,
     "road_start_to_first_light_m": null,
     "last_light_to_road_end_m": null
+   },
+   "Ladyhill Circle": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
+   },
+   "Kuloor Ferry Road": {
+    "poles": 2,
+    "heads": 4,
+    "lights_per_100_m": 1.18,
+    "spacing_median_m": 25.4,
+    "longest_dark_gap_m": 25.4,
+    "longest_dark_gap_between": [
+     "mlr-light-1128",
+     "mlr-light-1129"
+    ],
+    "road_start_to_first_light_m": 131.6,
+    "last_light_to_road_end_m": 11.9
+   },
+   "Urwa Market Road": {
+    "poles": 1,
+    "heads": 2,
+    "lights_per_100_m": 2.53,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": 7.5,
+    "last_light_to_road_end_m": 31.9
+   },
+   "Lane beside the hotel": {
+    "poles": 0,
+    "heads": 0,
+    "lights_per_100_m": 0,
+    "spacing_median_m": null,
+    "longest_dark_gap_m": null,
+    "longest_dark_gap_between": null,
+    "road_start_to_first_light_m": null,
+    "last_light_to_road_end_m": null
    }
   },
   "note": "A dark gap is the distance along the road between two neighbouring lights in this file. It is not a light reading. The road before the first and after the last light is given apart, because the ends were often not looked at. KRR Road west of Court Road was not surveyed for lights."
  },
  "roads": {
-  "named_roads_km": 96.676,
+  "named_roads_km": 97.237,
   "lanes_and_drives_km": 0.972,
   "by_road": {
    "Court Road": {
@@ -3223,13 +3266,13 @@
     "no_footpath_recorded_m": 137.3
    },
    "MG Road": {
-    "length_m": 1493.3,
+    "length_m": 1725.4,
     "width_min_m": 14,
-    "width_median_m": 15.7,
+    "width_median_m": 17,
     "width_max_m": 26.6,
-    "width_measured_share": 0.84,
-    "footpath_recorded_m": 1633.6,
-    "no_footpath_recorded_m": 1353
+    "width_measured_share": 0.86,
+    "footpath_recorded_m": 1912.2,
+    "no_footpath_recorded_m": 1538.6
    },
    "Govinda Pai Circle": {
     "length_m": 77,
@@ -3394,13 +3437,13 @@
     "no_footpath_recorded_m": 163.6
    },
    "George Fernandes Road": {
-    "length_m": 1015.1,
+    "length_m": 1004.5,
     "width_min_m": 12.5,
     "width_median_m": 17.6,
     "width_max_m": 20.1,
     "width_measured_share": 0,
-    "footpath_recorded_m": 332.5,
-    "no_footpath_recorded_m": 1697.8
+    "footpath_recorded_m": 335,
+    "no_footpath_recorded_m": 1674
    },
    "Lalbagh Road": {
     "length_m": 156.1,
@@ -5831,44 +5874,80 @@
     "width_measured_share": 0,
     "footpath_recorded_m": 0,
     "no_footpath_recorded_m": 65.7
+   },
+   "Ladyhill Circle": {
+    "length_m": 85.2,
+    "width_min_m": 10.4,
+    "width_median_m": 10.4,
+    "width_max_m": 10.4,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 170.4
+   },
+   "Kuloor Ferry Road": {
+    "length_m": 168.9,
+    "width_min_m": 15.8,
+    "width_median_m": 15.8,
+    "width_max_m": 18,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 337.7
+   },
+   "Urwa Market Road": {
+    "length_m": 39.5,
+    "width_min_m": 11.2,
+    "width_median_m": 11.2,
+    "width_max_m": 11.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 78.9
+   },
+   "Lane beside the hotel": {
+    "length_m": 46,
+    "width_min_m": 5.2,
+    "width_median_m": 5.2,
+    "width_max_m": 5.2,
+    "width_measured_share": 0,
+    "footpath_recorded_m": 0,
+    "no_footpath_recorded_m": 92.1
    }
   },
   "note": "Width is from kerb to kerb (or road edge to road edge) with the divider in it. \"No footpath recorded\" counts both sides of the road and means that no footpath is in this file. It does not prove that there is none."
  },
  "footpaths": {
-  "stretches": 327,
-  "recorded_m": 13016.5
+  "stretches": 333,
+  "recorded_m": 13297.6
  },
  "crossings_and_dividers": {
-  "zebra_crossings": 57,
-  "raised_crossings": 5,
+  "zebra_crossings": 58,
+  "raised_crossings": 6,
   "speed_humps_and_bumps": 16,
-  "divider_m": 16556.1
+  "divider_m": 16865.7
  },
  "other_street_things": {
-  "ground": 966,
-  "advert": 893,
-  "overhead-wires": 804,
-  "drain": 563,
-  "parking-place": 547,
-  "road-marking": 300,
-  "street-furniture": 300,
-  "footpath-width": 263,
+  "ground": 989,
+  "advert": 923,
+  "overhead-wires": 822,
+  "drain": 579,
+  "parking-place": 564,
+  "road-marking": 317,
+  "street-furniture": 304,
+  "footpath-width": 272,
   "access-aid": 32
  },
  "buildings": {
-  "count": 2350,
+  "count": 2367,
   "height_median_m": 8,
   "height_max_m": 79,
-  "footprint_m2": 594959
+  "footprint_m2": 602070
  },
  "trees": {
-  "counted_one_by_one": 6969,
+  "counted_one_by_one": 7058,
   "by_kind": {
-   "broad": 4072,
-   "palm": 1912,
-   "fine": 567,
-   "rain": 307,
+   "broad": 4126,
+   "palm": 1941,
+   "fine": 571,
+   "rain": 309,
    "banyan": 69,
    "mast": 20,
    "banana": 10,
@@ -5881,8 +5960,8 @@
   "wooded_patches": 131
  },
  "poles": {
-  "line-pole": 1315,
-  "transformer": 24,
+  "line-pole": 1349,
+  "transformer": 28,
   "bench": 15,
   "traffic-signal": 5,
   "blinker": 1,
@@ -5890,8 +5969,8 @@
   "sculpture": 1
  },
  "walls_and_fences": {
-  "count": 1497,
-  "length_m": 40295.9
+  "count": 1522,
+  "length_m": 40865.1
  },
  "signs_and_hoardings": {
   "hoarding": 150,
@@ -5913,19 +5992,19 @@
   "police-kiosk": 3
  },
  "basis": {
-  "share_measured": 0.167,
-  "share_mapped": 0.016,
+  "share_measured": 0.168,
+  "share_mapped": 0.015,
   "share_estimated": 0.817,
   "values": {
-   "measured": 6500,
-   "mapped": 610,
-   "estimated": 31757
+   "measured": 6632,
+   "mapped": 611,
+   "estimated": 32327
   },
   "by_layer": {
    "roads": {
-    "measured": 936,
+    "measured": 949,
     "mapped": 10,
-    "estimated": 1195
+    "estimated": 1227
    },
    "road-widths": {
     "measured": 74,
@@ -5933,19 +6012,19 @@
     "estimated": 0
    },
    "footpaths": {
-    "measured": 186,
+    "measured": 192,
     "mapped": 0,
-    "estimated": 468
+    "estimated": 474
    },
    "crossings-and-dividers": {
-    "measured": 211,
+    "measured": 222,
     "mapped": 0,
-    "estimated": 66
+    "estimated": 67
    },
    "road-damage": {
     "measured": 31,
     "mapped": 0,
-    "estimated": 777
+    "estimated": 787
    },
    "road-humps": {
     "measured": 9,
@@ -5953,29 +6032,29 @@
     "estimated": 7
    },
    "street-things": {
-    "measured": 789,
+    "measured": 806,
     "mapped": 0,
-    "estimated": 4722
+    "estimated": 4917
    },
    "street-lights": {
-    "measured": 616,
+    "measured": 624,
     "mapped": 0,
-    "estimated": 1538
+    "estimated": 1560
    },
    "poles": {
-    "measured": 420,
+    "measured": 434,
     "mapped": 0,
-    "estimated": 2107
+    "estimated": 2169
    },
    "buildings": {
-    "measured": 1546,
-    "mapped": 600,
-    "estimated": 4904
+    "measured": 1571,
+    "mapped": 601,
+    "estimated": 4929
    },
    "trees": {
-    "measured": 578,
+    "measured": 590,
     "mapped": 0,
-    "estimated": 12799
+    "estimated": 12965
    },
    "woods": {
     "measured": 0,
@@ -5983,9 +6062,9 @@
     "estimated": 131
    },
    "open-ground": {
-    "measured": 169,
+    "measured": 177,
     "mapped": 0,
-    "estimated": 519
+    "estimated": 538
    },
    "monuments": {
     "measured": 0,
@@ -6008,9 +6087,9 @@
     "estimated": 33
    },
    "walls": {
-    "measured": 761,
+    "measured": 779,
     "mapped": 0,
-    "estimated": 2220
+    "estimated": 2252
    },
    "signs-and-hoardings": {
     "measured": 174,
