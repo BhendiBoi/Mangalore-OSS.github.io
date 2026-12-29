@@ -1,6 +1,11 @@
 // Fisheries Road, beside NH 66 in Surathkal: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 m further off. s, t as in ../sideroads/line.js. Words on boards are invented or say only what is sold.
 import { dress } from '../sideroads/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  fsoffice1: words('fsoffice.marble-and-granite', { en: 'MARBLE AND GRANITE' }),
+};
 const line = [[-4455.07, 10885.01], [-4486.61, 10876.2], [-4525.69, 10868.85], [-4565.41, 10863.01], [-4606.5, 10858.98], [-4630.52, 10856.68]];
 /** Where it runs and at how many metres it begins; the places along NH 66 end their marks there. */
 export const way = { line, from: 14.2 };
@@ -45,7 +50,7 @@ const tufts = [
 ];
 const signs = {
   fsorange: [{'x': 0, 'y': 3.3, 'w': 21.4, 'h': 1.1, 't': '◆  ◇  ◆  ◇  ◆  ◇  ◆  ◇  ◆', 'bg': '#e2b888', 'fg': '#b04432'}],
-  fsoffice: [{'x': 1, 'y': 2.75, 'w': 8, 'h': 0.7, 't': 'MARBLE AND GRANITE', 'bg': '#d8d4c4', 'fg': '#a5302a'}],
+  fsoffice: [{'x': 1, 'y': 2.75, 'w': 8, 'h': 0.7, 't': NAMES.fsoffice1.en, 'bg': '#d8d4c4', 'fg': '#a5302a'}],
   fsblue: [{'x': 1.4, 'y': 0.7, 'w': 5.6, 'h': 1.6, 't': 'CEMENT', 'bg': '#27479a', 'fg': '#f2f0e6'}, {'x': 9, 'y': 0.7, 'w': 5.6, 'h': 1.6, 't': 'STEEL', 'bg': '#27479a', 'fg': '#f2f0e6'}],
   fsblueb: [{'x': 0.9, 'y': 1, 'w': 4, 'h': 1.8, 't': 'CEMENT', 'bg': '#2646b0', 'fg': '#f2f0e6'}],
 };

@@ -1,7 +1,8 @@
 // The road before the National Institute of Technology at Srinivasnagar: all that stands between the buildings and the road, in five pieces of about 100 m, so that each piece comes and goes with a building near it (five models in build.js call them, each once).
 // s, t as in ../hosabettu/line.js. From Street View of April and November 2025; names on boards are invented or say only what the place is for.
 import * as THREE from 'three';
-import { word, mast } from '../../route/parts.js';
+import { mast } from '../../route/parts.js';
+import { word } from '../nhsouth/fit.js';
 import { rr, pick } from '../../surfaces.js';
 import { spot, front, plain, shrub, wild, weeds, thicket, banana, stones, creeper, hoarding, pipes, divider, bars, disc, umbrella, board } from '../hosabettu/kit.js';
 import { coil, ball } from '../surathkal/street.models.js';

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "muhotel.hotel",
+  "real_place": true,
+  "building": "muhotel",
+  "kind": "food",
+  "words": {
+    "en": "THE GARUDA"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YY4gnw9CnqwPN26P3eSmXw&heading=236"
+  }
+}

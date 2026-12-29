@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "mucars.board-kn",
+  "real_place": true,
+  "building": "mucars",
+  "kind": "shop",
+  "words": {
+    "kn": "ಕಾಂಚನ ಹ್ಯುಂಡೈ"
+  },
+  "seen": {
+    "date_of_image": "2022-12",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=su7mAF8rgMhXrbiF32_Liw&heading=48"
+  }
+}
