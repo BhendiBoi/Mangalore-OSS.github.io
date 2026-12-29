@@ -1,6 +1,11 @@
 // NH 66 at Kulur, 5450 to 6000 m south of Honnakatte junction: what a map file has no field for yet. Marks on the ground, vehicles that stood there, boards. added.js puts it on top of place.json.
 // Read from the Street View positions whose links stand in place.json. Placed by eye: ESTIMATED, about 0.5 m near the road and 1 to 2 m further off. s, t as in ../nhsouth/line.js. Words on boards are invented or say only what is sold.
 import { dress, strip, paint, bars, EARTH, GREEN, CEMENT } from '../nhsouth/line.js';
+import { words } from '../../real-names/index.js';
+// General words of the boards that may show a real name: it stands in its own file in src/real-names, and nowhere here.
+const NAMES = {
+  kushow1: words('kushow.motorcycles', { en: 'MOTORCYCLES' }),
+};
 
 const marks = [
   // edge lines, broken lines in the middle and dust along the roads, which bend
@@ -223,7 +228,7 @@ const tufts = [
   [5745, 5752, -60, -24, 60],
 ];
 const signs = {
-  kushow: [{'x': 2, 'y': 6.4, 'w': 9, 'h': 1.1, 't': 'MOTORCYCLES', 'bg': '#2f5fa8', 'fg': '#e6e6e2'}],
+  kushow: [{'x': 2, 'y': 6.4, 'w': 9, 'h': 1.1, 't': NAMES.kushow1.en, 'bg': '#2f5fa8', 'fg': '#e6e6e2'}],
 };
 
 export const withStreet = (p) => dress(p, { from: 5450, to: 6000, seed: 12011 /* parked vehicles: src/traffic.js */, wide: 100, near: [-80, 92], marks, vehicles, boards, tufts, signs });

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "fmoffice.software",
+  "real_place": true,
+  "building": "fmoffice",
+  "kind": "shop",
+  "words": {
+    "en": "WINMAN SOFTWARE"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1h2J5Yr3t-2DGxuyS9-YlQ&heading=35"
+  }
+}

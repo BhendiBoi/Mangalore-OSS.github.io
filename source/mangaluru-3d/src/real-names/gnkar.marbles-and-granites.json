@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gnkar.marbles-and-granites",
+  "real_place": true,
+  "building": "gnkar",
+  "kind": "shop",
+  "words": {
+    "en": "KARAVALI MARBLES & GRANITES",
+    "kn": "ಕರಾವಳಿ ಮಾರ್ಬಲ್, ಗ್ರಾನೈಟ್ & ಟೈಲ್ಸ್"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-RrstY2Ul7T_zARIm2yfxg&heading=288"
+  }
+}

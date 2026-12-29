@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "gndrive.drive-in",
+  "real_place": true,
+  "building": "gndrive",
+  "kind": "shop",
+  "words": {
+    "en": "DRIVE INN"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DN733OtVcDnRmhD27fc2PQ&heading=102"
+  }
+}

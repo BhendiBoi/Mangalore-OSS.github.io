@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pnhospb.board-kn",
+  "real_place": true,
+  "building": "pnhospb",
+  "kind": "public",
+  "words": {
+    "kn": "ಶ್ರೀನಿವಾಸ್ ಪೋರ್ಟ್ ಆಸ್ಪತ್ರೆ"
+  },
+  "seen": {
+    "date_of_image": "2025-11",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6fXKdAJaFTTfamCea0IN7Q&heading=195"
+  }
+}
