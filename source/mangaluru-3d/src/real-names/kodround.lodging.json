@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kodround.lodging",
+  "real_place": true,
+  "building": "kodround",
+  "kind": "lodging",
+  "words": {
+    "en": "SAI SADAN"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qq267GloPVnHhG8kSpXP-w&viewpoint=12.8811348,74.8421735&heading=98"
+  }
+}

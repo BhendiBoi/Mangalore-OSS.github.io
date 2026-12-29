@@ -1,0 +1,199 @@
+{
+  "type": "FeatureCollection",
+  "name": "mullerscourt",
+  "place": {
+   "id": "mullerscourt",
+   "name": "Mathais Mullers Court",
+   "about": "Mathais Mullers Court on the hill at Kapikad with its yard, fence, gate, car sheds and the first metres of the lane along its east side: flats of five floors on open stilts, with a white attic floor on top, round a court that opens to the west.",
+   "status": "built",
+   "made": {
+    "by": "Mangalore OSS",
+    "with": "Claude Opus 5.6",
+    "setting": "high",
+    "date": "2026-12-28"
+   },
+   "views": [
+    {
+     "id": "mullerscourt",
+     "name": "Mathais Mullers Court",
+     "lon": 74.8460184,
+     "lat": 12.8914982,
+     "heading_deg": 349
+    },
+    {
+     "id": "mullerscourt-east",
+     "name": "Mathais Mullers Court, east side",
+     "lon": 74.8462515,
+     "lat": 12.8915597,
+     "heading_deg": 330
+    }
+   ],
+   "sources": [
+    {
+     "id": "sv-lane058",
+     "type": "street-view",
+     "title": "Street View, position lane058 (48 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=isZT9gcaKfUTtgDPHnYl9g&viewpoint=12.89156,74.8462515&heading=259&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      259,
+      349,
+      169
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-lane072",
+     "type": "street-view",
+     "title": "Street View, position lane072 (48 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uNmymWVi-6lcK9jwhwZxSA&viewpoint=12.891523,74.8461055&heading=259&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      259,
+      349,
+      169,
+      30,
+      330,
+      0,
+      300,
+      270
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "osm",
+     "type": "map",
+     "title": "OpenStreetMap, the lines of the roads and the outline of the court",
+     "author": "OpenStreetMap contributors",
+     "url": "https://www.openstreetmap.org/#map=18/12.89150/74.84400",
+     "date_of_image": "2026-12-28",
+     "date_looked": "2026-12-28",
+     "licence": "ODbL"
+    },
+    {
+     "id": "sv-lane086",
+     "type": "street-view",
+     "title": "Street View, position lane086 (48 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GXYHcHY8dHd1GQZpUvucHQ&viewpoint=12.8914982,74.8460182&heading=259&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      259,
+      349,
+      169
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-lane100",
+     "type": "street-view",
+     "title": "Street View, position lane100 (47 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JukHMrNliDzvQ3qxqd1ERg&viewpoint=12.8914664,74.8459276&heading=247&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      247,
+      337,
+      157
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-lane016",
+     "type": "street-view",
+     "title": "Street View, position lane016 (44 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BvjAZqHJAogaHcvCkEPUjA&viewpoint=12.8915967,74.8466919&heading=266&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      266,
+      356,
+      176
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "satellite",
+     "type": "map",
+     "title": "Satellite picture of the hill at Kapikad, outlines of the roofs",
+     "author": "Google, Airbus, CNES, Maxar",
+     "url": "https://www.google.com/maps/@12.8914,74.8458,258m/data=!3m1!1e3",
+     "date_of_image": "2026",
+     "date_looked": "2026-12-28",
+     "licence": "Only what can be seen was noted; no picture is kept."
+    },
+    {
+     "id": "sv-lane114",
+     "type": "street-view",
+     "title": "Street View, position lane114 (45 m above sea)",
+     "author": "Google",
+     "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3Vujz8DxJEuJiyDqHRnmZw&viewpoint=12.8914069,74.845756&heading=247&pitch=7&fov=90",
+     "date_of_image": "2025-05",
+     "date_looked": "2026-12-28",
+     "headings_deg": [
+      247,
+      337,
+      157
+     ],
+     "licence": "Only what can be seen was noted; no picture is kept."
+    }
+   ],
+   "passes": {
+    "roads": "part",
+    "lights": "yes",
+    "trees": "part",
+    "shapes": "yes",
+    "heights": "yes",
+    "conditions": "part",
+    "windows": "part",
+    "boards": "yes",
+    "surfaces": "part",
+    "night": "no",
+    "inside": "no",
+    "open": "Seen from the lane only: south front, south-west corner and east side. The north side, the inner court and the block to the north-west are ESTIMATED from the satellite picture. The lane to the north was seen from its mouth only. Night and rain are estimated."
+   },
+   "collected": {
+    "humps": "yes",
+    "parking": "yes",
+    "wires": "yes",
+    "footpath_widths": "yes",
+    "advertising": "yes",
+    "road_markings": "yes",
+    "building_ages": "yes",
+    "drains": "yes",
+    "ground": "yes"
+   }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8462008,12.8915769],[74.8462017,12.8916438],[74.8462054,12.8917432],[74.8462165,12.8918788],[74.8462331,12.8920234]]},"properties":{"layer":"roads","code_id":"mullerscourt-1","name":"Lane north of the court","kind":"lane","surface":"concrete","width_left_m":1.6,"width_right_m":1.6,"line_heights_m":[6.8,6.85,6.8,6.6,6.3],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","draw":{"slab":true,"verge":0.2},"note":"Concrete lane along the east side of the court; seen from its mouth, drawn as far as the court reaches.","seen":"yes","sources":["sv-lane058","sv-lane072","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.845953,12.8916112],[74.8460783,12.8916112],[74.8460783,12.8916203],[74.8461418,12.8916185],[74.8461418,12.8920596],[74.8458148,12.8920614],[74.8458148,12.8920234],[74.8456811,12.8920198],[74.8456811,12.8918987],[74.845741,12.8918987],[74.845741,12.8917794],[74.8458387,12.8917794],[74.8458387,12.8918155],[74.8458516,12.8918155],[74.8458516,12.8919186],[74.8460119,12.8919186],[74.8460119,12.8917432],[74.8458479,12.8917432],[74.8458479,12.8916709],[74.8459041,12.8916709],[74.8459041,12.8916519],[74.845953,12.8916519],[74.845953,12.8916112]]]},"properties":{"layer":"buildings","code_id":"mullerscourt","name":"Mathais Mullers Court","kind":"building","storeys":7,"ground_floor_height_m":2.85,"floor_height_m":3.3,"height_m":21.9,"basis_front":"measured","basis_depth":"mapped","basis_height":"measured","draw":{"model":true},"note":"Counted: open stilts for cars, five floors, a white attic floor set back a little. Measured: stilts 2.6 to 3 m, 3.3 m from floor to floor, brown front up to 19 m, attic up to 21.6 m over the lane. OpenStreetMap says 5 floors.","seen":"yes","sources":["sv-lane086","sv-lane072","sv-lane072","sv-lane072","sv-lane100","sv-lane058","sv-lane058","sv-lane016","satellite","osm"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8458608,12.8914937],[74.8459373,12.8915208],[74.8460147,12.8915443],[74.84607,12.8915624],[74.8461188,12.8915733],[74.8461594,12.8915841],[74.8461704,12.8916076],[74.8461723,12.892065],[74.8461465,12.892065],[74.8461428,12.8916166],[74.8460783,12.8916103],[74.845953,12.8916103],[74.8459032,12.891651],[74.8458461,12.8916709],[74.8458461,12.8917432],[74.8460101,12.891745],[74.8460101,12.8919168],[74.8458535,12.8919168],[74.8458535,12.8918137],[74.8458406,12.8917776],[74.8457392,12.8917776],[74.8457392,12.8917342],[74.8458387,12.8916076],[74.8458608,12.8914937]]]},"properties":{"layer":"open-ground","kind":"parking-lot","surface":"cobble","basis_position":"measured","note":"Yard of the court, paved with interlocking blocks","seen":"yes","sources":["sv-lane086","sv-lane072","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8460138,12.8915407],[74.8459935,12.8915136],[74.8460949,12.8915389],[74.8460718,12.8915588],[74.8460138,12.8915407]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"measured","note":"Ramp from the lane to the gate","seen":"yes","sources":["sv-lane086","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8458516,12.8914792],[74.8458783,12.8914874],[74.8459373,12.89151],[74.846011,12.8915326]]},"properties":{"layer":"walls","kind":"wall","height_m":2.35,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#a78e70"},"note":"Fence of the court west of the gate: tan wall with pillars, dark green bars on it, two panels with slanting bars","seen":"yes","sources":["sv-lane100","sv-lane086","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8460727,12.8915525],[74.8461188,12.8915642],[74.846163,12.8915751],[74.8461759,12.8915986],[74.8461778,12.891698],[74.8461796,12.8918607],[74.8461815,12.892065]]},"properties":{"layer":"walls","kind":"wall","height_m":1.95,"thickness_m":0.22,"material":"plaster","basis_position":"measured","basis_height":"measured","draw":{"color":"#a78e70"},"note":"Fence of the court east of the gate and along the lane: tan wall with pillars, dark green bars on it","seen":"yes","sources":["sv-lane072","sv-lane072","sv-lane058","sv-lane058"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8460147,12.8915335],[74.84607,12.8915516]]},"properties":{"layer":"walls","kind":"gate","height_m":2,"material":"steel","basis_position":"measured","basis_height":"measured","draw":{"color":"#2f3a33","leaf":"none","post":"#a78e70","pillars_m":0},"note":"Way into the court, its dark green leaves stand open","seen":"yes","sources":["sv-lane086","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8457374,12.891434],[74.8458258,12.8914738],[74.8457926,12.8915714],[74.8457005,12.8915389],[74.8457374,12.891434]]]},"properties":{"layer":"buildings","code_id":"mcyellow","name":"Yellow house of two floors with a broad roof of sheets, west of the court","kind":"building","storeys":2,"ground_floor_height_m":3.3,"floor_height_m":3.3,"height_m":8.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-lane100","sv-lane114","sv-lane100","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8462331,12.8916185],[74.8463105,12.8916275],[74.8463049,12.8917649],[74.8462294,12.8917577],[74.8462331,12.8916185]]]},"properties":{"layer":"buildings","code_id":"mcflat","name":"Low yellow house with a balustrade on its roof, east of the lane","kind":"building","storeys":1,"ground_floor_height_m":3.3,"floor_height_m":3.1,"height_m":4.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"measured","draw":{"model":true},"seen":"yes","sources":["sv-lane058","sv-lane072","satellite"]}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8462266,12.8917522],[74.8462257,12.8916257],[74.8462368,12.8916022],[74.8462662,12.8915977],[74.8463271,12.891604]]},"properties":{"layer":"walls","kind":"wall","height_m":1.95,"thickness_m":0.4,"material":"laterite","basis_position":"measured","basis_height":"measured","note":"Laterite wall in a curve round the corner of the lane, dark stones at its foot","seen":"yes","sources":["sv-lane058","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.845636,12.891604],[74.8457632,12.8916438],[74.8457042,12.8917794],[74.8455789,12.8917342],[74.845636,12.891604]]]},"properties":{"layer":"buildings","code_id":"mcvilla","name":"Villa with red roofs north-west of the yellow house","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":8.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"model":true},"seen":"yes","sources":["sv-lane114","satellite"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8460073,12.8915208]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"Concrete pole at the gate","seen":"yes","sources":["sv-lane086","sv-lane072","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8458571,12.8914711]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.4,"basis_position":"measured","basis_height":"estimated","note":"Pole at the west end of the fence","seen":"yes","sources":["sv-lane100","sv-lane114"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84621,12.891519]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.6,"basis_position":"measured","basis_height":"estimated","note":"Dark pole with a coil of cable south of the lane","seen":"yes","sources":["sv-lane072","sv-lane058"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.84621,12.8915226]},"properties":{"layer":"street-lights","kind":"street-light","height_m":6.2,"heads":1,"arm_deg":300,"basis_position":"measured","basis_height":"estimated","note":"On a line pole, a flat head on a curved arm","seen":"yes","sources":["sv-lane072","sv-lane058"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8460939,12.8915525]},"properties":{"layer":"trees","kind":"broad","height_m":10,"crown_radius_m":2.5,"drawn_size":1.69,"basis_position":"measured","basis_height":"estimated","note":"Weeping fig by its small hanging glossy leaves (Ficus benjamina is likely), many stems from one foot, before the fence; species open: needs a near picture of the fruit","seen":"yes","sources":["sv-lane072","sv-lane072","sv-lane086"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8459695,12.8915064]},"properties":{"layer":"trees","kind":"broad","height_m":5.6,"crown_radius_m":2.1,"drawn_size":0.95,"basis_position":"measured","basis_height":"estimated","note":"Weeping fig by its leaves, like the great one, west of the pole at the gate; species open","seen":"yes","sources":["sv-lane086","sv-lane086","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8458406,12.8914756]},"properties":{"layer":"trees","kind":"broad","height_m":5,"crown_radius_m":1.9,"drawn_size":0.85,"basis_position":"measured","basis_height":"estimated","note":"Dense shrub-like tree at the west end of the fence; species open","seen":"yes","sources":["sv-lane100","sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8462423,12.8918788]},"properties":{"layer":"trees","kind":"palm","height_m":12,"crown_radius_m":3.4,"drawn_size":1.5,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8462718,12.8918426]},"properties":{"layer":"trees","kind":"palm","height_m":11.5,"crown_radius_m":3.4,"drawn_size":1.44,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8463215,12.8918607]},"properties":{"layer":"trees","kind":"palm","height_m":12.5,"crown_radius_m":3.4,"drawn_size":1.56,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8463731,12.8918246]},"properties":{"layer":"trees","kind":"palm","height_m":11,"crown_radius_m":3.4,"drawn_size":1.38,"basis_position":"estimated","basis_height":"estimated","note":"Coconut palm","seen":"yes","sources":["sv-lane072"]}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8462902,12.8918119]},"properties":{"layer":"trees","kind":"broad","height_m":9,"crown_radius_m":4.4,"drawn_size":1.53,"basis_position":"measured","basis_height":"estimated","note":"Open flat crown behind the low yellow house; species open","seen":"yes","sources":["sv-lane072","sv-lane072"]}}
+  ]
+}

@@ -52,7 +52,7 @@ export function draw(P) {
   // pillars in the walls, by eye from A, B, C, I, J, K; the fence on top of the prison wall is left out on purpose
   for (const w of P.walls) if (w.map.kind === 'wall') { if (w.cap === '#a5472f') w.piers = { step: 3.3, w: 0.3, up: 0.06, color: '#9c4a38' }; else if (w.cap && w.mat === 'plaster') w.piers = { step: 3.5, w: 0.3, up: 0.1, color: '#8f4034' }; else if (w.cap && w.mat === 'laterite') w.piers = { step: 2.8, w: 0.28, up: 0.1, color: '#b9a992', cap: '#8f4034', top: { h: 0.75, color: '#94493c' } }, w.color = '#eab0a6'; else if (w.h > 4) w.color = '#cabdb0'; } // the wall of the institute is painted dark red, the old wall is dark brown
   for (const R of P.roads) {
-    if (!/^jail-[1-5]$/.test(R.id)) continue; const pts = R.pts.map((p) => [p[0], p[1]]), worn = /^jail-[45]$/.test(R.id), put = (q, o) => P.marks.push({ k: 'paint', pts: q, w: 0.12, a: worn ? 0.6 : 0.95, c: worn ? WORN : WHITE, ...o });
+    if (!/^jail-[0-5]$/.test(R.id)) continue; const pts = R.pts.map((p) => [p[0], p[1]]), worn = /^jail-[45]$/.test(R.id), put = (q, o) => P.marks.push({ k: 'paint', pts: q, w: 0.12, a: worn ? 0.6 : 0.95, c: worn ? WORN : WHITE, ...o });
     for (const d of [-LANE, 0, LANE]) for (const q of run(side(pts, d), DASH, DASH)) put(q);
     for (const q of run(side(pts, R.left - KERB), 2, 0)) put(q);
     for (const q of run(side(pts, KERB - R.right), 2, 0)) if (q[1][0] < MOUTH[0] || q[0][0] > MOUTH[1]) put(q);

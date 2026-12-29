@@ -17,7 +17,7 @@ Four kinds of things are kept apart, so that nobody mistakes one for another:
 | Proposed | An idea for the future, such as a tram or a cycle lane | only in `proposals/`, `"status":"proposed"` |
 | Invented | Made up for play, such as a stall in the way of a race | only in `creative/`, `"status":"invented"` |
 
-Only the first two are counted. People, moving traffic, shop names and advertisements in the app are invented too; they are typical of the place, not records, and they are not in this dataset.
+Only the first two are counted. People, moving traffic, shop names and advertisements in the app are invented too; they are typical of the place, not records, and they are not in this dataset. The few boards that show the name of a real place each have their own file in the app's folder `src/real-names`, which is not part of this dataset either.
 
 ## What is in the folder
 

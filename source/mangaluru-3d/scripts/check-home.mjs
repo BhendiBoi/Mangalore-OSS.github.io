@@ -1,7 +1,8 @@
 // The edge of the open streets in the real scene: somebody pushes on against it on foot and in each vehicle. Are they brought back, and does the runner get into a vehicle? And can one take a vehicle out of the traffic?
 // node scripts/check-home.mjs        needs the test browser, about eight minutes; with names of ends behind it (pvs-kala orn-w) only those
-import { hidden, sleep } from './hidden.mjs';
+import { hidden, sleep } from './hidden.mjs'; import { CLOSED } from '../src/route/fence.js';
 const OLD = ['walk', 'car', 'auto', 'bus'], NEW = ['truck', 'ace', 'ape', 'bike', 'scooter'], KIND = { auto: 'auto', hatch: 'car', sedan: 'sedan', suv: 'suv', tall: 'tall', bigsuv: 'bigsuv', mpv: 'mpv', van: 'van', bus: 'bus', busRose: 'bus', busNight: 'bus', truck: 'truck', ace: 'ace', ape: 'ape', bike: 'bike', scooter: 'scooter' };
+const none = process.argv.slice(2).filter((id) => !CLOSED.some((c) => c.R.id === id)); if (none.length) { console.log(`WRONG: no closed end is called ${none.join(', ')}`); process.exit(2); } // without this a wrong name, or an end that was opened since, tested nothing and passed
 const only = process.argv.slice(2), H = await hidden(), bad = [], out = []; const js = H.js, D = 'window.__drive';
 try {
   await H.open('?view=hill&detail=balanced'); await H.until(`${D}.stats.whole && !${D}.bg.busy`, Math.max(120000, 3 * (+process.env.WAIT || 0)), 'the streets'); await sleep(500);

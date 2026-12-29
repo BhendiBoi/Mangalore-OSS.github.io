@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kodspiral.lodging",
+  "real_place": true,
+  "building": "kodspiral",
+  "kind": "lodging",
+  "words": {
+    "en": "ESHWARI HEIGHTS"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M1uYPk9gGSXw1SKkRnTuvA&viewpoint=12.8808869,74.8417848&heading=338"
+  }
+}

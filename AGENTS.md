@@ -159,7 +159,7 @@ A wrong outline does not get better with more windows, so do not jump ahead. The
 
 - **Anything new follows V2.** In `place.json` under `collected` stands one word for each of the nine new things. `yes` means that you looked for it at every position on both sides; if there was none, that is also `yes`. The check refuses a new place with a `no`.
 - **The places that stand already are nearly all V1.** [`passes.json`](data/mangaluru-3d/passes.json) says for each area what is `missing_for_v2`. That something is missing there does not mean that it is not on the street. You need not catch up on them. If you do go through one again, collect what is missing and raise its words in [`collect.js`](source/mangaluru-3d/src/data/collect.js).
-- **Do not list shops**, neither their names nor what they sell. We collect what helps the city, not commercial data. An advertising board is a thing in the street and is recorded.
+- **Do not list shops** in the data, neither their names nor what they sell. A board in the 3D city may show a real name only if the name has its own file in [src/real-names](source/mangaluru-3d/src/real-names/README.md); every other board is invented. We collect what helps the city, not commercial data. An advertising board is a thing in the street and is recorded.
 - Never take an old place as the example for what to collect. Take this list.
 
 ### The list
@@ -295,6 +295,8 @@ A stair, escalator or lift that stands **outdoors** and belongs to the street (a
 
 To the people who use the map, the ones that stand in the city itself are called **Imaginations**: the tram line, the metro, the cycle lanes. Use that word in everything people read. In the code and the data they stay `creative`, `invented` or `proposed`. An imagination is off by default, carries its label, and stays out of the data of the real city.
 
+People find them on one full page, a mosaic of drawn pictures. Every imagination has a line in `src/imaginations/list.js` and a flat vector scene in `src/imaginations/art.js`. An idea nobody has built yet carries `soon: true` and a link to the page where it is talked about: its picture is then shown as a grey outline with the words *Not built yet*, and a press switches nothing on. Take `soon` away only when the thing really stands in the city.
+
 | To add | How | Choices | File |
 | --- | --- | --- | --- |
 | Thing in the way of a race | a line in `content/things/*.json` | `stall-banana` `stall-panipuri` `crates` `lamp-lane` | `src/game/things.js` |
@@ -340,6 +342,9 @@ node scripts/check-feet.mjs
 node scripts/check-damage.mjs     # potholes, footpaths, crossings, humps, and all of V2
 node scripts/check-ways.mjs       # stairs, escalators, lifts and doors, if your building can be walked in
 node scripts/check-contributors.mjs  # the credit is filled in
+node scripts/check-names.mjs         # real names on boards: building, dated picture, not in the data
+node scripts/query.mjs            # ask the data a question, for example: trees species=mango by=area, or: ask street street="Court Road"
+node scripts/check-query.mjs      # the ready questions count right
 node scripts/check-parts.mjs      # the lists of ready-made parts still fit the code
 node scripts/export-dataset.mjs && node scripts/check-dataset.mjs
 ```
