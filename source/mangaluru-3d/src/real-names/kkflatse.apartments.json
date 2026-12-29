@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kkflatse.apartments",
+  "real_place": true,
+  "building": "kkflatse",
+  "kind": "apartments",
+  "words": { "en": "KAMBLA HEIGHTS" },
+  "seen": { "date_of_image": "2025-05", "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JuvcBQueqjj3Xa45TSkHdw&viewpoint=12.8823447,74.849792&heading=80" }
+}

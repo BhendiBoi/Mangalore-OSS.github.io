@@ -12,10 +12,6 @@ export const letters = (S, k, x, y, z, w, h, t, fg) => { if (t) S.add(k.m, x, y,
 /** Flat board with its frame; rows: [words, colour, lower edge, height, from, to] in shares of the board. */
 export const sign = (S, k, x, y, z, w, h, bg, rows) => { k.box('metal', x - 0.04, y - 0.04, z - 0.13, w + 0.08, h + 0.08, 0.1, '#4a4a4a'); k.box('paint', x, y, z - 0.03, w, h, 0.03, bg); for (const [t, fg, v, q, a = 0.05, b = 0.95] of rows) letters(S, k, x + w * a, y + h * v, z + 0.012, w * (b - a), h * q, t, fg); };
 export const rod = (k, x, z, H, c = '#8d9396', r = 0.035, y = -0.3) => k.tube('metal', [[x, y, z], [x, H, z]], r, c, 6);
-/** Frame on the ground at s, t of the lane, turned by r. */
-export const spot = (k, s, t, r = 0) => stand(k, ...place(s, t), r);
-/** Frame from one point of the lane to another; gives the length. */
-export const span = (k, s0, t0, s1, t1) => { const a = place(s0, t0), b = place(s1, t1); return on(k, a, b, Math.max(groundHeight(...a), groundHeight(...b))); };
 export const each = (pts, f) => pts.slice(1).forEach((q, i) => f(pts[i], q));
 /** Body of a house. rec: the ground floor lies so far back, up to gh, so that shops or cars fit in; feet: x of the pillars before it. */
 export const body = (k, L, d, H, c, { rec = 0, gh = 3, feet = [], foot = c, back = '#8a8378', w = 0.4 } = {}) => { if (!rec) { k.box(K, 0, -0.8, -d, L, H + 0.8, d, c); return; } k.box(K, 0, gh, -d, L, H - gh, d, c); k.box(K, 0, -0.8, -d, L, gh + 0.8, d - rec, back); for (const x of feet) k.box(K, x, -0.8, -w, w, gh + 0.8, w, foot); };
@@ -37,7 +33,13 @@ export const lines = (k, x0, x1, y0, y1, step, c, z = 0.004) => { for (let y = y
 export const grille = (k, x, y, w, h, c = '#c3c6c4') => { hole(k, x, y, w, h, 0.02, '#3b3a38'); for (let q = y + 0.1; q < y + h; q += 0.17) k.box('metal', x, q, 0.05, w, 0.04, 0.03, c); for (let u = x; u <= x + w + 0.01; u += w / Math.max(1, Math.round(w / 1.1))) k.box('metal', u - 0.025, y, 0.04, 0.05, h, 0.05, c); };
 /** Awning of sheets. */
 export const awning = (k, x0, x1, y, out, c, H = 0.45) => slope(k, 'sheet', x0, x1, y, out, y + H, 0.02, 0.04, c);
-export const mound = (k, s, t, r, h, tones, lumps = 26) => { spot(k, s, t, 0.4); cyl(k, 'conc', 0, -0.06, 0, r, h, tones[0], 13, r * 0.16); cyl(k, 'conc', r * 0.35, -0.06, r * 0.2, r * 0.7, h * 0.66, tones[1], 11, r * 0.14); for (let i = 0; i < lumps; i++) { const a = rr(0, 6.28), q = rr(0.5, 1.12), b = rr(0.04, 0.12); k.box('conc', Math.cos(a) * q * r, Math.max(0, h * (1 - q)), Math.sin(a) * q * r, b, b * 0.7, b, pick(tones), [rr(0, 1), rr(0, 3), rr(0, 1)]); } };
-/** Stack of laterite blocks, upper rows not full. */
-export const blocks = (k, s, t, turn, w, d, rows, tones = LAT) => { spot(k, s, t, turn); for (let y = 0; y < rows; y++) for (let x = -w / 2; x < w / 2 - 0.1; x += 0.42) for (let z = -d / 2; z < d / 2 - 0.05; z += 0.25) if (y < rows - 2 || rr(0, 1) < 0.65) k.box('conc', x + rr(-0.02, 0.02), y * 0.2, z + rr(-0.02, 0.02), 0.4, 0.19, 0.23, pick(tones), [0, rr(-0.04, 0.04), 0]); };
-export const heap = (k, s, t, r, h, tones, n = 40, mat = 'conc') => { spot(k, s, t, 0.4); for (let i = 0; i < n; i++) { const a = rr(0, 6.28), q = Math.sqrt(rr(0, 1)), b = rr(0.12, 0.34); k.box(mat, Math.cos(a) * q * r - b / 2, h * (1 - q) * rr(0.4, 1) - 0.08, Math.sin(a) * q * r - b / 2, b * rr(0.8, 1.6), b * rr(0.5, 0.9), b, pick(tones), [rr(-0.4, 0.4), rr(0, 3), rr(-0.4, 0.4)]); } };
+/** Helpers that need the measure of one street: place(s, t) of its street.js. spot = frame on the ground at s, t, turned by r; span = frame from one point to another, gives the length; mound, blocks (laterite, upper rows not full), heap lie at s, t. */
+export function along(place) {
+  const spot = (k, s, t, r = 0) => stand(k, ...place(s, t), r);
+  const span = (k, s0, t0, s1, t1) => { const a = place(s0, t0), b = place(s1, t1); return on(k, a, b, Math.max(groundHeight(...a), groundHeight(...b))); };
+  const mound = (k, s, t, r, h, tones, lumps = 26) => { spot(k, s, t, 0.4); cyl(k, 'conc', 0, -0.06, 0, r, h, tones[0], 13, r * 0.16); cyl(k, 'conc', r * 0.35, -0.06, r * 0.2, r * 0.7, h * 0.66, tones[1], 11, r * 0.14); for (let i = 0; i < lumps; i++) { const a = rr(0, 6.28), q = rr(0.5, 1.12), b = rr(0.04, 0.12); k.box('conc', Math.cos(a) * q * r, Math.max(0, h * (1 - q)), Math.sin(a) * q * r, b, b * 0.7, b, pick(tones), [rr(0, 1), rr(0, 3), rr(0, 1)]); } };
+  const blocks = (k, s, t, turn, w, d, rows, tones = LAT) => { spot(k, s, t, turn); for (let y = 0; y < rows; y++) for (let x = -w / 2; x < w / 2 - 0.1; x += 0.42) for (let z = -d / 2; z < d / 2 - 0.05; z += 0.25) if (y < rows - 2 || rr(0, 1) < 0.65) k.box('conc', x + rr(-0.02, 0.02), y * 0.2, z + rr(-0.02, 0.02), 0.4, 0.19, 0.23, pick(tones), [0, rr(-0.04, 0.04), 0]); };
+  const heap = (k, s, t, r, h, tones, n = 40, mat = 'conc') => { spot(k, s, t, 0.4); for (let i = 0; i < n; i++) { const a = rr(0, 6.28), q = Math.sqrt(rr(0, 1)), b = rr(0.12, 0.34); k.box(mat, Math.cos(a) * q * r - b / 2, h * (1 - q) * rr(0.4, 1) - 0.08, Math.sin(a) * q * r - b / 2, b * rr(0.8, 1.6), b * rr(0.5, 0.9), b, pick(tones), [rr(-0.4, 0.4), rr(0, 3), rr(-0.4, 0.4)]); } };
+  return { spot, span, mound, blocks, heap };
+}
+export const { spot, span, mound, blocks, heap } = along(place);
