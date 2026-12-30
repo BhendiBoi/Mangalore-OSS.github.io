@@ -43,7 +43,9 @@ export default {
     { e: -305.9, n: 1.7, H: 8.6, arm: 0, basis: 'measured' },
     // north footpath: in front of the big hoarding (Street View May 2025, heading 62; lit at 2:34 of the night drive of Oct 2026) and past the blue arch (heading 11 of the view opposite the hostel; lit at 2:40)
     { e: -289.2, n: 24.1, H: 6.1, arm: 175, basis: 'measured' }, { e: -261.6, n: 24, H: 6.5, arm: 185, basis: 'measured' },
+    { e: -278.1, n: 1.7, H: 5.4, arm: 5, basis: 'measured' }, { e: -247.6, n: 1, H: 4, arm: 5, top: true, basis: 'measured' }, { e: -193.2, n: -3.2, H: 6, arm: 5, basis: 'measured' }, // south side, sighted from two positions each on 29 Dec 2026
   ],
+  lids: [{ e: -273, n: 5.1, kind: 'plate', w: 0.8, l: 1.6, dir: [1, -0.12] }, { e: -240.8, n: 6.4, kind: 'plate', w: 0.7, l: 1.4, dir: [1, -0.08] }, { e: -226.4, n: 7.5, kind: 'round', w: 0.7, l: 0.7 }], // KRR Road, May 2025
   marks: [
     // slab joints that do not follow the road, and long cracks
     J([-263, 8.7], [-265.8, 8.6], [-272.1, 8.8]), C([-254.5, 8.2], [-258, 8.4], [-262, 8.8]), C([-252, 15.3], [-255, 15.6], [-258.6, 15.6]), J([-258, 14.9], [-258.2, 11], [-258.3, 7.8]), C([-264.9, 15.4], [-263.6, 15.4]), C([-175, 0.3], [-174.9, 1.1], [-174.7, 1.9]), J([-311.9, 9.5], [-314.4, 9.5], [-318.4, 9], [-326, 7.4]), J([-313.8, 6.8], [-314.1, 9.5], [-314, 12.4]), J([-326, 7.4], [-333, 9], [-342, 12]), C([-318.4, 9], [-319.4, 4], [-319, 2.6]), J([-329, 67.6], [-334.8, 67.2], [-339.6, 67]), J([-329.4, 70.6], [-335.1, 70.3], [-338.1, 69.9]), J([-346, -0.6], [-352.4, 6.4], [-358, 8]), C([-352, 3], [-355.4, 1.2], [-359, -2.4], [-364, -4.6]), C([-372, -9], [-377, -12.6], [-384, -16.2]),

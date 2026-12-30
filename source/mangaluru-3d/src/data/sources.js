@@ -53,6 +53,9 @@ export const SOURCES = {
   krrwest: { file: 'src/places/krrwest.data.js, krr.west.js, krr.build.js (finsblock)', what: 'KRR Road from Gate 6 to the cream Medicare block: AJ Grand Hotel, jewellers, Pramod Automobiles, advocates', imagery: '2025-05', looked: '2026-12-23', views: [
     { at: 'T: KRR Road, 140 m east of Court Road', link: pano('hUWmdTHF5o-wfWbYrzkM0A', 12.8759465, 74.846356, 170), headings: [80, 170, 250, 260, 330, 345, 350] },
     { at: 'U: KRR Road, 110 m east of Court Road', link: pano('mXILPJx3yuxCCKa8RmpuhQ', 12.8759199, 74.8460776, 200), headings: [0, 30, 115, 155, 200, 250, 315] },
+    { at: 'KRR Road, 90 m east of Court Road', link: pano('fUAGIOSgCltJBQKunVNRcw', 12.8758983, 74.8458867, 0), headings: [0, 180] }, // looked 29 December 2026
+    { at: 'KRR Road, 121 m east of Court Road', link: pano('OXfc34aZe7Nebr3bMJLXYw', 12.8759272, 74.8461746, 175), headings: [175, 355] }, // looked 29 December 2026
+    { at: 'KRR Road, 161 m east of Court Road', link: pano('lwQu4bJpCmMDljNq6yJTaA', 12.8759787, 74.8465418, 170), headings: [170, 350] }, // looked 29 December 2026
   ], newer: [
     { kind: 'video', at: 'front of the Medicare block by day: cars nose out in orange bays, rough red strip, no footpath', title: 'Exploring Mangalore City Streets | Walk from Bunts Hostel to PVS Circle', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=rEX8xyATBHQ', posted: '2025-11-05', looked: '2026-12-22', times: ['1:58', '2:44'] },
     { kind: 'video', at: 'the same front at night: cars parked, no footpath seen', title: 'Mangaluru City Night Drive | City centre, PVS Circle, Kadri, Nanthoor, Bikarnakatte | Real Drive 4K', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=s8zZgIvnL3s', posted: '2026-10-29', looked: '2026-12-22', times: ['3:20', '3:39'] },
@@ -128,6 +131,11 @@ export const SOURCES = {
     { at: 'MG Road, Manasa Towers from the south-east (looked again 2026-12-25)', link: pano('huJgZ7P73bo2S9vk2F6LCw', 12.8766005, 74.8420426, 290), headings: [290] },
     { at: 'MG Road, Manasa Towers from the front (looked 2026-12-25)', link: pano('j3hliNdEyp56ZnhRKag1HQ', 12.8766386, 74.8419678, 270), headings: [240, 270, 277, 312] },
     { at: 'MG Road, Manasa Towers from the north-east (looked again 2026-12-25)', link: pano('7_Nv9BoBoMbrh9hWr6hHbQ', 12.8767822, 74.8419767, 240), headings: [240, 295] },
+    { at: 'KRR Road, 275 m west of Court Road, by the walled tree', link: pano('Yr3hpT_xOipTpCv3jyr2Sw', 12.875983, 74.8425232, 8), headings: [8, 188] }, // looked 29 December 2026
+    { at: 'KRR Road, by the hostel and its bus shelter', link: pano('r9rerwD6MTljMHWVtRGiGg', 12.8759613, 74.8428078, 8), headings: [8, 188] }, // looked 29 December 2026
+    { at: 'KRR Road, at the end of the hostel wall', link: pano('a8vPhCoOnKX58xPDg8dF4Q', 12.875954, 74.8429974, 8), headings: [8, 188] }, // looked 29 December 2026
+    { at: 'KRR Road, before the north bus shelter', link: pano('Xl5bNJLCOzBProXDyalsow', 12.8759326, 74.843278, 8), headings: [8, 188] }, // looked 29 December 2026
+    { at: 'KRR Road, at the lane by the ITI', link: pano('w1AtA_6Y7trD02mA9HecRA', 12.8758919, 74.8436561, 8), headings: [8, 188] }, // looked 29 December 2026
   ], newer: [
     { kind: 'video', at: 'MG Road down to PVS Circle, on foot, by day', title: 'MANGALORE CITY WALK, MG Road Walking Tour from Lalbagh to PVS Circle', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=GzZp6qIv7Ds', posted: '2026-12-20', looked: '2026-12-22', times: ['13:00', '14:00', '14:20', '14:40', '15:00', '15:18', '15:32'] },
     { kind: 'video', at: 'KS Rao Road, the circle and KRR Road to Citi Plaza, at night: which lamps, windows and boards are lit', title: 'Mangaluru City Night Drive, City centre, PVS Circle, Kadri, Nanthoor, Bikarnakatte', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=s8zZgIvnL3s', posted: '2026-10-29', looked: '2026-12-23', times: ['1:00', '2:01', '2:06', '2:12', '2:18', '2:24', '2:29', '2:34', '2:38', '2:40', '2:42', '2:46', '2:50', '2:51', '2:55', '2:56'] },
@@ -192,7 +200,7 @@ export const SOURCES = {
       { kind: 'photo', at: 'the circle and the statue (address left out)', link: 'https://www.instagram.com/', posted: '2022-03', looked: '2026-12-22' },
     ],
   },
-  court: { file: 'src/places/court.data.js, court.build.js, court.top.js', what: 'Court Road over the hill, from the ITI to the bend by the courts', imagery: '2025-05', looked: '2026-12-22', views: [
+  court: { file: 'src/places/court.data.js, court.build.js, court.top.js, court.krrnorth.js, court.krrnorth.data.js', what: 'Court Road over the hill, from the ITI to the bend by the courts, and the north side of KRR Road opposite the ITI', imagery: '2025-05', looked: '2026-12-22', views: [
     { at: 'end of the retaining wall', link: pano('CG7SKkO15HZUhXZUf5gLNA', 12.8752017, 74.8439504, 255), headings: [255] },
     { at: 'where the slope begins', link: pano('qNCp64qp9CUvLatPW3NgYQ', 12.8751352, 74.8436807, 230), headings: [230] },
     { at: 'sprayed cement slope', link: pano('KTUlr-FCNFsQt4JTgolq5A', 12.8751901, 74.8433074, 250), headings: [20, 250] },
@@ -201,7 +209,16 @@ export const SOURCES = {
     { at: 'court office', link: pano('0fh8uFvhyzJ3T2l3XB16LA', 12.8753065, 74.8429611, 115), headings: [115] },
     { at: 'lane to the courts', link: pano('1Fk67oFCzNtMGmERBAC6XA', 12.8752144, 74.8426739, 190), headings: [20, 100, 190] },
     // The way down from the bend is under `bishop`.
-  ], newer: [] }, // 22 Dec 2026: no newer photo or video, and no night picture, was found that shows this stretch; its night light is estimated
+    { at: 'KRR Road, before the jeweller opposite the ITI', link: pano('gsQ_kNwNPLzdcgo_QQP28Q', 12.8758682, 74.843843, 8), headings: [8, 50, 172] }, // looked 29 December 2026
+    { at: 'KRR Road, before the office block, then a bare frame', link: pano('tO-K0_NZpPCkkBw8heiDIQ', 12.8758464, 74.844024, 8), headings: [8, 50, 275] }, // looked 29 December 2026
+    { at: 'KRR Road, before the training institute', link: pano('cuPXbnNAZnIojjMIhKZu2A', 12.8758344, 74.8442141, 20), headings: [20, 188, 335] }, // looked 29 December 2026
+    { at: 'KRR Road, before the low house with two tiled roofs', link: pano('4ddwhLsGY8BXAviVUFNJTQ', 12.875833, 74.8443051, 20), headings: [20, 188] }, // looked 29 December 2026
+    { at: 'KRR Road, under the trees', link: pano('7rhKaSYJgXovQIhPT8Fo6w', 12.8758311, 74.8444996, 340), headings: [340, 190] }, // looked 29 December 2026
+    { at: 'KRR Road, by the long hall of the ITI', link: pano('nQXMGYwiipcxUTdwsM14JQ', 12.8758339, 74.8445935, 20), headings: [20, 190, 310] }, // looked 29 December 2026
+  ], newer: [
+    { kind: 'video', at: 'KRR Road opposite the ITI by day after rain: office block now clad and open, its forecourt, hoarding and board of names, jeweller, low house', title: 'Mangalore City Drive in Rain | Lalbagh to Bikarnakatte via PVS, Bunts Hostel, Kadri & Nanthoor', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=EsI_TbUiGk4', posted: '2026-09-02', looked: '2026-12-30', times: ['4:20', '4:24', '4:26', '4:28', '4:31', '4:32', '4:33', '4:38'] },
+    { kind: 'video', at: 'the same at night: sign and ground floor of the jeweller lit, front above dark, office block nearly dark, its board of names lit', title: 'Mangaluru City Night Drive | City centre, PVS Circle, Kadri, Nanthoor, Bikarnakatte | Real Drive 4K', by: 'WALK IN CITY', link: 'https://www.youtube.com/watch?v=s8zZgIvnL3s', posted: '2026-10-29', looked: '2026-12-30', times: ['2:54', '2:57', '3:00', '3:04', '3:10'] },
+  ] }, // 22 Dec 2026: for Court Road itself no newer photo or video, and no night picture, was found; its night light is estimated
   aloysius: { file: 'src/places/aloysius.data.js, aloysius.school.js, aloysius.join.js, aloysius.pu.js', what: 'St Aloysius High School, St Aloysius College Road and the Pre-University College: long building with tower, yard, Institute of Konkani, gate, trees. No street view exists here', imagery: '2026', looked: '2026-12-22', views: [
     { at: 'high school and its yard (the picture leans: roofs lie about 6 m east of their walls)', link: 'https://www.google.com/maps/@12.87488,74.84483,100m/data=!3m1!1e3', headings: [] },
     { at: 'south end of the high school yard and the chapel', link: 'https://www.google.com/maps/@12.873909,74.845068,60m/data=!3m1!1e3', headings: [] },

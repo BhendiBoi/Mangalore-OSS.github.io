@@ -40,6 +40,8 @@ function solids(list) { // polylines nothing may cross
 }
 /** Knee-high garden walls stand partly in the road in our data, so they do not decide a width; findings() says where they are in the way. */
 const HEDGES = PLACES.flatMap((P) => (P.walls || []).filter((w) => w.pts && w.hedge && w.h <= 0.8));
+/** Metres from the middle to the kerb where a road has them point by point: [[metres along, metres], ...]; nothing outside these points. */
+const kerbAt = (K, s) => { if (s < K[0][0] || s > K[K.length - 1][0]) return 0; const i = Math.max(1, K.findIndex((p) => p[0] >= s)), a = K[i - 1], b = K[i]; return a[1] + (b[1] - a[1]) * (s - a[0]) / (b[0] - a[0]); };
 /** Trunks, poles and lamp posts: footpaths may flow round them, wheels may not. */
 export const POSTS = [...PLACES.flatMap((p) => [...(p.trees || []).map((t) => [t.e, t.n, 0.35, 'tree']), ...(p.poles || []).map((t) => [t[0], t[1], 0.25, 'pole'])]), ...LAMPS_ALL.map((l) => [l.e, l.n, 0.25, 'lamp'])];
 
@@ -51,7 +53,7 @@ export class Line {
     for (let i = 1; i < pts.length - 1; i++) { const u = Math.atan2(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]), v = Math.atan2(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]); if (Math.abs(Math.atan2(Math.sin(v - u), Math.cos(v - u))) > 0.2 && !joint.some((j) => Math.abs(j - i) < 4)) joint.push(i); } // nor where one road has a sharp corner: Inland Ornate
     for (let k = 0; k < 10; k++) { const q = pts.map((p) => p.slice()); for (const j of joint) for (let i = Math.max(1, j - 6); i <= Math.min(pts.length - 2, j + 6); i++) for (const c of [0, 1]) { const w = 0.25 * (1 - Math.abs(i - j) / 7); pts[i][c] += (q[i - 1][c] + q[i + 1][c] - 2 * q[i][c]) * w; } } // no kink where two roads meet
     this.road = new Road({ id, pts, left: 8, right: 8 }); const L = this.L = this.road.length, k = L / x; for (const m of this.map) { m.x0 *= k; m.x1 *= k; } this.n = Math.floor(L) + 1;
-    const A = (f) => Array.from({ length: this.n }, (_, i) => f(i)), half = (g) => blur(A((i) => { const m = this.piece(i); return (m.d * g > 0) ? m.R.right : m.R.left; }), 5);
+    const A = (f) => Array.from({ length: this.n }, (_, i) => f(i)), half = (g) => blur(A((i) => { const m = this.piece(i), right = m.d * g > 0; return (!right && m.R.kerbLeft && kerbAt(m.R.kerbLeft, m.a + m.d * (i - m.x0) / k)) || (right ? m.R.right : m.R.left); }), 5);
     this.W = [half(-1), half(1)]; // carriageway half widths: [left, right] when facing City Centre
     this.clearance(list); this.junctions(list);
   }
@@ -89,7 +91,7 @@ export function lines(list = ROADS) {
   const court = new Line('court', [[R('court-1'), 16, R('court-1').length], ...['court-2', 'court-3'].map((id) => [R(id), 0, R(id).length]), [R('court-4'), 0, R('court-4').length - 12]], all);
   const at = (id, s) => main.fromRoad(id, s); main.ksr = at('ksr-1', 0);
   main.centre = at('ksr-2', 0); main.stops = [ // x = middle of the platform
-    { id: 'bunts', en: 'Bunts Hostel', kn: 'ಬಂಟ್ಸ್ ಹಾಸ್ಟೆಲ್', x: 32, end: true }, { id: 'court', en: 'Court Road', kn: 'ಕೋರ್ಟ್ ರಸ್ತೆ', x: at('krr-1', 98) }, { id: 'nava', en: 'Navabharath Circle', kn: 'ನವಭಾರತ ವೃತ್ತ', x: at('orn-1', 100) },
+    { id: 'bunts', en: 'Bunts Hostel', kn: 'ಬಂಟ್ಸ್ ಹಾಸ್ಟೆಲ್', x: 32, end: true }, { id: 'court', en: 'Court Road', kn: 'ಕೋರ್ಟ್ ರಸ್ತೆ', x: at('krr-1', 134) /* 36 m nearer to Court Road than before: opposite the ITI the kerb steps in (kerbLeft of krr-1) and a platform does not fit between the kerbs */ }, { id: 'nava', en: 'Navabharath Circle', kn: 'ನವಭಾರತ ವೃತ್ತ', x: at('orn-1', 100) },
     { id: 'ksr', en: 'KS Rao Road', kn: 'ಕೆ.ಎಸ್. ರಾವ್ ರಸ್ತೆ', x: at('ksr-1', 50) }, { id: 'city', en: 'City Centre', kn: 'ಸಿಟಿ ಸೆಂಟರ್', x: at('ksr-2', 214), end: true } ];
   main.medians = [[0, 36], ...main.map.filter((m) => /^(pvs|orn)-/.test(m.R.id) && m.R.median).map((m) => [m.R.median.from ?? 0, m.R.median.to ?? m.R.length].map((v) => at(m.R.id, v)).sort((p, q) => p - q)), [at('ksr-1', 0), at('ksr-1', 107)], [at('ksr-2', 3), main.L]]; return (cache = { main, court, all });
 }

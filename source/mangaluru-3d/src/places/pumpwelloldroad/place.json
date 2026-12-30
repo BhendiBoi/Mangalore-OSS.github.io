@@ -1,0 +1,230 @@
+{
+ "$schema": "../../../schemas/place.schema.json",
+ "type": "FeatureCollection",
+ "name": "pumpwelloldroad",
+ "place": {
+  "id": "pumpwelloldroad",
+  "name": "Kankanady Old Road at Pumpwell",
+  "status": "built",
+  "made": {
+   "by": "by-gothu007",
+   "with": "Claude Opus 5.6",
+   "setting": "high",
+   "date": "2026-12-29"
+  },
+  "about": "The first 165 m of Kankanady Old Road, from the circle to the west: a narrow road between old houses with roofs of tiles, gardens and an open drain, and three newer blocks on its north side.",
+  "passes": {
+   "roads": "yes",
+   "lights": "part",
+   "trees": "part",
+   "shapes": "part",
+   "heights": "part",
+   "conditions": "part",
+   "windows": "part",
+   "boards": "part",
+   "surfaces": "part",
+   "night": "no",
+   "inside": "no",
+   "open": "No picture shows the road at night or in rain. Heights come from altitudes in whole metres and are good to about half a metre. Backs and depths of the houses are from the aerial picture only."
+  },
+  "collected": {
+   "humps": "yes",
+   "parking": "yes",
+   "wires": "yes",
+   "footpath_widths": "yes",
+   "advertising": "yes",
+   "road_markings": "yes",
+   "building_ages": "yes",
+   "drains": "yes",
+   "ground": "yes"
+  },
+  "views": [
+   {
+    "id": "pumpwelloldroad-west",
+    "name": "Kankanady Old Road, mouth of the road, towards the west",
+    "lon": 74.8637443,
+    "lat": 12.8688847,
+    "heading_deg": 252
+   },
+   {
+    "id": "pumpwelloldroad-corner",
+    "name": "Kankanady Old Road, white house at the bend",
+    "lon": 74.8633058,
+    "lat": 12.868731,
+    "heading_deg": 8
+   },
+   {
+    "id": "pumpwelloldroad-tiles",
+    "name": "Kankanady Old Road, house with a roof of tiles",
+    "lon": 74.8633058,
+    "lat": 12.868731,
+    "heading_deg": 188
+   },
+   {
+    "id": "pumpwelloldroad-flats",
+    "name": "Kankanady Old Road, flats and shops",
+    "lon": 74.862481,
+    "lat": 12.8688181,
+    "heading_deg": 344
+   },
+   {
+    "id": "pumpwelloldroad-row",
+    "name": "Kankanady Old Road, long low house and the shop building",
+    "lon": 74.862481,
+    "lat": 12.8688181,
+    "heading_deg": 254
+   }
+  ],
+  "hides_map_buildings": [],
+  "sources": [
+   {
+    "id": "sv-1",
+    "type": "street-view",
+    "title": "Street View on Kankanady Old Road at Pumpwell",
+    "author": "Google",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pYaWXhoAXBxIi_aaRRvCFg&viewpoint=12.8688847,74.8637443&heading=252&pitch=0&fov=90",
+    "date_of_image": "2025-05",
+    "date_looked": "2026-12-29",
+    "headings_deg": [
+     252,
+     162,
+     342
+    ],
+    "licence": "Only what can be seen was noted; no picture is kept."
+   },
+   {
+    "id": "sv-2",
+    "type": "street-view",
+    "title": "Street View on Kankanady Old Road at Pumpwell",
+    "author": "Google",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6q4NWop0VGzMY5Lb_09DTw&viewpoint=12.868731,74.8633058&heading=278&pitch=0&fov=90",
+    "date_of_image": "2025-05",
+    "date_looked": "2026-12-29",
+    "headings_deg": [
+     278,
+     188,
+     8
+    ],
+    "licence": "Only what can be seen was noted; no picture is kept."
+   },
+   {
+    "id": "sv-3",
+    "type": "street-view",
+    "title": "Street View on Kankanady Old Road at Pumpwell",
+    "author": "Google",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6buH86aY8KhqpfsaBbEePg&viewpoint=12.8687964,74.8629479&heading=275&pitch=0&fov=90",
+    "date_of_image": "2025-05",
+    "date_looked": "2026-12-29",
+    "headings_deg": [
+     275,
+     185,
+     5
+    ],
+    "licence": "Only what can be seen was noted; no picture is kept."
+   },
+   {
+    "id": "sv-4",
+    "type": "street-view",
+    "title": "Street View on Kankanady Old Road at Pumpwell",
+    "author": "Google",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hDL4tK3nZ9nx9P6blzY9Mg&viewpoint=12.8688181,74.862481&heading=254&pitch=0&fov=90",
+    "date_of_image": "2025-05",
+    "date_looked": "2026-12-29",
+    "headings_deg": [
+     254,
+     344,
+     164
+    ],
+    "licence": "Only what can be seen was noted; no picture is kept."
+   },
+   {
+    "id": "aerial",
+    "type": "map",
+    "title": "Aerial pictures in Google Maps west and east of Pumpwell, 0.15 m to a pixel",
+    "author": "Google, Airbus, Maxar Technologies",
+    "url": "https://www.google.com/maps/@12.86945,74.86265,129m/data=!3m1!1e3",
+    "date_looked": "2026-12-29",
+    "licence": "Only what can be seen was noted; no picture is kept."
+   },
+   {
+    "id": "osm",
+    "type": "map",
+    "title": "OpenStreetMap lines of the roads that join at Pumpwell, as in src/data/city.json",
+    "author": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/#map=18/12.8693/74.8642",
+    "date_looked": "2026-12-29",
+    "licence": "ODbL 1.0"
+   }
+  ]
+ },
+ "features": [
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.86369,12.8688188],[74.8635941,12.8687863],[74.8634972,12.8687574],[74.8633983,12.8687349],[74.8632991,12.8687181],[74.8631979,12.8687258],[74.863098,12.86874],[74.8630004,12.8687672],[74.8629016,12.8687892],[74.8628015,12.8688053],[74.8627013,12.8688213],[74.8625999,12.8688207],[74.8624984,12.8688198],[74.8623999,12.8687979],[74.8623019,12.8687722],[74.8622065,12.8687383]]},"properties":{"layer":"roads","code_id":"pumpwelloldroad-1","name":"Kankanady Old Road","kind":"road","surface":"asphalt","width_left_m":2.9,"width_right_m":2.9,"line_heights_m":[-8.88,-8.67,-8.39,-8.1,-7.74,-7.27,-6.77,-6.29,-5.85,-5.44,-5.04,-4.63,-4.26,-3.95,-3.67,-3.46],"basis_line":"estimated","basis_width":"estimated","basis_heights":"estimated","draw":{},"seen":"yes","sources":["sv-1","sv-2","sv-3","sv-4","aerial","osm"],"note":"One surface without a line in the middle, earth and grass at its edges; it climbs all the way. Heights: altitudes in Street View (whole metres above sea) minus 41, a smooth line laid through them."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8633491,12.8685196],[74.863373,12.8685196],[74.8633657,12.8686497],[74.8633435,12.8686497],[74.8633491,12.8685196]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-2","aerial"],"note":"Lane of concrete between the old house and the wall"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8629427,12.8687528],[74.8629234,12.8687546],[74.8629639,12.8686009],[74.8629842,12.8685973],[74.8629427,12.8687528]]]},"properties":{"layer":"open-ground","kind":"courtyard","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-3","aerial"],"note":"Narrow way of concrete up the slope between banks of earth"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8624185,12.8688649],[74.8627502,12.8688685],[74.8627594,12.8689354],[74.8624185,12.86893],[74.8624185,12.8688649]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"cobble","basis_position":"estimated","seen":"yes","sources":["sv-4","aerial"],"note":"Grey blocks before the flats"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8622231,12.8688956],[74.861884,12.8687691],[74.8619209,12.8687094],[74.8622065,12.8687781],[74.8623263,12.8688197],[74.8623171,12.8689173],[74.8622231,12.8688956]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"concrete","basis_position":"estimated","seen":"yes","sources":["sv-4","aerial"],"note":"Concrete before the long shop building"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8635426,12.8687004],[74.86369,12.8687401],[74.8636716,12.8687817],[74.8635426,12.8687401],[74.8635426,12.8687004]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-1","aerial"],"note":"Earth before the shops"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8633306,12.8687582],[74.8635241,12.8688034],[74.8634836,12.8688305],[74.8633122,12.8688378],[74.8633306,12.8687582]]]},"properties":{"layer":"open-ground","kind":"forecourt","surface":"earth","basis_position":"estimated","seen":"yes","sources":["sv-2","aerial"],"note":"Earth and slabs before the white house"}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8636716,12.8687184],[74.8635426,12.8686823],[74.8635628,12.8686127],[74.8636918,12.8686488],[74.8636716,12.8687184]]]},"properties":{"layer":"buildings","code_id":"poauto","name":"Low cream shops, red boards","kind":"building","storeys":1,"ground_floor_height_m":4,"floor_height_m":3,"height_m":4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#d9c9a4","trim":"#a8987a","old":0.4,"model":true},"seen":"yes","sources":["sv-1","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8638006,12.8686235],[74.8637084,12.8686009],[74.8637259,12.8685304],[74.8638181,12.868553],[74.8638006,12.8686235]]]},"properties":{"layer":"buildings","code_id":"pohouse","name":"House in a garden behind trees, balconies to the road","kind":"building","storeys":2,"ground_floor_height_m":3.4,"floor_height_m":3.1,"height_m":6.5,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"balcony","roof":"flat","wall":"#cfc4a4","trim":"#a89c80","old":0.5},"seen":"yes","sources":["sv-1","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8634965,12.8686515],[74.8633675,12.8686317],[74.8633822,12.8685422],[74.8635112,12.868562],[74.8634965,12.8686515]]]},"properties":{"layer":"buildings","code_id":"popink","name":"Old house of three floors, pale red, a dark shop below","kind":"building","storeys":3,"ground_floor_height_m":3.4,"floor_height_m":3.1,"height_m":9.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#c9a59a","trim":"#a88a80","old":0.4,"model":true},"seen":"yes","sources":["sv-2","sv-1","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8632569,12.8686054],[74.8631408,12.8686235],[74.8631252,12.868525],[74.8632413,12.8685069],[74.8632569,12.8686054]]]},"properties":{"layer":"buildings","code_id":"pored","name":"House with a roof of tiles, red below and pale green above","kind":"building","storeys":1,"ground_floor_height_m":3.8,"floor_height_m":3,"height_m":3.8,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#c3c4a4","trim":"#8a3a30","old":0.4,"model":true},"seen":"yes","sources":["sv-2","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8630966,12.8686425],[74.8630026,12.8686606],[74.8629906,12.8685982],[74.8630846,12.8685801],[74.8630966,12.8686425]]]},"properties":{"layer":"buildings","code_id":"potile2","name":"House with a roof of tiles in the slope","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"punched","roof":"tile","wall":"#c9b88c","trim":"#7a5a40","old":0.6},"seen":"yes","sources":["sv-3","sv-2","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.86294,12.8686552],[74.8628368,12.8686642],[74.8628294,12.8685828],[74.8629326,12.8685738],[74.86294,12.8686552]]]},"properties":{"layer":"buildings","code_id":"poyellow","name":"Yellow house with a roof of tiles up the slope, blue doors","kind":"building","storeys":1,"ground_floor_height_m":3.4,"floor_height_m":3,"height_m":3.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"punched","roof":"tile","wall":"#cfa95a","trim":"#2f5fa0","old":0.5},"seen":"yes","sources":["sv-3","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8624608,12.8687239],[74.862248,12.8686515],[74.862271,12.8685874],[74.8624839,12.8686597],[74.8624608,12.8687239]]]},"properties":{"layer":"buildings","code_id":"porow","name":"Long low house in violet with a roof of tiles","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#7a3a78","trim":"#d678a8","old":0.4,"model":true},"seen":"yes","sources":["sv-4","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8635481,12.8689047],[74.8636808,12.8689734],[74.8636504,12.8690294],[74.8635177,12.8689607],[74.8635481,12.8689047]]]},"properties":{"layer":"buildings","code_id":"potoilet","name":"Public washrooms, a long low building in pink","kind":"building","storeys":1,"ground_floor_height_m":3.4,"floor_height_m":3,"height_m":3.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#e0b6b6","trim":"#5a4038","old":0.4,"model":true},"seen":"yes","sources":["sv-1","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8633168,12.8688305],[74.8634781,12.8688233],[74.8634633,12.868948],[74.8633076,12.8689535],[74.8633168,12.8688305]]]},"properties":{"layer":"buildings","code_id":"pocorner","name":"White house of five floors with a rounded bay of glass, shops below","kind":"building","storeys":5,"ground_floor_height_m":4,"floor_height_m":3.2,"height_m":16.8,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#e2e4e4","trim":"#b9bdc0","old":0.4,"model":true},"seen":"yes","sources":["sv-1","sv-2","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8629897,12.8688938],[74.8631187,12.8688595],[74.8631381,12.8689291],[74.8630091,12.8689634],[74.8629897,12.8688938]]]},"properties":{"layer":"buildings","code_id":"poold","name":"Old low house, red and white, tiles and sheets on its roof","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"punched","roof":"tile","wall":"#ddd2c4","trim":"#8a3a34","old":0.8},"seen":"yes","sources":["sv-3","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8624185,12.8689354],[74.8627594,12.8689408],[74.8627566,12.8691216],[74.8624157,12.8691162],[74.8624185,12.8689354]]]},"properties":{"layer":"buildings","code_id":"poflats","name":"Flats in white and brown under one large grey bow, shops below","kind":"building","storeys":5,"ground_floor_height_m":4,"floor_height_m":3.2,"height_m":16.8,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#dcd8cc","trim":"#5f6368","old":0.4,"model":true},"seen":"yes","sources":["sv-4","sv-3","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.861884,12.8687781],[74.8622231,12.8689047],[74.8623134,12.8689245],[74.8622931,12.8690384],[74.8621881,12.8690186],[74.861838,12.8688848],[74.861884,12.8687781]]]},"properties":{"layer":"buildings","code_id":"polong","name":"Long shop building with bands of glass, tan panels at its near end","kind":"building","storeys":4,"ground_floor_height_m":4,"floor_height_m":3.4,"height_m":14.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","draw":{"style":"blank","roof":"flat","wall":"#c2a285","trim":"#e0ddd4","old":0.4,"model":true},"seen":"yes","sources":["sv-4","aerial"],"note":"Outline from the aerial picture and bearings in Street View, floors counted."}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8636439,12.8687239]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"],"note":"Pole that leans over the road"}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8633601,12.8686606]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8632754,12.8688124]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Pole of a transformer, one of two"}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8632993,12.8688188]},"properties":{"layer":"poles","kind":"line-pole","material":"steel","height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Pole of a transformer, one of two"}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.862986,12.868845]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8626451,12.8688812]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8623687,12.8688504]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8637121,12.8690113]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.2,"height_m":12,"crown_radius_m":5.3,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8637821,12.8686552]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.7,"height_m":7,"crown_radius_m":3.1,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8637361,12.8686506]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.2,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8638374,12.8686732]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8636624,12.8686009]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.3,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8635057,12.8685196]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.2,"height_m":12,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-1"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8631961,12.8687998]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.3,"height_m":13,"crown_radius_m":5.7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8632293,12.8688576]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"crown_radius_m":4.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8631279,12.8688052]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"crown_radius_m":4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8633168,12.8685648]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"crown_radius_m":4.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8633399,12.8684924]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.4,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8631372,12.8684653]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.3,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8630819,12.8684834]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"crown_radius_m":4.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8627686,12.8687004]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.3,"height_m":13,"crown_radius_m":6.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8626764,12.8686732]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.4,"height_m":14,"crown_radius_m":7.3,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8628054,12.8685738]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"crown_radius_m":4.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8629713,12.8685196]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"crown_radius_m":4.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.863045,12.8684292]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.3,"height_m":13,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8629344,12.8689119]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.4,"height_m":14,"crown_radius_m":6.2,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8629105,12.8689354]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.5,"height_m":15,"crown_radius_m":6.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8628847,12.8689173]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.4,"height_m":14,"crown_radius_m":6.2,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8629437,12.8689625]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.4,"height_m":14,"crown_radius_m":6.2,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8630266,12.8689896]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"crown_radius_m":4.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8631372,12.8689535]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.4,"height_m":14,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-3"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8625659,12.8686461]},"properties":{"layer":"trees","kind":"fine","drawn_size":0.9,"height_m":9,"crown_radius_m":3.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"],"note":"Crown thin, red flowers on it"}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8625106,12.868619]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"crown_radius_m":4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8624185,12.8685919]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"crown_radius_m":4.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8622895,12.8685738]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"crown_radius_m":4.8,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8621789,12.8686009]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"crown_radius_m":4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.862612,12.86861]},"properties":{"layer":"trees","kind":"rain","drawn_size":1.4,"height_m":14,"crown_radius_m":7.3,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8623411,12.8688215]},"properties":{"layer":"trees","kind":"palm","drawn_size":0.7,"height_m":7,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-4"]}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8633362,12.8686407],[74.8632698,12.8686533]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.4,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Wall of blocks along the lane and the road"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8633454,12.8685196],[74.8633362,12.8686407]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.4,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Wall of blocks along the lane"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8632569,12.8686588],[74.8631961,12.8686732]]},"properties":{"layer":"walls","kind":"gate","height_m":1.7,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"leaf":"bars","pillars_m":2},"seen":"yes","sources":["sv-2"],"note":"Gate of bars with half rounds between thick pillars"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8631887,12.868675],[74.8630727,12.8687058]]},"properties":{"layer":"walls","kind":"wall","height_m":1.4,"thickness_m":0.4,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Wall of blocks along the garden"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8631537,12.8687781],[74.8630782,12.8687998]]},"properties":{"layer":"walls","kind":"wall","height_m":0.9,"thickness_m":0.3,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-2"],"note":"Low wall with a gap between two white pillars"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8626304,12.86876],[74.862529,12.8687546]]},"properties":{"layer":"walls","kind":"wall","height_m":2.1,"thickness_m":0.05,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#74413a"},"seen":"yes","sources":["sv-4"],"note":"Red sheets, corrugated, as a fence along a garden"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8625272,12.8687546],[74.8624461,12.8687437]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.2,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d678a8"},"seen":"yes","sources":["sv-4"],"note":"Pink wall with pillars on a base of dark stone, a drain before it"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8624443,12.8687437],[74.8624129,12.8687383]]},"properties":{"layer":"walls","kind":"gate","height_m":1.6,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"leaf":"bars","pillars_m":1.8},"seen":"yes","sources":["sv-4"],"note":"Gate of light bars between pink pillars, a slab over the drain before it"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8624111,12.8687383],[74.8623687,12.8687311]]},"properties":{"layer":"walls","kind":"wall","height_m":1.6,"thickness_m":0.2,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d678a8"},"seen":"yes","sources":["sv-4"],"note":"Pink wall on a base of dark stone"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8638273,12.8687437],[74.863796,12.8687302]]},"properties":{"layer":"walls","kind":"gate","height_m":1.4,"material":"steel","basis_position":"estimated","basis_height":"estimated","draw":{"leaf":"bars","pillars_m":1.6},"seen":"yes","sources":["sv-1"],"note":"Low gate of flat bars between two posts"}},
+  {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8623392,12.8687202],[74.862225,12.8686787]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.2,"material":"plaster","basis_position":"estimated","basis_height":"estimated","draw":{"color":"#d8cba8"},"seen":"yes","sources":["sv-4"],"note":"Low cream wall before the long house"}}
+ ]
+}
