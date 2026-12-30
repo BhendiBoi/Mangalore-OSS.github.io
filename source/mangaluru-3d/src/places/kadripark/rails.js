@@ -2,8 +2,10 @@
 // By hand from two videos filmed on the train and at its station (links in place.json), looked at 2026-12-30. Sizes by eye: ESTIMATED.
 import * as THREE from 'three';
 import { groundHeight } from '../../terrain.js';
-import { rr, pick, setSeed } from '../../surfaces.js';
-import { at, back, inside, U } from './plan.js';
+import { bush } from '../../route/shape.js';
+import { rr, pick, rnd, setSeed } from '../../surfaces.js';
+import { at, back, inside, offRing, COURT, CROSS, U } from './plan.js';
+import { CROWNS, onWay } from './draw.js';
 import { blocks } from './blocks.js';
 import { beside } from './grounds.js';
 import { on, land, onTrack, ROUND, RAIL, GAUGE, TUNNEL, STATION, WOOD, OPEN, POND } from './track.js';
@@ -71,8 +73,11 @@ export function tunnel(k) {
   }
 }
 
-/** The wood along the track. Its crowns close over it, so no trunk can be told from the next one from the air: the wood is real, each single tree is not, and none is in the data. Thin straight trunks, light leaves, as from the coach. */
+/** The wood along the track. Its crowns close over it, so no trunk can be told from the next one from the air: the wood is real, each single tree is not, and none is in the data. Between the ring and the outer path it only fills the gaps between the recorded crowns: from the air the cover is closed there too. Thin straight trunks, light leaves, as from the coach. */
+const shady = (u, v) => inside(WOOD, u, v) && offRing(u, v) > 3.4 && !onWay(u, v, 2) && !inside(COURT, u, v) && !(Math.abs(u) < 25 && v < 25) && !inside(CROSS, u, v) && !(v < 13 && u > 0 && u < 50); // not on the ring and the lawns inside it, the way in and its beds, the station
 function wood(P) {
-  setSeed(8843); for (let u = -172; u < 166; u += 8.4) for (let v = 4; v < 168; v += 8.4) { const a = u + rr(-3, 3), b = v + rr(-3, 3); if (Math.abs(a) < 63 || !inside(WOOD, a, b) || Object.values(OPEN).some((p) => inside(p, a, b)) || onTrack(a, b, 2.7) || beside(a, b).d < 1.6) continue; const [e, n] = at(a, b); const z = rr(0.85, 1.25), x = rr(-0.8, 0.8), y = rr(-0.8, 0.8);
-    P.tree(e, n, { r: rr(0.11, 0.17) * z, fork: rr(2.6, 4.4) * z, leaf: pick(['fine', 'broad', 'fine']), size: 2, density: 1.5, twigs: 1, tone: rr(0.95, 1.25), bark: pick(['#a5947f', '#95846f', '#b0a08b']), lean: [x, y], crown: [[x, 7.6 * z, y, 3.7 * z, 2.3 * z], [x + rr(1.4, 2.4), 6.4 * z, y - 1, 2.7 * z, 1.6 * z], [x - rr(1.4, 2.4), 6.7 * z, y + 1, 2.7 * z, 1.6 * z]] }); }
+  setSeed(8843); for (let u = -172; u < 166; u += 7.6) for (let v = 4; v < 168; v += 7.6) { const a = u + rr(-3, 3), b = v + rr(-3, 3); if (!shady(a, b) || Object.values(OPEN).some((p) => inside(p, a, b)) || onTrack(a, b, 2.7) || beside(a, b).d < 1.6 || CROWNS.some(([x, y]) => Math.hypot(x - a, y - b) < 5.2)) continue; const [e, n] = at(a, b); const z = rr(0.85, 1.25), x = rr(-0.8, 0.8), y = rr(-0.8, 0.8);
+    P.tree(e, n, { r: rr(0.11, 0.17) * z, fork: rr(2.6, 4.4) * z, leaf: pick(['fine', 'broad', 'fine']), size: 2.5, density: 1.6, twigs: 1, tone: rr(0.95, 1.25), bark: pick(['#a5947f', '#95846f', '#b0a08b']), lean: [x, y], crown: [[x, 7.6 * z, y, 4.2 * z, 2.6 * z], [x + rr(1.4, 2.4), 6.4 * z, y - 1, 3.2 * z, 1.9 * z], [x - rr(1.4, 2.4), 6.7 * z, y + 1, 3.2 * z, 1.9 * z]] }); }
+  // low green under the trees, in loose groups, as behind the trunks from the coach
+  setSeed(8844); for (let u = -172; u < 166; u += 4.2) for (let v = 4; v < 168; v += 4.2) { const a = u + rr(-1.9, 1.9), b = v + rr(-1.9, 1.9), r = rr(0.6, 1.3); if (rnd() < 0.36 || !shady(a, b) || Object.values(OPEN).some((p) => inside(p, a, b)) || onTrack(a, b, 1.7 + r) || beside(a, b).d < r + 0.4) continue; const [e, n] = at(a, b); bush(P, e, groundHeight(e, n), n, r, { h: r * rr(0.8, 1.4), kind: pick(['broad', 'fine', 'broad']), N: 11, size: 0.85, tone: rr(0.7, 1.1) }); }
 }
