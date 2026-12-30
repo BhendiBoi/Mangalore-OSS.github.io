@@ -1,0 +1,18 @@
+{
+  "id": "by-gothu007",
+  "github": "gothu007",
+  "did": "Pumpwell flyover and three roads from Pumpwell Circle",
+  "areas": [
+    "pumpwell",
+    "pumpwellbypass",
+    "pumpwelloldroad",
+    "pumpwelleast"
+  ],
+  "made_with": [
+    {
+      "model": "Claude Opus 5.6",
+      "effort": "high"
+    }
+  ],
+  "since": "2026-12"
+}

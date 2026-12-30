@@ -19,9 +19,9 @@
    "what": "Centre lines of roads, lanes and drives, with width, surface and height",
    "idPrefix": "mlr-road-",
    "geometry": "LineString",
-   "count": 903,
-   "lines": 904,
-   "hash": "02aaa054b7d925ce"
+   "count": 927,
+   "lines": 928,
+   "hash": "7257da7ce0988dab"
   },
   {
    "name": "road-widths",
@@ -39,9 +39,9 @@
    "what": "Stretches of footpath, as the middle line of the walk",
    "idPrefix": "mlr-footpath-",
    "geometry": "LineString",
-   "count": 441,
-   "lines": 461,
-   "hash": "74d4252e5f4f2e54"
+   "count": 450,
+   "lines": 470,
+   "hash": "26c490388cd1554e"
   },
   {
    "name": "crossings-and-dividers",
@@ -49,9 +49,9 @@
    "what": "Zebra crossings, road dividers and the island of the circle",
    "idPrefix": "mlr-crossing-",
    "geometry": "LineString",
-   "count": 346,
-   "lines": 358,
-   "hash": "611baf46e235b552"
+   "count": 350,
+   "lines": 362,
+   "hash": "2d44b3f03f3b68ee"
   },
   {
    "name": "road-damage",
@@ -59,9 +59,9 @@
    "what": "Potholes, broken road, broken footpaths and open drains, each with the date it was seen or reported",
    "idPrefix": "mlr-damage-",
    "geometry": "Point|LineString",
-   "count": 995,
-   "lines": 995,
-   "hash": "2ddf9cf28a320eec"
+   "count": 1046,
+   "lines": 1046,
+   "hash": "d2aca9a13d340099"
   },
   {
    "name": "road-humps",
@@ -79,9 +79,9 @@
    "what": "Parking places, overhead wires, widths of the walk, advertising, road markings, ages of buildings, drains and lids, street furniture, help for walking and ground, each with the date it was seen",
    "idPrefix": "mlr-thing-",
    "geometry": "Point|LineString",
-   "count": 6432,
-   "lines": 6432,
-   "hash": "e4adb8e675e36604"
+   "count": 6646,
+   "lines": 6646,
+   "hash": "e9ac4fde82c72323"
   },
   {
    "name": "street-lights",
@@ -89,9 +89,9 @@
    "what": "Street lights and other lamps on poles; one line is one pole",
    "idPrefix": "mlr-light-",
    "geometry": "Point",
-   "count": 1330,
-   "lines": 1361,
-   "hash": "d82680424c9735a4"
+   "count": 1385,
+   "lines": 1416,
+   "hash": "844c86c195cc7d91"
   },
   {
    "name": "poles",
@@ -99,9 +99,9 @@
    "what": "Power and cable poles, transformers, traffic signals",
    "idPrefix": "mlr-pole-",
    "geometry": "Point",
-   "count": 1676,
-   "lines": 1699,
-   "hash": "de48787efac86636"
+   "count": 1744,
+   "lines": 1767,
+   "hash": "6bb5bac7d93c1713"
   },
   {
    "name": "buildings",
@@ -109,9 +109,9 @@
    "what": "Outlines of the buildings that were modelled one by one",
    "idPrefix": "mlr-building-",
    "geometry": "Polygon",
-   "count": 2757,
-   "lines": 2783,
-   "hash": "3ed1a3c5cd194bca"
+   "count": 2850,
+   "lines": 2876,
+   "hash": "2ff8623af6bebd96"
   },
   {
    "name": "trees",
@@ -119,9 +119,9 @@
    "what": "Trees that were placed one by one",
    "idPrefix": "mlr-tree-",
    "geometry": "Point",
-   "count": 8648,
-   "lines": 12746,
-   "hash": "4b4e24eb00d7b5cc"
+   "count": 8937,
+   "lines": 13036,
+   "hash": "0fd12d0d1c728f8b"
   },
   {
    "name": "woods",
@@ -139,9 +139,9 @@
    "what": "Courtyards, playgrounds, forecourts and stages, as outlines",
    "idPrefix": "mlr-ground-",
    "geometry": "Polygon",
-   "count": 949,
-   "lines": 952,
-   "hash": "f3426ca272842aff"
+   "count": 987,
+   "lines": 990,
+   "hash": "7ec2f1734f6174e0"
   },
   {
    "name": "monuments",
@@ -189,9 +189,9 @@
    "what": "Walls, fences, rails and gates",
    "idPrefix": "mlr-wall-",
    "geometry": "LineString",
-   "count": 1985,
-   "lines": 2025,
-   "hash": "d9b7d5f6e228613e"
+   "count": 2019,
+   "lines": 2059,
+   "hash": "481f9161af496c65"
   },
   {
    "name": "signs-and-hoardings",
@@ -201,7 +201,7 @@
    "geometry": "Point|LineString",
    "count": 194,
    "lines": 225,
-   "hash": "ddba77259c2ee433"
+   "hash": "49867e74df5b52a1"
   },
   {
    "name": "parking",
@@ -211,7 +211,7 @@
    "geometry": "LineString",
    "count": 28,
    "lines": 29,
-   "hash": "fca969d4d95af574"
+   "hash": "b1187d23e075acd1"
   },
   {
    "name": "stops-and-stands",
@@ -219,9 +219,9 @@
    "what": "Bus stops and shelters, autorickshaw stands, police kiosks",
    "idPrefix": "mlr-stop-",
    "geometry": "Point",
-   "count": 10,
-   "lines": 10,
-   "hash": "dbfefa45d8bbfbb2"
+   "count": 11,
+   "lines": 11,
+   "hash": "9e0aeedcf0cd3137"
   }
  ],
  "other_files": {

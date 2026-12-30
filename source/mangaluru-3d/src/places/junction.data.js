@@ -25,7 +25,7 @@ export default {
   roads: [
     // Court Road carries on in court.data.js, KRR Road in bunts.data.js; the pieces meet end to end.
     { id: 'court-1', name: 'Court Road', pts: court, left: -EDGE.kerbL, right: EDGE.kerbR, surface: 'concrete', foot: {}, basis: { line: 'measured', width: 'measured', height: 'measured' } },
-    { id: 'krr-1', name: 'KRR Road', pts: KRR.filter(([e]) => e < 90).map(([e, n]) => [e, n, krrFall(e)]), left: 6.6, right: 7.4, surface: 'worn', foot: {}, basis: { line: 'measured', width: 'measured', height: 'measured' } },
+    { id: 'krr-1', name: 'KRR Road', pts: KRR.filter(([e]) => e < 90).map(([e, n]) => [e, n, krrFall(e)]), left: 6.6, right: 7.4, kerbLeft: [[6, 6.6], [13, 5.3], [19, 4.75], [33, 4.7], [59, 4.2], [88, 4.9], [104, 6.6]] /* the kerb on the north steps in opposite the ITI: read from the lamps and the forecourts there (court.krrnorth.data.js), good to about 0.3 m; found by manasshettyn */, surface: 'worn', foot: {}, basis: { line: 'measured', width: 'measured', height: 'measured' } },
   ],
   lamps: [...LAMPS.map((l) => ({ ...l, basis: 'seen', drawn: true })), // drawn by src/street.js
     { e: 81.5, n: 10.4, H: 6.8, arm: 175, basis: 'measured' }, { e: 67.9, n: -5.6, H: 5.3, arm: 5, basis: 'measured' }],
@@ -42,6 +42,9 @@ export default {
     { p: [[84.2, -4.9], [89.8, -4.7], [89.4, -7.6], [84.2, -7.8]], surface: 'concrete' },
   ],
   marks: [
+    // two joints half a metre apart along the middle of the road (films of 2026), and the bare ground under the trees that reaches over the edge of the road (May 2025)
+    ...[7.1, 7.6].map((d) => ({ k: 'joint', pts: [[-137, 5.7 - d], [-126, 4.9 - d], [-114, 3 - d], [-104, 3 - d], [-90, 2.9 - d], [-76, 4.2 - d], [-60, 4.7 - d]] })),
+    { k: 'silt', pts: [[-71, 5.6], [-62, 5.2], [-52, 5.4]], w: 1, c: '128,92,68' }, { k: 'silt', pts: [[-68, 6.4], [-60, 6.4], [-50, 6.6]], w: 1, c: '128,92,68' },
     { k: 'silt', pts: [[-9, 6.6], [-4, 7], [2, 6.6], [10, 7], [18, 7.3], [24, 7.4]], w: 0.8, c: '112,92,74' }, { k: 'silt', pts: [[-6, 8.6], [-1.6, 7.4], [4, 7.1]], w: 0.9, c: '96,78,62' }, { k: 'silt', pts: [[11, 9.2], [17, 9], [23, 9]], w: 0.7, c: '104,86,70' }, { k: 'silt', pts: [[16.4, -9.8], [9, -13.8], [6, -15.6]], w: 0.5, c: '86,70,56' },
     // seams and cross joints of KRR Road, read off by sight lines (seams of the dark coarse strip, pale filled joints, single cross joints), west to east
     { k: 'joint', pts: [[-18, 1.7], [0, 2], [12, 2.4], [17, 2.5], [30, 3.1], [42, 3.7], [60, 4.1]] }, { k: 'joint', pts: [[8, -1.2], [20, -1.3], [42, -1.4], [44, -1.8], [52, -2.7], [57.6, -2.6]] }, { k: 'joint', pts: [[-15.6, -1.1], [-6.4, -1]] },
@@ -82,6 +85,7 @@ export default {
     // Along the left wall above the ITI, as they stood in May 2025 seen from (-110.5, -69.8): a car beside the camera, a white sedan, a white hatchback facing down, an auto, a dark car
     ...[['hatch', 128.4, 0, '#dfe1e0'], ['sedan', 135.6, 0, '#e8e9e7'], ['hatch', 144.2, 180, '#e4e5e3'], ['auto', 149.6, 0], ['suv', 155.2, 0, '#23262b']].map(([k, s, turn, color]) => { const [e, n, yaw] = courtPoint(s, EDGE.kerbL + (k === 'auto' ? 0.95 : 0.8)); return [k, e, n, yaw * 180 / Math.PI + turn, color ? { color } : {}]; }),
   ],
+  lids: [{ e: 25.9, n: 7.9, kind: 'plate', w: 0.7, l: 0.9 }, { e: 32.2, n: 8, kind: 'plate', w: 0.7, l: 0.9 }, { e: 38.2, n: 8.2, kind: 'plate', w: 0.7, l: 1.1 }, { e: 44.2, n: 8.2, kind: 'plate', w: 0.7, l: 1.1 }], // concrete covers in the tiled walk, north side, May 2025
   poles: [],
   views: {
     school: { label: 'Gate 6 and the primary school', e: 79.8, n: 3.3, heading: 166, pitch: 8 }, opposite: { label: 'Poster fence opposite Gate 6', e: 79.8, n: 3.3, heading: 346, pitch: 8 }, lane: { label: 'Lane beside the round towers', e: 59.4, n: 2.2, heading: 5, pitch: 8 },

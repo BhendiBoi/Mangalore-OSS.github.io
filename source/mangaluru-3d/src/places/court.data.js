@@ -1,6 +1,7 @@
 // Court Road from the first bend, over the top by the courts. The way down to KS Rao Road is in bishop.data.js.
 // Street View (May 2025), looked at 22 Dec 2026; links: src/data/sources.js, `court`. Heights from the reported camera altitudes (about 1 m).
 import { COURT_LENGTH, courtHeight } from '../site.js';
+import { PAVED_NORTH } from './court.krrnorth.data.js';
 // Slab joints, cracks and stains read off the pictures, metre by metre (north of the first junction's own ground they are drawn by src/ground.js)
 const J = (...pts) => ({ k: 'joint', pts, w: 0.022 }), MARKS = [
   J([-252.7, -70.6], [-254, -74.6], [-255.5, -78.8]), J([-256.8, -72.6], [-252.1, -75.6], [-243, -80.6], [-233, -86]), J([-254.4, -75.8], [-255, -81.8]), J([-259.5, -75.2], [-261.2, -81.8]), J([-254.9, -79.4], [-259.8, -75.7]), J([-268.7, -80.7], [-263, -74.7]), J([-269.5, -76.6], [-263.9, -75.4], [-259.8, -75.7]),
@@ -10,6 +11,7 @@ const J = (...pts) => ({ k: 'joint', pts, w: 0.022 }), MARKS = [
 ];
 const M = { line: 'measured', width: 'estimated', height: 'measured' };
 export default {
+  paves: Object.values(PAVED_NORTH),
   id: 'court', label: 'Court Road', source: 'court',
   roads: [
     { id: 'court-2', name: 'Court Road', pts: [[-157, -79.8, courtHeight(COURT_LENGTH)], [-173, -78, 15.7], [-190.1, -73.2, 17], [-199, -69.4, 17.6]], left: 5.9, right: 3.55, surface: 'concrete', foot: { l: { w: 1.35, mat: 'slab' }, r: { w: 1.6, mat: 'slab' } }, flatL: 2.4, flatR: 3, basis: M },
@@ -22,6 +24,9 @@ export default {
   ],
   lamps: [
     { e: -104, n: -11.6, H: 6.5, arm: 5, basis: 'measured' }, // KRR Road in front of the ITI (Street View cuPXbnNA, 215 degrees)
+    // KRR Road from Citi Plaza to the foot of Court Road, each sighted from two positions of May 2025 on 29 Dec 2026
+    { e: -144.6, n: -9, H: 5.8, arm: 7, basis: 'measured' }, { e: -140.4, n: 7.2, H: 6.5, arm: 188, basis: 'measured' }, { e: -116.5, n: 5.1, H: 5.6, arm: 186, basis: 'measured' }, { e: -90.8, n: 4.2, H: 6.4, arm: 186, basis: 'measured' },
+    { e: -61.9, n: 4.6, H: 5.9, arm: 186, basis: 'measured' }, { e: -45.6, n: -10.6, H: 5.5, arm: 6, basis: 'measured' }, { e: -40.7, n: 6.1, H: 5.5, arm: 186, basis: 'measured' }, { e: -46.8, n: 10.6, H: 5.7, arm: 186, basis: 'measured' },
     { e: -153.5, n: -73.4, H: 8.8, arm: 175, basis: 'seen' }, { e: -168.6, n: -85.6, H: 8.6, arm: 5, basis: 'seen' }, { e: -184.4, n: -83.2, H: 8.6, arm: 15, basis: 'seen' }, { e: -226, n: -52.4, H: 9, arm: 195, basis: 'seen' }, { e: -246.6, n: -54, H: 8.4, arm: 200, basis: 'seen' }, { e: -274, n: -69.4, H: 8.8, arm: 140, basis: 'seen' },
   ],
   buildings: [
@@ -29,7 +34,9 @@ export default {
     { id: 'iticanteen', name: 'ITI canteen', p: [[-96.4, -50.3], [-83, -44.3], [-87.8, -33.4], [-101, -39.4]], custom: true, fl: 0, gh: 3, basis: 'measured' },
     { id: 'itiblock', name: 'ITI classroom block', p: [[-147.8, -65.9], [-98.8, -49], [-102.8, -37.4], [-151.8, -54.3]], custom: true, fl: 1, gh: 3.9, fh: 3.3, basis: 'measured' },
     { id: 'itimain', name: 'St Aloysius ITI', p: [[-100.9, -20.7], [-142.8, -18.2], [-143.6, -31.7], [-101.7, -34.2]], custom: true, fl: 4, gh: 3.25, fh: 3.7, basis: 'measured' },
-    { id: 'whiteframe', name: 'White concrete frame across KRR Road', p: [[-132, 10.6], [-107, 22.4], [-87.5, 63], [-100, 69], [-136, 30]], custom: true, fl: 4, gh: 4, fh: 4, basis: 'seen' },
+    { id: 'whiteframe', name: 'Office block with brown cladding, KRR Road', p: [[-112.5, 12], [-98.6, 11.7], [-97, 20.5], [-95.4, 42.7], [-83.6, 42.5], [-83.4, 51.5], [-105.6, 53.4], [-107.6, 20.6], [-112.5, 20.6]], custom: true, fl: 5, gh: 3.4, fh: 3.1, basis: 'measured' },
+    { id: 'jewelhouse', name: 'Jeweller with chequered glass, KRR Road', p: [[-134.3, 15], [-116.2, 12.7], [-110.7, 56.3], [-128.8, 58.6]], custom: true, fl: 4, gh: 5.9, fh: 3.4, basis: 'measured' },
+    { id: 'tiledhouse', name: 'Low house with two tiled roofs, KRR Road', p: [[-90.4, 4.7], [-85.9, 4.6], [-74.8, 6], [-75.9, 14.9], [-87, 13.5], [-90.3, 9.8]], custom: true, fl: 0, gh: 2.6, basis: 'measured' },
     { id: 'courtsoffice', name: 'Site of the old District Court, taken down in autumn 2026', p: [[-224.2, -95.3], [-250, -84.4], [-255.6, -97.6], [-229.6, -108.6]], custom: true, fl: 0, gh: 3.5, basis: 'measured' },
     { id: 'courts', name: 'District and Sessions Court, new court complex', p: [[-137.6, -116], [-201.5, -109], [-208, -136.8], [-138.5, -152.3]], custom: true, fl: 6, gh: 3.85, fh: 3.85, basis: 'measured' }, // outline in full: OUTLINE in courts.block.js
   ],
@@ -45,7 +52,8 @@ export default {
   // Close growth on the banks: [road, side, from, to, nearest and furthest metres from the road edge, metres between trees]
   woods: [['court-2', 'L', 0, 43, 5.5, 26, 4.4], ['court-2', 'R', 0, 43, 3, 24, 4.6], ['court-3', 'L', 0, 38, 3.8, 12, 4.4], ['court-3', 'R', 0, 84, 8, 28, 5]],
   parked: [['court-2', 'L', 3, 42, 'cars'], ['court-3', 'L', 6, 12, 'cars'], ['court-3', 'L', 27, 35, 'cars']],
-  standing: [['suv', -262.9, -63.8, 247, { color: '#e4e4e1' }], ['scooter', -257.9, -81.1, 285, { color: '#d9dadb' }]],
+  lids: [{ e: -151.5, n: -3.5, kind: 'round', w: 0.7, l: 0.7 }, { e: -94.1, n: -8.5, kind: 'round', w: 0.7, l: 0.7 }], bollards: [{ e: -143.8, n: -9.2, h: 0.8, w: 0.14 }, { e: -144.3, n: -9.6, h: 0.8, w: 0.14 }],
+  standing: [['hatch', -128.2, 10.6, 172, { color: '#e4e4e2' }], ['tall', -121.9, 9.9, 352, { color: '#e9e9e7' }], ['hatch', -119.4, 9.4, 350, { color: '#25282c' }], ['bike', -132, 13.4, 200, { color: '#8a2a2a' }], ['scooter', -94.6, 7.6, 190, { color: '#2b2c30' }], ['scooter', -66.6, 3.2, 80, { color: '#2d2f33' }], ['suv', -262.9, -63.8, 247, { color: '#e4e4e1' }], ['scooter', -257.9, -81.1, 285, { color: '#d9dadb' }]],
   areas: [{ surface: 'concrete', p: [[-271, -84], [-275, -78], [-272.4, -70], [-265.8, -65], [-260.2, -61.6], [-253.6, -57.8], [-246, -56.6], [-238, -56], [-228, -55.4], [-214, -59.4], [-214, -62], [-238, -62], [-252, -70], [-247, -78], [-250, -82.6], [-257, -82.6], [-265.6, -82]] }],
   marks: MARKS,
   views: { courttop: { label: 'Top of Court Road', e: -258.9, n: -71.4, heading: 225 } },
