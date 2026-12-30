@@ -5,6 +5,9 @@ import { LEAN } from './lean.js';
 
 const unseen = () => typeof document === 'object' && (document.hidden || (!LEAN.on && !document.hasFocus()));
 
+/** A job that yields this waits for something outside (the graphics card, the network): nothing more is done in this frame. */
+export const WAIT = Symbol('wait');
+
 export class Background {
   constructor() { this.jobs = []; this.done = 0; this.slow = 0; this.worst = 0; }
   /** job: a generator. each(value) gets whatever it yields that is not null; end() runs when it is finished. Jobs run one after the other. */
@@ -15,9 +18,9 @@ export class Background {
   before(names, name, job, o) { this.add(name, job, o); const J = this.jobs, i = J.findIndex((q) => names.includes(q.name)); if (i >= 0) J.splice(i, 0, J.pop()); return this; }
   get busy() { return this.jobs.length > 0; }
   /** One pause to pause step of the first job. Returns false when nothing is left. */
-  step() { const J = this.jobs[0]; if (!J) return false; const outer = getSeed(); setSeed(J.seed); let r; try { r = J.job.next(); if (!r.done && r.value) J.each?.(r.value); } finally { J.seed = getSeed(); setSeed(outer); } if (r.done) { this.jobs.shift(); this.done += J.weight; J.end?.(); } return this.jobs.length > 0; }
+  step() { const J = this.jobs[0]; if (!J) return false; const outer = getSeed(); setSeed(J.seed); let r; try { r = J.job.next(); this.waits = !r.done && r.value === WAIT; if (!r.done && r.value && !this.waits) J.each?.(r.value); } finally { J.seed = getSeed(); setSeed(outer); } if (r.done) { this.jobs.shift(); this.done += J.weight; J.end?.(); } return this.jobs.length > 0; }
   /** Call once a frame. most: milliseconds a computer with slow pictures gives at most; less while somebody drives, or slow pictures bring more work and stay slow. dt: how long the last frame took, in seconds. A machine that is already struggling gets less extra work, but never none. calm: milliseconds, when nobody is moving yet (a question is open, the countdown runs) and more can be done. A tab nobody is looking at gets few frames, so it does more in each: that is asked of the browser, never guessed from slow frames, or a slow phone does half a second of work in every frame, which keeps the frames slow. A phone gives a third of its time: it has to stay ahead of whoever drives. A computer with slow frames gives a fifth, never a fixed few milliseconds: with those the houses round about took minutes to come (reported 28 December 2026, NH 66 at Surathkal). */
-  tick(dt, calm = 0, most = 40) { if (!this.jobs.length) return; const ms = calm || (dt > 0.2 && unseen() ? (dt > 0.5 ? 500 : 90) : dt > 0.05 ? (LEAN.on ? Math.min(45, dt * 350) : Math.min(most, dt * 220)) : dt > 0.03 ? 9 : 12), t = performance.now(); let q = t; do { const a = q; this.step(); q = performance.now(); if (q - a > this.worst) { this.worst = q - a; } } while (this.jobs.length && q - t < ms); }
+  tick(dt, calm = 0, most = 40) { if (!this.jobs.length) return; const ms = calm || (dt > 0.2 && unseen() ? (dt > 0.5 ? 500 : 90) : dt > 0.05 ? (LEAN.on ? Math.min(45, dt * 350) : Math.min(most, dt * 220)) : dt > 0.03 ? 9 : 12), t = performance.now(); let q = t; do { const a = q; this.step(); q = performance.now(); if (q - a > this.worst) { this.worst = q - a; } } while (this.jobs.length && !this.waits && q - t < ms); }
   /** Everything that is left, now. For the start, up to a point: until() says when to stop. pause() may draw the loading picture. */
   async run(until = () => false, pause = null, full = null) { let t = performance.now(); while (this.jobs.length && !until()) { this.step(); if (pause && (full ? full() : performance.now() - t > 40)) { await pause(); t = performance.now(); } } }
 }

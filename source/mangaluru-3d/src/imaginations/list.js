@@ -8,6 +8,7 @@ export const GROUPS = [['move', 'Getting around'], ['street', 'Streets'], ['natu
 export const IMAGINATIONS = [
   { id: 'tram', name: 'Tram', group: 'move', size: 'big', parts: [['one', 'One line'], ['two', 'Two lines'], ['reserved', 'Own lane'], ['long', 'State Bank to KSRTC', true]], get: (v) => (v.tram === 'none' ? null : v.tram), set: (p) => ({ tram: p || 'none' }) },
   { id: 'metro', name: 'Metro', group: 'move', size: 'tall', far: true, parts: [['up', 'On pillars'], ['down', 'Under the street']], get: (v) => (!v.metro || v.metro === 'none' ? null : v.metro), set: (p) => ({ metro: p || 'none' }), eyes: true },
+  { id: 'water', name: 'Water metro', group: 'move', size: 'big', get: (v) => (v.water ? 'on' : null), set: (p) => ({ water: !!p }) }, // opens a small world of its own: src/imaginations/water
   { id: 'cycle', name: 'Cycle lanes', group: 'street', get: (v) => (v.cycle ? 'on' : null), set: (p) => ({ cycle: !!p }) },
   { id: 'foot', name: 'Wider footpaths', group: 'street', get: (v) => (v.foot ? 'on' : null), set: (p) => ({ foot: !!p }) },
   // Ideas nobody has built yet: drawn in outline only, and a press switches nothing on. When one is there, take `soon` and `idea` away and give it get and set.

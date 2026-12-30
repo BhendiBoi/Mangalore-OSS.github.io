@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { place, AIR, clock } from './reveal.js';
 import { canvas, getSeed, setSeed } from './textures.js';
-import { LEAN } from './lean.js';
+import { LEAN, forScene } from './lean.js';
 import { roads } from './route/roads.js';
 import { layout, land, grain, inland, dice, STREETS, STEP, WATER, NEW } from './data/town.far.js';
 
@@ -134,6 +134,6 @@ export async function raise(far, ring, cam, outlines, ms = 5) {
   const mat = wallMaterial(); await breathe(); let tris = 0; for (const [k, L] of squares) { const M = new Mesh4(); for (const [i, h] of L.entries()) { house(M, h, off(h.e, h.n) < NEAR); if (i % 20 === 0) await breathe(); } const { g, ends } = M.build(), m = place(new THREE.Mesh(g, mat), 'far', { cast: false, receive: false }), B = g.boundingBox; tris += ends[2] / 3; m.name = 'fartown-' + k; m.matrixAutoUpdate = false;
     m.onBeforeRender = (_, __, c) => { const e = c.matrixWorld.elements, d = Math.hypot(Math.max(0, B.min.x - e[12], e[12] - B.max.x), Math.max(0, B.min.z - e[14], e[14] - B.max.z)); g.setDrawRange(0, ends[d < NEAR ? 2 : d < MID ? 1 : 0]); }; G.add(m); await breathe(); }
   G.add(treeMesh(trees.filter((t) => off(t.e, t.n) < SEEN))); await breathe(); G.add(await landMesh(seen, breathe)); G.userData = { count, houses: houses.length, drawn: seen.length, trees: trees.length, triangles: Math.round(tris), IN };
-  const s = getSeed(); await LEAN.gl?.compileAsync(G, cam, far.parent).catch(() => {}); setSeed(s); clearTrees(far, T); ringGoesAlong(ring); far.parent.add(G); G.userData.ms = Math.round(performance.now() - t0);
+  const s = getSeed(); if (LEAN.gl) await forScene(LEAN.gl, () => LEAN.gl.compileAsync(G, cam, far.parent)).catch(() => {}); setSeed(s); clearTrees(far, T); ringGoesAlong(ring); far.parent.add(G); G.userData.ms = Math.round(performance.now() - t0);
   const from = clock.uTime.value, up = () => { IN.value = Math.min(1, Math.max(0.02, (clock.uTime.value - from) / 2.5)); if (IN.value < 1) requestAnimationFrame(up); }; up();
 }

@@ -76,6 +76,25 @@ At the level full a tree given `blades: true` (in `P.plant`, or on the tree's re
 
 Cost: 30 to 140 triangles a bunch, 70,000 to 350,000 a tree. Only trees whose crown is within 24 m of the viewer are drawn so; further off, and in every shadow, the cards of the same tree take their place (`byDistance` in `src/flora/tree.js`). Not for every tree of a district.
 
+## Undergrowth, low shrubs and grasses
+
+`src/flora/under.js` draws small plants with leaves of real shape: every blade bends along its rib and is folded a little. `underBed(level)` collects them (`add(kind, x, y, z, size)`) and draws them in squares, finer ones near the viewer; phones get painted cards of the same plants (`pressed(renderer)`). `src/flora/ashoka.js` and `src/flora/rhizophora.js` make one tree each.
+
+First used in an **imagined** place, the garden of the water metro at Sultan Battery. They are in no list of real plants and in no record. Shapes and sizes follow botanical descriptions; **no picture was compared yet**, so compare before using one in a real street.
+
+| Kind in the code | Plant |
+| --- | --- |
+| ear | elephant ear, *Colocasia esculenta* |
+| nest, fern, treefern | bird's-nest fern *Asplenium nidus*, sword fern *Nephrolepis cordifolia*, giant tree fern *Alsophila gigantea* |
+| ginger, lily | crepe ginger *Hellenia speciosa*, beach spider lily *Hymenocallis littoralis* |
+| cover | spike moss, *Selaginella*, species left open |
+| veil | curtain creeper, *Tarlmounia elliptica* |
+| ixora, nandi, nithya, barleria | *Ixora coccinea*, *Tabernaemontana divaricata*, *Catharanthus roseus*, *Barleria prionitis* |
+| goatfoot, turf | goat's foot creeper, *Ipomoea pes-caprae*; Bermuda grass, *Cynodon dactylon* |
+| lemongrass, vetiver, reed | *Cymbopogon citratus*, *Chrysopogon zizanioides*, halfa grass *Desmostachya bipinnata* |
+| `ashoka()` | sita ashoka, *Saraca asoca* |
+| `mangrove()` | red mangrove, *Rhizophora mucronata* |
+
 ## Costs
 
 - A coconut palm near the viewer has about 4,000 triangles, an areca about 2,500. Far away the light version takes over.

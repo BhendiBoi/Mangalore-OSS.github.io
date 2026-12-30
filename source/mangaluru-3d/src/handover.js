@@ -12,8 +12,9 @@ function shown(scene, x, z) {
 const sort = (m, s) => `${s.uuid}|${m.isInstancedMesh ? 1 : 0}${m.instanceColor ? 1 : 0}${m.isSkinnedMesh ? 1 : 0}${m.receiveShadow ? 1 : 0}|${Object.keys(m.geometry?.attributes || {}).join()}`;
 
 /** Programs, shapes and pictures go to the graphics card, a few at a time. target: what the street is drawn into, because a program is made for one kind of target. */
-export async function warm({ B, renderer, scene, camera, target, passes = [], known = new WeakSet() }) {
-  const all = shown(scene, camera.position.x, camera.position.z).filter((m) => !known.has(m)), lights = []; scene.traverseVisible((o) => { if (o.isLight) lights.push(o); });
+export async function warm({ B, renderer, scene, camera, target, passes = [], known = new WeakSet(), curtain = false /* a loading picture hides everything: large portions, no waiting for the card */, extra = () => [] /* things that are hidden now and seen soon: the outside of the vehicle one sits in, drivers, people */ }) {
+  const all = shown(scene, camera.position.x, camera.position.z); for (const r of extra()) if (r) { r.updateWorldMatrix(true, true); r.traverse((m) => { if (m.isMesh && m.material && m.geometry) all.push(m); }); }
+  for (let i = all.length, been = new Set(); i--;) if (known.has(all[i]) || been.has(all[i])) all.splice(i, 1); else been.add(all[i]); const lights = []; scene.traverseVisible((o) => { if (o.isLight) lights.push(o); });
   const before = () => { const t = renderer.getRenderTarget(), a = renderer.shadowMap.autoUpdate, c = renderer.autoClear; return () => { renderer.setRenderTarget(t); renderer.shadowMap.autoUpdate = a; renderer.autoClear = c; }; };
   const kinds = new Map(); for (const m of all) for (const s of [m.material].flat()) if (s && !kinds.has(sort(m, s))) kinds.set(sort(m, s), m);
   const L = [...kinds.values()]; let i = 0, longest = 0;
@@ -26,13 +27,13 @@ export async function warm({ B, renderer, scene, camera, target, passes = [], kn
   for (const end = performance.now() + 20000; performance.now() < end && !renderer.info.programs.every((p) => p.isReady());) await B.turn();
   // a tiny picture of the same kind, into which a few things at a time are drawn: that brings their corners and pictures over
   const small = new THREE.WebGLRenderTarget(16, 16, { type: target.texture.type, samples: target.samples, depthTexture: new THREE.DepthTexture(16, 16, target.depthTexture?.type) }), gl = renderer.getContext(), stage = new THREE.Scene(); stage.matrixWorldAutoUpdate = false; stage.fog = scene.fog; stage.environment = scene.environment;
-  let n = 4; for (let k = 0; k < all.length;) {
-    await B.turn(); const t = performance.now(), some = all.slice(k, (k += n)).filter((m) => m.parent), was = some.map((m) => [m.frustumCulled, m.children, m.onBeforeRender, m.onAfterRender]), back = before();
-    stage.children = [...lights, ...some]; for (const m of some) { m.frustumCulled = false; m.children = []; known.add(m); }
+  let n = curtain ? 80 : 4; const slow = curtain ? 90 : 9, fast = curtain ? 45 : 5, most = curtain ? 600 : 80; for (let k = 0; k < all.length;) {
+    await B.turn(); const t = performance.now(), some = all.slice(k, (k += n)).filter((m) => m.parent), was = some.map((m) => [m.frustumCulled, m.children, m.visible, m.count]), back = before();
+    stage.children = [...lights, ...some]; for (const m of some) { m.frustumCulled = false; m.visible = true; m.children = []; if (m.isInstancedMesh && !m.count) m.count = 1; known.add(m); }
     renderer.shadowMap.autoUpdate = true; /* the shadow of a thing has a program of its own */ renderer.setRenderTarget(small);
-    try { renderer.render(stage, camera); } finally { back(); some.forEach((m, j) => { [m.frustumCulled, m.children] = was[j]; }); stage.children = []; }
-    const f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), took = performance.now() - t; let late = 0; gl.flush(); while (f && gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED) { late++; await B.turn(); } gl.deleteSync(f);
-    longest = Math.max(longest, took); n = Math.max(1, Math.min(80, Math.round(took > 9 || late > 2 ? n / 2 : took < 5 ? n * 1.5 + 1 : n))); // waiting for the card is not work
+    try { renderer.render(stage, camera); } finally { back(); some.forEach((m, j) => { [m.frustumCulled, m.children, m.visible] = was[j]; if (m.isInstancedMesh) m.count = was[j][3]; }); stage.children = []; }
+    const f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), took = performance.now() - t; let late = 0; gl.flush(); while (!curtain && f && gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED) { late++; await B.turn(); } gl.deleteSync(f);
+    longest = Math.max(longest, took); n = Math.max(1, Math.min(most, Math.round(took > slow || late > 2 ? n / 2 : took < fast ? n * 1.5 + 1 : n))); // waiting for the card is not work
   }
   small.dispose(); return { things: all.length, kinds: L.length, longest: Math.round(longest) };
 }

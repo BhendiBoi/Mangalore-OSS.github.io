@@ -163,11 +163,11 @@ export function senses(G, T, live = () => []) {
 export const plan = (scene, o) => { const g = planSteps(scene, o); for (;;) { const q = g.next(); if (q.done) return q.value; } };
 export const joinPeople = (scene, o) => { const g = joinSteps(scene, o); for (;;) { const q = g.next(); if (q.done) return q.value; } };
 /** The same in small steps, for the background. */
-export function* joinSteps(scene, { height, fleet, night = 0.5, detail = 'balanced', grid = new Obstacles(height), player = () => null, ready = null } = {}) {
+export function* joinSteps(scene, { height, fleet, night = 0.5, detail = 'balanced', grid = new Obstacles(height), player = () => null, ready = null, enter = null } = {}) {
   const made = yield* planSteps(scene, { height, fleet, grid, ready }); yield null;
   const phone = detail === 'phone', T = fleet.T, { G, lines, over, walks, spots, t0, t1 } = made, t2 = performance.now();
   const live = () => { const p = player(); return p ? [p] : []; };
-  const foot = footing(height), crowd = yield* crowdSteps(scene, { height: foot, spots, walks, blocked: (e, n) => G.look(e, n) > 0, night, seed: 5, near: phone ? 2 : 5, nearAt: phone ? 5 : 7, midAt: phone ? 16 : 26, far: phone ? 80 : 130, ...senses(G, T, live) });
+  const foot = footing(height), crowd = yield* crowdSteps(scene, { enter, height: foot, spots, walks, blocked: (e, n) => G.look(e, n) > 0, night, seed: 5, near: phone ? 2 : 5, nearAt: phone ? 5 : 7, midAt: phone ? 16 : 26, far: phone ? 80 : 130, ...senses(G, T, live) });
   const share = phone ? 0.45 : detail === 'balanced' ? 0.85 : 1; const seats = new Map(); let on = true, amount = 1; crowd.setAmount(share);
   const show = () => { const v = on && amount > 0; crowd.root.visible = v; if (v) crowd.rethink(); else for (const x of crowd.people) x.cross?.on.leave(x.cross); };
   const api = {

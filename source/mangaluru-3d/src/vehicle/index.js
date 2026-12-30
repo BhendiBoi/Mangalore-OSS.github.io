@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { car, CARS } from './cars.js';
 import { materials, Q } from './hull.js';
 import { litBody, lampsOf } from './lights.js';
+import { material, shadowMaterial } from '../people/skin.js';
 import { crewed, crewMaterial, seedOf, inAuto, onTwo, inCar, inCab, inBus } from '../people/riders.js';
 /** Turn a vehicle model into a scene group. Nose points to -z, origin on the ground at the middle. */
 export function assemble(v, { color = '#dcdedd', env = null } = {}) {
@@ -42,3 +43,8 @@ register({
 });
 import { bus } from './bus.js';
 register({ bus: (o, s) => assemble(town('sea', o, s), { ...o, color: '#fff' }), busNight: (o, s) => assemble(town('night', o, s), { ...o, color: '#fff' }), busRose: (o, s) => assemble(town('rose', o, s), { ...o, color: '#fff' }), busCollege: (o, s) => assemble(town('college', o, s), { ...o, color: '#fff' }) });
+/** The figures inside vehicles and one on foot, one of each surface: made ready before the first is seen close by (src/handover.js). They are never shown. */
+export function crews(scene) {
+  let g = null; scene.traverse((o) => { if (!g && o.isMesh && o.userData.crew) g = o.geometry; }); const G = new THREE.Group(); if (!g) return G; const add = (mat) => { const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true; G.add(m); return m; }; for (const t of ['car', 'auto', 'bus']) add(crewMaterial(t));
+  const U = { value: new THREE.DataTexture(new Float32Array(4), 1, 1, THREE.RGBAFormat, THREE.FloatType) }; add(material({ bones: U })).customDepthMaterial = shadowMaterial(U); return G;
+}

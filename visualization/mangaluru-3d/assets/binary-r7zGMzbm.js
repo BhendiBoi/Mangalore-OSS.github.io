@@ -1,0 +1,1 @@
+var e={Float32Array,Float64Array,Uint8Array,Int8Array,Int32Array,Uint16Array,Uint32Array,Uint8ClampedArray},t=e=>Math.ceil(e/8)*8;function n(n){let r=new DataView(n).getUint32(0,!0),i=t(4+r);return{data:JSON.parse(new TextDecoder().decode(new Uint8Array(n,4,r))),array:([t,r,a])=>new e[t](n,i+r,a)}}export{n as t};

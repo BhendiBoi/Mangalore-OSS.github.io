@@ -9,7 +9,7 @@ import { coplanar } from '../zfix.js';
 import { LEAN, half } from '../lean.js';
 
 /** Mesh density: 1 near, lower for distant copies. */
-export const Q = { k: 1 };
+export const Q = { k: 1, /** number plates without writing, for a page that shows parked vehicles of a real place */ blank: false };
 const seg = (n, m = 6) => Math.max(m, Math.round(n * Q.k));
 
 /** Monotone cubic through [x, y] points: smooth, never overshoots. */
