@@ -14,9 +14,9 @@ const STANDING = [
   ['hatch', -30.4, 1086.2, 128, { color: '#eceeee' }], ['scooter', -8.8, 1089.8, 248, { i: 3 }], ['scooter', -0.6, 1089.2, 252, { i: 0 }], ['scooter', 6.6, 1088.3, 256, { i: 2 }], ['scooter', 17.6, 1087.2, 250, { i: 4 }], ['bike', 15.4, 1087.4, 254, { i: 1 }], ['bike', 28.8, 1083.5, 246, { i: 2 }],
   ['ace', 46, 1074.4, 338, { color: '#d99a2c' }], ['bike', 60.2, 1069.4, 70, { i: 0 }],
 ];
-const DENSE = { r: 0.15, fork: 1.1, leaf: 'broad', size: 0.5, density: 19, twigs: 9, tone: 0.72, bark: '#5f554b', crown: [[0, 4.9, 0, 1.5, 1], [1.2, 3.9, 1, 1.5, 1.1], [-0.9, 3.8, -1.2, 1.5, 1.1], [0.4, 2.8, 1.7, 1.4, 1], [-0.6, 2.6, -0.3, 1.5, 1.1], [-1.5, 3, 0.8, 1.4, 1], [1.6, 2.6, -0.8, 1.3, 1]] };
-const LIGHT = { ...DENSE, leaf: 'fine', size: 0.42, tone: 1.15, density: 20 }, BARE = { ...DENSE, density: 2.2, twigs: 16, tone: 0.8, bark: '#8b7866' }, DRY = { ...DENSE, density: 3.4, twigs: 14, tone: 0.75, bark: '#776453', crown: [[0, 5, 0, 1.2, 1.1], [0.8, 4, 0.6, 1.1, 1.1], [-0.8, 4.2, -0.6, 1.1, 1.1], [0.3, 3.3, -0.8, 1, 1]] };
-const BUSH = { ...DENSE, fork: 0.6, tone: 1, density: 22, crown: [[0, 4.6, 0, 1.6, 1.1], [1.3, 3.4, 0.5, 1.6, 1.2], [-1.3, 3.4, -0.4, 1.6, 1.2], [0.2, 2.2, 1, 1.6, 1.2], [-0.2, 2.1, -1.2, 1.6, 1.2]] };
+export const DENSE = { r: 0.15, fork: 1.1, leaf: 'broad', size: 0.5, density: 19, twigs: 9, tone: 0.72, bark: '#5f554b', crown: [[0, 4.9, 0, 1.5, 1], [1.2, 3.9, 1, 1.5, 1.1], [-0.9, 3.8, -1.2, 1.5, 1.1], [0.4, 2.8, 1.7, 1.4, 1], [-0.6, 2.6, -0.3, 1.5, 1.1], [-1.5, 3, 0.8, 1.4, 1], [1.6, 2.6, -0.8, 1.3, 1]] };
+export const LIGHT = { ...DENSE, leaf: 'fine', size: 0.42, tone: 1.15, density: 20 }, BARE = { ...DENSE, density: 2.2, twigs: 16, tone: 0.8, bark: '#8b7866' }, DRY = { ...DENSE, density: 3.4, twigs: 14, tone: 0.75, bark: '#776453', crown: [[0, 5, 0, 1.2, 1.1], [0.8, 4, 0.6, 1.1, 1.1], [-0.8, 4.2, -0.6, 1.1, 1.1], [0.3, 3.3, -0.8, 1, 1]] };
+export const BUSH = { ...DENSE, fork: 0.6, tone: 1, density: 22, crown: [[0, 4.6, 0, 1.6, 1.1], [1.3, 3.4, 0.5, 1.6, 1.2], [-1.3, 3.4, -0.4, 1.6, 1.2], [0.2, 2.2, 1, 1.6, 1.2], [-0.2, 2.1, -1.2, 1.6, 1.2]] };
 const FRANGIPANI = { ...DENSE, r: 0.12, fork: 0.7, tone: 1.05, density: 17, size: 0.6, bark: '#8d867a', crown: [[0, 4.8, 0, 1.7, 0.9], [2.3, 3.7, 0.3, 1.8, 1], [-2.4, 3.6, -0.2, 1.8, 1], [0.9, 3, 1.6, 1.7, 1], [-1, 3, 1.4, 1.7, 1], [3.4, 2.6, 0.2, 1.4, 0.9], [-3.5, 2.6, 0.1, 1.4, 0.9], [0.2, 3, -1.6, 1.6, 1]] };
 const CONIFER = { r: 0.055, fork: 0.5, leaf: 'fine', size: 0.36, density: 84, twigs: 18, tone: 0.5, bark: '#5d5046', crown: Array.from({ length: 13 }, (_, i) => [((i * 7) % 5 - 2) * 0.05, 1 + i * 0.4, ((i * 3) % 5 - 2) * 0.05, 1.28 - i * 0.085, 0.24]) };
 /** Lamps on the divider [e, n]: filled by draw() for build.js. */
@@ -25,11 +25,11 @@ export const LAMPS = [];
 const CLEARED = [-66, -52, -38, -24, -10, 4, 18, 32, 46, 60, 74, 88].flatMap((e) => [1050, 1064, 1078, 1092, 1106, 1120, 1134].map((n) => [e, n, 11]));
 
 // ---- the land. The survey stands about 7 m too high here (lessons of the piece over the stream); the pictures show drives, yards and houses on both sides about level with the road. ESTIMATED but for the road itself.
-const ROAD = [[-72, -11], [-57.4, -10.9], [-46.9, -10.65], [-26.2, -10], [-6.4, -9.28], [14.2, -8.25], [33.8, -7.25], [54, -6.22], [73.8, -5.24], [84, -4.75], [220, 3]];
+const ROAD = [[-72, -11], [-57.4, -10.9], [-46.9, -10.65], [-26.2, -10], [-6.4, -9.28], [14.2, -8.25], [33.8, -7.25], [54, -6.22], [73.8, -5.24], [84, -4.75], [94, -4.35], [104, -3.95], [114, -3.5], [123.2, -3.1], [133.2, -2.7], [143.2, -2.3], [153.3, -1.9], [163.4, -1.5], [173.4, -1.1], [183, -0.7], [198.5, -0.15], [203.2, 0.05], [213.1, 0.45], [223.3, 0.8], [233.5, 1.2], [243.8, 1.6], [252, 1.95], [260.4, 2.4], [268, 2.8], [277.3, 3.1]]; // from 84 on: georgefernandes4
 /** Height of the road at e. */
 export const roadAt = (e) => { if (e <= ROAD[0][0]) return ROAD[0][1]; for (let i = 1; i < ROAD.length; i++) if (e <= ROAD[i][0]) { const [a, b] = [ROAD[i - 1], ROAD[i]]; return a[1] + (b[1] - a[1]) * (e - a[0]) / (b[0] - a[0]); } return ROAD.at(-1)[1]; };
 /** Middle of the divider at e. */
-export const mid = (e) => { const M = [[-216, 1101.7], [-185, 1099.25], [-72, 1098.5], [-46.9, 1097.75], [-26.2, 1096.75], [-6.4, 1095.6], [3.2, 1094.9], [14.2, 1093.75], [24, 1092.35], [43.9, 1088.5], [64.1, 1083.65], [84, 1078.75], [130, 1068]]; for (let i = 1; i < M.length; i++) if (e <= M[i][0]) { const [a, b] = [M[i - 1], M[i]]; return a[1] + (b[1] - a[1]) * (e - a[0]) / (b[0] - a[0]); } return M.at(-1)[1]; };
+export const mid = (e) => { const M = [[-216, 1101.7], [-185, 1099.25], [-72, 1098.5], [-46.9, 1097.75], [-26.2, 1096.75], [-6.4, 1095.6], [3.2, 1094.9], [14.2, 1093.75], [24, 1092.35], [43.9, 1088.5], [64.1, 1083.65], [84, 1078.75], [94, 1076.05], [104, 1073.7], [114, 1071.45], [123.2, 1069.4], [133.2, 1067.05], [143.2, 1064.75], [153.3, 1062.5], [163.4, 1060.25], [173.4, 1057.9], [183, 1055.8], [198.5, 1052.35], [203.2, 1051.3], [213.1, 1049.05], [223.3, 1046.75], [233.5, 1044.6], [243.8, 1042.6], [260.4, 1039], [277.3, 1034.7]]; for (let i = 1; i < M.length; i++) if (e <= M[i][0]) { const [a, b] = [M[i - 1], M[i]]; return a[1] + (b[1] - a[1]) * (e - a[0]) / (b[0] - a[0]); } return M.at(-1)[1]; };
 const ss = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 /** The survey as src/terrain.js reads it, so that the grid runs out into it without a step. */
 const survey = (e, n) => { const G = DATA.grid, x = Math.max(0, Math.min(G.n - 1.001, (e - G.from) / G.step)), y = Math.max(0, Math.min(G.n - 1.001, (n - G.from) / G.step)), i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, g = (a, b) => G.h[b * G.n + a], h = mix(mix(g(i, j), g(i + 1, j), u), mix(g(i, j + 1), g(i + 1, j + 1), u), v), d = h - 27; return (d > 0 ? d * 0.78 : d * 0.9) + beyond(n); };
@@ -37,10 +37,12 @@ function ground(e, n) {
   let h = (e < -72 ? -11.1 : roadAt(e) - 0.1) + Math.max(0, Math.abs(n - 1098) - 70) * 0.035; const up = n - mid(e);
   if (e > -72 && e < 4) h = mix(h, -11, ss(9.5, 17, up) * (1 - ss(-14, -6, e))); // the building site lies level behind its gates
   if (e > 16 && e < 62) h = mix(h, -6.65, ss(7.5, 15, up) * ss(16, 23, e) * (1 - ss(50, 62, e))); // the forecourt climbs to the shops, the side road goes on level
+  // yards beside the brown flats and the business house stand a little higher than the road: as the houses there were matched to the pictures
+  h += 0.95 * ss(36, 50, e) * (1 - ss(62, 86, e)) * ss(1036, 1056, n) * (1 - ss(1066, 1072, n)) + 0.55 * ss(44, 53, e) * (1 - ss(55, 64, e)) * ss(1101, 1108, n) * (1 - ss(1112, 1122, n)) + 0.3 * ss(66, 74, e) * (1 - ss(77, 84, e)) * ss(1096, 1100, n) * (1 - ss(1104, 1112, n));
   return h;
 }
-/** One grid for this piece and the one over the stream: near its borders it takes the heights of the survey, so houses further off keep their floors. */
-const LAND = (() => { const o = { e: -268, n: 954, step: 6, nx: 78, ny: 53, edge: 6, h: [] }; for (let j = 0; j < o.ny; j++) for (let i = 0; i < o.nx; i++) { const e = o.e + i * o.step, n = o.n + j * o.step, south = mix(960, 1012, ss(30, 90, e)), w = ss(0, mix(45, 26, ss(30, 90, e)), n - south) * ss(0, 45, e + 262) * ss(0, 45, 1260 - n) * ss(0, 45, 178 - e); o.h.push(+mix(survey(e, n), ground(e, n), w).toFixed(2)); } return o; })();
+/** One grid for this piece, the one over the stream and the one before the market: near its borders it takes the heights of the survey, so houses further off keep their floors. */
+const LAND = (() => { const o = { e: -268, n: 954, step: 6, nx: 91, ny: 53, edge: 6, h: [] }; for (let j = 0; j < o.ny; j++) for (let i = 0; i < o.nx; i++) { const e = o.e + i * o.step, n = o.n + j * o.step, south = mix(960, 1012, ss(30, 90, e)), w = ss(0, mix(45, 26, ss(30, 90, e)), n - south) * ss(0, 45, e + 262) * ss(0, 45, mix(1260, 1150, ss(150, 200, e)) - n) * ss(0, 28, 268 - e); o.h.push(+mix(survey(e, n), ground(e, n), w).toFixed(2)); } return o; })();
 
 /** Takes the place as fromMap() gives it and adds what is drawn on top. */
 export function draw(P) {
