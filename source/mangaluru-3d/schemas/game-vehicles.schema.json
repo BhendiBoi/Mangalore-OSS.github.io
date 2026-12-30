@@ -1,6 +1,22 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "How vehicles drive",
+ "$defs": {
+  "motion": {
+   "type": "object",
+   "description": "Gameplay tuning. Response is the spring frequency in rad/s, pitch and roll are radians per m/s², throttle is the pedal response rate per second.",
+   "required": ["response", "pitch", "roll", "throttle", "travel", "damping"],
+   "additionalProperties": false,
+   "properties": {
+    "response": { "type": "number", "minimum": 5, "maximum": 24 },
+    "travel": { "type": "number", "minimum": 0.04, "maximum": 0.2, "description": "Maximum suspension displacement in either direction, metres." },
+    "damping": { "type": "number", "minimum": 0.35, "maximum": 1, "description": "Fraction of critical damping." },
+    "pitch": { "type": "number", "minimum": 0, "maximum": 0.02 },
+    "roll": { "type": "number", "minimum": 0, "maximum": 0.025 },
+    "throttle": { "type": "number", "minimum": 3, "maximum": 15 }
+   }
+  }
+ },
  "description": "Numbers of the vehicles that one can steer.",
  "type": "object",
  "required": [
@@ -52,6 +68,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -131,6 +148,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -253,6 +271,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -332,6 +351,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -454,6 +474,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -533,6 +554,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -655,6 +677,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -734,6 +757,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -856,6 +880,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -935,6 +960,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1057,6 +1083,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -1136,6 +1163,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1258,6 +1286,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -1337,6 +1366,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1459,6 +1489,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -1538,6 +1569,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1660,6 +1692,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -1746,6 +1779,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1802,6 +1836,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -1888,6 +1923,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -1944,6 +1980,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -2030,6 +2067,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -2086,6 +2124,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -2172,6 +2211,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -2228,6 +2268,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -2314,6 +2355,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",
@@ -2370,6 +2412,7 @@
       "steering_lock_rad",
       "side_pull_mps2",
       "steering_turns_per_s",
+      "motion",
       "braking_mps2",
       "front_area_m2",
       "grip_mps2",
@@ -2456,6 +2499,7 @@
        "minimum": 0.5,
        "maximum": 10
       },
+      "motion": { "$ref": "#/$defs/motion" },
       "steering_turns_per_s": {
        "type": "number",
        "description": "How fast the wheel comes round.",

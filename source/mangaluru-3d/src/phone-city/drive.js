@@ -37,7 +37,7 @@ export function driver({data:{world},get}) {
   function cell(e,n){
     return cells.get(Math.floor(e/32)*65536+Math.floor(n/32))||first;
   }
-  function reset() { Object.assign(me,spawn,{v:0,turn:0,steer:0,gear:0,roll:0,dir:undefined,up:0,lift:0,jumping:false,gas:0,slope:0,shifting:0}); }
+  function reset() { Object.assign(me,spawn,{v:0,turn:0,steer:0,gear:0,roll:0,dir:undefined,up:0,lift:0,jumping:false,gas:0,slope:0,shifting:0,scrapeSide:0,resetMotion:true,lookSide:0,lookAhead:0,lookPull:0,lookLift:0}); }
   reset();
   function height(e,n) {
     const {w,h,x0,y0,heights}=cell(e,n);

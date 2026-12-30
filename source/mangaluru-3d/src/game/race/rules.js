@@ -3,13 +3,32 @@ export const clockText = (t) => { const m = Math.floor(t / 60), s = t - m * 60; 
 
 export class Race {
   /** best: {time, splits, trail: [[e, n, h], ...] every 0.25 s} or null */
-  constructor(C, best = null) { this.C = C; this.best = best; this.reset(); }
+  constructor(C, best = null) {
+    this.C = C;
+    this.best = best;
+    // Cache the 75 m search window, retaining exact distances across respawns.
+    this.samples = new Float64Array(128 * 3).fill(NaN);
+    this.reset();
+  }
   reset() { this.state = 'ready'; this.left = 3.6; this.t = 0; this.s = this.C.start.s; this.next = 1; this.splits = []; this.trail = []; this.kept = 0; this.off = 0; this.record = false; }
   /** Move on by dt with the vehicle at e, n, h. Returns what just happened: 'count', 'go', 'mark', 'finish' or ''. */
   update(dt, { e, n, h }) {
     if (this.state === 'ready') { const a = Math.ceil(this.left); this.left -= dt; if (this.left <= 0) { this.state = 'run'; return 'go'; } return Math.ceil(this.left) !== a && this.left < 3 ? 'count' : ''; }
     if (this.state !== 'run') return '';
-    this.t += dt; const P = this.C.P; let best = 1e9, s = this.s; for (let x = Math.max(this.C.start.s - 20, this.s - 30); x < this.s + 45; x += 1) { const [a, b] = P.at(x), d = (a - e) ** 2 + (b - n) ** 2; if (d < best) { best = d; s = x; } }
+    this.t += dt;
+    const samples = this.samples;
+    let best = 1e9, s = this.s;
+    for (let x = Math.max(this.C.start.s - 20, this.s - 30); x < this.s + 45; x++) {
+      const i = (Math.floor(x) & 127) * 3;
+      if (samples[i] !== x) {
+        const p = this.C.P.at(x);
+        samples[i] = x;
+        samples[i + 1] = p[0];
+        samples[i + 2] = p[1];
+      }
+      const d = (samples[i + 1] - e) ** 2 + (samples[i + 2] - n) ** 2;
+      if (d < best) { best = d; s = x; }
+    }
     this.off = Math.sqrt(best); if (this.off < 16) this.s = s; if (this.t >= this.kept * 0.25) { this.kept++; this.trail.push([+e.toFixed(2), +n.toFixed(2), +h.toFixed(3)]); }
     const M = this.C.marks[this.next]; if (this.off < 16 && this.s >= M.s) { this.splits.push(this.t); this.next++; if (this.next >= this.C.marks.length) { this.state = 'done'; this.record = !this.best || this.t < this.best.time; if (this.record) this.best = { time: this.t, splits: this.splits, trail: this.trail }; return 'finish'; } return 'mark'; }
     return '';

@@ -19,7 +19,7 @@ export const ENGINES = {
   auto: { cyl: 1, at: 2100, idle: 1300, top: 4800, puff: 0.0042, rough: 0.14, tick: 0.3, body: [[118, 1.6, 0.85], [305, 2.4, 1], [760, 2.6, 0.62], [1900, 1.6, 0.3]] },
   bike: { cyl: 1, at: 2600, idle: 1400, top: 6500, puff: 0.0036, rough: 0.09, tick: 0.2, body: [[105, 1.5, 1], [240, 2, 0.8], [620, 2, 0.4], [1700, 1.5, 0.14]] },
   scooter: { cyl: 1, at: 3000, idle: 1700, top: 6500, puff: 0.0028, rough: 0.07, tick: 0.26, body: [[150, 1.4, 0.9], [350, 2, 0.8], [900, 2, 0.36], [2300, 1.4, 0.16]] },
-  bus: { cyl: 6, at: 1150, idle: 620, top: 2300, puff: 0.006, rough: 0.09, tick: 0.42, body: [[62, 1.5, 1], [138, 2, 0.95], [330, 2, 0.5], [1250, 1.2, 0.26], [2600, 1.2, 0.12]] },
+  bus: { cyl: 6, at: 1150, idle: 620, top: 2300, puff: 0.008, rough: 0.105, tick: 0.55, body: [[58, 2, 1.5], [116, 2.6, 1.3], [232, 2.4, 0.74], [462, 1.7, 0.31], [1520, 1.1, 0.22]] },
   lorry: { cyl: 4, at: 1400, idle: 700, top: 3000, puff: 0.0056, rough: 0.1, tick: 0.46, body: [[74, 1.5, 1], [165, 2, 0.95], [390, 2, 0.55], [1400, 1.2, 0.28], [2700, 1.2, 0.12]] },
   goods: { cyl: 1, at: 1800, idle: 1000, top: 3600, puff: 0.0055, rough: 0.16, tick: 0.55, body: [[96, 1.6, 1], [240, 2.2, 0.95], [610, 2.4, 0.6], [1750, 1.5, 0.32]] },
   small: { cyl: 2, at: 1700, idle: 950, top: 3600, puff: 0.0052, rough: 0.12, tick: 0.4, body: [[90, 1.5, 1], [210, 2, 0.9], [540, 2, 0.45], [1700, 1.3, 0.24]] },
@@ -28,6 +28,18 @@ export function engine(name, sr = RATE) {
   const E = ENGINES[name], rand = rng(name.length * 977 + E.at), beat = 120 / E.at / E.cyl, beats = Math.round(2.2 / beat / E.cyl) * E.cyl, n = Math.round(beats * beat * sr), x = new Float32Array(n), tick = new Float32Array(n), own = Array.from({ length: E.cyl }, () => 1 + (rand() - 0.5) * E.rough * 3);
   for (let k = 0; k < beats; k++) { const at = (k + (rand() - 0.5) * E.rough * 0.35) * beat * sr, a = own[k % E.cyl] * (1 + (rand() - 0.5) * E.rough * 2), len = Math.round(E.puff * 7 * sr); for (let i = 0; i < len; i++) { const t = i / sr, e = Math.exp(-t / E.puff) * Math.min(1, i / (0.0006 * sr)); x[(((Math.round(at) + i) % n) + n) % n] += a * e * (0.82 + 0.36 * rand()) * Math.cos(t / E.puff * 0.9); } for (const d of [0.18, 0.62]) { const o = Math.round(at + d * beat * sr); for (let i = 0; i < 0.0035 * sr; i++) tick[(((o + i) % n) + n) % n] += (rand() * 2 - 1) * Math.exp(-i / (0.0008 * sr)) * (0.7 + 0.6 * rand()); } }
   const edge = x.map((v, i) => v - 0.955 * x[(i || n) - 1]); /* the crack of each pulse, not only its push: small speakers cannot play the push */
+  if (name === 'bus') {
+    // A heavy exhaust pulse and a short metallic knock above it. Repeat on
+    // the same six-cylinder cycle so both track the player's revs and shifts.
+    const knock = ring(tick, 'band', 1310, 5, sr);
+    const rumble = ring(x, 'low', 125, 0.85, sr);
+    const rattle = ring(tick, 'band', 2950, 12, sr);
+    for (let i = 0; i < n; i++) {
+      const t = TAU * i / n;
+      const shake = Math.max(0, Math.sin(9 * t + 2 * Math.sin(5 * t)) + 0.4 * Math.sin(23 * t));
+      edge[i] += 0.165 * rumble[i] + 0.36 * knock[i] + 0.38 * shake * rattle[i];
+    }
+  }
   return level(mix(...E.body.map(([f, q, g]) => [ring(edge, 'band', f, q, sr), g * (f > 200 ? 1.5 : 1)]), [ring(x, 'low', 160, 0.7, sr), 0.02], [ring(tick, 'band', 2700, 1.1, sr), E.tick * 0.22]), 0.17);
 }
 
@@ -88,6 +100,70 @@ export function funny(kind, sr = RATE) {
     else { p += (320 + 620 * u * u) / sr; y[i] = Math.sin(TAU * p) * Math.sin(Math.PI * u) ** 0.8; } }
   return fadeOut(kind === 'thud' ? ring(y, 'low', 700, 0.7, sr) : y, 0.03, 0.75, sr);
 }
+// Invented brake drum resonances. Uneven contact makes the high note catch
+// and break up over a quieter rubbing sound. Whole cycles keep the join smooth.
+export function busSqueal(sr = RATE) {
+  const n = 2 * sr, noise = hiss(n, 73), rub = ring(noise, 'band', 1650, 1.7, sr);
+  const flutter = ring(noise, 'low', 42, 0.75, sr), x = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = TAU * i / n, wave = Math.sin(7 * t + 1.6 * Math.sin(3 * t));
+    const bite = Math.min(1, Math.max(0.04, 0.48 + 0.5 * wave + 0.32 * Math.sin(11 * t) + 4 * flutter[i]));
+    const drift = 11 * wave + 1.2 * Math.sin(31 * t) + 8 * flutter[i];
+    const high = 0.5 + 0.5 * Math.sin(3 * t + Math.sin(5 * t));
+    const ringOut = (1 - high) * Math.sin(9360 * t + drift) + high * Math.sin(11060 * t + drift);
+    x[i] = 1.15 * rub[i] + bite * (ringOut + 0.25 * Math.sin(4680 * t + drift / 2));
+  }
+  return level(x, 0.12);
+}
+
+// Original player effects. Both loops start on the attack, including a short
+// rest at the end so the next cycle opens the valve again.
+export function busHorn(sr = RATE) {
+  // The 44M driver's long blast has a fluttering valve, four short
+  // interjections and a breath. A tap plays just the opening attack.
+  const x = new Float32Array(Math.round(1.36 * sr));
+  const air = ring(hiss(x.length, 44), 'band', 2150, 1.2, sr);
+  const pulses = [
+    [0, 0.118, 464, 388], [0.142, 0.084, 463, 390], [0.238, 0.079, 464, 388], [0.33, 0.096, 467, 390],
+    [0.523, 0.118, 501, 422], [0.69, 0.108, 465, 538], [0.865, 0.121, 502, 423], [1.036, 0.115, 464, 389],
+  ];
+  for (const [start, duration, pitch, companion] of pulses) {
+    let p = 0, q = 0;
+    for (let i = Math.round(start * sr); i < (start + duration + 0.09) * sr; i++) {
+      const t = i / sr - start;
+      const pressure = 1 - 0.055 * Math.exp(-t * 105) + 0.009 * Math.sin(t * 92) + 0.015 * air[i];
+      p += TAU * pitch * pressure / sr;
+      q += TAU * companion * pressure / sr;
+      const reed = Math.sin(p) + 1.08 * Math.sin(2 * p) + 0.67 * Math.sin(3 * p) + 0.35 * Math.sin(5 * p);
+      const brass = Math.sin(q) + 0.62 * Math.sin(2 * q) + 0.86 * Math.sin(3 * q) + 0.42 * Math.sin(4 * q);
+      const env = Math.min(1, t / 0.009) * Math.exp(-Math.max(0, t - duration) / 0.014);
+      x[i] += env * (reed + 0.71 * brass + (0.38 + Math.exp(-55 * t)) * air[i]);
+    }
+  }
+  // Early reflections from the windscreen and metal body.
+  for (const delay of [0.013, 0.037, 0.071]) {
+    const d = Math.round(delay * sr);
+    for (let i = x.length - 1; i >= d; i--) x[i] += x[i - d] * 0.24;
+  }
+  return level(x, 0.18);
+}
+
+export function busReverse(sr = RATE) {
+  const x = new Float32Array(Math.round(0.97 * sr));
+  for (let i = 0; i < 0.42 * sr; i++) {
+    const t = i / sr, p = TAU * 1550 * t + 0.2 * Math.sin(32 * t);
+    const env = Math.min(1, t / 0.008) * Math.exp(-Math.max(0, t - 0.32) / 0.014);
+    x[i] = env * (Math.sin(2 * p) + 0.24 * Math.sin(p) + 0.09 * Math.sin(4 * p));
+  }
+  return x.map(v => v * 0.2);
+}
+
+export function* busSounds() {
+  yield ['busHorn', busHorn(), true];
+  yield ['busReverse', busReverse(), true];
+  yield ['busSqueal', busSqueal(), true];
+}
+
 export function* all(few) {
   for (const k in ENGINES) yield ['engine-' + k, engine(k), true]; for (const k in HORNS) yield ['horn-' + k, horn(k)]; for (const g of ['hard', 'soil', 'wet']) for (let i = 0; i < 5; i++) yield [`step-${g}-${i}`, step(g, i + 1)];
   yield ['rain-fall', rain('fall'), true]; yield ['rain-roof', rain('roof'), true]; yield ['road-dry', road(false), true]; yield ['road-wet', road(true), true]; yield ['town', town(), true]; yield ['crickets', crickets(), true]; for (const b of ['crow', 'koel', 'chirp']) for (let i = 0; i < (few ? 1 : 3); i++) yield [`bird-${b}-${i}`, bird(b, i + 1)]; for (let i = 0; i < (few ? 1 : 2); i++) yield ['thunder-' + i, thunder(i + 1)]; for (const c of ['count', 'go', 'mark', 'done']) yield ['chime-' + c, chime(c)]; for (let i = 0; i < 3; i++) yield ['crash-' + i, crash(i)]; yield ['glass', glass()]; yield ['scrape', scrape()]; for (const k of ['boing', 'thud', 'whoop']) yield [k, funny(k)];

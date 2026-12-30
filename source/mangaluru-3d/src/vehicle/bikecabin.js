@@ -39,6 +39,13 @@ function frame(kind, color, head, axis, key) {
   C.position.z = -z0; body.add(C); turn.position.set(...head); C.add(turn); const skin = new THREE.Mesh(v.fork, G.userData.mats.body); skin.position.set(-head[0], -head[1], -head[2]); skin.castShadow = skin.receiveShadow = true; turn.add(skin);
   // the front wheel turns with the fork, about the same raked line: what the street gives it (an angle about the upright) is not used
   const W = G.userData.wheels[0], spin = W.spin; turn.add(spin); spin.position.set(-head[0], v.r - head[1], v.wb[0] - head[2]); W.steer = new THREE.Group();
+  // The front tyre and lower fork move together along the steering axis.
+  const forkY = skin.position.y, hubY = spin.position.y, forkZ = skin.position.z, hubZ = spin.position.z;
+  W.fork = (travel) => {
+    const dz = travel * ax.z / ax.y;
+    skin.position.y = forkY + travel; skin.position.z = forkZ + dz;
+    spin.position.y = hubY + travel; spin.position.z = hubZ + dz;
+  };
   const own = surfaces(G.userData.lit, { key, dash: [0, 1.1, 0.58], low: 0, high: 1.3, open: true }), cab = (g) => { const q = new Cab(g); q.mats = own; return q; }, ax = new THREE.Vector3(...axis).normalize();
   return { v, G, C, turn, cab, o: (x, y, z) => [x - head[0], y - head[1], z - head[2]], set: (a) => turn.quaternion.setFromAxisAngle(ax, -a), held: (b, at, a) => clasp(head, ax, b, at, a) };
 }

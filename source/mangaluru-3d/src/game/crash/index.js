@@ -17,6 +17,19 @@ export function buildCrash(o) {
   const { scene, height, fleet } = o, T = fleet.T, bits = buildBits(scene, height, o.few), own = {} /* the record of the one that is driven, or was driven last, of each type */, swapped = new Map(), at = new THREE.Vector3(), v3 = new THREE.Vector3(), cam = new THREE.Vector3(); let last = null, smoke = 0, scraped = -9, clock = 0, shake = 0;
   const add = (m) => fleet.mats.add(m), record = (type) => (own[type] ||= fresh()), paintOf = (g) => '#' + (g?.userData?.mats?.body?.color || new THREE.Color('#bbb')).getHexString();
   const heard = (e, n) => { const d = Math.hypot(e - cam.x, n + cam.z); return clamp(1.15 - d / 45, 0.12, 1); };
+  // Fictional Tulu driver dialogue. Keep it separate from pedestrian reactions.
+  const retorts = ['ಏಯ್, ಬೇವರ್ಸಿ!', 'ಕಣ್ಣ್ ಇಜ್ಜಾ, ಮಾರಾಯ?', 'ದಾದ, ಮರ್ಲಾ ನಿಕ್ಕ್?', 'ನಾಯಿ, ತೂದು ಪೋ!'];
+  let nextRetort = 0, lastRetort = -1;
+  function driverReaction(car) {
+    if (clock < nextRetort) return;
+    nextRetort = clock + 4;
+    let line = Math.floor(Math.random() * (retorts.length - (lastRetort < 0 ? 0 : 1)));
+    if (line >= lastRetort && lastRetort >= 0) line++;
+    lastRetort = line;
+    const lift = car.kind === 'bus' || car.kind === 'truck' ? 3.7 : 2.2;
+    const above = () => [car.e, height(car.e, car.n) + lift, -car.n];
+    bits.say(at.set(...above()), retorts[line], above);
+  }
   /** A parked vehicle that was hit leaves its herd and stands there alone, so it can bend. Two-wheelers fall over. */
   function alone(p) {
     let q = swapped.get(p); if (q) return q; if (swapped.size >= (o.few ? 4 : 10)) { const [k, z] = swapped.entries().next().value; back(k, z); }
@@ -49,6 +62,7 @@ export function buildCrash(o) {
       const Mb = car ? massOf(car.kind) : still?.of ? massOf(still.of.kind) : 1e9, S = share(meet, Ma, Mb), part = car || still?.of ? clamp((2 * Mb) / (Ma + Mb), 0.25, 1.4) : 1; if (!me.two) dent(mine, me.type, me.L, h, meet, part, { y: TALL[me.type] || 0.62 }); /* a two-wheeler does not bend, it falls over */
       const tint = paintOf(hero.g), y = height(e, n, P.y) + 0.6; at.set(e, y, -n); v3.set(P.c * v * 0.35, 0.4, -P.s * v * 0.35); spray(at, v3, meet, tint); shake = Math.min(1, shake + meet * 0.075);
       const g = heard(e, n), loud = clamp(0.25 + meet * 0.075, 0.3, 1); o.sound.play('crash-' + Math.floor(Math.random() * 3), { v: g * loud, rate: 1.12 - 0.02 * meet - (TALL[me.type] ? 0.12 : 0) + Math.random() * 0.1 }); if (meet > 5) o.sound.play('glass', { v: g * loud * 0.6, rate: 0.95 + Math.random() * 0.2 });
+      if (car && !again) driverReaction(car);
       if (car) { const w = seenBy(car.box, e, n), D = (car.dents ||= fresh()); dent(D, car.kind, car.L, { ...w, spread: h.spread }, meet, clamp((2 * Ma) / (Ma + Mb), 0.25, 1.4), { y: 0.62 }); const push = Math.min(6, S.other); car.shock = 3.2 + Math.random() * 2.5 + meet * 0.15; car.v = 0; car.shove = { f: push * (P.c * car.box.c + P.s * car.box.s) * fwd, x: push * (P.c * car.box.s - P.s * car.box.c) * fwd }; car.held = 0; if (Math.random() < 0.75) setTimeout(() => o.sound.play('horn-' + ({ bus: 'bus', auto: 'auto' }[car.kind] || 'car'), { v: 0.4 * g }), 500 + Math.random() * 900); }
       else if (still?.of?.stand) { const s = still.of.stand, g = s.shell(); if (!me.two && !still.of.two && g) { dent((s.dents ||= fresh()), still.of.kind, still.l * 2, { ...seenBy(still, e, n), spread: h.spread }, meet, clamp((2 * Ma) / (Ma + Mb), 0.25, 1.4)); api.show(g, s.dents); } } // one that somebody left there
       else if (still?.of) { const p = still.of, q = alone(p); if (q) { if (p.two) { q.fall = q.fall || (P.c * Math.cos(p.h) - P.s * Math.sin(p.h)) * fwd || 1; q.fall = Math.sign(q.fall); } else { dent(q.D, p.kind, q.L, { ...seenBy(still, e, n), spread: h.spread }, meet, clamp((2 * Ma) / (Ma + Mb), 0.25, 1.4)); wear(q.B, q.D, { at: -q.L / 2, add }); } } }

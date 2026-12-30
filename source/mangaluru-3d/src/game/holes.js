@@ -23,12 +23,45 @@ export const onCourse = (C, H = HOLES) => new Set(H.filter((q) => (C.free ? C.ma
 
 /** Feels for the wheels. feel(me, wheels, hit): hit(k, front, side) once for every wheel that drops in, k from 0 to 1. Only numbers. */
 export class Rough {
-  constructor(H = HOLES) { this.H = H; this.in = new Set(); }
+  constructor(H = HOLES) {
+    this.H = H;
+    this.in = new Set();
+    this.cells = new Map();
+    // Include the nine-metre search margin so each step reads just one cell.
+    for (const q of H) {
+      for (let x = Math.floor((q.e - 9) / 32); x <= Math.floor((q.e + 9) / 32); x++) {
+        for (let y = Math.floor((q.n - 9) / 32); y <= Math.floor((q.n + 9) / 32); y++) {
+          const key = x * 4096 + y;
+          if (!this.cells.has(key)) this.cells.set(key, []);
+          this.cells.get(key).push(q);
+        }
+      }
+    }
+  }
   static over(q, e, n, more = 0) { const c = Math.cos(q.h), s = Math.sin(q.h), x = e - q.e, y = n - q.n, f = (x * s + y * c) / (q.L / 2 + more), r = (x * c - y * s) / (q.W / 2 + more); return f * f + r * r < 1; }
   feel(me, walks, hit) {
-    const v = Math.abs(me.v), near = this.H.filter((q) => (walks || !q.foot) && Math.abs(q.e - me.e) < 9 && Math.abs(q.n - me.n) < 9); if (!near.length) { if (this.in.size) this.in.clear(); return; }
-    const c = Math.cos(me.h), s = Math.sin(me.h), w = walks ? 0 : me.W * 0.4, b = walks ? 0 : me.wb / 2, at = walks ? [[0, 0]] : me.type === 'auto' ? [[b, 0], [-b, -w], [-b, w]] : [[b, -w], [b, w], [-b, -w], [-b, w]];
-    at.forEach(([f, x], i) => { const e = me.e + s * f + c * x, n = me.n + c * f - s * x, q = near.find((z) => Rough.over(z, e, n, 0.06)); if (!q) { this.in.delete(i); return; } if (this.in.has(i)) return; this.in.add(i); if (v < 0.6) return; hit(clamp(q.deep / 9, 0.3, 1.4) * clamp(v / 9, 0.15, 1), f > 0 ? 1 : f < 0 ? -1 : 0, Math.sign(x)); });
+    const v = Math.abs(me.v), near = this.cells.get(Math.floor(me.e / 32) * 4096 + Math.floor(me.n / 32));
+    if (!near) { if (this.in.size) this.in.clear(); return; }
+    const tyres = walks ? null : me.tyres;
+    for (let i = 0; i < (walks ? 1 : 4); i++) {
+      const wheel = tyres?.[i];
+      if (wheel && !wheel.active) { this.in.delete(i); continue; }
+      const front = walks ? 0 : i < 2 ? 1 : -1;
+      const single = walks || me.two || (front > 0 && (me.type === 'auto' || me.type === 'ape'));
+      if (!wheel && single && i % 2) continue;
+      const side = wheel ? wheel.side : single ? 0 : i % 2 ? 1 : -1;
+      const f = walks ? 0 : front * me.wb / 2, x = walks ? 0 : side * me.W * 0.4;
+      const e = wheel ? wheel.e : me.e + Math.sin(me.h) * f + Math.cos(me.h) * x;
+      const n = wheel ? wheel.n : me.n + Math.cos(me.h) * f - Math.sin(me.h) * x;
+      let q;
+      for (const z of near) {
+        if ((walks || !z.foot) && Math.abs(z.e - me.e) < 9 && Math.abs(z.n - me.n) < 9 && Rough.over(z, e, n, 0.06)) { q = z; break; }
+      }
+      if (!q) { this.in.delete(i); continue; }
+      if (this.in.has(i)) continue;
+      this.in.add(i);
+      if (v >= 0.6) hit(clamp(q.deep / 9, 0.3, 1.4) * clamp(v / 9, 0.15, 1), front, side);
+    }
   }
 }
 

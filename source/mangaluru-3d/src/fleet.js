@@ -9,6 +9,7 @@ import { LEAN, light as slim, weld, pack, settle, drop, coarse } from './lean.js
 import { AIR } from './reveal.js';
 import { crewMaterial, RIDERS, TONES } from './people/riders.js';
 import { readyModel } from './ready/vehicles.js';
+import { suspension, wheelOffset } from './game/motion.js';
 import { obstacles } from './ready/traffic.js';
 import { curtains, curtainMats } from './vehicle/curtain.js';
 import { Herds } from './vehicle/herd.js';
@@ -114,12 +115,27 @@ export function buildFleet(scene, { height, soft = height, EDGE, LAMPS, level = 
   function sortNear(camera) { camera.getWorldPosition(cam); const wet = AIR.screen.value > 0.03; if ((cam.x - lx) ** 2 + (cam.z - lz) ** 2 < 1 && wet === down) return; lx = cam.x; lz = cam.z; down = wet; for (const { M } of flocks) for (const q of M) q.off = !!(q.p.away || q.p.alone); for (const { h, p } of hoods) h.visible = wet && !p.away && !p.alone && Math.hypot(p.e - cam.x, -p.n - cam.z) < 90; herds3.stir(); }
   if (LEAN.on) T.spare = true;
   let frame = 0;
-  function pose(m, dt) {
+  function pose(m, dt, profile, calm) {
     const { c, g } = m; let e = c.e, n = c.n; if (c.glide) { e += Math.cos(c.h) * c.glide; n -= Math.sin(c.h) * c.glide; c.glide *= Math.exp(-dt * 2.4); if (Math.abs(c.glide) < 0.02) c.glide = 0; } if (m.hidden) return; if (!m.K) g.visible = !c.out; if (c.out) return;
     if (m.K && !m.own && m.d > (LEAN.on ? 45 : 90) && (frame + c.id) % 4) { g.position.x = e; g.position.z = -n; g.rotation.y = -c.h; return; } // far off: the lie of the ground now and then, the place every time
-    seat(g, e, n, c.h, c.hero ? c.ground || height : c.P?.floor ? (x, y) => c.P.floor(x, y, soft) : soft, c.two);
-    const k = 1 - Math.exp(-dt * 5), a = Math.max(-4, Math.min(2.5, c.a || 0)); m.pitch += (a * (c.two ? 0.006 : 0.0085) - m.pitch) * k; g.userData.body.rotation.x = m.pitch;
-    if (c.two) { m.lean += (-Math.atan(c.v * c.v * Math.tan(c.steer) / c.wb / 9.8) - m.lean) * k; g.rotation.z = m.lean; } else { const roll = c.v * c.v * Math.tan(c.steer) / c.wb * 0.012; m.lean += (roll - m.lean) * k; g.userData.body.rotation.z = m.lean; }
+    if (profile) {
+      const { body, wheels, axle } = g.userData;
+      const track = Math.abs(wheels[wheels.length - 1].steer.position.x) || profile.W * 0.4;
+      suspension(m, c, profile, c.ground || height, dt, calm, -axle[0], -axle[1], track, e, n);
+      g.position.set(e, m.ground, -n);
+      g.rotation.set(m.grade, -c.h, c.two ? m.lean : m.camber, 'YXZ');
+      body.position.y = m.heave;
+      body.rotation.x = m.pitch;
+      if (!c.two) body.rotation.z = m.lean;
+      for (const w of wheels) {
+        if (w.fork) w.fork(-m.contacts[0].travel);
+        else w.steer.position.y = w.r + wheelOffset(m, w.front, w.steer.position.x);
+      }
+    } else {
+      seat(g, e, n, c.h, c.hero ? c.ground || height : c.P?.floor ? (x, y) => c.P.floor(x, y, soft) : soft, c.two);
+      const k = 1 - Math.exp(-dt * 5), a = Math.max(-4, Math.min(2.5, c.a || 0)); m.pitch += (a * (c.two ? 0.006 : 0.0085) - m.pitch) * k; g.userData.body.rotation.x = m.pitch;
+      if (c.two) { m.lean += (-Math.atan(c.v * c.v * Math.tan(c.steer) / c.wb / 9.8) - m.lean) * k; g.rotation.z = m.lean; } else { const roll = c.v * c.v * Math.tan(c.steer) / c.wb * 0.012; m.lean += (roll - m.lean) * k; g.userData.body.rotation.z = m.lean; }
+    }
     if (m.K && !m.own) return; for (const w of g.userData.wheels) { w.spin.rotation.x = -c.roll / w.r; if (w.front) w.steer.rotation.y = -c.steer; }
   }
   /** Metres within which vehicles really drive: past what the street lets you see, and as far as they are drawn from up high or through a long lens. */

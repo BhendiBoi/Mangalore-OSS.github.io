@@ -2,6 +2,7 @@
 // with the same alpha cuts for the sun's depth pass and the driver's view.
 import { Frustum, Sphere, Box3, Matrix4, Vector3, PerspectiveCamera, OrthographicCamera, Euler } from 'three';
 import { VEHICLES } from '../game/handling.js';
+import { chase, suspension, wheelOffset } from '../game/motion.js';
 
 const vertex=`#version 300 es
 layout(location=0) in vec3 point;
@@ -220,6 +221,8 @@ export function renderer(canvas) {
   if(!gl)throw Error('WebGL 2 unavailable');
   const u=program(gl), camera=new PerspectiveCamera(56,1,.08,1550), light=new OrthographicCamera(-55,55,48,-48,5,300);
   const model=new Matrix4(), vp=new Matrix4(), sunVP=new Matrix4(), spin=new Matrix4(), steer=new Matrix4(), offset=new Matrix4();
+  const chassis=new Matrix4(), springs={}, orientation=new Euler();
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches?0.15:1;
   const mat=(key,m)=>gl.uniformMatrix4fv(u[key],false,m.elements);
   const size=1024, map=gl.createTexture(), fb=gl.createFramebuffer();
   gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D,map);
@@ -420,9 +423,9 @@ export function renderer(canvas) {
       if(g.wheel) {
         const {at,r,front}=g.wheel;
         spin.makeRotationX(-me.roll/r);
-        steer.makeRotationY(front?-me.steer:0).multiply(spin).setPosition(...at);
+        steer.makeRotationY(front?-me.steer:0).multiply(spin).setPosition(at[0],at[1]+wheelOffset(springs,front,at[0]),at[2]);
         offset.makeTranslation(-at[0],-at[1],-at[2]);
-        mat('model',steer.multiply(offset).premultiply(model));
+        mat('model',steer.multiply(offset).premultiply(chassis));
         pose=null;
       }else if(pose!==(own?model:unit)){
         pose=own?model:unit;
@@ -447,19 +450,28 @@ export function renderer(canvas) {
     finished=race?.state==='done'&&!fixed;
     poses=traffic?.poses;
     if(racing!==on){racing=on;dirty=true;}
-    const {e,n,h,v}=me,fx=Math.sin(h),fy=Math.cos(h),a=-wheels[0],b=-wheels[1],w=vehicle.W*.42;
-    const front=height(e+fx*a,n+fy*a),rear=height(e+fx*b,n+fy*b);
-    const roll=Math.atan2(height(e+fy*w,n-fx*w)-height(e-fy*w,n+fx*w),2*w);
-    model.makeRotationFromEuler(new Euler(Math.atan2(front-rear,a-b),-h,roll,'YXZ')).setPosition(e,(front*-b+rear*a)/(a-b)+.012,-n);
+    const {e,n,h,v}=me;
     if(walking)model.makeRotationY(-(me.dir??h)).setPosition(e,height(e,n)+me.lift+.012,-n);
-    if(vehicle.two)model.multiply(steer.makeRotationZ(-Math.atan(v*v*Math.tan(me.steer)/vehicle.wb/9.8)));
-    orbit??=h; orbit+=Math.atan2(Math.sin(h-orbit),Math.cos(h-orbit))*(1-Math.exp(-4.2*dt));
-    const [back,lift]=vehicle.back, d=zoom*back*(1+.16*Math.min(1,Math.abs(v)/14)), y=height(e,n);
+    else {
+      suspension(springs,me,vehicle,height,dt,calm,-wheels[0],-wheels[1],vehicle.W*.42);
+      model.makeRotationFromEuler(orientation.set(springs.grade,-h,springs.camber,'YXZ')).setPosition(e,springs.ground,-n);
+      if(vehicle.two)model.multiply(steer.makeRotationZ(springs.lean));
+      chassis.copy(model);
+      model.multiply(steer.makeRotationFromEuler(orientation.set(springs.pitch,0,vehicle.two?0:springs.lean,'XYZ')));
+      model.elements[13]+=springs.heave;
+    }
+    const following=!walking&&mode==='back'&&!looking&&!fixed&&!finished;
+    orbit??=h;
+    if(following)orbit=chase(me,orbit,dt,yaw,0,calm);
+    else orbit+=Math.atan2(Math.sin(h-orbit),Math.cos(h-orbit))*(1-Math.exp(-4.2*dt));
+    const liftBack=following?me.lookLift:0;
+    const [back,lift]=vehicle.back, d=zoom*back*(1+.16*Math.min(1,Math.abs(v)/14)+.18*liftBack)+(following?me.lookPull:0), y=height(e,n);
     heading=(mode==='in'||walking?h:orbit)+yaw;
     const x=Math.sin(heading),z=Math.cos(heading),s=me.slope;
-    const elevation=Math.min(1.35,Math.max(.06,.27-pitch));
+    const elevation=Math.min(1.35,Math.max(.06,.27+.16*liftBack-pitch));
     camera.position.set(e-x*d*Math.cos(elevation),y+lift*.5+d*Math.sin(elevation)-s*d*.55,-n+z*d*Math.cos(elevation));
-    camera.lookAt(e+x*3.41,y+lift*.53+s*3.41,-n-z*3.41);
+    const look=3.41+(following?me.lookAhead:0), side=following?me.lookSide:0;
+    camera.lookAt(e+x*look+z*side,y+lift*.53+s*look,-n-z*look+x*side);
     if(looking){
       heading=h+yaw;
       camera.position.set(e,y+2.1,-n);
@@ -479,7 +491,7 @@ export function renderer(canvas) {
       camera.lookAt(e+x*2.2,y,-n-z*2.2);
     }else if(mode==='in'){
       camera.position.fromArray(body?.eye||world.eye).applyMatrix4(model);
-      camera.rotation.set(walking?pitch:pitch+Math.atan(s)-.07,-heading-me.steer*.2,walking?0:roll,'YXZ');
+      camera.rotation.set(walking?pitch:pitch+springs.grade+springs.pitch+springs.headPitch-.07,-heading-me.steer*.2,walking?0:springs.camber+springs.lean+springs.headRoll,'YXZ');
     }
     if(fixed) {
       const {e,n,h}=fixed;
@@ -489,7 +501,7 @@ export function renderer(canvas) {
     camera.fov=fixed?70:looking?(named?80:70)/zoom:!finished&&mode==='in'?72/zoom:56; camera.updateProjectionMatrix();
     if(hook&&!fixed)hook();
     gl.uniform2f(u.footprintSize,vehicle.L*.5,vehicle.W*.5);
-    gl.uniform4f(u.car,fixed||looking?1e5:e,-n,fx,-fy);
+    gl.uniform4f(u.car,fixed||looking?1e5:e,-n,Math.sin(h),-Math.cos(h));
     camera.updateMatrixWorld();gl.uniform3fv(u.eye,camera.position.toArray());
     bind(1,shared[0]);
     if(dirty||Math.hypot(e-lastX,n-lastZ)>24){

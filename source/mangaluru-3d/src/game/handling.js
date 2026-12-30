@@ -32,31 +32,120 @@ export const drag = (S, v, slope) => S.kg * G * (0.015 * Math.sign(v) + slope / 
 export function drive(me, i, dt, S, w) {
   const n = Math.max(1, Math.ceil(dt / 0.018)), v0 = me.v; let knock = 0; for (let k = 0; k < n; k++) knock = Math.max(knock, step(me, i, dt / n, S, w)); me.a = dt > 0 ? clamp((me.v - v0) / dt, -9, 6) : 0; /* a frame in which no time passed */ return knock;
 }
+const smooth = x => x * x * (3 - 2 * x);
 function step(me, i, dt, S, w) {
   const f = [Math.sin(me.h), Math.cos(me.h)]; me.gear ??= 0; me.gas ??= 0; me.turn ??= 0; me.shifting ??= 0; me.slope ??= 0;
   const rise = (w.height(me.e + f[0] * 2, me.n + f[1] * 2) - w.height(me.e - f[0] * 2, me.n - f[1] * 2)) / 4; me.slope += (clamp(rise, -0.25, 0.25) - me.slope) * damp(5, dt);
   // ---- gas, gears, brakes
-  let v = me.v; const go = i.y > 0 && v > -0.3, reverse = i.y < 0 && v < 0.3 && !i.stop, brake = i.stop ? 1 : i.y < 0 && v >= 0.3 ? -i.y : i.y > 0 && v <= -0.3 ? 1 : 0;
-  me.gas += clamp((go && !brake ? i.y : 0) - me.gas, -6 * dt, 2.6 * dt); if (me.shifting > 0) me.shifting -= dt;
-  const climb = me.slope > 0 && w.climb ? me.slope * w.climb() : me.slope, back = drag(S, Math.max(v, 0.1), climb), g = me.gear, up = S.gears[g + 1] && pull(S, g + 1, v) - back;
-  if (S.kick && g && me.shifting <= 0 && me.gas > 0.85 && v < S.gears[g - 1] * 0.74 && pull(S, g - 1, v) > pull(S, g, v) * 1.2) { me.gear--; me.shifting = S.shift * 0.75; } // full gas in a race: down a gear for more pull
-  else if (me.shifting <= 0 && v > 0) { if (up && v > S.gears[g] * 0.9 && (up > 0.12 * S.kg || v > S.gears[g] * 1.03)) { me.gear++; me.shifting = S.shift; } else if (g && v < S.gears[g] * (me.gas > 0.5 && pull(S, g, v) < back ? 0.6 : 0.4) && v < S.gears[g - 1] * 0.86) { me.gear--; me.shifting = S.shift * 0.75; } } if (v < 0.4) me.gear = 0;
-  me.revs = clamp(Math.abs(v) / S.gears[me.gear], me.shifting > 0 ? 0.35 : 0.12, 1); if (S.smooth) me.revs = Math.abs(v) < 0.4 && me.gas < 0.1 ? 0.12 : clamp(0.38 + 0.34 * me.gas + 0.28 * Math.abs(v) / S.max, 0.12, 1); me.brake = brake;
-  let a = 0; const held = !go && !reverse && Math.abs(v) < 0.25; // a foot on the brake: it never rolls back down the hill by itself
-  if (held) v = 0; else {
-    const push = me.shifting > 0 ? 0 : Math.min(pull(S, me.gear, v) * me.gas, S.grip * S.kg); if (go) a = (push * Math.max(0, 1 - Math.max(0, v / S.max - 0.93) / 0.07)) / S.kg; else if (reverse) a = v > -2.6 ? -1.7 * -i.y : 0; else if (!brake) a = -Math.sign(v) * (0.5 + 0.035 * Math.abs(v)); // engine braking
-    if (!reverse) a -= drag(S, v, climb) / S.kg; if (brake) a -= Math.sign(v) * S.brake * brake;
+  // Keep braking through zero until release. The touch pedal sends neutral during its reverse delay.
+  let v = me.v;
+  me.brakingToStop = i.y < 0 && (v > 0 || !!me.brakingToStop);
+  const go = i.y > 0 && v > -0.3, reverse = i.y < 0 && !me.brakingToStop && !i.stop;
+  const brake = i.stop ? 1 : me.brakingToStop ? -i.y : i.y > 0 && v <= -0.3 ? 1 : 0;
+  const target = go && !brake ? i.y : 0;
+  me.gas += (target - me.gas) * damp(target > me.gas ? S.motion.throttle : 17, dt);
+  if (me.gas < 0.001 && !target) me.gas = 0;
+  const climb = me.slope > 0 && w.climb ? me.slope * w.climb() : me.slope;
+  me.shifting = Math.max(0, me.shifting - dt);
+  if (v < 0.4) {
+    me.gear = me.shifting = 0;
+  } else if (!me.shifting) {
+    const g = me.gear, back = drag(S, v, climb);
+    const lower = S.gears[g - 1], higher = S.gears[g + 1];
+    // Take a lower gear before losing momentum uphill. Leave room below the upshift point.
+    const uphill = climb > 0.02 && target > 0.5 && pull(S, g, v) * target < back + 0.08 * S.kg;
+    const kick = S.kick && me.gas > 0.85 && v < lower * 0.74 && pull(S, g - 1, v) > pull(S, g, v) * 1.2;
+    if (lower && v < lower * 0.86 && (uphill || kick || v < S.gears[g] * 0.4)) {
+      me.gear--;
+    } else if (higher && v > S.gears[g] * 0.9 &&
+        (pull(S, g + 1, v) * target > back + 0.12 * S.kg || v > S.gears[g] * 1.03)) {
+      me.gear++;
+    }
+    if (me.gear !== g) {
+      me.shiftFrom = g;
+      me.shifting = S.smooth ? 0 : S.shift * (g > me.gear ? 0.75 : 1);
+    }
+  }
+  // Blend wheel force and revs through the shift, with a brief dip in drive at the midpoint.
+  let force = Math.min(S.grip, pull(S, me.gear, v) / S.kg);
+  me.revs = clamp(Math.abs(v) / S.gears[me.gear], 0.12, 1);
+  if (me.shifting > 0) {
+    const from = me.shiftFrom, left = me.shifting / (S.shift * (from > me.gear ? 0.75 : 1));
+    const weight = smooth(left);
+    force += (Math.min(S.grip, pull(S, from, v) / S.kg) - force) * weight;
+    force *= 1 - 1.6 * weight * (1 - weight);
+    me.revs += (clamp(v / S.gears[from], 0.12, 1) - me.revs) * weight;
+  }
+  if (S.smooth) me.revs = Math.abs(v) < 0.4 && me.gas < 0.1 ? 0.12 : clamp(0.38 + 0.34 * me.gas + 0.28 * Math.abs(v) / S.max, 0.12, 1);
+  me.brake = brake;
+  let a = 0;
+  if (!go && !reverse && Math.abs(v) < 0.25) v = 0;
+  else {
+    if (reverse) a = v > -2.6 ? 1.7 * i.y : 0;
+    else if (!brake) {
+      const limit = smooth(clamp((1 - v / S.max) / 0.07, 0, 1));
+      if (go) a = force * me.gas * limit;
+      else {
+        const overrun = 0.36 + 0.65 * me.revs + (S.smooth ? 0 : 0.24 / (me.gear + 1));
+        // Let the last bit of torque decay on lift-off. Braking cuts drive immediately.
+        const residual = v > 0 ? force * me.gas * limit : 0;
+        a = residual - Math.sign(v) * overrun * (1 - me.gas);
+      }
+    }
+    if (!reverse) a -= drag(S, v, climb) / S.kg;
+    if (brake) a -= Math.sign(v) * S.brake * brake;
     let q = v + a * dt; if ((brake || !go) && !reverse && Math.sign(q) !== Math.sign(v)) q = 0; if (go && v >= 0 && q < 0) q = 0; v = q;
   }
   if (v) { const d = Math.sign(v), c = w.most ? w.most(me.e, me.n, f[0] * d, f[1] * d) : 1e9; if (Math.abs(v) > c) v = d * c; }
   // ---- steering: the bars come round quickly but not at once, and the faster it goes the less they turn, so a bend never asks for more than the tyres or three wheels can give
-  const rate = S.quick * (Math.abs(i.x) < 0.05 || Math.sign(i.x) !== Math.sign(me.turn) ? 1.7 : 1); me.turn += clamp(i.x - me.turn, -rate * dt, rate * dt); const lock = Math.min(S.lock, Math.atan((S.side * S.wb) / Math.max(1, v * v))); me.steer = me.turn * lock;
+  // Return quickly, without treating the first input from centre as a reversal.
+  const rate = S.quick * (Math.abs(i.x) < 0.05 || i.x * me.turn < 0 ? 1.7 : 1);
+  me.turn += clamp(i.x - me.turn, -rate * dt, rate * dt);
+  const speed = Math.abs(v), fast = smooth(clamp((speed - 3) / 7, 0, 1));
+  // A loaded front axle has less lateral grip left while braking.
+  const demand = fast * (0.14 * brake + 0.16 * clamp(w.wet || 0, 0, 1));
+  me.gripLoss = (me.gripLoss || 0) + (demand - (me.gripLoss || 0)) * damp(demand ? 9 : 4, dt);
+  const lock = Math.min(S.lock, Math.atan((S.side * (1 - me.gripLoss) * S.wb) / Math.max(1, v * v)));
+  // Keep parking linear and full lock available. Ease small corrections above 4 m/s.
+  const ease = 0.23 * clamp((v - 4) / 8, 0, 1);
+  const turn = me.turn * (1 - ease * (1 - Math.abs(me.turn)));
+  const push = S.two ? 0.045 : S.three ? 0.09 : S.kg > 3000 ? 0.12 : 0.075;
+  me.steer = turn * lock * (1 - fast * push * turn * turn);
   const wb = S.wb / 2 - (S.ax || 0); let ds = ((me.v + v) / 2) * dt, h = me.h + (ds * Math.tan(me.steer)) / S.wb;
-  if (w.guide && Math.abs(i.x) < 0.05 && Math.abs(me.turn) < 0.1 && v > 3) { const r = w.guide(me.e, me.n), d = r === null ? 1 : wrap(r - me.h); if (Math.abs(d) < 0.38) h += d * damp(0.9, dt); } // hands off the keys: it settles along the road
+  const released = Math.abs(i.x) < 0.05 && Math.abs(me.turn) < 0.1;
+  me.handsOff = released && v > 3 ? Math.min(1, (me.handsOff || 0) + dt) : 0;
+  if (w.guide && me.handsOff > 0.18 && w.assist !== 0) {
+    const r = w.guide(me.e, me.n), d = r == null ? 1 : wrap(r - me.h);
+    const strength = smooth((me.handsOff - 0.18) / 0.82) * clamp((v - 3) / 6, 0, 1);
+    if (Math.abs(d) < 0.38) h += d * damp(0.9 * strength * (w.assist ?? 1), dt);
+  }
   const put = (h1, side = 0, k = 1) => { const re = me.e - f[0] * wb + f[0] * ds * k, rn = me.n - f[1] * wb + f[1] * ds * k; return { e: re + Math.sin(h1) * wb + f[1] * side, n: rn + Math.cos(h1) * wb - f[0] * side, h: h1 }; };
-  const from = w.box(me.e, me.n, me.h), free = (p) => !w.hit(from, w.box(p.e, p.n, p.h), Math.sign(ds) || 1) && !w.steep(me.e, me.n, p.e, p.n), take = (p) => { me.e = p.e; me.n = p.n; me.h = p.h; me.roll = (me.roll || 0) + ds; };
-  if (!ds) { me.v = v; return 0; } const p0 = put(h); if (free(p0)) { take(p0); me.v = v; return 0; }
+  const from = w.box(me.e, me.n, me.h), free = (p) => !w.hit(from, w.box(p.e, p.n, p.h), Math.sign(ds) || 1) && !w.steep(me.e, me.n, p.e, p.n), take = (p, travel = ds) => { me.e = p.e; me.n = p.n; me.h = p.h; me.roll = (me.roll || 0) + travel; };
+  if (!ds) { me.scrapeSide = 0; me.v = v; return 0; }
+  const p0 = put(h);
+  if (free(p0)) { take(p0); me.scrapeSide = 0; me.v = v; return 0; }
   // ---- it touches something: rub along it instead of stopping dead. The smallest nudge that gets it past wins; the bigger the nudge, the more speed it costs
-  const first = me.turn > 0.05 ? -1 : 1; for (const k of [1, 2, 3, 4]) for (const s of [first, -first]) { const p = put(me.h + s * 0.014 * k * Math.sign(ds), s * 0.018 * k, 0.85); if (free(p)) { take(p); const cost = (0.5 + k * 0.9) * dt * (1 + Math.abs(v) * 0.25); me.v = v * Math.max(0, 1 - cost); me.touch ||= { rub: true, v }; return Math.abs(v) > 3 && !me.rub ? ((me.rub = 1), 0.4 * k * Math.abs(v)) : 0; } }
+  // Try the last successful side first, but always test the new box. A larger
+  // correction costs more speed. Limit lateral travel when crawling or at high FPS.
+  const first = me.scrapeSide || (me.turn > 0.05 ? -1 : 1);
+  const scale = Math.min(60 * dt, Math.abs(ds) * 24);
+  for (let k = 1; k <= 4; k++) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const side = attempt ? -first : first;
+      const nudge = side * k * scale;
+      const travel = ds * (1 - 0.045 * k);
+      const p = put(me.h + 0.014 * nudge * Math.sign(ds), 0.016 * nudge, travel / ds);
+      if (!free(p)) continue;
+      take(p, travel);
+      me.scrapeSide = side;
+      const cost = (0.45 + 0.33 * k * k) * dt * (1 + Math.abs(v) * 0.25);
+      me.v = v * Math.max(0, 1 - cost);
+      me.touch ||= { rub: true, v };
+      if (Math.abs(v) <= 3 || me.rub) return 0;
+      me.rub = 1;
+      return 0.4 * k * Math.abs(v);
+    }
+  }
+  me.scrapeSide = 0;
   const was = Math.abs(v); me.touch = { v }; me.v = was > 2 ? -v * 0.1 : 0; me.gas *= 0.3; return was;
 }

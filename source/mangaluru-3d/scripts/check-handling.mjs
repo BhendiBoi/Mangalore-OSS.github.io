@@ -6,10 +6,147 @@ import { groundHeight as height } from '../src/terrain.js';
 import { room } from '../src/route/fence.js';
 import { course } from '../src/game/race/course.js';
 import { drive, VEHICLES } from '../src/game/handling.js';
+import { chase, hitWheel, suspension, wheelOffset } from '../src/game/motion.js';
 import { begin, step, HOLDS } from '../src/game/spill.js';
 const C = course(makePaths()), P = C.P, dt = 1 / 60, wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a)), bad = [], kmh = (v) => (v * 3.6).toFixed(0);
 const world = (S, wall) => ({ height, box: (e, n, h) => boxOf(e, n, h, S.L, S.W), hit: (a, b) => wall ? wall(b) : false, steep: () => false, most: () => 1e9, guide: (e, n) => { const q = P.nearest(e, n); return q.d < 8 ? P.heading(q.s) : null; } });
 const flat = { ...world(VEHICLES.auto), height: () => 0, guide: null };
+// Compare steering at matched speeds so braking itself cannot mask grip loss.
+{
+  const S = VEHICLES.car;
+  const corner = (wet, stop, v = 14) => {
+    const m = { e: 0, n: 0, h: 0, v, turn: 1 };
+    for (let i = 0; i < 60; i++) {
+      m.v = v;
+      drive(m, { x: 1, y: 0, stop }, dt, S, { ...flat, wet });
+    }
+    return m.steer;
+  };
+  if (!(corner(0, false) > corner(1, false) && corner(1, false) > corner(1, true))) bad.push('cornering grip under braking and rain');
+  if (Math.abs(corner(1, false, 1) - S.lock) > 1e-6) bad.push('parking lock in rain');
+  for (const assist of [0, 1]) {
+    const m = { e: 0, n: 0, h: 0, v: 10 };
+    const w = { ...flat, assist, guide: () => 0.2 };
+    for (let i = 0; i < 60; i++) {
+      drive(m, { x: 0, y: 0 }, dt, S, w);
+      if (i === 8 && m.h) bad.push('assistance engaged too early');
+    }
+    if (assist ? !(m.h > 0 && m.h < 0.2) : m.h !== 0) bad.push('steering assistance strength');
+    drive(m, { x: 1, y: 0 }, dt, S, w);
+    if (m.handsOff !== 0) bad.push('steering input did not cancel assistance');
+  }
+}
+// The chase camera follows a bend without swinging around when backing up.
+for (const fps of [30, 60, 120]) {
+  const dt = 1 / fps;
+  const cam = { h: 0.5, turn: 1, v: 15, a: 2 }, calm = { ...cam };
+  let orbit = 0;
+  for (let j = 0; j < fps; j++) {
+    orbit = chase(cam, orbit, dt, 0, 0, 1);
+    chase(calm, orbit, dt, 0, 0, 0.15);
+  }
+  if (!(orbit > 0.49 && orbit <= cam.h && cam.lookSide > 0 && cam.lookAhead > 1 && calm.lookSide < cam.lookSide * 0.2)) bad.push('chase camera turn');
+  cam.v = -2;
+  for (let j = 0; j < fps; j++) chase(cam, orbit, dt, 0, 0, 1);
+  if (!(cam.lookLift > 0.9 && cam.lookAhead < -2.9 && cam.lookSide < 0.01)) bad.push('reverse visibility');
+  for (const [name, S] of Object.entries(VEHICLES)) {
+    const body = {}, driver = { e: 0, n: 0, h: 0, v: 6, a: -4, steer: 0.12 };
+    const tick = ground => suspension(body, driver, S, ground, dt, 1, S.wb/2, -S.wb/2, S.W*0.4);
+    let samples = 0;
+    tick(() => { samples++; return 0; });
+    if (samples !== (S.two ? 2 : S.three ? 3 : 4)) bad.push(name + ' wheel count');
+    for (let j = 0; j < fps; j++) tick(flat.height);
+    if (!(body.pitch < 0 && (S.two ? body.lean < 0 : body.lean > 0))) bad.push(name + ' wrong pitch or lean');
+    driver.steer = driver.a = 0;
+    for (let j = 0; j < 2 * fps; j++) tick(flat.height);
+    tick((e, n) => n > 0 ? 0.05 : 0);
+    if (!(body.pitch < 0 && body.heave < 0 && Math.abs(body.contacts[2].travel) < 0.001)) bad.push(name + ' front axle');
+    tick(() => 0.05);
+    if (!(body.contacts[2].travel < 0)) bad.push(name + ' rear axle');
+    for (let j = 0; j < 2 * fps; j++) tick(() => 0.05);
+    if (!(Math.hypot(body.pitch, body.lean, body.heave) < 0.001)) bad.push(name + ' did not settle');
+    hitWheel(body, -1, S.two ? 0 : -1, 1);
+    tick(() => 0.05);
+    if (!(body.contacts[2].travel > 0 && Math.abs(body.contacts[0].travel) < 0.001)) bad.push(name + ' rear pothole');
+    if (!S.two && !S.three && !(wheelOffset(body, false, -1) < 0 && wheelOffset(body, false, 1) > 0)) bad.push(name + ' wheel articulation');
+    driver.resetMotion = true;
+    tick(flat.height);
+    if (body.heave !== 0 || body.contacts[2].dip !== 0) bad.push(name + ' suspension reset');
+  }
+  // Force a shallow scrape, then block all escape directions.
+  const m = { e: 0, n: 0, h: 0, v: 7 };
+  let probes = 0;
+  const wall = { ...flat, hit: () => ++probes % 2 === 1 };
+  for (let j = 0; j < fps / 10; j++) drive(m, { x: 0, y: 0 }, dt, VEHICLES.car, wall);
+  if (Math.abs(m.h - 0.084) > 1e-6 || !(m.roll > 0.56 && m.roll < 0.66 && m.touch.rub)) bad.push('scrape at ' + fps);
+  probes = 0;
+  wall.hit = () => { probes++; return true; };
+  drive(m, { x: 0, y: 0 }, 1 / 60, VEHICLES.car, wall);
+  if (probes > 9 || m.touch.rub || m.v >= 0 || m.scrapeSide) bad.push('blocked impact');
+}
+// Launch, upshift, lift and brake with identical inputs at different frame rates.
+for (const fps of [30, 60, 120]) {
+  const car = { e: 0, n: 0, h: 0, v: 0 };
+  const pedal = (y, stop = false) => drive(car, { x: 0, y, stop }, 1 / fps, VEHICLES.car, flat);
+  let shifted = false;
+  for (let frame = 0; frame < 4 * fps; frame++) {
+    const prev = car.a || 0;
+    pedal(1);
+    if (car.shifting > 0) {
+      shifted = true;
+      if (!(car.a > 0)) bad.push('lost drive during car upshift');
+    }
+    if (!(Math.abs(car.a - prev) < 55 / fps)) bad.push('abrupt launch or shift at ' + fps);
+  }
+  if (!shifted) bad.push('car failed to upshift');
+  pedal(0);
+  if (!(car.gas > 0 && car.gas < 1 && car.a > 0)) bad.push('abrupt throttle release');
+  pedal(1, true);
+  if (!(car.a < -7)) bad.push('brake did not cut drive');
+}
+const coast = gear => {
+  const car = { e: 0, n: 0, h: 0, v: 8, gear };
+  drive(car, { x: 0, y: 0 }, dt, VEHICLES.car, flat);
+  return car.a;
+};
+if (!(coast(0) < coast(1) && coast(1) < 0)) bad.push('engine braking should be stronger in first');
+// A loaded bus in third at 4.6 m/s has enough revs for second on a steep climb.
+for (const slope of [0, 0.1]) {
+  const bus = { e: 0, n: 0, h: 0, v: 4.6, gear: 2, gas: 1, slope };
+  drive(bus, { x: 0, y: 1 }, dt, VEHICLES.bus, { ...flat, height: (e, n) => n * slope });
+  if (bus.gear !== (slope ? 1 : 2)) bad.push('bus grade selection');
+}
+// Repeat the same short steering input at different display rates, without race guidance.
+function tap(fps, v, x) {
+  const me = { e: 0, n: 0, h: 0, v };
+  for (let j = 0; j < fps / 2; j++) drive(me, { x: j < fps / 10 ? x : 0, y: 0 }, 1 / fps, VEHICLES.car, flat);
+  if (me.steer !== 0) bad.push('steering did not centre');
+  return me.h * 180 / Math.PI;
+}
+const reference = tap(60, 12, 1);
+for (const fps of [30, 60, 120]) {
+  const angle = tap(fps, 12, 1);
+  if (!(angle > 0.4 && angle < 0.6) || Math.abs(angle - reference) > 0.015 || Math.abs(angle + tap(fps, 12, -1)) > 1e-6)
+    bad.push(`steering tap at ${fps} fps: ${angle} degrees`);
+}
+for (const [name, S] of Object.entries(VEHICLES)) {
+  const me = { e: 0, n: 0, h: 0, v: 2 };
+  for (let j = 0; j < 60; j++) drive(me, { x: 1, y: 0 }, dt, S, flat);
+  if (me.steer !== S.lock) bad.push(name + ' lost parking lock');
+}
+// One press brakes to a standstill. A new press, or the touch pedal after its pause, reverses.
+for (const [name, S] of Object.entries(VEHICLES)) for (const fps of [30, 60, 120]) {
+  for (const slope of [0, -0.1, 0.1]) {
+    const me = { e: 0, n: 0, h: 0, v: 10, steer: 0 };
+    const road = { ...flat, height: (e, n) => n * slope };
+    const press = (y, stop = false) => drive(me, { x: 0, y, stop }, 1 / fps, S, road);
+    for (let frame = 0; frame < fps * 5; frame++) press(-1);
+    if (me.v !== 0 || !me.brake) bad.push(`${name} at ${fps} fps, slope ${slope}: held brake failed to hold`);
+    press(0, slope !== 0);
+    press(-1);
+    if (!(me.v < 0)) bad.push(`${name} at ${fps} fps, slope ${slope}: cannot reverse after release`);
+  }
+}
 for (const [k, name] of [...Object.keys(VEHICLES).map((k) => [k, k]), ['car', 'car in the race'], ['bus', 'bus in the race']]) {
   const S = name === k ? VEHICLES[k] : VEHICLES[k].race, run = (slope, secs, v = 0, i = { x: 0, y: 1 }) => { const me = { e: 0, n: 0, h: 0, v, steer: 0 }, w = { ...flat, box: (e, n, h) => boxOf(e, n, h, S.L, S.W), height: (e, n) => n * slope }; let to30 = 0, shifts = 0, g = 0, side = 0; for (let t = 0; t < secs; t += dt) { drive(me, i, dt, S, w); if (!to30 && me.v > 8.33) to30 = t; if (me.gear !== g) { shifts++; g = me.gear; } side = Math.max(side, me.v * me.v * Math.tan(Math.abs(me.steer)) / S.wb); } return { me, to30, shifts, side }; };
   const f = run(0, 40), hill = run(0.11, 40), brake = run(0, 6, 10, { x: 0, y: -0, stop: true }), bend = run(0, 6, S.max * 0.8, { x: 1, y: 0.6 }), park = run(0.11, 5, 0, { x: 0, y: 0 });
