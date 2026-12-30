@@ -58,6 +58,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Hampankatta: up to Jyoti Circle', one: true, by: ['auto', 'car', 'bus'], at: along('hup', [-351, -932], [364, -369]) },
   { name: 'Hampankatta: down from Jyoti Circle', one: true, by: ['auto', 'car', 'bus'], at: along('hdown', [326, -394], [-344, -937]) },
   { name: 'Hampankatta: in from the lower Balmatta Road and into Mother Theresa Road', one: true, by: ['auto', 'car', 'bus'], at: [...along('heast', [-98, -727], [-215, -795]), ...along('htheresa', [-222, -802], [-206, -894])] },
+  { name: 'KRR Road: from PVS Circle to Karangalpady Cross Road', one: true, by: ['auto', 'car', 'bus'], at: along('east', [-290, 16], [195, 20]) },
+  { name: 'KRR Road: from Karangalpady Cross Road to PVS Circle', one: true, by: ['auto', 'car', 'bus'], at: along('west', [195, 14], [-290, 8]) },
   { name: 'Jail Road: from PVS Circle up MG Road and to the bend', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-331, 40], [-104, 250]) },
   { name: 'Jail Road: from the bend down to PVS Circle', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [-104, 245], [-327, 40]) },
   { name: 'Jail Road: from the bend on to the junction before Pio Mall', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-120, 249], [12, 404]) },
