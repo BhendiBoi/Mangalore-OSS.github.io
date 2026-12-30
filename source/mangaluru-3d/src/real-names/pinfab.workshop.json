@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pinfab.workshop",
+  "real_place": true,
+  "building": "pinfab",
+  "kind": "workshop",
+  "words": {
+    "en1": "SAI"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_MIGSHvUYqCo9VkBzJCUwg&viewpoint=12.8808537,74.8497793&heading=151"
+  }
+}

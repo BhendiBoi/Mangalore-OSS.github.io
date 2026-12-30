@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schemas/place.schema.json",
+  "type": "FeatureCollection",
+  "name": "bridgeroad",
+  "place": {
+    "id": "bridgeroad",
+    "name": "Bridge Road, Balmatta",
+    "about": "The missing 90 m of Bridge Road between the hotel at its west end and Balmatta: a narrow road that climbs between old walls of red stone, a grey wall of stone blocks and low houses with red roofs.",
+    "status": "built",
+    "made": {
+      "by": "sarwin89",
+      "with": "Claude Opus 5.6",
+      "setting": "high",
+      "date": "2026-12-29"
+    },
+    "views": [
+      {
+        "id": "bridgeroad",
+        "name": "Bridge Road, looking up to Balmatta",
+        "lon": 74.8495351,
+        "lat": 12.8740102,
+        "heading_deg": 105
+      },
+      {
+        "id": "bridgeroad-down",
+        "name": "Bridge Road, looking down",
+        "lon": 74.8501162,
+        "lat": 12.8738343,
+        "heading_deg": 285
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-bridgeroad-a",
+        "type": "street-view",
+        "title": "Street View, Bridge Road, by the wall of red stone",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5hY9_0zsPAoCUwW7Ta-Q5Q&viewpoint=12.874014,74.8495113&heading=105&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          105,
+          15,
+          195
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-bridgeroad-b",
+        "type": "street-view",
+        "title": "Street View, Bridge Road, by the high grey wall",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9mslM3wC05PwSt3lG9CTcg&viewpoint=12.8739047,74.8498697&heading=105&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          105,
+          15,
+          195
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "sv-bridgeroad-c",
+        "type": "street-view",
+        "title": "Street View, Bridge Road, by the wall with the croton hedge",
+        "author": "Google",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h8A3N6S0_lCSy1sLncaTHw&viewpoint=12.8738179,74.8501397&heading=105&pitch=0&fov=90",
+        "date_of_image": "2025-05",
+        "date_looked": "2026-12-29",
+        "headings_deg": [
+          105,
+          15,
+          195
+        ],
+        "licence": "Only what can be seen was noted; no picture is kept."
+      },
+      {
+        "id": "osm-bridgeroad",
+        "type": "map",
+        "title": "OpenStreetMap: way 131992228 (Bridge Road)",
+        "author": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/131992228",
+        "date_looked": "2026-12-29",
+        "licence": "ODbL 1.0. Used to check the course of the road between the two built ends."
+      }
+    ],
+    "passes": {
+      "roads": "yes",
+      "lights": "part",
+      "trees": "part",
+      "shapes": "part",
+      "heights": "part",
+      "conditions": "part",
+      "windows": "part",
+      "boards": "part",
+      "surfaces": "part",
+      "night": "no",
+      "inside": "no",
+      "open": "No picture was looked at for night or rain. Backs and depths of the houses and what stands behind the walls are open. Names on boards are not copied."
+    },
+    "collected": {
+      "humps": "yes",
+      "parking": "yes",
+      "wires": "yes",
+      "footpath_widths": "yes",
+      "advertising": "yes",
+      "road_markings": "yes",
+      "building_ages": "yes",
+      "drains": "yes",
+      "ground": "yes"
+    }
+  },
+  "features": [
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8494819,12.8740249],[74.8495434,12.8740079],[74.8496049,12.8739909],[74.8496662,12.8739734],[74.8497349,12.8739527],[74.8498032,12.8739313],[74.8498717,12.8739101],[74.8499261,12.8738935],[74.8499804,12.873877],[74.8500348,12.8738604],[74.8500898,12.8738418],[74.8501454,12.873826],[74.8502096,12.8738173],[74.8502743,12.8738115]]},"properties":{"layer":"roads","code_id":"bridgeroad-1","name":"Bridge Road","kind":"road","surface":"worn","width_left_m":2.5,"width_right_m":2.4,"line_heights_m":[17.2,17.37,17.53,17.7,18.2,18.71,19.21,19.66,20.1,20.54,20.88,21.21,21.4,21.58],"basis_line":"measured","basis_width":"measured","basis_heights":"estimated","seen":"yes","sources":["sv-bridgeroad-a","sv-bridgeroad-b","sv-bridgeroad-c","osm-bridgeroad"],"draw":{"grey":0.36,"verge":0.4},"note":"The gap between jyoti-bridge and bm-bridge. Old asphalt in the pictures; the kerb is on the north side only. Heights go evenly from the one end to the other, after the ground of the open map."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8494996,12.87402],[74.8495529,12.8740053],[74.8496061,12.8739905],[74.8496592,12.8739753],[74.849712,12.8739595],[74.8497648,12.8739433],[74.8498175,12.8739269],[74.8498702,12.8739105],[74.849923,12.8738944],[74.8499758,12.8738784],[74.8500286,12.8738623],[74.8500809,12.8738448],[74.8501339,12.8738293],[74.8501883,12.8738202],[74.8502432,12.8738143]]},"properties":{"layer":"footpaths","kind":"footpath","road":"bridgeroad-1","side":"left","width_m":1.6,"material":"slab","basis_line":"measured","basis_width":"estimated","seen":"yes","sources":["sv-bridgeroad-a","sv-bridgeroad-b","sv-bridgeroad-c"],"note":"Narrow footpath of grey blocks behind a kerb, before the walls."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8495026,12.8740633],[74.8495557,12.8740487],[74.849609,12.8740339],[74.8496624,12.8740187],[74.849716,12.8740028],[74.8497691,12.8739866],[74.8497955,12.8739783]]},"properties":{"layer":"walls","kind":"wall","height_m":1.5,"thickness_m":0.25,"material":"laterite","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a","sv-bridgeroad-b"],"draw":{"color":"#dcb698"},"note":"Old wall of red stone; a bank of red earth with a stump lies behind it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8497958,12.8739791],[74.8498484,12.8739628]]},"properties":{"layer":"walls","kind":"wall","height_m":2.2,"thickness_m":0.25,"material":"plaster","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a","sv-bridgeroad-b"],"draw":{"color":"#dcdad2"},"note":"White plastered wall, its top slopes with the road."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8498481,12.873962],[74.8499006,12.8739458],[74.8499534,12.8739297],[74.8500151,12.8739109]]},"properties":{"layer":"walls","kind":"wall","height_m":2.8,"thickness_m":0.25,"material":"coursed stone","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b","sv-bridgeroad-c"],"draw":{"color":"#dfdfda"},"note":"High wall of grey stone blocks before a brown brick bungalow."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8500188,12.8739107],[74.8500517,12.8739005]]},"properties":{"layer":"walls","kind":"gate","height_m":2,"material":"steel","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b","sv-bridgeroad-c"],"draw":{"color":"#4c5358"},"note":"Gate beside the grey wall."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8500552,12.8738993],[74.8501055,12.8738825],[74.8501524,12.8738689],[74.8502071,12.8738614],[74.8502564,12.8738567]]},"properties":{"layer":"walls","kind":"wall","height_m":1.7,"thickness_m":0.25,"material":"plaster","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"draw":{"color":"#d8d2c2","cap":"#c9c2b0"},"note":"Low wall with a balustrade of concrete on it."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8494818,12.8739911],[74.849535,12.8739764],[74.8495883,12.8739617],[74.8496411,12.8739467],[74.8496846,12.8739338]]},"properties":{"layer":"walls","kind":"wall","height_m":3.4,"thickness_m":0.35,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"draw":{"color":"#b89478"},"note":"High wall: grey stone blocks below to about 2 m, old laterite above, dry fern hanging from it. Height read from one picture."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8497199,12.8739231],[74.8497723,12.8739068],[74.8498251,12.8738904],[74.849878,12.8738741],[74.8499308,12.873858],[74.8499747,12.8738446]]},"properties":{"layer":"walls","kind":"wall","height_m":2,"thickness_m":0.25,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b"],"draw":{"color":"#e0b496"},"note":"Wall of rubble and red stone with an orange band, before the white house."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8499801,12.873843],[74.8500134,12.8738328]]},"properties":{"layer":"walls","kind":"gate","height_m":1.9,"material":"steel","basis_position":"measured","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b","sv-bridgeroad-c"],"draw":{"color":"#7a3d33"},"note":"Gate of the white building."}},
+    {"type":"Feature","geometry":{"type":"LineString","coordinates":[[74.8500185,12.8738303],[74.8500699,12.8738132],[74.8501243,12.8737972],[74.8501837,12.873787],[74.8502493,12.8737802]]},"properties":{"layer":"walls","kind":"wall","height_m":2.6,"thickness_m":0.35,"material":"laterite","basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"draw":{"color":"#a98a74"},"note":"High old wall of dark stone blocks, laterite in its upper part, dry fern hanging from it; croton and trees above it."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8499869,12.8738343]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b","sv-bridgeroad-c"],"note":"Beside the gate."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8495774,12.8739572]},"properties":{"layer":"poles","kind":"line-pole","material":"concrete","height_m":8.5,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"note":"At the rubble wall; its place is estimated."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8500903,12.8738115]},"properties":{"layer":"street-lights","kind":"street-light","height_m":7,"heads":1,"arm_deg":16,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"note":"Lamp pole with a yellow sign on it, shaped like a diamond."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8495487,12.874091]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"note":"Tree on the bank."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8496673,12.8740672]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"note":"Tree on the bank."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8497529,12.8740285]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a","sv-bridgeroad-b"],"note":"Tree behind the wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8498837,12.8739822]},"properties":{"layer":"trees","kind":"palm","drawn_size":0.95,"height_m":10.4,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b"],"note":"Palm behind the grey wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8499212,12.8739802]},"properties":{"layer":"trees","kind":"palm","drawn_size":1.05,"height_m":11.6,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b"],"note":"Palm behind the grey wall."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8500587,12.8739572]},"properties":{"layer":"trees","kind":"broad","drawn_size":1.1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"note":"Tree beside the gate."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8501631,12.8739057]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"note":"Tree behind the balustrade."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8496904,12.8738904]},"properties":{"layer":"trees","kind":"broad","drawn_size":0.9,"height_m":9,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"note":"Tree between the houses."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8501952,12.8737371]},"properties":{"layer":"trees","kind":"broad","drawn_size":1,"height_m":10,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"note":"Tree behind the hedge."}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[74.8500703,12.8737438]},"properties":{"layer":"trees","kind":"palm","drawn_size":1,"height_m":11,"basis_position":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-c"],"note":"Palm."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8496282,12.8739033],[74.8495136,12.8739353],[74.8494935,12.8738658],[74.849608,12.8738338],[74.8496282,12.8739033]]]},"properties":{"layer":"buildings","code_id":"brred","name":"House with a red roof of sheet","kind":"building","storeys":1,"ground_floor_height_m":3,"floor_height_m":3,"height_m":3.2,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-a"],"draw":{"model":true},"note":"Low house behind the rubble wall, roof of red corrugated sheet."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.849905,12.8738375],[74.8497639,12.873881],[74.849739,12.8738033],[74.8498801,12.8737598],[74.849905,12.8738375]]]},"properties":{"layer":"buildings","code_id":"brwhite","name":"White house with red metal hoods","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":6.4,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b"],"draw":{"model":true},"note":"Red metal roof and red hoods over the windows, pots on the ledge."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8501161,12.8737364],[74.8499913,12.8737752],[74.8499662,12.8736976],[74.850091,12.8736589],[74.8501161,12.8737364]]]},"properties":{"layer":"buildings","code_id":"brgate","name":"White building beyond the gate","kind":"building","storeys":2,"ground_floor_height_m":3.2,"floor_height_m":3.1,"height_m":6.4,"basis_front":"measured","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b","sv-bridgeroad-c"],"draw":{"model":true},"note":"White, with a red roof; seen through the gate and over the wall."}},
+    {"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[74.8499025,12.8740105],[74.8500252,12.8739731],[74.8500526,12.8740594],[74.8499298,12.8740968],[74.8499025,12.8740105]]]},"properties":{"layer":"buildings","code_id":"brbrick","name":"Bungalow of brown brick","kind":"building","storeys":1,"ground_floor_height_m":3.4,"floor_height_m":3,"height_m":3.6,"basis_front":"estimated","basis_depth":"estimated","basis_height":"estimated","seen":"yes","sources":["sv-bridgeroad-b"],"draw":{"model":true},"note":"Low, brown brick, a flat edge of the roof; seen over the grey wall between the palms."}}
+  ]
+}

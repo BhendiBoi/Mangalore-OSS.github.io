@@ -1,0 +1,3 @@
+[
+  {"id":"kadriparkeast-x1","kind":"raised-crossing","road":"Kadri Park Road","what":"Raised crossing between the two pergolas at the low building: red blocks on top, dark slopes with white bars","lon":74.8578973,"lat":12.8878817,"to":[74.8578891,12.8878144],"width_m":2.6,"condition":"clear","dropped_kerb":"both","signal":"none","raised":"yes","height_cm":12,"ramp_m":2,"state":"seen","found_by":"street-view","seen_on":"2025-05","looked":"2026-12-29","source":"https://www.google.com/maps/@?api=1&map_action=pano&pano=w6XeP-jl5j-c_oIi16G7tw&viewpoint=12.8878442,74.8578281&heading=97","basis_position":"measured"}
+]

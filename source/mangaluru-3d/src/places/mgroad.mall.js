@@ -33,7 +33,7 @@ export const roads = [
 /** Line pole before the shop block, estimated: straight on along the first 45 m of the road it had come to stand in the left lane, since the road bends there. */
 const LINE_POLE = [-405.8, 1156.4];
 /** The pieces that go on from its end, in order, for the ways of the traffic. */
-export const EAST = [1, 2, 3, 4, 5, 6, 7].map((i) => `georgefernandes-${i}`);
+export const EAST = [...[1, 2, 3, 4, 5, 6, 7].map((i) => `georgefernandes-${i}`), ...[1, 2, 3, 4, 5, 6].map((i) => `georgefernandes2-${i}`)];
 
 /** Signal poles at the T-junction and what they are like: [e, n, compass direction the lamps look to, side, {arm: metres to the right as one faces it, H, n: housings on the arm}]. The yellow mast on the south side with eight dark housings, the black head over the hedge and the yellow post on Lalbagh Road are measured in the pictures; the one before the corner shops is estimated. */
 export const POLES = [
@@ -189,8 +189,8 @@ export { up };
  *  At Lalbagh the way to the right passes between the high mast and the nose of the divider, the way to the left round the island with the cabinet. o: lane and turn of src/traffic.js, length of the road, mgr = the pieces of MG Road from PVS on, out = the way from the city as far as MG Road, home = the way from there back; north and south = on to Ladyhill Circle and back, cut = metres of the last piece left out. */
 export function ways({ lane, turn, length, mgr, out, home, cut = 24, north = [], south = [] }) {
   const F = 'pvs-fern', L = 'pvs-lalbagh', upTo = mgr.slice(0, -2), gE = (a, b) => lane(F, 4.4, false, a, b), gW = (a, b) => lane(F, 4.2, true, a, b), seam = (id) => (/^(bejaikavoor|kapikadnorth)-1$/.test(id) ? 1 : 3) /* metres left out where two pieces of road meet, so that the lane runs over them in one line; those two pieces are only 5 and 6 m long */, into = [...GAP.BEYOND.back, ...[...GAP.ON].reverse().flatMap((id) => lane(id, 4, true, seam(id), seam(id))), ...lane(L, 3.4, true, 4, 8)], away = [...lane(L, 3.5, false, 7, 4), ...GAP.ON.flatMap((id) => lane(id, 3.9, false, seam(id), seam(id))), ...GAP.BEYOND.out], last = length - 214,
-    // on over the pieces of the place `georgefernandes`, which is 1 to 2 m narrower than this road: the lanes come in with it over its first two pieces; and beyond its barricades
-    toward = [4, 3.6, 3.3, 3.2, 3.2, 3.1, 3.2], from = [3.9, 3.6, 3.5, 3.6, 3.5, 3.7, 3.8], on = [...EAST.flatMap((id, i) => lane(id, toward[i], false, 3, 3)), ...beside('georgefernandes', 3.2)], back = [...beside('georgefernandes', -3.8, true), ...[...EAST].reverse().flatMap((id, i) => lane(id, from[6 - i], true, 3, 3))];
+    // on over the pieces of the places `georgefernandes` and `georgefernandes2`, which are 1 to 2 m narrower than this road: the lanes come in with it over the first two pieces; and beyond the barricades
+    toward = [4, 3.6, 3.3, 3.2, 3.2, 3.1, 3.2, 3.3, 3.4, 3.4, 3.4, 3.4, 3.4], from = [3.9, 3.6, 3.5, 3.6, 3.5, 3.7, 3.8, 3.7, 3.7, 3.7, 3.7, 3.7, 3.7], on = [...EAST.flatMap((id, i) => lane(id, toward[i], false, 3, 3)), ...beside('georgefernandes2', 3.4)], back = [...beside('georgefernandes2', -3.7, true), ...[...EAST].reverse().flatMap((id, i) => lane(id, from[EAST.length - 1 - i], true, 3, 3))];
   return {
     gfo: [...out, ...upTo.flatMap((id, i) => lane(id, 3.6, false, i ? 0 : 10, i === upTo.length - 1 ? 10 : 0)), [-666.6, 1056.4], [-663.8, 1062.6], [-659, 1067], [-651.6, 1069.4], ...gE(18, 3), ...on],
     gfi: [...back, ...gW(3, 24), [-646.2, 1057.6], [-651, 1052.6], [-654.2, 1045.6], ...[...upTo].reverse().flatMap((id, i) => lane(id, i ? 2.6 : 5.6, true, i ? 0 : 20)), ...home],

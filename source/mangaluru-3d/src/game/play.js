@@ -196,7 +196,7 @@ export function buildPlay(o) {
     respawn() {
       if (!kind || kind === 'ride') return false; if (kind !== 'walk' && me.auto) { api.put(me.e, me.n, me.h); fade = 1; return true; } const walks = kind === 'walk', soon = now - again.t < 9; again = { t: now, k: soon ? again.k + 1 : 0 }; let to = null; const far = 3 + again.k * 9;
       for (let i = trail.length - 1; i >= 0 && !to; i--) { const q = trail[i], d = Math.hypot(q.e - me.e, q.n - me.n); if (d < (walks ? 2 : far)) continue; if (walks ? house(q.e, q.n) || (!boxHit(foot(q.e, q.n, 0.5, q.y)) && !solid(q.e, q.n, q.y)) : api.clear(q.e, q.n, q.h, q.y)) { to = q; trail.length = i + 1; } }
-      if (!to) to = o.far?.(me.e, me.n, api.clear, storey(me.e, me.n)) || null; // far from the city: the start and the lanes of the traffic lie there
+      if (!to) to = o.far?.(me.e, me.n, api.clear, storey(me.e, me.n), !walks && (lane(me.e, me.n, me.h, true)?.d ?? 1e9) > 150 /* else one was set down on the nearest lane of the traffic, 900 m away */) || null; // far from the city: the start and the lanes of the traffic lie there
       if (!to && walks) to = o.starts.walk; if (!to) { const L = lane(me.e, me.n, me.h, true); if (L) for (let d = 0; d < 160 && !to; d += 4) for (const g of d ? [-d, d] : [0]) { const s = L.s + g; if (s < 3 || s > L.P.L - 12) continue; const [e, n] = L.P.at(s), h = L.P.heading(s); if (room(e, n) > 2 && api.clear(e, n, h)) { to = { e, n, h }; break; } } } if (!to) return false;
       if (walks) { Object.assign(me, { e: to.e, n: to.n, h: to.h, dir: to.h, v: 0, air: false, high: false, y: to.y ?? height(to.e, to.n) }); yaw = to.h; } else onto(to); pitch = 0; held = 0; spot = null; fade = 0.85; return true;
     },
