@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pinflatsn.apartments",
+  "real_place": true,
+  "building": "pinflatsn",
+  "kind": "apartments",
+  "words": {
+    "en": "INLAND APEIRON"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GMQteNP0SxcN2CMkILGDWw&viewpoint=12.8805554,74.847123&heading=16"
+  }
+}

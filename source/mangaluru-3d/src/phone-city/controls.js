@@ -2,7 +2,7 @@ import { createUI } from '../ui/index.js';
 
 import { phoneRace } from './race.js';
 
-export function drivingUI({choose,openMap,canvas,play,view,world,stats,screen,refresh}){
+export function drivingUI({choose,openMap,canvas,play,view,world,stats,screen,desk,refresh}){
   const keys=new Set(), quality={preset:'phone',shadow:true};
   const regular=new URL(location.href);
   regular.searchParams.delete('fast');regular.searchParams.set('slow','');
@@ -18,6 +18,7 @@ export function drivingUI({choose,openMap,canvas,play,view,world,stats,screen,re
     setMode:choose,
     race:()=>{
       if(!stats.area)return race.toggle();
+      if(desk&&window.__behind&&!window.__behind.failed){window.__behind.wish.race=true;return ui.hint('The race starts in a moment');}
       if(['car','walk','bus'].includes(play.kind))location.assign('?slow&race='+play.kind);
       else location.assign(screen.querySelector('a').href);
     },respawn:race.back,
@@ -45,7 +46,7 @@ export function drivingUI({choose,openMap,canvas,play,view,world,stats,screen,re
     speed:play.me.v,fps:stats.fps,fov:view.mode==='in'?72:56,racing:!!play.racing},dt);
   sync(0);
   addEventListener('keydown',e=>{
-    if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.target.matches?.('input,button,a'))return;
+    if(!ui.el.isConnected||e.defaultPrevented||e.metaKey||e.ctrlKey||e.target.matches?.('input,button,a'))return;
     if(e.code==='KeyC'&&!e.repeat){view.nextView();refresh();}
     if(e.code==='KeyR'&&!e.repeat)ui.el.querySelector('.back-b').click();
     keys.add(e.code);

@@ -19,10 +19,12 @@ const edge = (p, e, n) => p.reduce((d, a, i) => { const b = p[(i + 1) % p.length
 /** Points about 1.5 m apart round an outline, and its middle: enough to see whether two houses touch. */
 const round = (p) => { const o = [mid(p)]; p.forEach((a, i) => { const b = p[(i + 1) % p.length], m = Math.max(1, Math.round(len(a, b) / 1.5)); for (let j = 0; j < m; j++) o.push([a[0] + (b[0] - a[0]) * j / m, a[1] + (b[1] - a[1]) * j / m]); }); return o; };
 
-let ALL = null;
+let DONE = null;
 /** Every piece once: {t: 'house' | 'wall' | 'tree' | 'edge' | 'lamp' | 'bar', at: [e, n], ...}. Its own row of random numbers, so that nothing else moves. */
-export function pieces() {
-  if (ALL) return ALL; ALL = []; if (!SIDE.length) return ALL;
+export function pieces() { for (const _ of pieceSteps()) void _; return DONE; }
+/** The same with pauses; afterwards pieces() has the answer. */
+export function* pieceSteps() {
+  if (DONE) return; const ALL = []; if (!SIDE.length) { DONE = ALL; return; }
   const real = [...BUILDINGS.map((b) => b.p), ...yardHouses()].filter((p) => near(p[0])), trees = [...PLACES.flatMap((p) => p.trees || []).map((t) => [t.e, t.n]), ...yardTrees()].filter(near), made = [], balls = new Map(), ball = (p) => { let b = balls.get(p); if (!b) { const c = mid(p); balls.set(p, (b = [...c, Math.max(...p.map((v) => len(v, c)))])); } return b; };
   const hits = (p, e, n, m) => { const b = ball(p); return Math.hypot(b[0] - e, b[1] - n) < b[2] + m && (inside(p, e, n) || edge(p, e, n) < m); }, taken = (e, n, m) => real.some((p) => hits(p, e, n, m)) || made.some((p) => hits(p, e, n, m));
   const road = (e, n, m) => alongside(e, n).slice(0, 3).some((q) => q.over < 1 && q.gap < (q.R.edge ?? 2) + m); // a footpath or a strip of earth counts as road
@@ -38,6 +40,7 @@ export function pieces() {
       const close = (to) => { // where no house had room: a yard wall along the street, as far as nothing stands there
         if (free === null) return; for (let s = free; s < to - 0.5; s += 6) { const [a, b] = line(s, Math.min(to, s + 6)); if (len(a, b) > 1.2 && [0, 0.25, 0.5, 0.75, 1].every((t) => { const e = a[0] + (b[0] - a[0]) * t, n = a[1] + (b[1] - a[1]) * t; return !taken(e, n, 0.35) && !road(e, n, 0); })) ALL.push({ t: 'wall', at: mid([a, b]), a, b, c, gate: 1 }); } free = null; };
       for (let s = R.from ?? 0.5; s < R.length - 4;) {
+        yield null;
         const w = Math.min(R.length - s, 7.5 + r() * 6), x = { set: R.shops > 0.3 ? 0.1 + r() * 0.5 : 0.3 + r() * 2.2, d: 8 + r() * 3.5 }, [a, b] = line(s, s + w); let q = plot(a, b, x), ok = fits(q.p, 0.35); if (!ok) { x.d = 6; q = plot(a, b, x); ok = fits(q.p, 0.35); }
         if (!ok) { free ??= s; s += 2; continue; }
         close(s); put(q.p, x.d, Math.round(R.floors[0] + r() * (R.floors[1] - R.floors[0])), one(WALLS)); if (x.set > 1.2) ALL.push({ t: 'wall', at: mid(q.p), a: q.q(0.1, 0.15), b: q.q(q.W - 0.1, 0.15), c, gate: 0.2 + r() * 0.5 });
@@ -49,7 +52,7 @@ export function pieces() {
     for (let s = 14, i = 0; s < R.length - 6; s += 34, i++) { if (s < R.unmarked) continue; const sd = i % 2 ? 1 : -1, w = (sd < 0 ? R.left : R.right) + (R.foot.l ? 0.5 : 0.35), [e, n, , h] = R.at(s, sd * w); if (taken(e, n, 0.3) || alongside(e, n).some((q) => !q.R.placeholder && q.over < 1 && q.gap < 0.4)) continue; ALL.push({ t: 'lamp', at: [e, n], e, n, H: 7, arm: ((h * 180 / Math.PI - sd * 90) + 360) % 360 }); }
     for (const [k, d] of Object.entries(R.mouth || {})) { const [e, n, , h] = R.at(k === 'end' ? R.length - d : d, 0), W = R.left + R.right, m = Math.max(1, Math.round(W / 2.7)), w = Math.min(2.3, W / m - 0.45); for (let i = 0; i < m; i++) { const x = (i - (m - 1) / 2) * W / m; ALL.push({ t: 'bar', at: [e, n], e: e + Math.cos(h) * x, n: n - Math.sin(h) * x, yaw: -h, w, kind: 1 - (i % 2) }); } }
   }
-  return ALL;
+  DONE = ALL;
 }
 /** The lamps among them, for the light at night: they are in no list, so statebank.maidan.light.js hands them over. */
 export const sideLamps = () => pieces().filter((o) => o.t === 'lamp').map((o) => { const a = o.arm * Math.PI / 180, h = groundHeight(o.e, o.n); return { e: o.e + Math.sin(a) * 1.5, n: o.n + Math.cos(a) * 1.5, y: h + o.H - 0.05, g: h, k: 0.8, warm: false, phase: Math.abs(o.e * 7.3 + o.n * 3.1) % 1 }; });

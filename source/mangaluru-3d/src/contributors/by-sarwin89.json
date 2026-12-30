@@ -2,7 +2,7 @@
   "$schema": "../../schemas/contributors.schema.json",
   "id": "by-sarwin89",
   "github": "sarwin89",
-  "did": "Balmatta Cross, Bejai, Station & Jail Rd, Car St, Temple Square",
+  "did": "Balmatta, Bejai, Bridge, Jail, Karangalpady, Station, Old Town",
   "areas": [
     "balmattacross",
     "bejaikapikad",
@@ -16,6 +16,9 @@
     "carstreetnorth",
     "jailroadwest",
     "jailroadeast",
+    "balmattaroad",
+    "bridgeroad",
+    "karangalpady",
     "ladyhill",
     "templesquare"
   ],

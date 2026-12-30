@@ -23,9 +23,10 @@ const updated=html.slice(0,a+start.length)+'\n    const views='+JSON.stringify(v
 if(process.argv.includes('--write'))writeFileSync(index,updated);
 else {
   assert(html===updated,'Run node scripts/phone-poster-index.mjs --write');
-  const select=Function('q',html.slice(a,html.indexOf('/* end phone selection */'))+';return {id,label}');
-  const pick=query=>select(new URLSearchParams(query));
+  const select=Function('q','desk',html.slice(a,html.indexOf('/* end phone selection */'))+';return {id,label}');
+  const pick=(query,desk=false)=>select(new URLSearchParams(query),desk); // desk: a computer, which opens at City Centre
   assert.equal(pick('').id,'default');
+  assert.notEqual(pick('',true).id,'default');
   let total=0;
   for(const id of [...Object.keys(views),'default']){
     if(id!=='default'){

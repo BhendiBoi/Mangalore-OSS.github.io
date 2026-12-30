@@ -534,7 +534,7 @@ export function renderer(canvas) {
     gl.deleteSync(fence);
     if(gl.isContextLost())throw Error('Graphics unavailable');
   }
-  return {draw,present,turn,upload,drop,camera,reset,hook(f){hook=f;},get hooked(){return !!hook;},has:k=>parts.has(k),count:()=>parts.size,list:()=>[...parts.keys()],getPixelRatio:()=>canvas.width/innerWidth,
+  return {draw,present,turn,end(){removeEventListener('resize',resize);gl.getExtension('WEBGL_lose_context')?.loseContext();},upload,drop,camera,reset,hook(f){hook=f;},get hooked(){return !!hook;},has:k=>parts.has(k),count:()=>parts.size,list:()=>[...parts.keys()],getPixelRatio:()=>canvas.width/innerWidth,
     get mode(){return mode;},get heading(){return heading;},
     changeMode(){mode='back';reset();},
     nextView(){

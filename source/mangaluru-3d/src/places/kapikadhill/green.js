@@ -42,3 +42,4 @@ export function filling() {
     strew(1.25, 0.95, 7, (e, n, o, q, r) => { if (o.road > 16 || o.house < 1.2 || o.wall < 0.4 || o.road < 0.9) return; all.push({ e, n, q, r, draw: weed }); });
   } return all;
 }
+/** How they are drawn, by name: the prepared list holds names (src/route/build.js, countSquares). */ filling.draws = { palm, tree, shrub, weed };

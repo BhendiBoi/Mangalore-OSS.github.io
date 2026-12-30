@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kpmguard.radio",
+  "real_place": true,
+  "building": "kpmguard",
+  "kind": "public",
+  "words": {
+    "en": "ALL INDIA RADIO",
+    "k": "ಆಕಾಶವಾಣಿ"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=riEFXT4MAYu7QJIMVL1WqA&viewpoint=12.8890584,74.8543808&heading=30"
+  }
+}

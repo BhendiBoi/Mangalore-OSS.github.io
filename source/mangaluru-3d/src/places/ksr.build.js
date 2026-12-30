@@ -185,7 +185,8 @@ function onDivider(k, S) {
   for (const [e, n, i] of [[-323.6, -490, 0], [-329, -515.6, 1], [-314.9, -441, 2], [-311, -391.7, 2]]) { const g = groundHeight(e, n) + 0.42; for (const s of [0, Math.PI]) { k.frame(e, g, n, -0.2 + s); S.add(k.m, -0.55, 3.5, 0.13, 1.1, 1.7, i === 1 ? { art: 'tea', word: 'CHAI TIME' } : { word: 'JEWELS', word2: 'GOLD & DIAMONDS', art: 'word', font: 'flare', bg: '#8f968e', bg2: '#e4e3de', fg: '#3b3f3c', fg2: '#3b3f3c', split: 0.62, big: 0.4 }); } k.box('metal', -0.6, 3.45, -0.1, 1.2, 1.8, 0.2, '#2a2c2b'); }
 }
 export function citycentre(k, S, b, h0, P) {
-  setSeed(4401); const h = groundHeight(-315, -478); body(k, h); const { w, deck } = glassFront(k, S, P, h); terrace(k, S, P, h, w, deck); blueWall(k, S, P, h); beige(k, S, P, h); northSide(k, S, P, h); forecourt(k, S, P, h); onDivider(k, S); back(k, S, P); void h0;
+  setSeed(4401); const h = groundHeight(-315, -478); body(k, h); const { w, deck } = glassFront(k, S, P, h); void h0;
+  const rest = function* () { yield null; terrace(k, S, P, h, w, deck); yield null; blueWall(k, S, P, h); beige(k, S, P, h); yield null; northSide(k, S, P, h); yield null; forecourt(k, S, P, h); yield null; onDivider(k, S); back(k, S, P); }; if (k.later) k.later.push(rest); else for (const _ of rest()) void _;
 }
 
 /** Long north side of the hotel, 46 m deep (also in OpenStreetMap). Read off the picture from (-308.8, -407.2), heading 189, May 2025, good to about 0.5 m: a strip of rough grey stone, a dark panel with a tall

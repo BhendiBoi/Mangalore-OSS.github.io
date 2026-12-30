@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "pinfruit.store",
+  "real_place": true,
+  "building": "pinfruit",
+  "kind": "shop",
+  "words": {
+    "kn": "ಚಾಮುಂಡೇಶ್ವರಿ",
+    "en1": "CHAMUNDESHWARI"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RjUsalZtaK7Z5wMrZpagnw&viewpoint=12.8806143,74.8493739&heading=152"
+  }
+}

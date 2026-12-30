@@ -15,7 +15,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 export function* waterFieldSteps(g, W, D, st, about) {
   const P = g.attributes.position.array, N = W * D, run = new Float32Array(N * 2), flo = new Float32Array(N * 3), tan = new Float32Array(N * 4), edg = new Float32Array(N * 2), H = (i, j) => P[(clamp(j, 0, D - 1) * W + clamp(i, 0, W - 1)) * 3 + 1];
   const a = Math.max(1, Math.round(1.5 / st)), b = Math.max(2, Math.round(5 / st)), ring = Array.from({ length: 12 }, (_, k) => [Math.round(Math.cos(k * 0.5236) * b), Math.round(Math.sin(k * 0.5236) * b)]);
-  for (let j = 0; j < D; j++) { if (j % 30 === 29) yield null; for (let i = 0; i < W; i++) {
+  for (let j = 0; j < D; j++) { if (j % 6 === 5) yield null; for (let i = 0; i < W; i++) {
     const v = j * W + i, h = P[v * 3 + 1], q = about(P[v * 3], -P[v * 3 + 2]), x = Math.sin(q.heading), y = Math.cos(q.heading); let de = (H(i + a, j) - H(i - a, j)) / (2 * a * st), dn = (H(i, j - a) - H(i, j + a)) / (2 * a * st); const m = Math.hypot(de, dn); if (m > 0.35) de = dn = 0; else if (m > 0.13) { de *= 0.13 / m; dn *= 0.13 / m; }
     let lo = 0, c = 0; for (const [u, w] of ring) { const d = H(i + u, j + w) - h; if (Math.abs(d) < 0.7) { lo += d; c++; } } // hollow if the ground around it is higher
     run.set([q.s, q.r], v * 2); flo.set([-(de * x + dn * y), -(de * y - dn * x), c > 5 ? clamp(lo / c, -0.12, 0.12) : 0], v * 3); tan.set([x, y, q.tone, q.joint], v * 4); edg.set([clamp(q.edge, -20, 20), q.line], v * 2);

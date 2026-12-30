@@ -9,7 +9,7 @@ import { coplanar } from '../zfix.js';
 import { LEAN, half } from '../lean.js';
 
 /** Mesh density: 1 near, lower for distant copies. */
-export const Q = { k: 1 };
+export const Q = { k: 1, /** number plates without writing, for a page that shows parked vehicles of a real place */ blank: false };
 const seg = (n, m = 6) => Math.max(m, Math.round(n * Q.k));
 
 /** Monotone cubic through [x, y] points: smooth, never overshoots. */
@@ -37,7 +37,7 @@ export class Atlas {
     const rows = twoSides ? [['side', 0, 0, l, h], ['sideR', 0, h + g, l, h], ['front', 0, 2 * (h + g), w, h], ['rear', w + g, 2 * (h + g), w, h], ['top', 0, 3 * (h + g), l, w]] : [['side', 0, 0, l, h], ['front', l + g, 0, w, h], ['top', 0, h + g, l, w], ['rear', l + g, h + g, w, h]];
     this.w = Math.max(SW.length * 32, PSW.length * 32, ...rows.map((r) => r[1] + r[3])) + 2; const below = Math.max(...rows.map((r) => r[2] + r[4])) + g; this.h = below + 68; this.R = Object.fromEntries(rows.map(([n, x, y, a, b]) => [n, { x, y, w: a, h: b }])); this.sy = below;
     this.c = document.createElement('canvas'); this.m = document.createElement('canvas'); for (const c of [this.c, this.m]) { c.width = this.w; c.height = this.h; }
-    this.x = this.c.getContext('2d'); this.k = this.m.getContext('2d'); this.x.fillStyle = '#fff'; this.x.fillRect(0, 0, this.w, this.h); this.k.fillStyle = 'rgb(255,102,0)'; this.k.fillRect(0, 0, this.w, this.h);
+    this.x = this.c.getContext('2d', { willReadFrequently: !LEAN.on }); /* glassOnly() reads it; from the graphics card that took 0.4 s */ this.k = this.m.getContext('2d'); this.x.fillStyle = '#fff'; this.x.fillRect(0, 0, this.w, this.h); this.k.fillStyle = 'rgb(255,102,0)'; this.k.fillRect(0, 0, this.w, this.h);
     SW.forEach((n, i) => { const [c, p, r, m] = { ...SWC, ...swatch }[n]; this.x.fillStyle = c; this.k.fillStyle = `rgb(${p * 255 | 0},${r * 255 | 0},${m * 255 | 0})`; for (const q of [this.x, this.k]) q.fillRect(i * 32, this.sy, 32, 34); }); this.k.fillStyle = 'rgb(0,230,0)'; this.k.fillRect(0, this.sy + 34, this.w, 34); PSW.forEach((c, i) => { this.x.fillStyle = c; this.x.fillRect(i * 32, this.sy + 34, 32, 34); });
   }
   /** Draw in metres on one panel. side/top: x = distance from nose. front: x = lateral as seen from the front. rear: as seen from behind. */

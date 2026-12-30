@@ -37,12 +37,15 @@ export function plantKit(scene, M, height, hold = false) {
   { const only = palms.draw; palms.draw = (S) => { only(S); woods.draw(S); }; } // whoever draws the palms draws the trees
   // A card whose normals all point outward from the crown, so light wraps the tree as a volume.
   function cards(kind, list, layer = 'trees', now = !hold) {
-    if (!list.length) return; if (!now) { (held[kind] ||= []).push(...list); return; } list = list.map((p) => [Math.sin(p.x * 91.7 + p.y * 37.3 + p.z * 53.1) * 43758.5 % 1, p]).sort((a, b) => a[0] - b[0]).map((q) => q[1]); const own3 = LOW.includes(kind) ? ground(kind) : kind.endsWith('~solid') ? solid(kind.slice(5, -6)) : null, g = own3 ? own3.shape : new THREE.PlaneGeometry(1, 1, 1, 1), I = new THREE.InstancedMesh(g, own3 ? own3.leaf.clone() : leafMaterial(kind), list.length); if (own3) I.material.userData = { ...own3.leaf.userData };
-    list.forEach((p, i) => {
+    if (!list.length) return; if (!now) { (held[kind] ||= []).push(...list); return; } for (const g = cardSteps(kind, list, layer); ;) { const r = g.next(); if (r.done) return r.value; }
+  }
+  function* cardSteps(kind, list, layer) {
+    list = list.map((p) => [Math.sin(p.x * 91.7 + p.y * 37.3 + p.z * 53.1) * 43758.5 % 1, p]).sort((a, b) => a[0] - b[0]).map((q) => q[1]); const own3 = LOW.includes(kind) ? ground(kind) : kind.endsWith('~solid') ? solid(kind.slice(5, -6)) : null, g = own3 ? own3.shape : new THREE.PlaneGeometry(1, 1, 1, 1), I = new THREE.InstancedMesh(g, own3 ? own3.leaf.clone() : leafMaterial(kind), list.length); if (own3) I.material.userData = { ...own3.leaf.userData };
+    for (const [i, p] of list.entries()) { if (i % 400 === 399) yield null;
       o.position.set(p.x, p.y, p.z); const nrm = p.n;
       if (nrm) { q.setFromUnitVectors(new THREE.Vector3(0, 0, 1), nrm); o.quaternion.copy(q); o.rotateX(rr(-0.75, 0.75)); o.rotateY(rr(-0.75, 0.75)); o.rotateZ(rr(0, 6.28)); } else o.rotation.set(p.rx || 0, p.ry || 0, p.rz || 0, 'YXZ');
       o.scale.set(p.s * (p.w || 1), p.s, p.s); o.updateMatrix(); I.setMatrixAt(i, o.matrix); I.setColorAt(i, c.setRGB(p.c * rr(0.88, 1.08), p.c, p.c * rr(0.8, 1)));
-    });
+    }
     I.computeBoundingSphere(); I.userData.leaves = list.length; scene.add(place(I, layer, { alpha: !own3, cast: !LOW.includes(kind) })); return I;
   }
   const inCrown = (b, bias = 0.62, out = 1.2) => { const d = new THREE.Vector3(rr(-1, 1), rr(-0.75, 1), rr(-1, 1)).normalize(), k = rnd() < 0.12 ? rr(1, out) : Math.pow(rnd(), 0.33) * (1 - bias) + bias; return { d, p: new THREE.Vector3(b[0] + d.x * b[3] * k, b[1] + d.y * b[4] * k, b[2] + d.z * b[3] * k), k }; };
@@ -113,13 +116,14 @@ export function plantKit(scene, M, height, hold = false) {
     return tree(e, n, { r: 0.3 * s, fork: 3.6 * s, leaf: kind, size: 1.35 * z, density: 3 * d, twigs: tw, tone: rr(0.95, 1.2), crown: [[0, J(8.6 * s), 0, 4 * s, 3.1 * s], [J(2.9 * s), 6.8 * s, s, 3.1 * s], [-J(2.9 * s), 7.1 * s, -s, 3.1 * s], [0.4 * s, 6.4 * s, -J(2.6 * s), 2.7 * s]] });
   }
   /** Draw what was held back. */
-  function flush() {
-    palms.draw(scene);
-    if (turf.length) cards('grass', turf.splice(0), 'trees', true); for (const k in held) { cards(k, held[k], 'trees', true); delete held[k]; }
+  function flush() { for (const _ of flushSteps()) void _; }
+  function* flushSteps() {
+    palms.draw(scene); yield null;
+    if (turf.length) cards('grass', turf.splice(0), 'trees', true); for (const k in held) { yield null; yield* cardSteps(k, held[k], 'trees'); delete held[k]; } yield null;
     if (fronds.length) { const mm = FM.palm.clone(); mm.userData = { ...FM.palm.userData }; const I = new THREE.InstancedMesh((FROND ||= frond(4.2)), mm, fronds.length); fronds.forEach(([m, s], i) => { I.setMatrixAt(i, m); I.setColorAt(i, c.setScalar(s)); }); fronds.length = 0; I.computeBoundingSphere(); scene.add(place(I, 'trees', { alpha: true })); }
     wood.build(scene, 'trees');
   }
-  return { cards, inCrown, tree, plant, palm, shrub, tuft, grow, wood, turf, flush, palms };
+  return { cards, inCrown, tree, plant, palm, shrub, tuft, grow, wood, turf, flush, flushSteps, palms };
 }
 void pick;
 /** Many small bunches of leaves become a few big ones, square by square, every leaf exactly where it was. Fewer things to draw, same picture. */

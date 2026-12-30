@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/real-name.schema.json",
+  "id": "kpmticket.park",
+  "real_place": true,
+  "building": "kpmticket",
+  "kind": "public",
+  "words": {
+    "en": "KADRI PARK MANGALURU",
+    "k": "ಕದ್ರಿ ಪಾರ್ಕ್ ಮಂಗಳೂರು"
+  },
+  "seen": {
+    "date_of_image": "2025-05",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzz5uT_T1YGl992JjOznWg&viewpoint=12.8884062,74.855498&heading=205"
+  }
+}

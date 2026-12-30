@@ -37,3 +37,4 @@ export function ktfilling() {
     strew(1.3, 0.95, 7, (e, n, o, q, r) => { if (o.road > 18 || o.house < 1.1 || o.wall < 0.4 || o.road < 1) return; all.push({ e, n, q, r, draw: weed }); });
   } return all;
 }
+/** How they are drawn, by name: the prepared list holds names (src/route/build.js, countSquares). */ ktfilling.draws = { palm, tree, shrub, weed };

@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { PARTS } from '../src/places/parts.js';
 import { hidden, sleep } from './hidden.mjs';
 import { toMetres } from '../src/geo.js';
-import { makePaths } from '../src/traffic.js'; import { OPEN } from '../src/route/fence.js'; import { road } from '../src/route/roads.js'; import { DECKS } from '../src/route/decks.js';
+import { makePaths } from '../src/traffic.js'; import { OPEN } from '../src/route/fence.js'; import { road } from '../src/route/roads.js'; import { DECKS } from '../src/route/decks.js'; import { freeLine } from './free-line.mjs';
 const only = process.argv[2], part = process.argv[3], bad = [];
 /** A lane of the traffic as points about 7 m apart, from near one place to near another. */
 const PATHS = makePaths(), along = (k, a, b) => { const P = PATHS[k], s0 = P.nearest(...a).s, s1 = P.nearest(...b).s, o = []; for (let s = s0; s < s1; s += 7) o.push(P.at(s)); return [...o, P.at(s1)]; };
@@ -47,6 +47,23 @@ const square = () => { const line = (id, a, b, x = 0) => { const R = road(id), o
 // The line for cars passes the middle of that parked car at 1.6 m; a bus on it had to drive through the car. [there, back]
 const REST = [[-35.4, -441], [-29.6, -433.4], [-18.8, -417.5], [-9, -406], [2, -404], [16, -406.5], [33, -410.5], [46, -417.5], [52.4, -426.6], [56.7, -435], [59.8, -441], [62.6, -446.6], [68.6, -458], [84, -474], [110, -470.5]], BUS = [[[-20, -467], [-28, -466], [-40, -470.5], [-47, -464], [-44.9, -452.6], [-40.3, -446.7], ...REST], [...[...REST].reverse(), [-43.4, -451], [-48.4, -457.6], [-48, -461.6], [-38, -465.4], [-20, -466]]];
 const gfRoad = (back) => { const n = (w, ...i) => i.map((k) => `${w}-${k}`), ids = ['lcpai-20', 'lcpaie-east', ...n('gfr', 1, 2, 3, 4, 5, 6), ...n('gfn', 1, 2, 3, 4, 5, 6, 7, 13, 8, 9, 10, 11, 12), ...n('gfk', 1, 2, 3, 4, 5, 6, 7)], o = []; for (const id of back ? [...ids].reverse() : ids) { const R = road(id), S = []; for (let s = 2; s < R.length - 1; s += 6) S.push(s); if (back) S.reverse(); for (const s of S) o.push(R.at(s, (back ? 1 : -1) * Math.min(2.4, (back ? R.right : R.left) - 1.8)).slice(0, 2)); } return o; };
+/** Contributions of 29 December 2026: along these roads on the left, at most x metres from the middle, there and back. "<" is driven from its end to its beginning. */
+const tour = (name, ids, x, by = ['auto', 'car'], most = 0) => [false, true].map((home) => { const o = [], L = home ? [...ids].reverse().map((w) => w[0] === '<' ? w.slice(1) : '<' + w) : ids; L.forEach((w, i) => { const turned = w[0] === '<', R = road(w.replace('<', '')), S = []; if (!R) throw Error('no road ' + w); const end = (w.replace('<', '') === ids.at(-1).replace('<', '')) ? most || R.length - 2 : R.length - 2; for (let q = 3; q < end; q += 6) S.push(q); if (turned) S.reverse(); for (const q of S) o.push(R.at(q, (turned ? 1 : -1) * Math.min(x, (turned ? R.right : R.left) - 1.3)).slice(0, 2)); }); return { name: `${name}, ${home ? 'back' : 'out'}`, one: true, by, at: o, line: { ids, x, home, most } }; });
+/** The same points, but past what is parked there (scripts/free-line.mjs): from the wanted side only as far as needed. */
+const round = async ({ ids, x, home, most }, type) => { const L = await freeLine(ids, x, home, type), o = []; for (const id of home ? [...ids].reverse() : ids) { const R = road(id), S = [], end = id === ids.at(-1) ? (most || R.length - 2) - (type === 'bus' ? 5 : 0) /* a bus is longer in front */ : R.length - 2; for (let q = 3; q < end; q += 3) S.push(q); if (home) S.reverse(); for (const q of S) o.push(R.at(q, L[id][q]).slice(0, 2)); } return o; };
+const upTo = (id, a, b) => Array.from({ length: b - a + 1 }, (_, i) => `${id}-${a + i}`);
+const DECEMBER = () => [
+  ...tour('George Fernandes Road, the next stretch past the garden wall to the barricades', ['georgefernandes-6', 'georgefernandes-7', ...upTo('georgefernandes2', 1, 6)], 2.4, ['auto', 'car', 'bus']),
+  ...tour('Kadri Park Road, from KPT to the barricades at NH 66', [...upTo('kpr', 1, 4), ...upTo('kpm', 1, 9), ...upTo('kpe', 1, 14)], 1.9, ['auto', 'car', 'bus'], 4),
+  ...tour("Pinto's Lane from L C Pai Road and Kadri Kambala Road", ['lcpai-pinto', ...upTo('pintoslane', 1, 10), 'pintoslane-kambala-n', ...upTo('kadrikambala', 1, 5)], 1.5, ['auto', 'car'], 18),
+  ...tour('Karangalpady Cross Road, from KRR Road by the north arm to Jail Road', [...upTo('karangalpady', 1, 4), ...upTo('karangalpady-north', 1, 2).map((w) => w.replace('north-', 'north'))], 1.6),
+  ...tour('Karangalpady Cross Road, the west arm to Jail Road', ['karangalpady-4', 'karangalpady-west1', 'karangalpady-west2'], 1.6),
+  ...tour('Balmatta Road down to Hampankatta', ['balmattacross-4', 'balmattacross-5', ...upTo('balmattaroad', 1, 4), 'hampan-east'], 1.9, ['auto', 'car', 'bus'], 95),
+  ...tour('Shivagiri Nagar Road from NH 66', ['hosabettu-shivagiri', ...upTo('shivagiri', 1, 3)], 1),
+  ...tour('Bridge Road from Jyoti Circle to the barricades', ['jyoti-bridge', 'bridgeroad-1'], 1.1, ['auto', 'car'], 74),
+];
+/** From the end of Anegundi Road past the circle and up to the lane at Mathais Mullers Court, in the middle, about 7 m apart; round the two corners by hand. */
+const hill = () => { const run = (id, a = 3.5, b = 0) => { const R = road(id), o = []; for (let s = a; s < R.length - b; s += 7) o.push(R.at(s, 0).slice(0, 2)); return o; }; return [...run('anegundi4-3'), ...run('bejainew-1'), [176.5, 1580], [181.5, 1577], [185.6, 1580.5], ...run('bejainew-3', 14), ...run('bejainew-4'), ...run('bejainew-5', 3.5, 8), [191, 1736.4], [187, 1738.6], ...run('mullerslane-1', 8), ...run('mullerslane-2')]; };
 const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [10, -467.5], [-20, -465.5], [-46, -468], [-64, -476], [-80, -489.5], [-103, -508.5]], WAYS = [
   { name: 'Light House Hill Road', by: ['auto', 'car', 'bus'], at: HILL },
   { name: 'on to the court of Lobo Prabhu', by: ['auto', 'car'], at: [[-64, -476], [-80, -489.5], [-103, -508.5], [-113, -517.5], [-124, -520]] },
@@ -91,9 +108,11 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Bejai: from Kapikad down to the mall', one: true, by: ['auto', 'car', 'bus'], at: along('gft', [-374, 1944], [-396, 1140]) },
   // no traffic runs there: the middle of each carriageway, from barricade to barricade
   { name: 'Temple Square: up Car Street Cross Road, round the great tree and out into Car Street', one: true, by: ['auto', 'car'], at: square() },
+  { name: 'Bejai New Road: from Anegundi Road round the circle and up the hill to Mathais Mullers Court', by: ['auto', 'car'], at: hill() },
   { name: 'NH 66 at Surathkal, to the north', one: true, by: ['auto', 'car', 'bus'], at: highway(-1) },
   { name: 'NH 66 at Surathkal, back to the south', one: true, by: ['auto', 'car', 'bus'], at: highway(1).reverse() },
   { name: 'NH 66 at Surathkal: up the flyover, over it to its northern end and down again', by: ['auto', 'car', 'bus'], at: over() },
+  ...DECEMBER(),
   ...SIDE,
   ...LONG,
   ...LANES,
@@ -116,7 +135,7 @@ try {
   // play.put sets a vehicle down on the nearest lane of the traffic, and there is none up here: sit down as the race does, exactly on the spot.
   let now = null, up = false; /* up: set down on the flyover, not under it */ const sit = (e, n, h) => H.js(`__drive.play.getIn('${now}',{e:${e},n:${n},h:${h}${up ? ',y:1e9' : ''}});[__drive.play.me.e,__drive.play.me.n]`), put = async (e, n, h) => { await sit(e, n, h); await sleep(500); await H.until(settled, 60000, `the places at ${at([e, n])}`); const [x, y] = await sit(e, n, h); if (Math.hypot(x - e, y - n) > 1) throw new Error(`could not be set down at ${at([e, n])}, stands at ${at([x, y])}`); };
   for (const type of ['auto', 'car', 'bus'].filter((t) => !only || t === only)) { now = type; await H.js(`__drive.go('${type}');1`); await sleep(500);
-    for (const w of WAYS.filter((q) => q.by.includes(type) && (!part || q.name.includes(part)))) for (const back of w.one ? [false] : [false, true]) { const P = type === 'bus' && w.bus ? w.bus[+back] : back ? [...w.at].reverse() : w.at, name = `${type}: ${w.name}${back ? ', back' : ''}`, before = bad.length; up = back && /flyover/.test(w.name); let run = 0, top = 0, off = 0; await put(...P[0], Math.atan2(P[1][0] - P[0][0], P[1][1] - P[0][1]));
+    for (const w of WAYS.filter((q) => q.by.includes(type) && (!part || q.name.includes(part)))) for (const back of w.one ? [false] : [false, true]) { const P = w.line ? await round(w.line, type) : type === 'bus' && w.bus ? w.bus[+back] : back ? [...w.at].reverse() : w.at, name = `${type}: ${w.name}${back ? ', back' : ''}`, before = bad.length; up = back && /flyover/.test(w.name); let run = 0, top = 0, off = 0; await put(...P[0], Math.atan2(P[1][0] - P[0][0], P[1][1] - P[0][1]));
       for (let i = 1; i < P.length; i++) { const r = await H.js(`(()=>{const r=__wheel.to([${P[i]}]);__wheel.freeze();return r})()`); run += r.run; top = Math.max(top, r.top); off = Math.max(off, r.off); if (r.hit.length) bad.push(`${name}: touches something at ${at(r.hit[0])}, ${r.hit.length} times`); if (r.held) { bad.push(`${name}: held at ${at(r.held)}, ${r.held[2].toFixed(1)} m before ${at(P[i])}`); if (i < P.length - 1) await put(...P[i], Math.atan2(P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1])); } await H.until(settled, 60000, `the places at ${at(P[i])}`); await H.js(r.held ? "__drive.play.press('Space',0);1" : '__wheel.thaw();1'); }
       await H.js('__wheel.stop();1'); console.log(`${name.padEnd(62)} ${Math.round(run)} m, up to ${(top * 3.6).toFixed(0)} km/h, at most ${off.toFixed(1)} m beside the line, ${bad.length - before} faults`); } }
   for (const v of JSON.parse(readFileSync(new URL('../src/game/content/routes/upper.json', import.meta.url))).vehicles.filter((q) => !part && (!only || q.type === only))) { const [e, n] = toMetres(v.lon, v.lat), h = v.heading_deg * Math.PI / 180; now = v.type; await H.js(`__drive.go('${v.type}');1`); await put(e, n, h); const a = await H.js('__wheel.leave(1)'); await put(e, n, h); const b = await H.js('__wheel.leave(-1)'); if (Math.max(a, b) < 3.6) bad.push(`${v.type} at ${at([e, n])} cannot leave its place: ${a.toFixed(1)} m forwards, ${b.toFixed(1)} m back`); console.log(`${v.type} ready at ${at([e, n])}: ${a.toFixed(1)} m forwards, ${b.toFixed(1)} m back`); }

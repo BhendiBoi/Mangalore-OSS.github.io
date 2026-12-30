@@ -8,7 +8,7 @@ import { Q, glassOnly, Atlas, hull, Parts, wheel, poly, rect, disc, lines, curve
 import { bulb, plate, arc, ringGeo } from './cars.js';
 import * as THREE from 'three';
 const LG = { rough: 0.08, metal: 0.4 }, RD = { rough: 0.12 }, BK = { rough: 0.32 }, FB = { rough: 0.92 }, YP = { paint: 1, rough: 0.34 };
-const yplate = (A, x, y, w = 0.3, h = 0.17) => { A.fill(rect(x - w / 2, y - h / 2, w, h, 0.012), '#e8b91a', { rough: 0.4 }); A.fill(rect(x - w / 2 + 0.008, y - h / 2 + 0.008, w - 0.016, h - 0.016, 0.008), '#1a1a18', { line: 0.004 }); A.text('KA 19', x, y + h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700 }); A.text('AB 0000', x, y - h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700, max: w * 0.88 }); };
+const yplate = (A, x, y, w = 0.3, h = 0.17) => { A.fill(rect(x - w / 2, y - h / 2, w, h, 0.012), '#e8b91a', { rough: 0.4 }); A.fill(rect(x - w / 2 + 0.008, y - h / 2 + 0.008, w - 0.016, h - 0.016, 0.008), '#1a1a18', { line: 0.004 }); if (Q.blank) return; A.text('KA 19', x, y + h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700 }); A.text('AB 0000', x, y - h * 0.21, h * 0.36, '#151513', { font: 'Arial, sans-serif', weight: 700, max: w * 0.88 }); };
 const done = {};
 export function autoRickshaw(o = {}) {
   const steps = autoSteps(o);

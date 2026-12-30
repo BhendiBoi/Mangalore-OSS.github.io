@@ -19,7 +19,7 @@ import { standLife } from './statebank.stand.life.js';
 import { westLight } from './statebank.market.light.js';
 import { marketStreet } from './statebank.market.stalls.js';
 export { STAND_ROOFS } from './statebank.stand.rain.js';
-export { MODELS };
+export { MODELS }; export { pieceSteps } from './statebank.side.js'; // worked out with pauses, before anything asks for them
 /** Gives back what has to be done once a picture. o: scene, camera, bg, height, walls, grid, main (the lamplight of the older streets), heads(), traffic(), signals ({SIGNALS, ROUND, stands} or null), on() people wanted. */
 export function southLife({ scene, camera, bg, height, walls, grid, main, heads, traffic, signals, on }) {
   const light = { heads, camera, bg, ground: height, walls }, town = { scene, height, camera, bg, traffic, grid }, crowd = () => (on() ? 1 : 0);

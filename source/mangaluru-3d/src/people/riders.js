@@ -7,15 +7,17 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { Q, PSW } from '../vehicle/hull.js';
 import { lampsOf, INSIDE } from '../vehicle/lights.js';
-import { person, figureFor, material, postureOf } from './index.js';
+import { person, figureSteps, material, postureOf } from './index.js';
 import { skeleton, solve, app } from './pose.js';
 import { stream, hex } from './mesh.js';
 
 export const seedOf = (s) => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) % 99991; };
 const KEEP = ['position', 'normal', 'uv', 'ca', 'cb'], M = new THREE.Matrix4(), E = new THREE.Euler();
 /** One person as triangles without an index, put in place. */
-function flat({ rec, pose, at, yaw = 0, level }) {
-  const m = figureFor(rec, pose, level), g = m.geometry.toNonIndexed(); m.geometry.dispose(); for (const k of Object.keys(g.attributes)) if (!KEEP.includes(k)) g.deleteAttribute(k); if (at) g.applyMatrix4(M.makeRotationFromEuler(E.set(0, -yaw, 0)).setPosition(...at)); return g;
+let plan = null, made = null; // plan: only write down who sits in the vehicle; made: those people, already there
+function flat(o) { if (made?.length) return made.shift(); const g = flatSteps(o); for (;;) { const r = g.next(); if (r.done) return r.value; } }
+function* flatSteps({ rec, pose, at, yaw = 0, level }) {
+  const m = yield* figureSteps(rec, pose, level), g = m.geometry.toNonIndexed(); m.geometry.dispose(); for (const k of Object.keys(g.attributes)) if (!KEEP.includes(k)) g.deleteAttribute(k); if (at) g.applyMatrix4(M.makeRotationFromEuler(E.set(0, -yaw, 0)).setPosition(...at)); return g;
 }
 const dyes = PSW.map(hex), near = new Map();
 /** The closest flat colour: 0-2 are skins, 3 hair, the rest cloth. */
@@ -30,8 +32,16 @@ const NONE = new THREE.BufferGeometry(); for (const [k, z] of [['position', 3], 
 /** The same vehicle with people. list: [{rec, pose, at, yaw, level, thin (left out of the far model), open (not hidden by the body)}]. below: height under which the body hides them from outside. */
 export function crewed(v, list, { below } = {}) {
   if (!list.length) return v; lampsOf(v); // the lamps are found on the empty body, and shared
+  if (plan) { plan.push(...(Q.k < 0.7 ? list.filter((o) => !o.thin).map((o) => ({ ...o, level: 'far' })) : list.map((o) => ({ level: 'mid', ...o })))); throw plan; }
   if (Q.k < 0.7) return { ...v, body: mergeGeometries([v.body, ...list.filter((o) => !o.thin).map((o) => onAtlas(flat({ ...o, level: 'far' }), v.atlas, o.open ? undefined : below))]), crew: NONE };
   return { ...v, crew: mergeGeometries(list.map((o) => flat({ level: 'mid', ...o }))) };
+}
+/** A vehicle with a pause after the vehicle and after each of its people: one at a time they fit between two pictures. build(): makes it, and comes here through crewed(). k: how detailed (Q.k in vehicle/hull.js). */
+export function* oneByOne(build, k) {
+  const as = (f) => { const was = Q.k; Q.k = k; try { return f(); } finally { Q.k = was; } }, people = []; let who = null;
+  const empty = as(() => { plan = people; try { return build(); } catch (e) { if (e !== people) throw e; who = people; } finally { plan = null; } return null; }); if (!who) return empty;
+  const L = []; for (const o of who) { const g = flatSteps(o); for (;;) { yield null; const r = as(() => g.next()); if (r.done) { L.push(r.value); break; } } } yield null;
+  return as(() => { made = L; try { return build(); } finally { made = null; } });
 }
 /** The people material with the light inside a bus or an auto at night. idle: standing with the lamps off. */
 export const crewMaterial = (type, idle = false) => material({ cab: idle ? null : type === 'bus' || type === 'auto' ? type : null, box: INSIDE[type] });

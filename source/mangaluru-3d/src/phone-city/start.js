@@ -4,10 +4,10 @@ import { driver } from './drive.js';
 import { renderer } from './draw.js';
 import { drivingUI } from './controls.js';
 
-export async function start({path,manifest,screen,initial,pending,race:timed}) {
+export async function start({path,manifest,screen,initial,pending,race:timed,desk,ask}) {
   const canvas=document.querySelector('#view'), pct=screen.querySelector('.pct');
   const index=await manifest, files=timed?index:index.files;
-  const local=!timed&&opening(index,new URLSearchParams(location.search));
+  const local=!timed&&opening(index,new URLSearchParams(ask??location.search));
   if(!timed){
     if(!local){
       const url=new URL(location.href);
@@ -88,6 +88,7 @@ export async function start({path,manifest,screen,initial,pending,race:timed}) {
   });
   const ready=initial.map(key=>load(key,true));
   const view=renderer(canvas);
+  if(desk)view.detail('full');
   // One queue for all uploads. A square replaces its fallback only after
   // its last attribute and both picture sheets are on the graphics chip.
   async function install(key,piece) {
@@ -213,13 +214,13 @@ export async function start({path,manifest,screen,initial,pending,race:timed}) {
     }catch(error){console.error(error);ui.hint('The map needs a connection');}
     finally{asked=null;}
   }
-  const {ui,race,update,clear}=drivingUI({choose,openMap,screen,canvas,play,view,world:pieces[0].data.world,stats,refresh:refreshView});
-  let active=false, last=0, since=0, count=0, movingUntil=0;
+  const {ui,race,update,clear}=drivingUI({choose,openMap,screen,desk,canvas,play,view,world:pieces[0].data.world,stats,refresh:refreshView});
+  let active=false, stopped=false, last=0, since=0, count=0, movingUntil=0;
   document.addEventListener('visibilitychange',()=>{
     if(!document.hidden){last=since=performance.now();count=0;refresh=true;}
   });
   function loop(ms) {
-    if(!active)return;
+    if(!active||stopped)return;
     const gap=Math.max(0,ms-last),dt=Math.min(.05,gap*.001);
     if(!document.hidden){
       if(last)stats.maxGap=Math.max(stats.maxGap,gap);
@@ -257,7 +258,7 @@ export async function start({path,manifest,screen,initial,pending,race:timed}) {
     active=true;screen.hidden=true;ui.show(true);if(timed)race.begin(screen.left?.());
     last=since=performance.now();movingUntil=last+1000;requestAnimationFrame(loop);
   };
-  if(screen.requested)screen.enter();
+  if(screen.requested||desk)screen.enter();
   stats.load=Math.round(performance.now());
   window.__drive={stats,play,get race(){return play.race;},renderer:view,ui};
   async function surroundings(){
@@ -294,6 +295,14 @@ export async function start({path,manifest,screen,initial,pending,race:timed}) {
     play.people=people(walkers,play);
   }catch(error){
     stats.fallback.push('people');
-    screen.unavailable(error);
+    if(!desk)screen.unavailable(error);
   }
+  // A computer goes on to the full city, built behind this street. One
+  // with little memory stays here, where the regular drive is a link.
+  if(!desk||navigator.deviceMemory<=4)return;
+  const {behind}=await import('../behind.js');
+  behind({play,view,canvas,stats,ui,
+    idle:()=>active&&!asked&&!city?.on&&!play.race&&!play.racing,
+    freeze(){active=false;stopped=true;clear();ui.show(false);},
+    stop(){ui.el.remove();decoder.terminate();view.end();}});
 }
