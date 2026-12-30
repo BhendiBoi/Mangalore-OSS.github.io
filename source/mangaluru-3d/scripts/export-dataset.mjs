@@ -85,6 +85,7 @@ const SIGNS = [ // kind, e, n, area, file, note
 const STOPS = [ // kind, middle, length, area, file
   ...(CAMPUS.STOPS || []),
   ['bus-shelter', [[354.2, 123.4], [360.6, 127]], 'bunts', 'bunts.circle.js'], ['bus-shelter', [[-354.3, -608], [-352.9, -599.4]], 'ksr', 'ksr.south.js'], ['auto-stand', [[202.4, 51.6], [207.6, 42.4]], 'bunts', 'krr.build.js', 'with a roof about 3 m deep'], ['auto-stand', [[-315.7, -499.7], [-319.8, -520.2]], 'ksr', 'ksr.build.js', 'file of autorickshaws in front of City Centre'], ['auto-stand', [[-347, -255]], 'bishop', 'bishop.build.js', 'at the foot of Court Road'],
+  ['bus-shelter', [[2168.9,-692.4], [2173.5,-690.8]], 'pumpwelleast', 'pumpwelleast/street.js', 'roof with boards on it before the lodge, people sit under it (Street View, June 2025); no sign of a bus stop was seen'],
   ['police-kiosk', [[206.7, 40.6]], 'bunts', 'krr.build.js'], ['police-kiosk', [[316.4, 98]], 'bunts', 'bunts.circle.js'],
 ];
 const TREES = [ // kind, e, n, area, file, more
