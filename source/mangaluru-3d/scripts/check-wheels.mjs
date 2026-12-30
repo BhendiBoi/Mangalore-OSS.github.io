@@ -53,7 +53,7 @@ const tour = (name, ids, x, by = ['auto', 'car'], most = 0) => [false, true].map
 const round = async ({ ids, x, home, most }, type) => { const L = await freeLine(ids, x, home, type), o = []; for (const id of home ? [...ids].reverse() : ids) { const R = road(id), S = [], end = id === ids.at(-1) ? (most || R.length - 2) - (type === 'bus' ? 5 : 0) /* a bus is longer in front */ : R.length - 2; for (let q = 3; q < end; q += 3) S.push(q); if (home) S.reverse(); for (const q of S) o.push(R.at(q, L[id][q]).slice(0, 2)); } return o; };
 const upTo = (id, a, b) => Array.from({ length: b - a + 1 }, (_, i) => `${id}-${a + i}`);
 const DECEMBER = () => [
-  ...tour('George Fernandes Road, the next stretch past the garden wall to the barricades', ['georgefernandes-6', 'georgefernandes-7', ...upTo('georgefernandes2', 1, 6)], 2.4, ['auto', 'car', 'bus']),
+  ...tour('George Fernandes Road, the next stretches past the garden wall and the tall flats to the barricades', ['georgefernandes-6', 'georgefernandes-7', ...upTo('georgefernandes2', 1, 6), ...upTo('georgefernandes3', 1, 6)], 2.4, ['auto', 'car', 'bus']),
   ...tour('Kadri Park Road, from KPT to the barricades at NH 66', [...upTo('kpr', 1, 4), ...upTo('kpm', 1, 9), ...upTo('kpe', 1, 14)], 1.9, ['auto', 'car', 'bus'], 4),
   ...tour("Pinto's Lane from L C Pai Road and Kadri Kambala Road", ['lcpai-pinto', ...upTo('pintoslane', 1, 10), 'pintoslane-kambala-n', ...upTo('kadrikambala', 1, 5)], 1.5, ['auto', 'car'], 18),
   ...tour('Karangalpady Cross Road, from KRR Road by the north arm to Jail Road', [...upTo('karangalpady', 1, 4), ...upTo('karangalpady-north', 1, 2).map((w) => w.replace('north-', 'north'))], 1.6),
