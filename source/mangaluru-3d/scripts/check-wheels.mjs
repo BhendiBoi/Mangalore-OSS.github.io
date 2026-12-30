@@ -28,6 +28,15 @@ const back = (...ids) => ids.flat().map((w) => '<' + w), LONG = [
   ['down from Kottara flyover, up to Kuntikan flyover and over it', ['<nhkottara6-slabs', '<nhkottara5-slabs', '<nhkottara5-east', back(TOKUNTIKAN), 'kuntikanfly1-flyover4', 'kuntikanfly1-flyover5', 'kuntikanfly1-flyover6', 'kuntikanfly2-1', 'kuntikanfly2-2'], ['<kuntikanfly2-2', '<kuntikanfly2-1', 'kuntikanfly1-flyover1', 'kuntikanfly1-flyover2', 'kuntikanfly1-flyover3', [...TOKUNTIKAN].reverse(), 'nhkottara5-approach', 'nhkottara5-flyover', 'nhkottara6-ramp', 'nhkottara6-flyover', 'kottara-flyover1', 'kottara-flyover2']],
   ['the road beside Kulur flyover', ['kulur-service1', 'kulur-service2', 'kulursouth-service1', 'kulursouth-service2'], null],
 ].flatMap(([name, down, up]) => [[down, 1, 'south'], [up, -1, 'north']].filter(([w]) => w && road('kottara-1')).map(([w, dir, to]) => ({ name: `NH 66 southern part, ${name}, to the ${to}`, one: true, by: /beside Kulur/.test(name) ? ['auto', 'car'] : ['auto', 'car', 'bus'], at: chain(w.flat(), dir) })));
+/** Pumpwell: over the flyover both ways, both service roads with the circle, and the three roads that join, out and in. [id, metres right of the middle in the direction driven, from here, to here]; "<" is driven from its end to its beginning. */
+const pump = (...L) => L.flatMap(([w, x = 0, a = 3, b = 3]) => { const back = w[0] === '<', R = road(w.replace('<', '')), o = []; for (let s = a; s < R.length - b; s += 6) o.push(R.at(s, back ? -x : x).slice(0, 2)); return back ? o.reverse() : o; }), PUMP = !road('pumpwell-1') ? [] : [
+  ['over the flyover to the south', ['pumpwell-1', -4.6, 12, 14], ['pumpwell-south1', 0, 8], ['pumpwell-south2'], ['pumpwell-south3', 0, 3, 8], ['pumpwell-2', -4.6, 14, 12]],
+  ['over the flyover to the north', ['<pumpwell-2', -4.6, 14, 12], ['pumpwell-north1', 0, 8], ['pumpwell-north2'], ['pumpwell-north3', 0, 3, 8], ['<pumpwell-1', -4.6, 12, 14]],
+  ['the service road on the west and the circle', ['pumpwell-west1', 0, 12], ['pumpwell-west2'], ['pumpwell-west3', 0, 3, 12]], ['the service road on the east and the circle', ['pumpwell-east1', 0, 12], ['pumpwell-east2'], ['pumpwell-east3', 0, 3, 12]],
+  ['out into Kankanady Bypass Road', ['pumpwell-bypass', -2.3, 14, 8], ['pumpwellbypass-1', -3.6, 8, 12]], ['in from Kankanady Bypass Road', ['<pumpwellbypass-1', -3.6, 8, 12], ['<pumpwell-bypass', -2.3, 14, 8]],
+  ['out into Kankanady Old Road', ['pumpwell-old', -1.5, 14], ['pumpwelloldroad-1', -1.4, 3, 12]], ['in from Kankanady Old Road', ['<pumpwelloldroad-1', -1.4, 3, 12], ['<pumpwell-old', -1.5, 14]],
+  ['out into Capitanio School Road', ['pumpwell-in', 0, 14, 8], ['pumpwell-east', -3.6], ['pumpwelleast-1', -3.8, 3, 12]], ['in from Capitanio School Road', ['<pumpwelleast-1', -3.8, 3, 12], ['<pumpwell-east', -3.6], ['pumpwell-out', 0, 8, 14]],
+].map(([name, ...L]) => ({ name: `Pumpwell: ${name}`, one: true, by: ['auto', 'car', 'bus'], at: pump(...L) }));
 /** Every other open street there: lanes, drives and service roads, in the middle, from its mouth to 8 m before its end and back. */
 /** Where something stands at one side of a narrow lane one drives past it on the other: metres from the middle. */
 const ASIDE = { 'kuntikanfly5-west': 0.9, 'kuntikanfly6-east': -0.9, 'kuntikanfly1-west': 0.8, 'kuntikanfly4-west': -0.6 };
@@ -75,6 +84,8 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   { name: 'Hampankatta: up to Jyoti Circle', one: true, by: ['auto', 'car', 'bus'], at: along('hup', [-351, -932], [364, -369]) },
   { name: 'Hampankatta: down from Jyoti Circle', one: true, by: ['auto', 'car', 'bus'], at: along('hdown', [326, -394], [-344, -937]) },
   { name: 'Hampankatta: in from the lower Balmatta Road and into Mother Theresa Road', one: true, by: ['auto', 'car', 'bus'], at: [...along('heast', [-98, -727], [-215, -795]), ...along('htheresa', [-222, -802], [-206, -894])] },
+  { name: 'KRR Road: from PVS Circle to Karangalpady Cross Road', one: true, by: ['auto', 'car', 'bus'], at: along('east', [-290, 16], [195, 20]) },
+  { name: 'KRR Road: from Karangalpady Cross Road to PVS Circle', one: true, by: ['auto', 'car', 'bus'], at: along('west', [195, 14], [-290, 8]) },
   { name: 'Jail Road: from PVS Circle up MG Road and to the bend', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-331, 40], [-104, 250]) },
   { name: 'Jail Road: from the bend down to PVS Circle', one: true, by: ['auto', 'car', 'bus'], at: along('jin', [-104, 245], [-327, 40]) },
   { name: 'Jail Road: from the bend on to the junction before Pio Mall', one: true, by: ['auto', 'car', 'bus'], at: along('jout', [-120, 249], [12, 404]) },
@@ -113,6 +124,7 @@ const HILL = [[150, -462], [121, -468], [100, -474], [78, -475.5], [40, -472], [
   ...DECEMBER(),
   ...SIDE,
   ...LONG,
+  ...PUMP,
   ...LANES,
   { name: 'Hampankatta: round the end of the bank', one: true, by: ['auto', 'car'], at: along('hlink', [-99, -727], [-140, -692]) },
 ];

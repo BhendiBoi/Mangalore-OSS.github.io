@@ -110,11 +110,6 @@ export function iticanteen(k, S, b, h0, P) {
   k.tube('metal', [[-1.4, 12.36, 1.02], [13.2, 12.3, 1.02]], 0.05, '#8d8272', 6); void P;
 }
 
-// ---- Unfinished white concrete frame on the far side of KRR Road, seen over the ITI wall ----
-export function whiteframe(k, S, b, h0) {
-  setSeed(7105); const W = '#e9e7e2', bay = (a, c, D, N, g) => { const L = on(k, a, c, 0); for (let f = 0; f <= N; f++) { const y = 3.2 + f * 4.05; k.box('plaster', -0.3, y - 0.55, -D, L + 0.6, 0.6, D + 0.3, W); if (f < N) { k.box('dark', 0, y, -D + 0.4, L, 3.4, 0.1, '#4d4a47'); if (g) k.box('plaster', 0, y, -0.05, L, 0.95, 0.12, '#dddbd4'); } } const n = Math.round(L / 5.6); for (let i = 0; i <= n; i++) for (const z of [0, -5.5, -11]) if (-z < D) k.box('plaster', i * L / n - 0.25, -2.6, z - 0.3, 0.5, 6.1 + N * 4.05, 0.5, W); return L; };
-  bay([-118, 19], [-107, 22.6], 12, 4, false); bay([-106.6, 22.8], [-103.6, 31], 8, 4, true); bay([-103.4, 31.2], [-87.5, 63], 13, 4, false); on(k, [-103.4, 31.2], [-87.5, 63], 0); k.box('plaster', 11, 19.4, -9, 7.5, 2.6, 7, '#d9d3c8'); k.box('conc', 10.6, 22, -9.4, 8.3, 0.25, 7.8, '#b9afa0'); k.box('paint', 26, 0, 0.6, 9, 17, 0.05, '#4f8f78'); // green safety net on the far end
-  { const L = on(k, [-132, 10.6], [-119, 18.6], 0); k.box('plaster', 0, -2.4, -14, L, 23.4, 14, '#a9958a'); for (let f = 0; f < 5; f++) k.box('glass', 0.6, 4.6 + f * 3.4, 0.02, L - 1.2, 1.9, 0.05, '#4b5257'); k.box('acp', 7.8, 14.2, 0.05, 6.6, 2.5, 0.2, '#b3262b'); S.add(k.m, 8, 14.4, 0.27, 6.2, 2.1, { t: 'FURNITURE', s: 'SHOWROOM', bg: '#b3262b', fg: '#fff' }); k.box('acp', 0.4, 10.2, 0.05, 6, 1.8, 0.16, '#c33a35'); }
-}
+export { whiteframe, jewelhouse, tiledhouse } from './court.krrnorth.js'; // north side of KRR Road opposite the ITI
 export { courtsoffice, courts } from './court.top.js';
 export { itimain, itiblock } from './aloysius.iti.js'; // main building, workshops, ball court, classrooms

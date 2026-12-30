@@ -7,7 +7,8 @@
 export const VERSION = 2;
 export const V2 = { humps: 'speed humps, and whether each crossing is raised', parking: 'parking places', wires: 'overhead wires and transformers', footpath_widths: 'widths of the footpath and what blocks it', advertising: 'posters, banners and hoardings', road_markings: 'paint and studs on the road', building_ages: 'years that can be read on buildings', drains: 'drains, grates and manholes', ground: 'what the ground is laid with' };
 /** Areas from before V2 where some of it is done by now. An area that is not here has none of it. */
-export const BEGUN = { junction: { humps: 'part', parking: 'part', advertising: 'part', ground: 'part' }, road: { humps: 'part' } };
+const all = (word) => Object.fromEntries(Object.keys(V2).map((k) => [k, word])); // KRR Road from PVS Circle to Karangalpady Cross Road was gone through for all nine things on 29 December 2026, both sides, from 20 positions 10 to 40 m apart: not from every position there is, so it stays a part
+export const BEGUN = { krrwest: all('part'), pvs: all('part'), court: all('part'), junction: all('part'), bunts: all('part'), road: { humps: 'part' } };
 /** The list of one area, all nine things. own: what a place written as a map file says about itself. */
 export const collected = (id, own) => Object.fromEntries(Object.keys(V2).map((k) => [k, (own || BEGUN[id] || {})[k] || 'no']));
 /** What is still missing for V2. Nothing missing: the area is V2. */

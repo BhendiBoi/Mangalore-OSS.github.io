@@ -40,6 +40,7 @@ export default {
   ],
   // Marks on the ground, placed from Street View looking down (R: 0, 306, 254.5, 203.9 degrees; P: 60, 344.4, 291.6, 219.8; pitch -25). Joints of the panels are drawn from the road itself.
   clear: [[352, 70, 34], [362, 8, 40], [200, 58, 52], [250, 62, 46], [292, 80, 42], [150, 30, 42]], // surveyed tree by tree: no guessed trees
+  lids: [{ e: 178.9, n: 9.7, kind: 'round', w: 0.75, l: 0.75 }, { e: 175.8, n: 9.6, kind: 'round', w: 0.75, l: 0.75 }], // mouth of the lane south of KRR Road, May 2025
   marks: [
     // KRR Road e 225 to 285, from T, U and the walk video 1:05 to 1:30: pale filled joints, ribbed drain slab, sunk patches, round covers, broken edge along the south side
     { k: 'paint', pts: [[246, 45.4], [256, 50.6], [267, 56.4], [283, 64.2]], w: 0.05, a: 0.3 }, { k: 'paint', pts: [[243, 50.8], [254, 56.4], [266, 62.6]], w: 0.05, a: 0.22 }, ...[[251, 46.6, 247.4, 54.6], [256.4, 49.4, 253.2, 57], [262, 52.4, 258.4, 60.8], [268.6, 55.4, 264.6, 63.4], [275.4, 59, 271.4, 67]].map(([a, b, c, d]) => ({ k: 'paint', pts: [[a, b], [(a + c) / 2 + 0.1, (b + d) / 2], [c, d]], w: 0.045, a: 0.26 })),
